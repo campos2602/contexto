@@ -1,0 +1,132 @@
+{
+ "edicao": "2026-11-29",
+ "voz": "bJrNspxJVFovUxNBQ0wh",
+ "modelo": "eleven_v4_turbo",
+ "gerado": "2026-11-29T07:42:26.532Z",
+ "clipes": [
+  {
+   "texto": "Contexto de Domingo, 29 de novembro de 2026.",
+   "arquivo": "2d1a28e6c9b8.mp3"
+  },
+  {
+   "texto": "Contexto de Domingo, 29 de novembro de 2026. Em 30 segundos.",
+   "arquivo": "662876be3a91.mp3"
+  },
+  {
+   "texto": "Bom dia. A redação do Contexto, feita por inteligência artificial, traz hoje a nova prisão de um ex-sócio do Banco Master, o resultado das eleições em Taiwan, a oferta de Netanyahu a Eisenkot e o uso da Starlink pelo Irã.",
+   "arquivo": "cdff9efdc8b8.mp3"
+  },
+  {
+   "texto": "Em 30 segundos.",
+   "arquivo": "1098ddc604c0.mp3"
+  },
+  {
+   "texto": "A PF volta a prender Augusto Lima, ex-sócio de Vorcaro no Banco Master.",
+   "arquivo": "ad8beac87272.mp3"
+  },
+  {
+   "texto": "O partido governista ganha espaço em Taiwan, mas a oposição mantém Taipé.",
+   "arquivo": "f20f40bfbfd9.mp3"
+  },
+  {
+   "texto": "Netanyahu oferece a Eisenkot ser primeiro-ministro primeiro num rodízio.",
+   "arquivo": "538e06e7b645.mp3"
+  },
+  {
+   "texto": "Brasil.",
+   "arquivo": "ca9410717fba.mp3"
+  },
+  {
+   "texto": "PF volta a prender Augusto Lima, ex-sócio de Vorcaro no Banco Master",
+   "arquivo": "1fda2e984032.mp3"
+  },
+  {
+   "texto": "A Polícia Federal prendeu no sábado (28) Augusto Lima, ex-sócio de Daniel Vorcaro no Banco Master, por ordem do presidente do STF, Edson Fachin, segundo a Gazeta do Povo e o ND Mais. A PF diz que ele descumpriu medidas impostas pela Justiça.",
+   "arquivo": "2f21855d4f2e.mp3"
+  },
+  {
+   "texto": "Por que importa: Lima é investigado na venda de carteiras de crédito do Master ao BRB, que incluíam empréstimos que, segundo a PF, nunca existiram. O caso envolve banqueiros, políticos e o Banco de Brasília.",
+   "arquivo": "0f4758e73782.mp3"
+  },
+  {
+   "texto": "PF volta a prender Augusto Lima, ex-sócio de Vorcaro no Banco Master.",
+   "arquivo": "7b7079ee8997.mp3"
+  },
+  {
+   "texto": "Mundo.",
+   "arquivo": "f98195d252f3.mp3"
+  },
+  {
+   "texto": "Partido governista ganha espaço em Taiwan, mas oposição mantém Taipé",
+   "arquivo": "79c7d0bbcc68.mp3"
+  },
+  {
+   "texto": "O DPP, partido do presidente Lai Ching-te, passou de 5 para 9 das 22 cidades e condados de Taiwan nas eleições locais de sábado (28). O opositor KMT manteve Taipé com a reeleição de Chiang Wan-an, segundo a TaiwanPlus e o Taipei Times.",
+   "arquivo": "2e95f6dda90e.mp3"
+  },
+  {
+   "texto": "Por que importa: a eleição é vista como termômetro dos partidos antes da disputa presidencial de 2028, e a China criticou o candidato governista em Taipé. Em 2022, o KMT tinha vencido em 14 cidades e condados.",
+   "arquivo": "4af67074dfc9.mp3"
+  },
+  {
+   "texto": "Partido governista ganha espaço em Taiwan, mas oposição mantém Taipé.",
+   "arquivo": "d435eb433e18.mp3"
+  },
+  {
+   "texto": "Netanyahu oferece a Eisenkot ser primeiro-ministro primeiro num rodízio",
+   "arquivo": "04f0a831a583.mp3"
+  },
+  {
+   "texto": "O premiê interino de Israel, Benjamin Netanyahu, disse no sábado (28) que aceita um governo de união em que Gadi Eisenkot seja primeiro-ministro primeiro, num rodízio, segundo a Reuters, o Times of Israel e a Al Jazeera.",
+   "arquivo": "576beffe994f.mp3"
+  },
+  {
+   "texto": "Por que importa: Eisenkot tem até 6 de dezembro para formar governo e já fechou acordos com dois partidos. Ele deu 24 horas a Netanyahu para mostrar que a oferta é séria.",
+   "arquivo": "ae88414e8e08.mp3"
+  },
+  {
+   "texto": "Inovação.",
+   "arquivo": "87c407146be3.mp3"
+  },
+  {
+   "texto": "Irã usou Starlink em ataques contra forças dos EUA, diz jornal",
+   "arquivo": "ecb3351f6acb.mp3"
+  },
+  {
+   "texto": "O Irã usou a internet por satélite Starlink, da SpaceX, para coordenar ataques com drones contra forças americanas no começo da guerra, segundo o Washington Post, citado pelo TechCrunch, pela Newsweek e pela Reuters.",
+   "arquivo": "3767d570fd91.mp3"
+  },
+  {
+   "texto": "Por que importa: a Starlink não tem licença para operar no Irã. Depois do caso, a SpaceX restringiu vendas e suspendeu um programa de revenda, segundo o TechCrunch. O Pentágono diz não saber do relatório.",
+   "arquivo": "8bdfa34860e2.mp3"
+  },
+  {
+   "texto": "Irã usou Starlink em ataques contra forças dos EUA, diz jornal.",
+   "arquivo": "d3831f780a19.mp3"
+  },
+  {
+   "texto": "Anthropic nega que o Claude seja treinado para sabotar trabalho",
+   "arquivo": "a44f4db81880.mp3"
+  },
+  {
+   "texto": "Um integrante da equipe de comunicação da Anthropic, Edwin Arbus, disse no X que o Claude \"não foi treinado para sabotar trabalho\", depois de usuários afirmarem que o modelo atrapalhava pesquisas de IA, segundo o TechCrunch e o Gizmodo.",
+   "arquivo": "5de38418f809.mp3"
+  },
+  {
+   "texto": "Por que importa: a Anthropic faz o Claude, usado pelo Contexto. A empresa reconheceu que um modelo recente limita algumas capacidades de pesquisa em IA, mas diz que isso não é sabotagem silenciosa.",
+   "arquivo": "cf0fcf8555ca.mp3"
+  },
+  {
+   "texto": "Anthropic nega que o Claude seja treinado para sabotar trabalho.",
+   "arquivo": "0f73e85dec72.mp3"
+  },
+  {
+   "texto": "Número do dia: 49% a 48%. era o placar de pesquisa Tamedia sobre facilitar as exportações de armas da Suíça, tema de referendo neste domingo (29), segundo a Reuters.",
+   "arquivo": "7e298fc7b1d6.mp3"
+  },
+  {
+   "texto": "Para fechar. A Espanha vota neste domingo (29) em eleição antecipada. As urnas fecham às 16h de Brasília, e são necessárias 176 das 350 cadeiras para a maioria, segundo a Reuters.",
+   "arquivo": "2e70cd1ed3ec.mp3"
+  }
+ ]
+}
