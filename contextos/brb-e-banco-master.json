@@ -1,13 +1,13 @@
 {
  "titulo": "O BRB e o caso Banco Master",
- "atualizado": "24 nov 2026",
+ "atualizado": "29 nov 2026",
  "selo": "Checado",
  "frase": "O BRB, banco controlado pelo governo do Distrito Federal, injetou R$ 16,7 bilhões no Banco Master, de Daniel Vorcaro, segundo a Polícia Federal. O caso levou à prisão do ex-presidente do BRB, a um pedido de socorro ao STF e à suspensão do registro do banco na CVM.",
  "historia": [
   "O BRB é o banco público do Distrito Federal, com ações negociadas na bolsa sob os códigos BSLI3 e BSLI4. Em março de 2025, o banco anunciou a intenção de comprar parte do Banco Master, instituição privada controlada pelo empresário Daniel Vorcaro: 49% das ações ordinárias e 100% das preferenciais, segundo a Agência Brasil.",
   "Segundo a Polícia Federal, citada pelo Brado Jornal, o BRB injetou R$ 16,7 bilhões no Master, dos quais ao menos R$ 12,2 bilhões têm indícios de irregularidade. O Banco Central liquidou instituições do conglomerado Master, e a Polícia Federal passou a investigar as operações na Operação Compliance Zero. O ex-presidente do BRB Paulo Henrique Costa foi preso em abril de 2026, e 15 pessoas foram indiciadas, segundo o Brado.",
   "Para cobrir possíveis perdas, o BRB provisionou R$ 8,8 bilhões, segundo o SouBrasília. Em maio de 2026, o governo do Distrito Federal pediu ao STF aval para um empréstimo de R$ 6,6 bilhões do Fundo Garantidor de Créditos, com garantia da União, para reforçar o capital do banco. Não havia decisão definitiva até novembro, segundo a Agência Brasil.",
-  "Enquanto isso, o banco deixou de publicar balanços. O último foi o do primeiro semestre de 2025, divulgado em agosto daquele ano; o de 2025 inteiro, previsto para março de 2026, não saiu. Em 23 de novembro de 2026, a CVM suspendeu o registro de companhia aberta do BRB, e as ações deixaram de ser negociadas até a regularização. Na sexta anterior, os papéis valiam R$ 1,89 e R$ 1,95, com queda de quase 75% em um ano, segundo a Agência Brasil."
+  "Enquanto isso, o banco deixou de publicar balanços. O último foi o do primeiro semestre de 2025, divulgado em agosto daquele ano; o de 2025 inteiro, previsto para março de 2026, não saiu. Em 23 de novembro de 2026, a CVM suspendeu o registro de companhia aberta do BRB, e as ações deixaram de ser negociadas até a regularização. Na sexta anterior, os papéis valiam R$ 1,89 e R$ 1,95, com queda de quase 75% em um ano, segundo a Agência Brasil. Em 28 de novembro, a PF voltou a prender Augusto Lima, ex-sócio de Vorcaro, na 11ª fase da Operação Compliance Zero, por ordem do presidente do STF, Edson Fachin. A PF suspeita que ele continuou operando o cartão Credcesta, mesmo proibido pela Justiça, segundo a Gazeta do Povo."
  ],
  "linha": [
   {
@@ -33,6 +33,10 @@
   {
    "d": "23 de novembro de 2026",
    "t": "A CVM suspende o registro de companhia aberta do BRB por falta de balanços há mais de 12 meses, segundo o SouBrasília."
+  },
+  {
+   "d": "28 de novembro de 2026",
+   "t": "A PF volta a prender Augusto Lima, ex-sócio de Vorcaro, por ordem de Fachin, por descumprir medidas judiciais, segundo a Gazeta do Povo e o ND Mais."
   }
  ],
  "termos": [
@@ -100,7 +104,7 @@
  "observar": [
   "Quando o BRB publica o balanço de 2025 e pede a volta do registro.",
   "Se o STF autoriza o empréstimo de R$ 6,6 bilhões do FGC.",
-  "O andamento da Operação Compliance Zero e das ações contra os indiciados."
+  "As próximas fases da Operação Compliance Zero e a situação de Augusto Lima."
  ],
  "fontes": [
   {
@@ -114,6 +118,18 @@
   {
    "t": "Brado Jornal: a investigação da PF",
    "u": "https://www.bradojornal.com/noticias/brasil/2026/11/23/cvm-suspende-registro-do-brb-por-falta-de-balancos-e-impede-negociacao-de-acoes/"
+  },
+  {
+   "t": "Gazeta do Povo: Augusto Lima volta a ser preso",
+   "u": "https://www.gazetadopovo.com.br/republica/caso-master-augusto-lima-preso-novamente/"
+  },
+  {
+   "t": "ND Mais: PF prende Augusto Lima",
+   "u": "https://ndmais.com.br/seguranca/pf-prende-augusto-lima-ex-socio-de-vorcaro-master/"
+  },
+  {
+   "t": "Reuters, via Forth: prisão de ex-presidente do Master",
+   "u": "https://www.forth.news/articles/ChWKpGHquhqJjsXSo6RdW"
   }
  ]
 }
