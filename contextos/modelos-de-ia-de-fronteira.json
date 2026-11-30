@@ -1,17 +1,9 @@
 {
  "titulo": "Modelos de IA de fronteira: a disputa pelo sistema mais capaz",
- "atualizado": "29 nov 2026",
+ "atualizado": "30 nov 2026",
  "selo": "Checado",
  "frase": "Modelos de fronteira são os sistemas de inteligência artificial mais avançados de cada empresa. Google, Anthropic, OpenAI e outras lançam versões novas em intervalos cada vez menores, e cada lançamento traz promessas de desempenho e preocupações de segurança.",
  "linha": [
-  {
-   "d": "10 de novembro de 2026",
-   "t": "O Carbon é liberado para desenvolvedores, empresas e assinantes do plano Google AI Ultra."
-  },
-  {
-   "d": "12 de novembro de 2026",
-   "t": "O Google lança o Gemini 4 Hydrogen, modelo mais rápido e barato que o Carbon. Quatro entidades processam Anthropic, Google, Meta, OpenAI e a divisão de IA da SpaceX para congelar modelos mais capazes que os atuais."
-  },
   {
    "d": "13 de novembro de 2026",
    "t": "A OpenAI começa a liberar o ChatGPT Wallet, para seus agentes de IA fazerem compras com aprovação do usuário, só para assinantes Pro nos EUA."
@@ -35,6 +27,14 @@
   {
    "d": "30 de novembro de 2026",
    "t": "O preço do Carbon para desenvolvedores dobra, para US$ 4 por milhão de tokens de entrada e US$ 20 por milhão de saída."
+  },
+  {
+   "d": "29 de novembro de 2026",
+   "t": "Vinte e um criptógrafos formam um grupo independente para avaliar rumores de quebras de criptografia com IA; não há evidência pública de quebra prática, segundo a CyberScoop e a CoinDesk."
+  },
+  {
+   "d": "29 de novembro de 2026",
+   "t": "Carta de Leopold Aschenbrenner prevê que a IA automatize 95% da pesquisa dos laboratórios até novembro de 2027, segundo o CTech."
   }
  ],
  "termos": [
@@ -173,6 +173,18 @@
   {
    "t": "Gizmodo: excesso de cautela",
    "u": "https://gizmodo.com/one-ai-companys-overcaution-seems-to-be-many-users-sabotage-2000846414"
+  },
+  {
+   "t": "CyberScoop: grupo de revisão de criptografia",
+   "u": "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/"
+  },
+  {
+   "t": "CoinDesk: criptógrafos formam grupo",
+   "u": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption"
+  },
+  {
+   "t": "CTech: carta de Aschenbrenner",
+   "u": "https://www.calcalistech.com/ctechnews/article/zcym6qyg7"
   }
  ],
  "historia": [

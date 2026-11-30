@@ -1,0 +1,128 @@
+{
+ "titulo": "As eleições na Espanha e a volta da direita",
+ "atualizado": "30 nov 2026",
+ "selo": "Checado",
+ "frase": "A Espanha votou em 29 de novembro de 2026, numa eleição antecipada. O PP, de centro-direita, foi o mais votado e precisa do Vox, de extrema direita, para formar maioria no Congresso.",
+ "historia": [
+  "A Espanha é uma monarquia parlamentar: os eleitores escolhem os 350 deputados do Congresso, e o primeiro-ministro precisa ser aprovado por eles numa votação de investidura. A maioria absoluta é de 176 cadeiras. O voto não é obrigatório, segundo o Metrópoles.",
+  "Pedro Sánchez, do PSOE, de centro-esquerda, governa desde 2018, e a direita não chegava ao poder desde então, segundo a Gazeta do Povo. A eleição estava prevista para 2027, mas Sánchez a antecipou. Em 2023, o PP tinha ficado com 137 cadeiras, o PSOE com 121 e o Vox com 33, segundo o Metrópoles.",
+  "A campanha foi marcada por um acidente de trem em 28 de outubro, que matou 69 pessoas, e pela travessia de migrantes em Ceuta, em julho. Segundo pesquisa YouGov citada pela Reuters, 59% dos espanhóis culpam o governo ou a Adif, empresa pública de ferrovias, pelo acidente. Dois terços avaliaram mal a forma como Sánchez lidou com Ceuta, segundo o instituto 40dB.",
+  "O comparecimento ficou perto de 80%, segundo o Metrópoles. Com 90% das urnas apuradas, o PP de Alberto Núñez Feijóo tinha de 132 a 134 cadeiras, e o Vox, de Santiago Abascal, de 52 a 53, segundo o Metrópoles e a Gazeta do Povo. Juntos, passam das 176. Se o Vox entrar no governo, será o primeiro partido de extrema direita no poder desde a morte de Francisco Franco, em 1975, segundo analistas ouvidos pela Reuters.",
+  "Feijóo, de 65 anos, dirigiu o Insalud, o antigo sistema público de saúde, e os Correios espanhóis, e venceu quatro eleições seguidas na Galícia, segundo a Reuters. Ele propõe proibir regularizações em massa de imigrantes, endurecer o controle das fronteiras, expulsar estrangeiros com antecedentes criminais e criar um sistema de pontos para a imigração legal. Para virar primeiro-ministro, precisa ser indicado pelo rei Felipe VI e aprovado na investidura; se ninguém for aprovado em dois meses, há nova eleição, segundo a Gazeta do Povo."
+ ],
+ "linha": [
+  {
+   "d": "1975",
+   "t": "Morre Francisco Franco; a Espanha inicia a transição para a democracia."
+  },
+  {
+   "d": "2018",
+   "t": "Pedro Sánchez, do PSOE, assume o governo da Espanha; a direita deixa o poder, segundo a Gazeta do Povo."
+  },
+  {
+   "d": "2023",
+   "t": "Eleição geral: PP com 137 cadeiras, PSOE com 121 e Vox com 33, segundo o Metrópoles."
+  },
+  {
+   "d": "Julho de 2026",
+   "t": "Travessia de migrantes em Ceuta; dois terços avaliam mal a reação de Sánchez, segundo o 40dB."
+  },
+  {
+   "d": "28 de outubro de 2026",
+   "t": "Acidente de trem mata 69 pessoas, segundo a Reuters."
+  },
+  {
+   "d": "29 de novembro de 2026",
+   "t": "O PP vence a eleição antecipada; com o Vox, soma mais de 176 cadeiras, segundo o Metrópoles e a Gazeta do Povo."
+  }
+ ],
+ "termos": [
+  {
+   "t": "PP",
+   "d": "Partido Popular, de centro-direita, liderado por Alberto Núñez Feijóo."
+  },
+  {
+   "t": "PSOE",
+   "d": "Partido Socialista Operário Espanhol, de centro-esquerda, de Pedro Sánchez."
+  },
+  {
+   "t": "Vox",
+   "d": "partido de extrema direita liderado por Santiago Abascal."
+  },
+  {
+   "t": "Investidura",
+   "d": "votação no Congresso que aprova o primeiro-ministro. Na primeira, são necessários 176 votos; na segunda, 48 horas depois, basta maioria simples."
+  },
+  {
+   "t": "Adif",
+   "d": "empresa pública que administra a rede ferroviária espanhola."
+  },
+  {
+   "t": "UPN",
+   "d": "União do Povo Navarro, partido regional de Navarra, que elegeu 2 deputados e se soma ao bloco da direita, segundo o Metrópoles."
+  },
+  {
+   "t": "Insalud",
+   "d": "antigo instituto nacional de saúde da Espanha, que Feijóo dirigiu."
+  }
+ ],
+ "quem": [
+  {
+   "b": "Alberto Núñez Feijóo",
+   "t": "líder do PP, de 65 anos, ex-presidente da Galícia, provável próximo primeiro-ministro."
+  },
+  {
+   "b": "Pedro Sánchez",
+   "t": "primeiro-ministro desde 2018, do PSOE."
+  },
+  {
+   "b": "Santiago Abascal",
+   "t": "líder do Vox."
+  },
+  {
+   "b": "Felipe VI",
+   "t": "rei da Espanha, que consulta os partidos e indica o candidato à investidura."
+  },
+  {
+   "b": "Francisco Franco",
+   "t": "governou a Espanha de forma autoritária até morrer, em 1975."
+  }
+ ],
+ "disputa": [
+  {
+   "b": "PP",
+   "t": "Feijóo promete \"trabalho duro, seriedade e boa gestão\" e regras mais duras para a imigração, segundo a Reuters."
+  },
+  {
+   "b": "Vox",
+   "t": "diverge do PP sobre as autonomias regionais, a integração europeia e o livre comércio, segundo a Reuters."
+  },
+  {
+   "b": "PSOE",
+   "t": "Sánchez telefonou a Feijóo para cumprimentá-lo pela vitória, segundo o Metrópoles."
+  },
+  {
+   "b": "Analistas",
+   "t": "dizem à Reuters que o maior desafio de Feijóo será manter o Vox sob controle num eventual governo, por causa das divergências entre os dois partidos."
+  }
+ ],
+ "observar": [
+  "O resultado final, com todas as urnas apuradas, e a divisão exata das cadeiras entre PP, Vox e PSOE.",
+  "Se o Vox entra no governo ou só apoia o PP no Congresso.",
+  "A data da votação de investidura."
+ ],
+ "fontes": [
+  {
+   "t": "Metrópoles: direita vence eleições na Espanha",
+   "u": "https://www.metropoles.com/mundo/direita-vence-eleicoes-na-espanha-e-vox-amplia-bancada-no-parlamento"
+  },
+  {
+   "t": "Gazeta do Povo: resultado das eleições na Espanha",
+   "u": "https://www.gazetadopovo.com.br/mundo/resultado-eleicoes-legislativas-espanha-2026/"
+  },
+  {
+   "t": "Reuters, via Forth: Feijóo, provável primeiro-ministro",
+   "u": "https://www.forth.news/articles/ChY7uUZGzKfuyXNbFAeZE"
+  }
+ ]
+}
