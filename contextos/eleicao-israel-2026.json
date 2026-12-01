@@ -1,13 +1,9 @@
 {
  "titulo": "Eleição em Israel: como se forma um governo",
- "atualizado": "29 nov 2026",
+ "atualizado": "1º dez 2026",
  "selo": "Checado",
  "frase": "Na eleição de 27 de outubro de 2026, o bloco de Benjamin Netanyahu ficou com 53 das 120 cadeiras, e a aliança de Gadi Eisenkot, com 48. Em 8 de novembro, o presidente Isaac Herzog deu a Eisenkot a primeira chance de formar governo.",
  "linha": [
-  {
-   "d": "9 de novembro de 2026",
-   "t": "Netanyahu convida os partidos da oposição a um governo de união liderado por ele. Eisenkot e Liberman acertam um nome para presidir o Parlamento, segundo a Open."
-  },
   {
    "d": "10 de novembro de 2026",
    "t": "Posse dos 120 deputados. O bloco de Eisenkot indica Matan Kahana para presidir o Parlamento e apresenta projetos para revogar a reforma judicial, segundo a JTA e o Jerusalem Post."
@@ -35,6 +31,10 @@
   {
    "d": "28 de novembro de 2026",
    "t": "Netanyahu oferece a Eisenkot ser primeiro-ministro primeiro num rodízio; Eisenkot dá 24 horas para o Likud mostrar que a oferta é séria, segundo a Al Jazeera."
+  },
+  {
+   "d": "30 de novembro de 2026",
+   "t": "Trump conversa por telefone com Eisenkot pela primeira vez; os dois falam de Irã, Hamas e Acordos de Abraão, segundo a Reuters e a Anadolu."
   }
  ],
  "termos": [
@@ -112,9 +112,9 @@
   }
  ],
  "observar": [
-  "O encontro entre Netanyahu e Eisenkot e se a oferta de rodízio avança.",
-  "Se a Procuradoria aceita as recomendações no julgamento de Netanyahu.",
-  "O prazo de Eisenkot, em 6 de dezembro, prorrogável por 14 dias."
+  "Se Eisenkot forma o governo até 6 de dezembro ou pede prorrogação de até 14 dias.",
+  "Se o novo governo terá maioria própria no Parlamento.",
+  "Se a Procuradoria aceita as recomendações no julgamento de Netanyahu."
  ],
  "fontes": [
   {
@@ -248,6 +248,14 @@
   {
    "t": "Reuters, via Forth: Netanyahu propõe união",
    "u": "https://www.forth.news/articles/ChW8NqoU3B2rkoUQpqXBV"
+  },
+  {
+   "t": "Reuters, via Forth: Eisenkot fala com Trump",
+   "u": "https://www.forth.news/articles/ChaX5BLeZLE78zHyNX2Nn"
+  },
+  {
+   "t": "Anadolu: primeira ligação de Trump com Eisenkot",
+   "u": "https://www.aa.com.tr/en/world/trump-holds-1st-phone-call-with-israeli-premier-designate-gadi-eisenkot/4143455"
   }
  ],
  "historia": [

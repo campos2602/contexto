@@ -1,6 +1,6 @@
 {
  "titulo": "Selic e Copom: como o Banco Central decide os juros",
- "atualizado": "13 nov 2026",
+ "atualizado": "1º dez 2026",
  "selo": "Checado",
  "frase": "A Selic é a taxa básica de juros do país. O Copom, comitê do Banco Central, a sobe para frear a inflação e a reduz quando a inflação dá sinais de controle, e cada decisão passa para os juros de empréstimos, financiamentos e aplicações.",
  "linha": [
@@ -27,6 +27,10 @@
   {
    "d": "12 de novembro de 2026",
    "t": "O IPCA de outubro sobe 0,14%, abaixo das projeções, e acumula 4,63% em 12 meses, ainda acima do teto da meta. A conta de luz cai; alimentos sobem 1,04%, segundo o IBGE."
+  },
+  {
+   "d": "30 de novembro de 2026",
+   "t": "O Caged mostra só 3.271 vagas formais em outubro; o ministro Luiz Marinho aponta os juros altos como causa, segundo o TMC."
   },
   {
    "d": "8 e 9 de dezembro de 2026",
@@ -149,6 +153,14 @@
   {
    "t": "Diário do Grande ABC: IPCA de outubro",
    "u": "https://www.dgabc.com.br/Noticia/4368331/ipca-de-outubro-sobe-0-14-ante-alta-de-0-82-em-setembro-revela-ibge"
+  },
+  {
+   "t": "Ministério do Trabalho: Caged de outubro de 2026",
+   "u": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/novembro/brasil-gera-1-26-milhao-de-empregos-formais-de-janeiro-a-outubro-de-2026"
+  },
+  {
+   "t": "TMC: menor saldo do governo Lula",
+   "u": "https://tmc.com.br/economia/caged-outubro-2026-menor-saldo-governo-lula-marinho-juros/"
   }
  ]
 }
