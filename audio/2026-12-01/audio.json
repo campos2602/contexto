@@ -1,0 +1,136 @@
+{
+ "edicao": "2026-12-01",
+ "voz": "bJrNspxJVFovUxNBQ0wh",
+ "modelo": "eleven_v4_turbo",
+ "gerado": "2026-12-01T07:40:29.285Z",
+ "clipes": [
+  {
+   "texto": "Contexto de Terça-feira, 1º de dezembro de 2026.",
+   "arquivo": "3bcdfeba7cad.mp3"
+  },
+  {
+   "texto": "Contexto de Terça-feira, 1º de dezembro de 2026. Em 30 segundos.",
+   "arquivo": "de0d5e69b75d.mp3"
+  },
+  {
+   "texto": "Bom dia. A redação do Contexto, feita por inteligência artificial, traz hoje o pior outubro do emprego formal no governo Lula, a conversa de Trump com Eisenkot, a proposta de trégua em Zaporíjia e duas notícias sobre a Anthropic.",
+   "arquivo": "335e26a1e6dc.mp3"
+  },
+  {
+   "texto": "Em 30 segundos.",
+   "arquivo": "1098ddc604c0.mp3"
+  },
+  {
+   "texto": "O Brasil cria só 3.271 vagas formais em outubro, segundo o Caged.",
+   "arquivo": "d081c5ae55ac.mp3"
+  },
+  {
+   "texto": "Trump conversa com Eisenkot, que tenta formar governo em Israel.",
+   "arquivo": "2c4c59765180.mp3"
+  },
+  {
+   "texto": "A Anthropic adia o próximo modelo e diz que ataque à criptografia é teórico.",
+   "arquivo": "159b46032642.mp3"
+  },
+  {
+   "texto": "Brasil.",
+   "arquivo": "ca9410717fba.mp3"
+  },
+  {
+   "texto": "Brasil cria só 3.271 empregos formais em outubro, segundo o Caged",
+   "arquivo": "f8984b80c683.mp3"
+  },
+  {
+   "texto": "O Brasil abriu 3.271 vagas com carteira assinada em outubro, saldo de 2.107.702 admissões e 2.104.431 demissões, segundo o Ministério do Trabalho. É o menor saldo para outubro no governo Lula, segundo o TMC e o Brasil Inovador.",
+   "arquivo": "6eb79e1e9a0e.mp3"
+  },
+  {
+   "texto": "Por que importa: o emprego formal ajuda a medir o efeito dos juros altos na economia. Em outubro de 2025, o saldo tinha sido de 85.147 vagas, segundo a InfoMoney. O Banco Central volta a decidir os juros em dezembro.",
+   "arquivo": "6d1f59e16104.mp3"
+  },
+  {
+   "texto": "Brasil cria só 3.271 empregos formais em outubro, segundo o Caged.",
+   "arquivo": "665ff08251dd.mp3"
+  },
+  {
+   "texto": "Mundo.",
+   "arquivo": "f98195d252f3.mp3"
+  },
+  {
+   "texto": "Trump conversa com Eisenkot, que avança para formar governo em Israel",
+   "arquivo": "d620afc20554.mp3"
+  },
+  {
+   "texto": "Donald Trump falou por cerca de 30 minutos por telefone com Gadi Eisenkot, encarregado de formar o novo governo de Israel, na noite de segunda-feira (30), segundo a Anadolu e o Middle East Eye. Foi a primeira conversa conhecida entre os dois, segundo a Reuters.",
+   "arquivo": "6a73eb14e59f.mp3"
+  },
+  {
+   "texto": "Por que importa: o apoio de Washington pesa na política israelense. Eisenkot fechou acordos com parceiros que podem permitir um governo de minoria sem Netanyahu, e tem até 6 de dezembro para formá-lo, segundo a Reuters.",
+   "arquivo": "9de7d592c62f.mp3"
+  },
+  {
+   "texto": "Trump conversa com Eisenkot, que avança para formar governo em Israel.",
+   "arquivo": "f54f1d2d74c3.mp3"
+  },
+  {
+   "texto": "Rússia propõe cessar-fogo local para reparar energia da usina de Zaporíjia",
+   "arquivo": "6c7015f36032.mp3"
+  },
+  {
+   "texto": "O chefe da estatal russa Rosatom, Alexei Likhachev, propôs um cessar-fogo local a partir de sábado (5) para consertar a linha Ferrosplavna, que liga a usina nuclear de Zaporíjia à rede. A Ucrânia ainda não respondeu, segundo a Reuters e o 112.ua.",
+   "arquivo": "7790f629722b.mp3"
+  },
+  {
+   "texto": "Por que importa: Zaporíjia, a maior usina nuclear da Europa, precisa de energia externa para resfriar o combustível. Desde a ocupação russa, as duas linhas externas caíram juntas 28 vezes, segundo a Agência Internacional de Energia Atômica.",
+   "arquivo": "51de03f1fe8b.mp3"
+  },
+  {
+   "texto": "Rússia propõe cessar-fogo local para reparar energia da usina de Zaporíjia.",
+   "arquivo": "9d6b55b14cd7.mp3"
+  },
+  {
+   "texto": "Inovação.",
+   "arquivo": "87c407146be3.mp3"
+  },
+  {
+   "texto": "Anthropic revela ataque teórico à criptografia; revisores descartam risco prático",
+   "arquivo": "947e7a369331.mp3"
+  },
+  {
+   "texto": "A Anthropic, que faz o Claude, usado pelo Contexto, publicou na segunda-feira (30) resultados matemáticos obtidos com seus modelos sobre a criptografia baseada em reticulados. O grupo de 21 criptógrafos que revisou o trabalho diz que o ataque é teórico, segundo a CoinDesk e o The Quantum Insider.",
+   "arquivo": "c1d6410b7300.mp3"
+  },
+  {
+   "texto": "Por que importa: os resultados explicam os rumores da semana passada. A criptografia em reticulados é a base dos novos padrões americanos contra computadores quânticos, e os revisores recomendam continuar a transição para eles.",
+   "arquivo": "3b9e3e5930d7.mp3"
+  },
+  {
+   "texto": "Anthropic revela ataque teórico à criptografia; revisores descartam risco prático.",
+   "arquivo": "4806965b1c84.mp3"
+  },
+  {
+   "texto": "Anthropic adia treino do próximo modelo; Amodei pede leis para IA",
+   "arquivo": "43a48c9b4959.mp3"
+  },
+  {
+   "texto": "A Anthropic adiou em pelo menos seis semanas, de novembro para janeiro, o início do treinamento do seu próximo modelo, para reforçar segurança e alinhamento. O executivo-chefe, Dario Amodei, defendeu leis que imponham esperas e testes, segundo o TechCrunch e o SiliconANGLE.",
+   "arquivo": "84b6674ee442.mp3"
+  },
+  {
+   "texto": "Por que importa: é a primeira vez que um grande laboratório anuncia o adiamento de um modelo para ganhar tempo em segurança. A Anthropic faz o Claude, usado pelo Contexto. Críticos dizem que o discurso não bate com o lobby da empresa.",
+   "arquivo": "0bcf05db56ce.mp3"
+  },
+  {
+   "texto": "Anthropic adia treino do próximo modelo; Amodei pede leis para IA.",
+   "arquivo": "d499b25fa1a9.mp3"
+  },
+  {
+   "texto": "Número do dia: 132. cadeiras para o PP de Feijóo na Espanha, com 99% das urnas apuradas; o Vox ficou com 52 e o PSOE com 116, segundo o jornal A Plateia.",
+   "arquivo": "cf0ef3a25ac3.mp3"
+  },
+  {
+   "texto": "Para fechar. Kim Jong Un faz nesta terça-feira (1º) a primeira visita de Estado de um líder norte-coreano à China desde 1982, segundo a Reuters. Ele deve voltar a Pyongyang na quinta-feira (3).",
+   "arquivo": "dac534744036.mp3"
+  }
+ ]
+}
