@@ -1,13 +1,9 @@
 {
  "titulo": "Nvidia, China e a disputa pelos chips de inteligência artificial",
- "atualizado": "28 nov 2026",
+ "atualizado": "2 dez 2026",
  "selo": "Com ressalva",
  "frase": "Os chips da Nvidia são a base do treinamento de inteligência artificial. Desde 2022, os EUA limitam a venda dos modelos mais avançados à China, e a China, por sua vez, passou a restringir a compra de alguns deles.",
  "linha": [
-  {
-   "d": "16 de novembro de 2026",
-   "t": "O Departamento de Comércio exige licença para exportar chips avançados de IA a Brasil, Indonésia, Malásia, Singapura e Tailândia e para dar acesso remoto a empresas chinesas, segundo o Nextgov."
-  },
   {
    "d": "17 de novembro de 2026",
    "t": "A Nvidia fatura US$ 115,8 bilhões no trimestre, alta de 103%, e prevê US$ 130 bilhões no seguinte. O conselho cria comitê de segurança nacional e controle de exportações, segundo a Forbes."
@@ -35,6 +31,10 @@
   {
    "d": "27 de novembro de 2026",
    "t": "Chips Blackwell aparecem em documentos de empresas de um data center em Xangai ligado a Alice Huang, segundo a Bloomberg, citada pelo The Decoder."
+  },
+  {
+   "d": "1º de dezembro de 2026",
+   "t": "Jensen Huang diz à Câmara dos EUA que não acreditava que Alice Huang fosse espiã e que a Nvidia cumpriu as leis de exportação, segundo o Decrypt e a Reuters."
   }
  ],
  "termos": [
@@ -112,9 +112,9 @@
   }
  ],
  "observar": [
-  "Os depoimentos de Huang no Congresso: três comissões da Câmara no domingo (29) e o Senado na quinta (3).",
+  "A audiência pública de Huang no Senado, na quinta-feira (3).",
+  "O depoimento do diretor jurídico da Nvidia, Tim Teter.",
   "Se o governo dos EUA investiga os chips encontrados em Xangai.",
-  "O resultado da investigação do comitê de conselheiros independentes.",
   "Se a Nvidia retoma os envios de servidores ao Sudeste Asiático."
  ],
  "fontes": [
@@ -221,6 +221,14 @@
   {
    "t": "The Decoder: Blackwell em Xangai",
    "u": "https://the-decoder.com/banned-nvidia-blackwell-chips-turn-up-in-a-shanghai-data-center-linked-to-alice-huang-bloomberg-reports/"
+  },
+  {
+   "t": "Decrypt: Huang no Congresso",
+   "u": "https://decrypt.co/384379/nvidia-jensen-huang-congress-didnt-believe-alice-huang-was-chinese-spy"
+  },
+  {
+   "t": "The Standard, com Reuters: Huang nega passar segredos",
+   "u": "https://www.thestandard.com.hk/world/article/350173/Nvidias-Huang-denies-sharing-secrets-with-suspected-China-spy-as-Trump-comes-to-his-defense"
   }
  ],
  "historia": [

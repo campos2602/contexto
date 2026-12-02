@@ -1,13 +1,9 @@
 {
  "titulo": "Modelos de IA de fronteira: a disputa pelo sistema mais capaz",
- "atualizado": "1º dez 2026",
+ "atualizado": "2 dez 2026",
  "selo": "Checado",
  "frase": "Modelos de fronteira são os sistemas de inteligência artificial mais avançados de cada empresa. Google, Anthropic, OpenAI e outras lançam versões novas em intervalos cada vez menores, e cada lançamento traz promessas de desempenho e preocupações de segurança.",
  "linha": [
-  {
-   "d": "18 de novembro de 2026",
-   "t": "O Google lança o Gemini 4 Neon, entre o Carbon e o Hydrogen; o Argon é aposentado, segundo a Latent Space."
-  },
   {
    "d": "22 de novembro de 2026",
    "t": "Jakub Pachocki, da OpenAI, propõe limites comuns entre laboratórios, medidos pela perplexidade, e publica medições internas da empresa."
@@ -35,6 +31,10 @@
   {
    "d": "30 de novembro de 2026",
    "t": "A Anthropic adia de novembro para janeiro o treino do próximo modelo, e Amodei pede leis com períodos de espera, segundo o TechCrunch."
+  },
+  {
+   "d": "1º de dezembro de 2026",
+   "t": "A Amazon lança o Ergo, modelo de pesos abertos com 1,1 trilhão de parâmetros, segundo o TechCrunch e o The Decoder."
   }
  ],
  "termos": [
@@ -192,6 +192,14 @@
   {
    "t": "TechCrunch: Anthropic adia próximo modelo",
    "u": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+  },
+  {
+   "t": "TechCrunch: Amazon lança o Ergo",
+   "u": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+  },
+  {
+   "t": "The Decoder: Ergo contra modelos chineses",
+   "u": "https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million/"
   }
  ],
  "historia": [

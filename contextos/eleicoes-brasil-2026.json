@@ -1,13 +1,9 @@
 {
  "titulo": "Eleições de 2026 no Brasil: quem foi eleito e o que vem agora",
- "atualizado": "27 nov 2026",
+ "atualizado": "2 dez 2026",
  "selo": "Checado",
  "frase": "Em 2026, os brasileiros escolheram presidente, governadores, senadores e deputados em dois turnos, em 4 e 25 de outubro. Os eleitos tomam posse em datas novas em 2027, por causa de uma emenda constitucional de 2021.",
  "linha": [
-  {
-   "d": "11 e 12 de novembro de 2026",
-   "t": "Lula vai à COP31, na Turquia. Os nomes do novo ministério devem ser definidos a partir do fim de novembro."
-  },
   {
    "d": "15 de novembro de 2026",
    "t": "Alckmin diz que Lula começa a definir os ministérios ao voltar de viagem, entre 16 e 17 de novembro, segundo a CNN Brasil."
@@ -27,6 +23,10 @@
   {
    "d": "26 de novembro de 2026",
    "t": "Trabuco, do Bradesco, aceita convite de Lula para a Fazenda, segundo a CNN Brasil e a Gazeta do Povo; o STF marca para 4 de dezembro o julgamento do pedido de segundo turno no Rio."
+  },
+  {
+   "d": "30 de novembro de 2026",
+   "t": "Lula confirma Geraldo Alckmin no futuro Ministério da Segurança Pública, segundo o Congresso em Foco e a CartaCapital."
   },
   {
    "d": "5 e 6 de janeiro de 2027",
@@ -128,8 +128,8 @@
   }
  ],
  "observar": [
-  "O anúncio oficial dos ministros da área econômica.",
-  "Quem vai comandar o Ministério da Segurança Pública.",
+  "Os próximos ministros do novo governo, como a Casa Civil.",
+  "A promulgação da PEC da Segurança e a medida provisória que cria o ministério.",
   "O julgamento no STF, de 4 a 15 de dezembro, do pedido de segundo turno no Rio.",
   "A diplomação dos eleitos, em dezembro."
  ],
@@ -261,6 +261,14 @@
   {
    "t": "A Crítica, com Agência Estado: STF e o segundo turno no Rio",
    "u": "https://acritica.net/justica/stf-julgamento-segundo-turno-rio-de-janeiro-4-dezembro/"
+  },
+  {
+   "t": "Congresso em Foco: Alckmin na Segurança Pública",
+   "u": "https://www.congressoemfoco.com.br/noticia/132025/lula-confirma-escolha-de-alckmin-ao-ministerio-da-seguranca-publica"
+  },
+  {
+   "t": "CartaCapital: Lula confirma Alckmin",
+   "u": "https://www.cartacapital.com.br/politica/lula-confirma-geraldo-alckmin-como-ministro-da-seguranca-publica/"
   }
  ],
  "historia": [
