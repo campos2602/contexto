@@ -1,0 +1,148 @@
+{
+ "edicao": "2026-12-02",
+ "voz": "bJrNspxJVFovUxNBQ0wh",
+ "modelo": "eleven_v4_turbo",
+ "gerado": "2026-12-02T07:41:49.375Z",
+ "clipes": [
+  {
+   "texto": "Contexto de Quarta-feira, 2 de dezembro de 2026.",
+   "arquivo": "c5a826f01c6a.mp3"
+  },
+  {
+   "texto": "Contexto de Quarta-feira, 2 de dezembro de 2026. Em 30 segundos.",
+   "arquivo": "90ed7e0c7b9b.mp3"
+  },
+  {
+   "texto": "Bom dia. A redação do Contexto, feita por inteligência artificial, traz hoje Alckmin na Segurança Pública, a alta da dívida bruta, a morte de Warren Buffett, Kim Jong Un em Pequim e o modelo aberto da Amazon.",
+   "arquivo": "26e1c0f27b93.mp3"
+  },
+  {
+   "texto": "Em 30 segundos.",
+   "arquivo": "1098ddc604c0.mp3"
+  },
+  {
+   "texto": "Lula confirma Alckmin no futuro Ministério da Segurança Pública.",
+   "arquivo": "d893e234052d.mp3"
+  },
+  {
+   "texto": "A dívida bruta chega a 83,7% do PIB, maior nível em cinco anos.",
+   "arquivo": "7e0a223864b7.mp3"
+  },
+  {
+   "texto": "Morre Warren Buffett, aos 96 anos.",
+   "arquivo": "18c7c81d023c.mp3"
+  },
+  {
+   "texto": "Brasil.",
+   "arquivo": "ca9410717fba.mp3"
+  },
+  {
+   "texto": "Lula confirma Alckmin no futuro Ministério da Segurança Pública",
+   "arquivo": "130ecad35a88.mp3"
+  },
+  {
+   "texto": "O presidente Lula confirmou na segunda-feira (30) o vice-presidente Geraldo Alckmin (PSB) como ministro da futura pasta da Segurança Pública, a partir de 2027, segundo o Congresso em Foco, a CartaCapital e o Estadão, via Terra.",
+   "arquivo": "f63380b40388.mp3"
+  },
+  {
+   "texto": "Por que importa: é o segundo ministro confirmado do novo governo, depois de Luiz Carlos Trabuco na Fazenda. A pasta será criada depois da promulgação da PEC da Segurança e terá a Polícia Federal e a PRF, segundo a CartaCapital.",
+   "arquivo": "6f4eecbe5d85.mp3"
+  },
+  {
+   "texto": "Dívida bruta sobe a 83,7% do PIB, maior nível em cinco anos",
+   "arquivo": "270de1e38dde.mp3"
+  },
+  {
+   "texto": "A dívida bruta do governo geral chegou a 83,7% do PIB em outubro, ou R$ 11,3 trilhões, alta de 0,8 ponto em relação a setembro, segundo dados do Banco Central divulgados na segunda-feira (30), citados pela Folhapress, pelo BM&C e pelo 18 Horas.",
+   "arquivo": "ce9f67539b85.mp3"
+  },
+  {
+   "texto": "Por que importa: a dívida mostra quanto o país deve e pesa nos juros cobrados do governo. Os juros sobre a dívida somaram R$ 1,216 trilhão em 12 meses, o maior peso desde 2003, segundo a Folhapress.",
+   "arquivo": "66055e64d516.mp3"
+  },
+  {
+   "texto": "Dívida bruta sobe a 83,7% do PIB, maior nível em cinco anos.",
+   "arquivo": "829b0bea0336.mp3"
+  },
+  {
+   "texto": "Mundo.",
+   "arquivo": "f98195d252f3.mp3"
+  },
+  {
+   "texto": "Morre Warren Buffett, o investidor que construiu a Berkshire Hathaway, aos 96",
+   "arquivo": "fb6f7895be41.mp3"
+  },
+  {
+   "texto": "O investidor americano Warren Buffett morreu na terça-feira (1º), aos 96 anos, anunciou a Berkshire Hathaway, empresa que ele comandou por seis décadas. Segundo a nota, ele morreu \"em paz\". O local e a causa não foram informados, segundo a CBS e a Fox Business.",
+   "arquivo": "e5174aa46120.mp3"
+  },
+  {
+   "texto": "Por que importa: Buffett transformou uma tecelagem em dificuldades num conglomerado de quase 200 empresas e virou referência para investidores do mundo todo. Ele prometeu doar a maior parte da fortuna, segundo a Reuters.",
+   "arquivo": "64fb7be6a419.mp3"
+  },
+  {
+   "texto": "Morre Warren Buffett, o investidor que construiu a Berkshire Hathaway, aos 96.",
+   "arquivo": "bc8b342fb962.mp3"
+  },
+  {
+   "texto": "Kim diz a Xi que laços com a China são prioridade",
+   "arquivo": "9d9343131f37.mp3"
+  },
+  {
+   "texto": "Kim Jong Un disse a Xi Jinping, em Pequim, que desenvolver as relações com a China é a principal tarefa estratégica da política externa norte-coreana, segundo a agência estatal KCNA, citada pela Reuters e pela AFP, via Al Jazeera e RTÉ.",
+   "arquivo": "5a1a0ddf7555.mp3"
+  },
+  {
+   "texto": "Por que importa: é a primeira visita de Estado de um líder norte-coreano à China desde 1982. Ela acontece duas semanas antes de Xi se encontrar com Donald Trump em Miami, segundo a AFP, via RTÉ.",
+   "arquivo": "d73775827081.mp3"
+  },
+  {
+   "texto": "Kim diz a Xi que laços com a China são prioridade.",
+   "arquivo": "ca4879fa7074.mp3"
+  },
+  {
+   "texto": "Inovação.",
+   "arquivo": "87c407146be3.mp3"
+  },
+  {
+   "texto": "Amazon lança Ergo, seu primeiro modelo de IA de pesos abertos",
+   "arquivo": "fc5e96dacf7e.mp3"
+  },
+  {
+   "texto": "A Amazon lançou na terça-feira (1º) o Ergo, modelo de IA com 1,1 trilhão de parâmetros cujos pesos podem ser baixados e rodados pelas empresas, segundo o TechCrunch, o The Decoder e o Unite.AI. A Amazon é investidora da Anthropic, que faz o Claude, usado pelo Contexto.",
+   "arquivo": "0d3b06f0fdd7.mp3"
+  },
+  {
+   "texto": "Por que importa: modelos abertos deixam as empresas manter dados e comandos longe dos donos de modelos fechados. Segundo os testes divulgados, o Ergo fica perto do melhor modelo aberto chinês, o Kimi K3.1 Pro.",
+   "arquivo": "dded9f1abd95.mp3"
+  },
+  {
+   "texto": "Amazon lança Ergo, seu primeiro modelo de IA de pesos abertos.",
+   "arquivo": "a7fe989283bb.mp3"
+  },
+  {
+   "texto": "Jensen Huang nega ao Congresso ter passado segredos a suposta espiã chinesa",
+   "arquivo": "63ebe4e5bc47.mp3"
+  },
+  {
+   "texto": "O executivo-chefe da Nvidia, Jensen Huang, disse a deputados dos EUA na terça-feira (1º) que não acreditava que Alice Huang fosse espiã chinesa e que não lhe passou informações sensíveis, segundo o Decrypt e a Reuters, via The Standard.",
+   "arquivo": "276c7ee148b3.mp3"
+  },
+  {
+   "texto": "Por que importa: a Nvidia faz os chips mais usados em IA, e a venda deles à China é controlada pelos EUA. A empresa de Alice Huang, a Megaspeed, é grande cliente da Nvidia e entrou na lista de restrições comerciais dos EUA na semana passada.",
+   "arquivo": "bc99bbadf466.mp3"
+  },
+  {
+   "texto": "Jensen Huang nega ao Congresso ter passado segredos a suposta espiã chinesa.",
+   "arquivo": "0c72d66041e2.mp3"
+  },
+  {
+   "texto": "Número do dia: 80 mil. soldados americanos estão na Europa, cerca de 35 mil na Alemanha; uma revisão de Washington pode reduzir esse número, segundo a Reuters.",
+   "arquivo": "d4528bc20245.mp3"
+  },
+  {
+   "texto": "Para fechar. Os chanceleres da Otan se reúnem nesta quarta-feira (2) em Bruxelas. Marco Rubio deve cobrar dos europeus mais gastos com defesa, em meio à frustração com a condução americana da guerra na Ucrânia, segundo a Reuters.",
+   "arquivo": "0193def58b1f.mp3"
+  }
+ ]
+}
