@@ -1,13 +1,9 @@
 {
  "titulo": "Eleição em Israel: como se forma um governo",
- "atualizado": "1º dez 2026",
+ "atualizado": "3 dez 2026",
  "selo": "Checado",
  "frase": "Na eleição de 27 de outubro de 2026, o bloco de Benjamin Netanyahu ficou com 53 das 120 cadeiras, e a aliança de Gadi Eisenkot, com 48. Em 8 de novembro, o presidente Isaac Herzog deu a Eisenkot a primeira chance de formar governo.",
  "linha": [
-  {
-   "d": "10 de novembro de 2026",
-   "t": "Posse dos 120 deputados. O bloco de Eisenkot indica Matan Kahana para presidir o Parlamento e apresenta projetos para revogar a reforma judicial, segundo a JTA e o Jerusalem Post."
-  },
   {
    "d": "15 de novembro de 2026",
    "t": "Netanyahu e Eisenkot se reúnem; cada um diz que deveria ser o primeiro-ministro, segundo a Al Jazeera."
@@ -35,6 +31,10 @@
   {
    "d": "30 de novembro de 2026",
    "t": "Trump conversa por telefone com Eisenkot pela primeira vez; os dois falam de Irã, Hamas e Acordos de Abraão, segundo a Reuters e a Anadolu."
+  },
+  {
+   "d": "2 de dezembro de 2026",
+   "t": "Bennett diz que não apoia um governo de minoria que dependa da Lista Conjunta, o que estreita o caminho de Eisenkot, segundo o Times of Israel e o Ynet."
   }
  ],
  "termos": [
@@ -256,6 +256,14 @@
   {
    "t": "Anadolu: primeira ligação de Trump com Eisenkot",
    "u": "https://www.aa.com.tr/en/world/trump-holds-1st-phone-call-with-israeli-premier-designate-gadi-eisenkot/4143455"
+  },
+  {
+   "t": "Times of Israel: Bennett descarta governo com a Lista Conjunta",
+   "u": "https://www.timesofisrael.com/bennett-rules-out-minority-govt-reliant-on-joint-list-sets-demands-for-enlistment-opposed-by-utj/"
+  },
+  {
+   "t": "Ynet: Bennett complica negociações",
+   "u": "https://www.ynetnews.com/article/rjrxlnryme"
   }
  ],
  "historia": [

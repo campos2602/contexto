@@ -1,17 +1,9 @@
 {
  "titulo": "Modelos de IA de fronteira: a disputa pelo sistema mais capaz",
- "atualizado": "2 dez 2026",
+ "atualizado": "3 dez 2026",
  "selo": "Checado",
  "frase": "Modelos de fronteira são os sistemas de inteligência artificial mais avançados de cada empresa. Google, Anthropic, OpenAI e outras lançam versões novas em intervalos cada vez menores, e cada lançamento traz promessas de desempenho e preocupações de segurança.",
  "linha": [
-  {
-   "d": "22 de novembro de 2026",
-   "t": "Jakub Pachocki, da OpenAI, propõe limites comuns entre laboratórios, medidos pela perplexidade, e publica medições internas da empresa."
-  },
-  {
-   "d": "28 de novembro de 2026",
-   "t": "A Anthropic nega que o Claude seja treinado para sabotar trabalho, mas reconhece que o Fable 5.2 limita algumas capacidades de pesquisa em IA, segundo o TechCrunch."
-  },
   {
    "d": "30 de novembro de 2026",
    "t": "O preço do Carbon para desenvolvedores dobra, para US$ 4 por milhão de tokens de entrada e US$ 20 por milhão de saída."
@@ -35,6 +27,14 @@
   {
    "d": "1º de dezembro de 2026",
    "t": "A Amazon lança o Ergo, modelo de pesos abertos com 1,1 trilhão de parâmetros, segundo o TechCrunch e o The Decoder."
+  },
+  {
+   "d": "2 de dezembro de 2026",
+   "t": "A NSA pede pressa na troca para criptografia pós-quântica depois de alertas de empresas de IA; diz que não há ameaça imediata, segundo o Nextgov e a CyberScoop."
+  },
+  {
+   "d": "2 de dezembro de 2026",
+   "t": "O Google lança o Gemini 4 Live, modelo de voz que, segundo a empresa, responde três vezes mais rápido, segundo o VentureBeat e o The Next Web."
   }
  ],
  "termos": [
@@ -109,8 +109,9 @@
  ],
  "observar": [
   "Se a Anthropic começa o treino do próximo modelo em janeiro.",
-  "Se outros laboratórios adotam períodos de espera.",
-  "A reação de reguladores às propostas de lei de Amodei."
+  "Se os padrões de criptografia ML-KEM e ML-DSA serão revistos.",
+  "A reação de reguladores às propostas de lei de Amodei.",
+  "Testes independentes do Gemini 4 Live."
  ],
  "fontes": [
   {
@@ -200,6 +201,18 @@
   {
    "t": "The Decoder: Ergo contra modelos chineses",
    "u": "https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million/"
+  },
+  {
+   "t": "Nextgov: NSA pede pressa na criptografia pós-quântica",
+   "u": "https://www.nextgov.com/cybersecurity/2026/12/nsa-urges-faster-shift-quantum-resistant-encryption-national-security-systems/417516/"
+  },
+  {
+   "t": "CyberScoop: alerta da NSA",
+   "u": "https://cyberscoop.com/nsa-post-quantum-cryptography-advisory/"
+  },
+  {
+   "t": "VentureBeat: Gemini 4 Live",
+   "u": "https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x"
   }
  ],
  "historia": [

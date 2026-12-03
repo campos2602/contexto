@@ -1,13 +1,9 @@
 {
  "titulo": "Guerra na Ucrânia: onde estão as negociações",
- "atualizado": "1º dez 2026",
+ "atualizado": "3 dez 2026",
  "selo": "Checado",
  "frase": "A Rússia invadiu a Ucrânia em fevereiro de 2022. Desde então, houve rodadas de conversa sem acordo de paz; uma nova rodada, com os EUA, está prevista para novembro de 2026.",
  "linha": [
-  {
-   "d": "11 de novembro de 2026",
-   "t": "Segundo e último dia em Abu Dhabi: Rússia e Ucrânia acertam troca de prisioneiros em grande escala, sem número nem data. Não há avanço sobre território, segundo o Kyiv Independent e o Moscow Times."
-  },
   {
    "d": "12 de novembro de 2026",
    "t": "Witkoff e Kushner passam cerca de duas horas com Putin no Kremlin e depois encontram Zelensky em Dublin. Witkoff diz que os europeus estarão na próxima rodada; o Kremlin não confirma, segundo a AP."
@@ -35,6 +31,10 @@
   {
    "d": "30 de novembro de 2026",
    "t": "A Rosatom propõe cessar-fogo local a partir de 5 de dezembro para reparar a linha de energia da usina de Zaporíjia; a Ucrânia não respondeu, segundo a Reuters."
+  },
+  {
+   "d": "2 de dezembro de 2026",
+   "t": "Ataque de drones russos danifica a Ópera Nacional em Kiev e mata um músico; 60 interceptadores Patriot para a Ucrânia esperam aprovação dos EUA, segundo a Reuters e a AFP."
   }
  ],
  "termos": [
@@ -233,6 +233,14 @@
   {
    "t": "112.ua: Rosatom propõe cessar-fogo",
    "u": "https://112.ua/en/rosatom-proponue-peremira-z-5-grudna-dla-remontu-linii-ferosplavna-na-zaporizkij-aes-201765"
+  },
+  {
+   "t": "AFP, via Free Malaysia Today: ataque à ópera",
+   "u": "https://www.freemalaysiatoday.com/category/world/2026/12/03/drone-hit-ukraine-opera-cancels-shows-as-musician-killed"
+  },
+  {
+   "t": "Reuters, via Forth: mísseis Patriot",
+   "u": "https://www.forth.news/articles/Chdiks6x5PrJga9ryFUMs"
   }
  ],
  "historia": [

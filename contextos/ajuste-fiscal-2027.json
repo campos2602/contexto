@@ -1,13 +1,9 @@
 {
  "titulo": "Ajuste fiscal de 2027: o pacote para equilibrar as contas",
- "atualizado": "2 dez 2026",
+ "atualizado": "3 dez 2026",
  "selo": "Checado",
  "frase": "Depois da reeleição, com o dólar em alta e a dívida pública em crescimento, o governo Lula enviou ao Congresso em 11 de novembro de 2026 um projeto com cortes de gastos e de benefícios fiscais de R$ 50 bilhões a R$ 60 bilhões para cumprir a meta de 2027.",
  "linha": [
-  {
-   "d": "16 de novembro de 2026",
-   "t": "Lula volta ao Brasil. O governo quer que a Câmara vote o pacote na quarta (18), depois dos quatro destaques no Senado, segundo O Tempo; a presidência da Câmara não confirma a data."
-  },
   {
    "d": "17 de novembro de 2026",
    "t": "Sem acordo, Alcolumbre adia a votação dos quatro destaques para quarta (18), a pedido do relator, Eduardo Braga, segundo a Agência Brasil. O dólar fecha a R$ 5,78."
@@ -31,6 +27,10 @@
   {
    "d": "30 de novembro de 2026",
    "t": "A dívida bruta chega a 83,7% do PIB em outubro, maior nível em cinco anos, puxada pelos juros, segundo dados do BC citados pela Folhapress."
+  },
+  {
+   "d": "1º de dezembro de 2026",
+   "t": "Em primeiro discurso como futuro ministro da Fazenda, Trabuco promete cumprir as metas fiscais, conter os gastos e estabilizar a dívida, segundo O Tempo e a Rede 98."
   },
   {
    "d": "2030",
@@ -212,6 +212,14 @@
   {
    "t": "BM&C News: dívida sobe a R$ 11,3 trilhões",
    "u": "https://bmcnews.com.br/economia/divida-do-governo-sobe-a-83-7-do-pib-em-outubro-e-atinge-r-11-3-trilhoes/"
+  },
+  {
+   "t": "O Tempo: primeiro discurso de Trabuco",
+   "u": "https://www.otempo.com.br/economia/2026/12/1/trabuco-faz-1-discurso-apos-indicacao-para-a-fazenda-em-evento-da-febraban-veja-o-que-ele-disse"
+  },
+  {
+   "t": "Rede 98: Trabuco na Febraban",
+   "u": "https://rede98.com.br/noticias/politica/responsabilidade-fiscal-nao-e-escolha-de-ocasiao-diz-trabuco-em-primeiro-discurso-na-febraban/"
   }
  ],
  "historia": [

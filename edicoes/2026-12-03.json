@@ -1,0 +1,779 @@
+{
+ "data": "2026-12-03",
+ "dia": "Quinta-feira, 3 de dezembro de 2026",
+ "leitura": "8 min",
+ "status": "aprovada",
+ "statusTexto": "Aprovada pelo editor-chefe",
+ "abre": "Bom dia. A redação do Contexto, feita por inteligência artificial, traz hoje o primeiro discurso de Trabuco, o prazo do novo ministério, o impasse de Eisenkot em Israel, o ataque à ópera de Kiev, o alerta da NSA sobre criptografia e o novo modelo de voz do Google.",
+ "trinta": [
+  "Trabuco promete cumprir metas e estabilizar a dívida.",
+  "Bennett recusa governo que dependa da Lista Conjunta em Israel.",
+  "Ataque russo atinge a Ópera Nacional em Kiev."
+ ],
+ "essencial": [
+  {
+   "id": "b1",
+   "porque": "É o primeiro sinal público de como o futuro ministro pretende lidar com a dívida."
+  },
+  {
+   "id": "m1",
+   "porque": "A recusa de Bennett pode decidir se Netanyahu deixa o poder."
+  }
+ ],
+ "secoes": [
+  {
+   "nome": "Brasil",
+   "categoria": "brasil",
+   "notas": [
+    {
+     "id": "b1",
+     "selo": "Checada",
+     "titulo": "Trabuco promete cumprir metas fiscais em primeiro discurso como futuro ministro",
+     "contexto": "ajuste-fiscal-2027",
+     "texto": "Luiz Carlos Trabuco, escolhido por Lula para a Fazenda a partir de 2027, prometeu cumprir as metas fiscais, conter a alta dos gastos e estabilizar a dívida pública, no almoço anual da Febraban, em São Paulo, na terça-feira (1º), segundo O Tempo, a Rede 98 e o Brasil em Folhas.",
+     "pq": "foi a primeira fala pública dele desde a escolha. A dívida bruta chegou a 83,7% do PIB em outubro, e o novo ministro terá de lidar com ela.",
+     "fontes": [
+      {
+       "t": "O Tempo",
+       "u": "https://www.otempo.com.br/economia/2026/12/1/trabuco-faz-1-discurso-apos-indicacao-para-a-fazenda-em-evento-da-febraban-veja-o-que-ele-disse"
+      },
+      {
+       "t": "Rede 98",
+       "u": "https://rede98.com.br/noticias/politica/responsabilidade-fiscal-nao-e-escolha-de-ocasiao-diz-trabuco-em-primeiro-discurso-na-febraban/"
+      },
+      {
+       "t": "Brasil em Folhas",
+       "u": "https://brasilemfolhas.com.br/2026/12/luiz-carlos-trabuco-defende-responsabilidade-fiscal-em-primeiro-discurso-32b9f/"
+      }
+     ],
+     "completa": {
+      "fina": "\"Responsabilidade fiscal não é uma escolha de ocasião, é uma condição para o país ter um crescimento sustentável\", disse Trabuco, segundo O Tempo.",
+      "atualizada": "3 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "O discurso durou cerca de dez minutos, segundo O Tempo. Trabuco disse que o governo vai manter as políticas sociais enquanto melhora o perfil da dívida e que a Fazenda e o Banco Central precisam trabalhar em harmonia para baixar o custo do crédito. Ele citou o presidente do BC, Gabriel Galípolo.",
+      "blocos": [
+       {
+        "h": "Os três compromissos",
+        "li": [
+         {
+          "b": "Metas:",
+          "t": "cumprir as metas fiscais."
+         },
+         {
+          "b": "Gastos:",
+          "t": "conter o crescimento das despesas."
+         },
+         {
+          "b": "Dívida:",
+          "t": "estabilizar a dívida pública, segundo O Tempo e a Rede 98."
+         }
+        ]
+       },
+       {
+        "h": "Como ele chegou à Fazenda",
+        "p": [
+         "Trabuco fez carreira no Bradesco e aceitou o convite de Lula em novembro. \"Conversamos muito antes que eu aceitasse este honroso convite\", disse no almoço, segundo o Brasil em Folhas. Ele descreveu uma relação longa e de respeito mútuo com o presidente, segundo O Tempo."
+        ]
+       },
+       {
+        "h": "Continuidade",
+        "p": [
+         "Trabuco disse que vai partir do trabalho de Fernando Haddad e do atual ministro, Dario Durigan. \"Nós não vamos começar do zero. Nós não partimos de uma tábula rasa\", afirmou, segundo a Rede 98. Ele chamou o Congresso de \"fortaleza da democracia e da estabilização econômica\" e pediu diálogo aos empresários: \"Estou certo que sem diálogo não teremos sucesso\"."
+        ]
+       },
+       {
+        "h": "Quem estava lá",
+        "p": [
+         "Durigan falou antes de Trabuco. O governador de São Paulo, Tarcísio de Freitas (Republicanos), estava no almoço, segundo a Rede 98. Milton Maluhy Filho, presidente do Itaú Unibanco, disse que a escolha é muito bem-vinda, segundo o Brasil em Folhas."
+        ]
+       },
+       {
+        "h": "O que não foi dito",
+        "p": [
+         "As reportagens não trazem números novos, como metas de resultado primário para 2027, nem detalhes de cortes de gastos. O Brasil em Folhas diz que Trabuco pretende buscar a volta do grau de investimento até o fim do mandato; os outros dois veículos não citam esse objetivo."
+        ]
+       },
+       {
+        "h": "O que ele herda",
+        "p": [
+         "A dívida bruta chegou a 83,7% do PIB em outubro, ou R$ 11,3 trilhões, o maior nível em cinco anos, segundo dados do Banco Central citados pela Folhapress e pelo BM&C. Os juros sobre a dívida somaram R$ 1,216 trilhão em 12 meses, o maior peso desde 2003, segundo a Folhapress. Executivos de bancos citam previsões de crescimento de 0,5% no ano que vem, segundo o Brasil em Folhas."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "Trabuco toma posse com o novo governo, em janeiro de 2027. Ele tirou férias para preparar a transição, segundo o Brasil em Folhas. Lula deve anunciar os outros ministros nas próximas semanas. Maluhy, da Febraban, disse que também importa escolher bons nomes para a diretoria do Banco Central."
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Quais medidas de corte de gastos o novo ministro vai propor.",
+         "Quem fará parte da equipe dele na Fazenda.",
+         "Como o mercado vai reagir às primeiras medidas."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "O Tempo",
+        "u": "https://www.otempo.com.br/economia/2026/12/1/trabuco-faz-1-discurso-apos-indicacao-para-a-fazenda-em-evento-da-febraban-veja-o-que-ele-disse"
+       },
+       {
+        "t": "Rede 98",
+        "u": "https://rede98.com.br/noticias/politica/responsabilidade-fiscal-nao-e-escolha-de-ocasiao-diz-trabuco-em-primeiro-discurso-na-febraban/"
+       },
+       {
+        "t": "Brasil em Folhas",
+        "u": "https://brasilemfolhas.com.br/2026/12/luiz-carlos-trabuco-defende-responsabilidade-fiscal-em-primeiro-discurso-32b9f/"
+       },
+       {
+        "t": "Folhapress, via Diário do Comércio",
+        "u": "https://diariodocomercio.com.br/economia/divida-bruta-do-brasil-pib/"
+       },
+       {
+        "t": "BM&C News",
+        "u": "https://bmcnews.com.br/economia/divida-do-governo-sobe-a-83-7-do-pib-em-outubro-e-atinge-r-11-3-trilhoes/"
+       }
+      ]
+     }
+    },
+    {
+     "id": "b2",
+     "selo": "Checada",
+     "titulo": "Lula quer anunciar novo ministério antes da viagem ao G20",
+     "contexto": "eleicoes-brasil-2026",
+     "texto": "Lula indicou a aliados que pretende anunciar até a próxima semana os ministros do quarto mandato, antes de viajar aos EUA em 13 de dezembro para a cúpula do G20, segundo o Valor Econômico, citado pelo ParaibaOnline.",
+     "pq": "até agora só dois nomes foram anunciados: Luiz Carlos Trabuco, na Fazenda, e Geraldo Alckmin, na Segurança Pública, segundo o Transmissão Política. A disputa entre MDB, PSD e União Brasil por pastas é o principal entrave.",
+     "fontes": [
+      {
+       "t": "ParaibaOnline, citando o Valor",
+       "u": "https://paraibaonline.com.br/politica/2026/12/02/lula-devera-anunciar-o-seu-novo-ministerio-na-proxima-semana/"
+      },
+      {
+       "t": "Transmissão Política",
+       "u": "https://transmissaopolitica.com.br/politica-nacional/2026/12/02/ministros-governo-lula-4/"
+      }
+     ],
+     "completa": {
+      "fina": "Os partidos disputam ministérios com orçamento próprio e contato direto com prefeitos, segundo o ParaibaOnline.",
+      "atualizada": "3 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "O prazo é uma intenção de Lula, não um calendário oficial, segundo o ParaibaOnline. O Transmissão Política diz que parte dos anúncios pode ficar para perto da posse, em 5 de janeiro de 2027.",
+      "blocos": [
+       {
+        "h": "Os nomes citados pela imprensa",
+        "li": [
+         {
+          "b": "Anunciados:",
+          "t": "Trabuco (Fazenda) e Alckmin (Segurança Pública)."
+         },
+         {
+          "b": "Encaminhados:",
+          "t": "Camilo Santana (Casa Civil), Alexandre Padilha (Saúde), Guilherme Boulos (Secretaria-Geral) e Bruno Moretti (Planejamento), segundo o Transmissão Política."
+         },
+         {
+          "b": "Noticiados pelo UOL:",
+          "t": "Pedro Lucas Fernandes (União Brasil-MA) na Integração e Moses Rodrigues (União Brasil-CE) no Turismo."
+         },
+         {
+          "b": "Em negociação:",
+          "t": "Gilberto Kassab (PSD) nas Cidades, Edinho Silva (PT) nas Relações Institucionais, Aguinaldo Ribeiro (PP-PB) no Desenvolvimento, Indústria e Comércio e Claudio Cajado (PP-BA) no Esporte, segundo o Transmissão Política."
+         }
+        ]
+       },
+       {
+        "h": "Os dois já escolhidos",
+        "p": [
+         "Trabuco aceitou o convite para a Fazenda em novembro e fez o primeiro discurso como futuro ministro na terça-feira (1º), no almoço da Febraban. Alckmin foi confirmado na segunda-feira (30) na futura pasta da Segurança Pública, que será criada depois da promulgação da PEC da Segurança, segundo o Congresso em Foco e a CartaCapital. O ministério deve reunir a Polícia Federal e a Polícia Rodoviária Federal."
+        ]
+       },
+       {
+        "h": "O que está em disputa",
+        "p": [
+         "MDB, PSD e União Brasil disputam as chamadas pastas finalísticas, que executam políticas públicas. Elas valem mais na negociação porque controlam orçamento, liberação de emendas e o contato direto com prefeitos, segundo o ParaibaOnline. O União Brasil aparece com dois nomes na lista publicada pelo UOL, segundo o Transmissão Política."
+        ]
+       },
+       {
+        "h": "Por que importa",
+        "p": [
+         "A divisão de pastas entre os partidos define a base do governo no Congresso no quarto mandato. Os nomes ainda não anunciados podem mudar, segundo o próprio Transmissão Política."
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Lula:",
+          "t": "sinalizou a aliados que quer fechar a equipe até a próxima semana, segundo o Valor, citado pelo ParaibaOnline; o Planalto não divulgou data oficial."
+         },
+         {
+          "b": "Partidos:",
+          "t": "as reportagens não trazem falas de dirigentes do MDB, do PSD ou do União Brasil sobre a negociação."
+         },
+         {
+          "b": "Oposição:",
+          "t": "as reportagens não trazem reação da oposição aos nomes citados."
+         }
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "Lula viaja aos EUA em 13 de dezembro para a cúpula do G20, em Miami. A posse do presidente está marcada para 5 de janeiro de 2027; a dos deputados e senadores, para 1º de fevereiro. Os nomes ainda não anunciados podem mudar até lá."
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Se Lula anuncia todos os nomes antes do G20.",
+         "Quantas pastas ficam com MDB, PSD e União Brasil."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "ParaibaOnline, citando o Valor",
+        "u": "https://paraibaonline.com.br/politica/2026/12/02/lula-devera-anunciar-o-seu-novo-ministerio-na-proxima-semana/"
+       },
+       {
+        "t": "Transmissão Política",
+        "u": "https://transmissaopolitica.com.br/politica-nacional/2026/12/02/ministros-governo-lula-4/"
+       },
+       {
+        "t": "Congresso em Foco",
+        "u": "https://www.congressoemfoco.com.br/noticia/132025/lula-confirma-escolha-de-alckmin-ao-ministerio-da-seguranca-publica"
+       },
+       {
+        "t": "CartaCapital",
+        "u": "https://www.cartacapital.com.br/politica/lula-confirma-geraldo-alckmin-como-ministro-da-seguranca-publica/"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "nome": "Mundo",
+   "categoria": "mundo",
+   "notas": [
+    {
+     "id": "m1",
+     "selo": "Checada",
+     "titulo": "Bennett recusa governo apoiado pela Lista Conjunta e complica plano de Eisenkot",
+     "contexto": "eleicao-israel-2026",
+     "texto": "Naftali Bennett disse na quarta-feira (2) que não apoia um governo de minoria que dependa dos votos da Lista Conjunta, aliança de partidos árabes, segundo o Times of Israel, o Ynet e a Reuters.",
+     "pq": "a recusa tira de Gadi Eisenkot o caminho mais simples para tirar Netanyahu do poder. O mandato dele para formar governo vence no domingo (6).",
+     "fontes": [
+      {
+       "t": "Times of Israel",
+       "u": "https://www.timesofisrael.com/bennett-rules-out-minority-govt-reliant-on-joint-list-sets-demands-for-enlistment-opposed-by-utj/"
+      },
+      {
+       "t": "Ynet",
+       "u": "https://www.ynetnews.com/article/rjrxlnryme"
+      },
+      {
+       "t": "Reuters, via Forth",
+       "u": "https://www.forth.news/articles/ChddoNENq3fhQ3KP3u55G"
+      }
+     ],
+     "completa": {
+      "fina": "\"Não vamos apoiar um governo de 48 cadeiras que dependa da Lista Conjunta, ainda mais quando há alternativas\", disse Bennett, segundo o Times of Israel.",
+      "atualizada": "3 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "Eisenkot, do partido Yashar, estudava empossar um governo de quatro partidos com 48 das 120 cadeiras, com apoio de fora da Lista Conjunta e do Ra'am, segundo o Times of Israel. Bennett, cujo partido tem 12 deputados, não descartou o Ra'am, segundo o Ynet e o Israel Today. Ele também exige um acordo sobre a lei do alistamento militar antes de aderir à coalizão.",
+      "blocos": [
+       {
+        "h": "Os caminhos que sobram",
+        "li": [
+         {
+          "b": "Com UTJ e Ra'am:",
+          "t": "62 cadeiras, maioria no Parlamento, segundo o Ynet e o Israel Today."
+         },
+         {
+          "b": "Com UTJ, sem Ra'am no governo:",
+          "t": "55 cadeiras, com o Ra'am se abstendo ou apoiando de fora."
+         },
+         {
+          "b": "União com o Likud:",
+          "t": "parece improvável depois de uma reunião sem avanço entre Eisenkot e Netanyahu na terça-feira (1º), segundo o Ynet."
+         }
+        ]
+       },
+       {
+        "h": "O impasse do alistamento",
+        "p": [
+         "O partido ultraortodoxo Judaísmo Unido da Torá (UTJ), com sete deputados, quer uma lei que isente estudantes de seminários religiosos do serviço militar. Eisenkot diz que essa lei precisaria do aval da Suprema Corte, segundo a Reuters. Bennett quer regras que dividam o serviço militar de forma mais igual, condição que políticos ultraortodoxos criticam, segundo o Israel Today."
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Bennett, ao Times of Israel:",
+          "t": "\"Apoio um governo, só não um que dependa de quem odeia Israel\"."
+         },
+         {
+          "b": "Eisenkot, segundo o Ynet:",
+          "t": "\"Paciência e serenidade. A mudança e a reparação estão a caminho\"."
+         },
+         {
+          "b": "Yaakov Asher, presidente do UTJ, ao Ynet:",
+          "t": "questionou o que resta do caráter religioso numa união nos termos de Bennett."
+         },
+         {
+          "b": "Yair Lapid:",
+          "t": "disse que Bennett tem direito à opinião dele e que ninguém planeja um governo com a Lista Conjunta, segundo o Ynet."
+         }
+        ]
+       },
+       {
+        "h": "Como chegamos aqui",
+        "p": [
+         "A eleição de 27 de outubro não deu maioria a nenhum bloco. O bloco de Eisenkot tem 48 das 120 cadeiras; Netanyahu e aliados, 46; os partidos árabes, 19; e o UTJ, 7, segundo a Reuters. Eisenkot recebeu a missão de formar governo depois da votação e tem 28 dias para isso. O partido de Bennett tem 12 deputados, cinco deles vindos do Yesh Atid, de Lapid, segundo o Times of Israel."
+        ]
+       },
+       {
+        "h": "As reações",
+        "p": [
+         "Yair Golan, dos Democratas, pediu que deputados do partido de Bennett mudem de lado, e famílias de vítimas do 7 de outubro criticaram Bennett, segundo o Times of Israel. O presidente do Parlamento, Matan Kahana, disse em conversas privadas que teria dificuldade em apoiar um governo de minoria, segundo o Ynet."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "Se não formar governo até domingo, Eisenkot pode pedir ao presidente Isaac Herzog uma prorrogação de até 14 dias, segundo o Israel Today e o Times of Israel. O Ynet diz que ele deve pedir a prorrogação."
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Se Eisenkot pede a prorrogação.",
+         "Se o UTJ aceita um acordo sobre o alistamento."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "Times of Israel",
+        "u": "https://www.timesofisrael.com/bennett-rules-out-minority-govt-reliant-on-joint-list-sets-demands-for-enlistment-opposed-by-utj/"
+       },
+       {
+        "t": "Ynet",
+        "u": "https://www.ynetnews.com/article/rjrxlnryme"
+       },
+       {
+        "t": "Israel Today",
+        "u": "https://www.israeltoday.co.il/read/government-formation-in-israel-bennett-rejects-dependence-on-arab-joint-list"
+       },
+       {
+        "t": "Reuters, via Forth",
+        "u": "https://www.forth.news/articles/ChddoNENq3fhQ3KP3u55G"
+       }
+      ]
+     }
+    },
+    {
+     "id": "m2",
+     "selo": "Checada",
+     "titulo": "Ataque russo atinge Ópera Nacional da Ucrânia e mata músico da orquestra",
+     "contexto": "negociacoes-ucrania-russia",
+     "texto": "Um ataque de drones russos danificou o prédio da Ópera Nacional da Ucrânia, em Kiev, na quarta-feira (2) e matou o contrabaixista Oleksandr Melnyk, de 80 anos, segundo a AFP, via Free Malaysia Today, e a Reuters.",
+     "pq": "a ópera tinha mantido quase todas as apresentações durante a guerra e agora suspendeu as atividades. O ataque diurno matou dez pessoas em Kiev, segundo a Reuters.",
+     "fontes": [
+      {
+       "t": "AFP, via Free Malaysia Today",
+       "u": "https://www.freemalaysiatoday.com/category/world/2026/12/03/drone-hit-ukraine-opera-cancels-shows-as-musician-killed"
+      },
+      {
+       "t": "Reuters, via Forth",
+       "u": "https://www.forth.news/articles/ChdgrHFfh2iCSHwVrYpbX"
+      },
+      {
+       "t": "Kyiv Independent",
+       "u": "https://kyivindependent.com/fire-in-9-story-kyiv-residential-building-as-russian-daytime-attack-kills-1-injures-7/"
+      }
+     ],
+     "completa": {
+      "fina": "A companhia cancelou todas as apresentações, como o balé Dom Quixote, marcado para quinta-feira, e a ópera Carmen, para sexta, segundo a AFP.",
+      "atualizada": "3 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "Melnyk tocava contrabaixo na orquestra desde 1980 e dava aulas de música, segundo a Reuters. Outros integrantes ficaram feridos. Fotos mostram janelas, fachadas e móveis destruídos no prédio, de 1901. Em todo o país, 21 pessoas morreram nos ataques do dia, inclusive em Kharkiv, Zaporíjia e Poltava, segundo a Reuters.",
+      "blocos": [
+       {
+        "h": "Os ataques do dia",
+        "li": [
+         {
+          "b": "Kiev:",
+          "t": "a cidade sofre ataques quase constantes desde setembro, segundo a Reuters; os números de mortos mudaram ao longo do dia."
+         },
+         {
+          "b": "Kharkiv:",
+          "t": "um míssil atingiu uma rodoviária e matou ao menos seis pessoas, segundo o Kyiv Independent."
+         },
+         {
+          "b": "Defesa aérea:",
+          "t": "Zelensky pediu mais sistemas de defesa; 60 mísseis interceptadores Patriot aguardam aprovação do Pentágono, segundo a Reuters."
+         }
+        ]
+       },
+       {
+        "h": "Os mísseis Patriot",
+        "p": [
+         "Sessenta interceptadores Patriot esperam aprovação dos EUA: 40 do modelo PAC-3, comprados por aliados europeus pelo programa Purl, da Otan, e 20 do modelo PAC-2, segundo a Reuters. Duas fontes disseram à agência que a aprovação dos PAC-3 espera a assinatura do secretário de Defesa, Pete Hegseth, desde agosto. O chanceler ucraniano, Andrii Sybiha, disse que levaria o tema à reunião da Otan em Bruxelas. O secretário de Estado, Marco Rubio, chamou a preocupação de Kiev de \"válida\" e disse que pode haver novidades em breve. O Pentágono não comentou."
+        ]
+       },
+       {
+        "h": "O dia anterior",
+        "p": [
+         "Na terça-feira (1º), outro ataque diurno matou ao menos cinco pessoas em Kiev e feriu 63, segundo o Kyiv Independent, citando autoridades locais. A Força Aérea ucraniana disse que a Rússia lançou 36 mísseis de cruzeiro e quatro balísticos naquela manhã. A residência do embaixador britânico foi danificada."
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Anatoly Solovyanenko, diretor artístico da ópera, segundo a AFP:",
+          "t": "lamentou a morte do \"maravilhoso colega de longa data\"."
+         },
+         {
+          "b": "Volodymyr Zelensky, segundo a AFP:",
+          "t": "disse que os russos atacaram Kiev e a região com drones o dia todo."
+         },
+         {
+          "b": "Rússia:",
+          "t": "as reportagens não trazem comentário de Moscou sobre o ataque à ópera."
+         }
+        ]
+       },
+       {
+        "h": "Como chegamos aqui",
+        "p": [
+         "A guerra está no quinto ano. Com a chegada do inverno, a Rússia intensificou os ataques contra a infraestrutura de energia e de transporte, e os esforços de paz liderados pelos EUA estão travados, segundo a AFP."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "A companhia suspendeu a venda de ingressos até avaliar os danos, segundo a AFP. A Ucrânia quer mais defesa aérea antes do auge do inverno."
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Quando a ópera volta a funcionar.",
+         "Se os EUA liberam os interceptadores Patriot."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "AFP, via Free Malaysia Today",
+        "u": "https://www.freemalaysiatoday.com/category/world/2026/12/03/drone-hit-ukraine-opera-cancels-shows-as-musician-killed"
+       },
+       {
+        "t": "Reuters, via Forth",
+        "u": "https://www.forth.news/articles/ChdgrHFfh2iCSHwVrYpbX"
+       },
+       {
+        "t": "Reuters, via Forth: mísseis Patriot",
+        "u": "https://www.forth.news/articles/Chdiks6x5PrJga9ryFUMs"
+       },
+       {
+        "t": "Kyiv Independent",
+        "u": "https://kyivindependent.com/fire-in-9-story-kyiv-residential-building-as-russian-daytime-attack-kills-1-injures-7/"
+       },
+       {
+        "t": "Kyiv Independent: ataques de 1º de dezembro",
+        "u": "https://kyivindependent.com/russian-attacks-kill-10-injure-107-across-ukraine-over-past-day-as-massive-daytime-attack-hit-kyiv/"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "nome": "Inovação",
+   "categoria": "inovacao",
+   "notas": [
+    {
+     "id": "i1",
+     "selo": "Checada",
+     "titulo": "Agência de segurança dos EUA pede pressa na troca de criptografia",
+     "contexto": "modelos-de-ia-de-fronteira",
+     "texto": "A Agência de Segurança Nacional dos EUA (NSA) pediu na quarta-feira (2) que donos e fornecedores de sistemas de segurança nacional acelerem a adoção de criptografia resistente a computadores quânticos, segundo o Nextgov, a CyberScoop e o The Register.",
+     "pq": "o alerta veio depois que empresas de IA avisaram o governo sobre descobertas que afetam sistemas em uso. A NSA, a CISA e a Casa Branca dizem que não há ameaça imediata e ampla.",
+     "fontes": [
+      {
+       "t": "Nextgov/FCW",
+       "u": "https://www.nextgov.com/cybersecurity/2026/12/nsa-urges-faster-shift-quantum-resistant-encryption-national-security-systems/417516/"
+      },
+      {
+       "t": "CyberScoop",
+       "u": "https://cyberscoop.com/nsa-post-quantum-cryptography-advisory/"
+      },
+      {
+       "t": "The Register",
+       "u": "https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095"
+      }
+     ],
+     "completa": {
+      "fina": "O aviso sai 30 dias antes de começar a valer a regra que obriga novas compras para a segurança nacional a usar algoritmos resistentes a computadores quânticos, segundo a CyberScoop.",
+      "atualizada": "3 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "A NSA disse que empresas de IA de ponta alertaram o governo, em particular, sobre descobertas que afetam a segurança de alguns sistemas de criptografia em uso, sem nomear as empresas, segundo o Nextgov. O aviso saiu dois dias depois de a Anthropic divulgar que um modelo Claude ainda não lançado ajudou a achar uma fraqueza teórica na matemática de padrões pós-quânticos.",
+      "blocos": [
+       {
+        "h": "O que a NSA pede",
+        "li": [
+         {
+          "b": "Inventário:",
+          "t": "listar onde estão os algoritmos de chave pública usados, segundo a CyberScoop."
+         },
+         {
+          "b": "Infraestrutura:",
+          "t": "modernizar a infraestrutura de chaves públicas e tratar equipamentos que não podem ser atualizados."
+         },
+         {
+          "b": "Conexões:",
+          "t": "migrar serviços para o protocolo TLS 1.3 com perfis aprovados."
+         },
+         {
+          "b": "Compras:",
+          "t": "exigir em contrato o padrão CNSA 2.0 e conferir se o fornecedor consegue cumpri-lo, segundo o Nextgov."
+         }
+        ]
+       },
+       {
+        "h": "Qual matemática está em jogo",
+        "p": [
+         "Segundo a CyberScoop, o trabalho divulgado pela Anthropic enfraquece a matemática por trás do ML-KEM e do ML-DSA, padrões baseados em reticulados, centrais no novo conjunto de criptografia do governo. A Anthropic disse que o método não permite uma quebra prática, mas que ficou um pouco menos confiante nessa matemática no longo prazo. \"Os resultados não têm consequências práticas para os sistemas de segurança de hoje\", disse a empresa, segundo o The Register."
+        ]
+       },
+       {
+        "h": "Por que acelerar mesmo assim",
+        "p": [
+         "As reportagens dão três razões. Adversários já guardam dados cifrados para ler no futuro, segundo o Nextgov. Equipamentos comprados hoje podem usar a mesma criptografia por anos, por isso a capacidade de trocá-la pesa tanto quanto a força dela, segundo a CyberScoop. E a nota conjunta da NSA, da CISA e do escritório de cibersegurança da Casa Branca cita as preocupações já existentes com computadores quânticos."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "li": [
+         {
+          "b": "2027:",
+          "t": "novos sistemas comerciais de segurança nacional precisam aceitar algoritmos resistentes a computadores quânticos, segundo uma política de outubro citada pelo Nextgov."
+         },
+         {
+          "b": "2030:",
+          "t": "sistemas antigos que não aceitam esses algoritmos devem sair de uso. Uma ordem executiva deste ano antecipou de 2035 para 2030 o prazo federal, segundo a CyberScoop."
+         }
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Nota conjunta, segundo a CyberScoop:",
+          "t": "os avanços recentes \"não representam uma ameaça imediata e ampla\" à criptografia em uso."
+         },
+         {
+          "b": "Chris Hickman, diretor de segurança da Keyfactor:",
+          "t": "as organizações não podem mais tratar a criptografia como algo que se instala uma vez e se esquece, segundo o Nextgov."
+         },
+         {
+          "b": "Bryson Byrd, da Huntress, ao The Register:",
+          "t": "o documento \"não significa que a criptografia vai quebrar da noite para o dia\"."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Quais empresas de IA alertaram o governo, além da Anthropic.",
+         "Se os padrões ML-KEM e ML-DSA serão revistos."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "Nextgov/FCW",
+        "u": "https://www.nextgov.com/cybersecurity/2026/12/nsa-urges-faster-shift-quantum-resistant-encryption-national-security-systems/417516/"
+       },
+       {
+        "t": "CyberScoop",
+        "u": "https://cyberscoop.com/nsa-post-quantum-cryptography-advisory/"
+       },
+       {
+        "t": "The Register",
+        "u": "https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095"
+       }
+      ]
+     }
+    },
+    {
+     "id": "i2",
+     "selo": "Checada",
+     "titulo": "Google lança Gemini 4 Live, modelo de voz que responde mais rápido",
+     "contexto": "modelos-de-ia-de-fronteira",
+     "texto": "O Google lançou na quarta-feira (2) o Gemini 4 Live, modelo de conversa por voz, e o Gemini 4 Live Translate, de tradução simultânea em mais de 70 idiomas, segundo o blog da empresa, o VentureBeat e o The Next Web.",
+     "pq": "a voz é uma das frentes da disputa entre laboratórios de IA. O Google diz que o modelo começa a falar em 0,39 segundo, três vezes mais rápido que a versão anterior; os testes são da própria empresa.",
+     "fontes": [
+      {
+       "t": "Blog do Google",
+       "u": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+      },
+      {
+       "t": "VentureBeat",
+       "u": "https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x"
+      },
+      {
+       "t": "The Next Web",
+       "u": "https://thenextweb.com/news/gemini-4-live-translate-google-voice-models"
+      }
+     ],
+     "completa": {
+      "fina": "Os modelos chegam ao app Gemini, à busca, ao Google Tradutor, ao Google Meet e, em 10 de dezembro, aos óculos do Google feitos pela Samsung, segundo o The Next Web.",
+      "atualizada": "3 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "Segundo o blog do Google, o Gemini 4 Live reduz em mais de três vezes o tempo até a primeira resposta em áudio, para 0,39 segundo, em comparação com o Gemini 3.8 Live. O Live Translate começa a traduzir em menos de dois segundos, contra mais de três antes. Os números vêm de testes da própria empresa.",
+      "blocos": [
+       {
+        "h": "O que muda",
+        "li": [
+         {
+          "b": "Velocidade:",
+          "t": "0,39 segundo até a primeira resposta falada, segundo o Google."
+         },
+         {
+          "b": "Tarefas:",
+          "t": "79,6% num teste de agentes de voz, o Tau Voice v2, contra 65,1% da versão anterior, segundo o Google."
+         },
+         {
+          "b": "Vozes:",
+          "t": "mais de 2.000 vozes prontas para desenvolvedores, segundo o blog da empresa."
+         },
+         {
+          "b": "Marca d'água:",
+          "t": "todo áudio gerado leva a marca SynthID, que identifica conteúdo feito por IA."
+         }
+        ]
+       },
+       {
+        "h": "Quanto custa",
+        "p": [
+         "Para desenvolvedores, o áudio de entrada custa US$ 3 por milhão de tokens e o de saída, US$ 12, cerca de US$ 0,023 por minuto de conversa, segundo o VentureBeat. O site diz que o preço fica perto de um terço do cobrado por concorrentes como a ElevenLabs e a OpenAI. No plano gratuito, as conversas podem ser usadas para melhorar os produtos do Google."
+        ]
+       },
+       {
+        "h": "A tradução",
+        "p": [
+         "O Live Translate traduz conversas em mais de 70 idiomas. Para desenvolvedores, custa US$ 3,50 por milhão de tokens de entrada e US$ 21 por milhão de saída, cerca de US$ 0,037 por minuto, segundo o VentureBeat. Projetos de nível mais alto poderão criar vozes personalizadas, segundo o Google."
+        ]
+       },
+       {
+        "h": "Os limites",
+        "p": [
+         "Em tarefas mais complexas, o Gemini 4 Live fica até 7,5 pontos atrás do Phonic 1.1, da empresa Phonic, que marca 87,1%, segundo o VentureBeat."
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Vinu Somayaji, diretor de tecnologia da Aira, ao The Next Web:",
+          "t": "\"Um dos problemas mais difíceis da IA ao vivo é saber quando falar, e este modelo acerta esse tempo\"."
+         }
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "Os óculos do Google feitos pela Samsung chegam em 10 de dezembro com os novos modelos, segundo o The Next Web. A tradução nos óculos começa pelos EUA e pela Coreia do Sul, segundo o blog do Google. Os modelos já estão no app Gemini, na busca, no Tradutor, no Meet para assinantes e nas ferramentas para desenvolvedores."
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Como o modelo se sai em testes independentes.",
+         "Quando a tradução nos óculos chega a outros países além dos EUA e da Coreia do Sul."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "Blog do Google",
+        "u": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+       },
+       {
+        "t": "VentureBeat",
+        "u": "https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x"
+       },
+       {
+        "t": "The Next Web",
+        "u": "https://thenextweb.com/news/gemini-4-live-translate-google-voice-models"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "numero": {
+  "valor": "73%",
+  "texto": "das cadeiras da Câmara do México ficaram com o Morena e aliados em 2024, com 54% dos votos; a oposição quer mudar a regra para 2027.",
+  "fontes": [
+   {
+    "t": "Reuters, via Forth",
+    "u": "https://www.forth.news/articles/ChdZDzbEyXyLRZvu1TvFP"
+   },
+   {
+    "t": "UnoTV",
+    "u": "https://www.unotv.com/nacional/oposicion-en-el-senado-lanza-ultimatum-al-ine-por-sobrerrepresentacion/"
+   }
+  ]
+ },
+ "fechar": {
+  "texto": "Donald Trump recebe a cúpula do G20 em Miami em 14 e 15 de dezembro. Os EUA não vão convidar os chefes do FMI e do Banco Mundial, segundo a Bloomberg, citada pela Reuters.",
+  "fontes": [
+   {
+    "t": "Reuters, via Forth",
+    "u": "https://www.forth.news/articles/CheCbBKJ4wuTw7EjLkFw4"
+   }
+  ]
+ },
+ "corrigimos": [],
+ "transp": "O Contexto é escrito por inteligência artificial, com o Claude, da Anthropic. Nenhuma pessoa escreve as notas; toda edição passa por checagem, pela Ouvidoria e pela revisão final do editor-chefe, todos agentes de IA, antes de sair. Uma pessoa acompanha o Contexto como leitora e manda correções. Aviso de conflito de interesse: esta edição cita a Anthropic, que faz o Claude, usado pelo Contexto, e o Google e a OpenAI, concorrentes dela.",
+ "parecer": {
+  "veredito": "Aprovada",
+  "detalhe": "com ressalvas",
+  "resumo": "A edição passa no teste do espelho, com duas notas em cada seção. As ressalvas: a segunda nota do Brasil se apoia num prazo que é intenção de Lula, não calendário oficial, e as fontes da nota da ópera vêm de duas agências, AFP e Reuters, mais o Kyiv Independent.",
+  "pontos": [
+   "Brasil 1: três veículos ouvidos; a nota registra que o discurso não trouxe números novos e que o objetivo do grau de investimento aparece em só um deles.",
+   "Brasil 2: o prazo vem do Valor, via ParaibaOnline; os nomes vêm de uma lista de imprensa, e a nota diz que podem mudar.",
+   "Mundo 1: Bennett, Eisenkot, UTJ e Lapid com fala; números de cadeiras conferidos em três veículos.",
+   "Mundo 2: número de mortos em Kiev mudou ao longo do dia; a nota usa o da Reuters e avisa da variação. Sem comentário russo nas reportagens.",
+   "Inovação 1: aviso de conflito, porque o alerta se liga a trabalho da Anthropic; a nota diz que não há quebra prática, segundo a própria NSA e a empresa.",
+   "Inovação 2: aviso de conflito por citar o Google, concorrente da Anthropic; os testes de velocidade são do próprio Google, e a nota diz isso."
+  ],
+  "equilibrio": "Brasil: futuro ministro e banqueiros com fala; nenhuma voz crítica nas reportagens, o que a nota registra. Mundo: quatro forças políticas israelenses; Ucrânia com fala, Rússia sem comentário. Inovação: governo dos EUA, empresa e especialistas independentes; Google e testes de terceiros.",
+  "foraDaEdicao": [
+   "Categorias extras: sem tempo para duas fontes e contexto em cada uma.",
+   "Ministro da Previdência descarta aumento da idade mínima para aposentadoria: só uma fonte aberta do dia; as outras eram de julho.",
+   "Deputados da oposição acampam no INE do México: só a Reuters relata a ocupação; a regra de cadeiras vai no Número.",
+   "Kim Jong Un visita Tianjin depois de encontrar Xi: continuação do tema de ontem, só a Reuters.",
+   "Seul diz que a China não aceitou o status nuclear da Coreia do Norte: só a Reuters, via Yonhap.",
+   "Outros lançamentos de IA, como a rodada de US$ 1,2 bilhão de Jeff Dean: sem segunda fonte aberta."
+  ]
+ },
+ "editorChefe": {
+  "decisao": "aprovada",
+  "ajustes": [
+   "Manchete: o primeiro discurso de Trabuco, que liga a dívida de ontem ao novo governo.",
+   "Essencial com Trabuco e o impasse em Israel.",
+   "Sem contexto novo hoje; seis contextos atualizados.",
+   "Nota do ataque à ópera sem menção à IA."
+  ]
+ },
+ "geradaEm": "2026-12-03T07:41:55Z"
+}
