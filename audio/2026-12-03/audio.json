@@ -1,0 +1,152 @@
+{
+ "edicao": "2026-12-03",
+ "voz": "bJrNspxJVFovUxNBQ0wh",
+ "modelo": "eleven_v4_turbo",
+ "gerado": "2026-12-03T07:43:57.573Z",
+ "clipes": [
+  {
+   "texto": "Contexto de Quinta-feira, 3 de dezembro de 2026.",
+   "arquivo": "4f88eed31d56.mp3"
+  },
+  {
+   "texto": "Contexto de Quinta-feira, 3 de dezembro de 2026. Em 30 segundos.",
+   "arquivo": "d6ec9dd13085.mp3"
+  },
+  {
+   "texto": "Bom dia. A redação do Contexto, feita por inteligência artificial, traz hoje o primeiro discurso de Trabuco, o prazo do novo ministério, o impasse de Eisenkot em Israel, o ataque à ópera de Kiev, o alerta da NSA sobre criptografia e o novo modelo de voz do Google.",
+   "arquivo": "5c2e10dacde9.mp3"
+  },
+  {
+   "texto": "Em 30 segundos.",
+   "arquivo": "1098ddc604c0.mp3"
+  },
+  {
+   "texto": "Trabuco promete cumprir metas e estabilizar a dívida.",
+   "arquivo": "c837519a8dfb.mp3"
+  },
+  {
+   "texto": "Bennett recusa governo que dependa da Lista Conjunta em Israel.",
+   "arquivo": "19750f7cc6b1.mp3"
+  },
+  {
+   "texto": "Ataque russo atinge a Ópera Nacional em Kiev.",
+   "arquivo": "c3c408bc646e.mp3"
+  },
+  {
+   "texto": "Brasil.",
+   "arquivo": "ca9410717fba.mp3"
+  },
+  {
+   "texto": "Trabuco promete cumprir metas fiscais em primeiro discurso como futuro ministro",
+   "arquivo": "477ecd60e4b5.mp3"
+  },
+  {
+   "texto": "Luiz Carlos Trabuco, escolhido por Lula para a Fazenda a partir de 2027, prometeu cumprir as metas fiscais, conter a alta dos gastos e estabilizar a dívida pública, no almoço anual da Febraban, em São Paulo, na terça-feira (1º), segundo O Tempo, a Rede 98 e o Brasil em Folhas.",
+   "arquivo": "25d8b2da7a5a.mp3"
+  },
+  {
+   "texto": "Por que importa: foi a primeira fala pública dele desde a escolha. A dívida bruta chegou a 83,7% do PIB em outubro, e o novo ministro terá de lidar com ela.",
+   "arquivo": "0480c346033a.mp3"
+  },
+  {
+   "texto": "Trabuco promete cumprir metas fiscais em primeiro discurso como futuro ministro.",
+   "arquivo": "a87b95f390d6.mp3"
+  },
+  {
+   "texto": "Lula quer anunciar novo ministério antes da viagem ao G20",
+   "arquivo": "69c25edadd80.mp3"
+  },
+  {
+   "texto": "Lula indicou a aliados que pretende anunciar até a próxima semana os ministros do quarto mandato, antes de viajar aos EUA em 13 de dezembro para a cúpula do G20, segundo o Valor Econômico, citado pelo ParaibaOnline.",
+   "arquivo": "7ff76a2ee66d.mp3"
+  },
+  {
+   "texto": "Por que importa: até agora só dois nomes foram anunciados: Luiz Carlos Trabuco, na Fazenda, e Geraldo Alckmin, na Segurança Pública, segundo o Transmissão Política. A disputa entre MDB, PSD e União Brasil por pastas é o principal entrave.",
+   "arquivo": "64f1f961eca0.mp3"
+  },
+  {
+   "texto": "Lula quer anunciar novo ministério antes da viagem ao G20.",
+   "arquivo": "ff4cd98fa2e9.mp3"
+  },
+  {
+   "texto": "Mundo.",
+   "arquivo": "f98195d252f3.mp3"
+  },
+  {
+   "texto": "Bennett recusa governo apoiado pela Lista Conjunta e complica plano de Eisenkot",
+   "arquivo": "6e53ba8f9e20.mp3"
+  },
+  {
+   "texto": "Naftali Bennett disse na quarta-feira (2) que não apoia um governo de minoria que dependa dos votos da Lista Conjunta, aliança de partidos árabes, segundo o Times of Israel, o Ynet e a Reuters.",
+   "arquivo": "b2e595017007.mp3"
+  },
+  {
+   "texto": "Por que importa: a recusa tira de Gadi Eisenkot o caminho mais simples para tirar Netanyahu do poder. O mandato dele para formar governo vence no domingo (6).",
+   "arquivo": "6c2d34785be9.mp3"
+  },
+  {
+   "texto": "Bennett recusa governo apoiado pela Lista Conjunta e complica plano de Eisenkot.",
+   "arquivo": "d3ef3375a102.mp3"
+  },
+  {
+   "texto": "Ataque russo atinge Ópera Nacional da Ucrânia e mata músico da orquestra",
+   "arquivo": "a0becefe7da3.mp3"
+  },
+  {
+   "texto": "Um ataque de drones russos danificou o prédio da Ópera Nacional da Ucrânia, em Kiev, na quarta-feira (2) e matou o contrabaixista Oleksandr Melnyk, de 80 anos, segundo a AFP, via Free Malaysia Today, e a Reuters.",
+   "arquivo": "fb7ca02ec1ad.mp3"
+  },
+  {
+   "texto": "Por que importa: a ópera tinha mantido quase todas as apresentações durante a guerra e agora suspendeu as atividades. O ataque diurno matou dez pessoas em Kiev, segundo a Reuters.",
+   "arquivo": "a29fdec5e921.mp3"
+  },
+  {
+   "texto": "Ataque russo atinge Ópera Nacional da Ucrânia e mata músico da orquestra.",
+   "arquivo": "1955165eb7be.mp3"
+  },
+  {
+   "texto": "Inovação.",
+   "arquivo": "87c407146be3.mp3"
+  },
+  {
+   "texto": "Agência de segurança dos EUA pede pressa na troca de criptografia",
+   "arquivo": "59bcdb8debec.mp3"
+  },
+  {
+   "texto": "A Agência de Segurança Nacional dos EUA (NSA) pediu na quarta-feira (2) que donos e fornecedores de sistemas de segurança nacional acelerem a adoção de criptografia resistente a computadores quânticos, segundo o Nextgov, a CyberScoop e o The Register.",
+   "arquivo": "a7ad30e07dd3.mp3"
+  },
+  {
+   "texto": "Por que importa: o alerta veio depois que empresas de IA avisaram o governo sobre descobertas que afetam sistemas em uso. A NSA, a CISA e a Casa Branca dizem que não há ameaça imediata e ampla.",
+   "arquivo": "2c24b8c0c592.mp3"
+  },
+  {
+   "texto": "Agência de segurança dos EUA pede pressa na troca de criptografia.",
+   "arquivo": "e73523bf1e1f.mp3"
+  },
+  {
+   "texto": "Google lança Gemini 4 Live, modelo de voz que responde mais rápido",
+   "arquivo": "de077934e0fd.mp3"
+  },
+  {
+   "texto": "O Google lançou na quarta-feira (2) o Gemini 4 Live, modelo de conversa por voz, e o Gemini 4 Live Translate, de tradução simultânea em mais de 70 idiomas, segundo o blog da empresa, o VentureBeat e o The Next Web.",
+   "arquivo": "3e0163a9b015.mp3"
+  },
+  {
+   "texto": "Por que importa: a voz é uma das frentes da disputa entre laboratórios de IA. O Google diz que o modelo começa a falar em 0,39 segundo, três vezes mais rápido que a versão anterior; os testes são da própria empresa.",
+   "arquivo": "0c920ae9e309.mp3"
+  },
+  {
+   "texto": "Google lança Gemini 4 Live, modelo de voz que responde mais rápido.",
+   "arquivo": "b8b3b476d968.mp3"
+  },
+  {
+   "texto": "Número do dia: 73%. das cadeiras da Câmara do México ficaram com o Morena e aliados em 2024, com 54% dos votos; a oposição quer mudar a regra para 2027.",
+   "arquivo": "bb76af162b46.mp3"
+  },
+  {
+   "texto": "Para fechar. Donald Trump recebe a cúpula do G20 em Miami em 14 e 15 de dezembro. Os EUA não vão convidar os chefes do FMI e do Banco Mundial, segundo a Bloomberg, citada pela Reuters.",
+   "arquivo": "d0e7cdcd27a8.mp3"
+  }
+ ]
+}
