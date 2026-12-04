@@ -1,13 +1,9 @@
 {
  "titulo": "Guerra na Ucrânia: onde estão as negociações",
- "atualizado": "3 dez 2026",
+ "atualizado": "4 dez 2026",
  "selo": "Checado",
  "frase": "A Rússia invadiu a Ucrânia em fevereiro de 2022. Desde então, houve rodadas de conversa sem acordo de paz; uma nova rodada, com os EUA, está prevista para novembro de 2026.",
  "linha": [
-  {
-   "d": "12 de novembro de 2026",
-   "t": "Witkoff e Kushner passam cerca de duas horas com Putin no Kremlin e depois encontram Zelensky em Dublin. Witkoff diz que os europeus estarão na próxima rodada; o Kremlin não confirma, segundo a AP."
-  },
   {
    "d": "17 de novembro de 2026",
    "t": "Ataque ucraniano derruba um arco e um vão da pista da ponte de Kerch; a ferrovia volta a funcionar à tarde. Mísseis russos fecham as duas principais pontes de Kiev, segundo a AP."
@@ -35,6 +31,10 @@
   {
    "d": "2 de dezembro de 2026",
    "t": "Ataque de drones russos danifica a Ópera Nacional em Kiev e mata um músico; 60 interceptadores Patriot para a Ucrânia esperam aprovação dos EUA, segundo a Reuters e a AFP."
+  },
+  {
+   "d": "3 de dezembro de 2026",
+   "t": "Rubio diz a aliados da Otan que a Rússia não leva a sério um acordo de paz, segundo fontes ouvidas pela Reuters e pelo Wall Street Journal."
   }
  ],
  "termos": [
@@ -241,6 +241,14 @@
   {
    "t": "Reuters, via Forth: mísseis Patriot",
    "u": "https://www.forth.news/articles/Chdiks6x5PrJga9ryFUMs"
+  },
+  {
+   "t": "Reuters, via Forth: Rubio e a Otan",
+   "u": "https://www.forth.news/articles/ChfYNWBL9xK74eCkWiwXM"
+  },
+  {
+   "t": "Kyiv Independent: Rubio duvida da Rússia",
+   "u": "https://kyivindependent.com/marco-rubio-casts-doubt-on-russian-seriousness-in-peace-talks-wsj-reports/"
   }
  ],
  "historia": [

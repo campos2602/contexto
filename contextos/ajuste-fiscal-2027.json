@@ -1,13 +1,9 @@
 {
  "titulo": "Ajuste fiscal de 2027: o pacote para equilibrar as contas",
- "atualizado": "3 dez 2026",
+ "atualizado": "4 dez 2026",
  "selo": "Checado",
  "frase": "Depois da reeleição, com o dólar em alta e a dívida pública em crescimento, o governo Lula enviou ao Congresso em 11 de novembro de 2026 um projeto com cortes de gastos e de benefícios fiscais de R$ 50 bilhões a R$ 60 bilhões para cumprir a meta de 2027.",
  "linha": [
-  {
-   "d": "17 de novembro de 2026",
-   "t": "Sem acordo, Alcolumbre adia a votação dos quatro destaques para quarta (18), a pedido do relator, Eduardo Braga, segundo a Agência Brasil. O dólar fecha a R$ 5,78."
-  },
   {
    "d": "18 de novembro de 2026",
    "t": "O Senado rejeita três destaques, fecha acordo sobre a Lei Kandir e aprova o texto final por 69 a 2. O projeto vai à Câmara, segundo a Agência Senado."
@@ -31,6 +27,10 @@
   {
    "d": "1º de dezembro de 2026",
    "t": "Em primeiro discurso como futuro ministro da Fazenda, Trabuco promete cumprir as metas fiscais, conter os gastos e estabilizar a dívida, segundo O Tempo e a Rede 98."
+  },
+  {
+   "d": "3 de dezembro de 2026",
+   "t": "O Planalto diz que Lula nunca cogitou pôr os gastos com saúde e educação sob o teto e nega recuo; a segunda etapa do ajuste deve chegar ao Congresso até o dia 7, segundo a Reuters e o TMC."
   },
   {
    "d": "2030",
@@ -220,6 +220,14 @@
   {
    "t": "Rede 98: Trabuco na Febraban",
    "u": "https://rede98.com.br/noticias/politica/responsabilidade-fiscal-nao-e-escolha-de-ocasiao-diz-trabuco-em-primeiro-discurso-na-febraban/"
+  },
+  {
+   "t": "Reuters, via Terra: Planalto nega recuo",
+   "u": "https://www.terra.com.br/economia/lula-nunca-cogitou-submeter-gastos-com-educacao-e-saude-ao-teto-do-arcabouco-fiscal-diz-planalto,709220d3de38226d676ff379dce614c0eg4vh0zi.html"
+  },
+  {
+   "t": "TMC: segunda etapa do ajuste",
+   "u": "https://tmc.com.br/politica/planalto-nega-recuo-de-lula-sobre-pisos-da-saude-e-educacao-e-descarta-cortes-no-bpc-e-na-previdencia/"
   }
  ],
  "historia": [

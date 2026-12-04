@@ -1,13 +1,9 @@
 {
  "titulo": "Modelos de IA de fronteira: a disputa pelo sistema mais capaz",
- "atualizado": "3 dez 2026",
+ "atualizado": "4 dez 2026",
  "selo": "Checado",
  "frase": "Modelos de fronteira são os sistemas de inteligência artificial mais avançados de cada empresa. Google, Anthropic, OpenAI e outras lançam versões novas em intervalos cada vez menores, e cada lançamento traz promessas de desempenho e preocupações de segurança.",
  "linha": [
-  {
-   "d": "30 de novembro de 2026",
-   "t": "O preço do Carbon para desenvolvedores dobra, para US$ 4 por milhão de tokens de entrada e US$ 20 por milhão de saída."
-  },
   {
    "d": "29 de novembro de 2026",
    "t": "Vinte e um criptógrafos formam um grupo independente para avaliar rumores de quebras de criptografia com IA; não há evidência pública de quebra prática, segundo a CyberScoop e a CoinDesk."
@@ -35,6 +31,10 @@
   {
    "d": "2 de dezembro de 2026",
    "t": "O Google lança o Gemini 4 Live, modelo de voz que, segundo a empresa, responde três vezes mais rápido, segundo o VentureBeat e o The Next Web."
+  },
+  {
+   "d": "3 de dezembro de 2026",
+   "t": "O bitcoin cai quase 14% depois de nove empresas de tecnologia, entre elas Anthropic, Google e OpenAI, pedirem pressa na criptografia pós-quântica, segundo a Reuters."
   }
  ],
  "termos": [
@@ -213,6 +213,14 @@
   {
    "t": "VentureBeat: Gemini 4 Live",
    "u": "https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x"
+  },
+  {
+   "t": "Reuters, via Forth: queda das criptomoedas",
+   "u": "https://www.forth.news/articles/ChfPyzkUTzXNEHSmxcPdU"
+  },
+  {
+   "t": "Declaração conjunta sobre criptografia pós-quântica",
+   "u": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
   }
  ],
  "historia": [
