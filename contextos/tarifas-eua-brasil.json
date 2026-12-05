@@ -1,6 +1,6 @@
 {
  "titulo": "As tarifas dos EUA sobre produtos do Brasil",
- "atualizado": "26 nov 2026",
+ "atualizado": "5 dez 2026",
  "selo": "Checado",
  "frase": "Desde 2025, os EUA usam tarifas para pressionar o Brasil. Em julho de 2026, impuseram 25% sobre parte das exportações brasileiras com base numa investigação comercial, e em novembro propuseram atingir também aviões e açúcar. O Brasil diz que não cederá e recorreu à OMC.",
  "historia": [
@@ -10,10 +10,6 @@
   "Os números ajudam a medir o peso da disputa. Em fevereiro de 2026, cerca de 25% das exportações brasileiras aos EUA, uns US$ 9,3 bilhões, pagavam a tarifa global de 10%, e 29% seguiam com tarifas sobre aço, alumínio, madeira, cobre e móveis, segundo o Ministério do Desenvolvimento, citado pela Reuters. O déficit comercial americano com o Brasil foi de US$ 7,5 bilhões em 2025."
  ],
  "linha": [
-  {
-   "d": "Julho de 2025",
-   "t": "Os EUA abrem investigação contra práticas comerciais do Brasil com base na Seção 301, segundo o NDMais."
-  },
   {
    "d": "Fevereiro de 2026",
    "t": "Os aviões brasileiros voltam a entrar nos EUA sem tarifa, segundo a Reuters."
@@ -33,6 +29,10 @@
   {
    "d": "25 de novembro de 2026",
    "t": "Os EUA propõem tarifa de 10% sobre aviões e taxas por quilo sobre o açúcar; o governo diz que não cederá."
+  },
+  {
+   "d": "4 de dezembro de 2026",
+   "t": "Na cúpula do Mercosul, Lula diz que acordos individuais de sócios com os EUA e outros países violam as regras do bloco e ameaça negociar sozinho; a Argentina assinou acordo com os EUA em fevereiro, segundo a Agência Brasil e a MercoPress."
   },
   {
    "d": "30 de dezembro de 2026",
@@ -126,6 +126,14 @@
   {
    "t": "Diário do Grande ABC: a reação do governo",
    "u": "https://www.dgabc.com.br/Noticia/4370775/governo-lula-reage-e-promete-nao-ceder-a-novas-tarifas-sobre-avioes-e-acucar"
+  },
+  {
+   "t": "Agência Brasil, via O Povo: Lula na cúpula do Mercosul",
+   "u": "https://www.opovo.com.br/noticias/politica/2026/12/04/lula-acusa-paises-do-mercosul-de-violar-acordo-e-ameaca-revisar-regras.html"
+  },
+  {
+   "t": "MercoPress: Brasil contra acordos separados",
+   "u": "https://en.mercopress.com/2026/11/30/brazil-to-defend-joint-negotiation-in-montevideo-against-argentina-and-uruguay-s-separate-deals"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "titulo": "Bolsa Família: quem recebe, quanto e quando",
- "atualizado": "7 nov 2026",
+ "atualizado": "5 dez 2026",
  "selo": "Checado",
  "frase": "O Bolsa Família é o programa federal de transferência de renda para famílias de baixa renda inscritas no CadÚnico. Em novembro e dezembro de 2026, o pagamento foi concentrado em três dias por mês por causa do risco de eventos extremos ligados ao El Niño.",
  "linha": [
@@ -23,6 +23,10 @@
   {
    "d": "16, 17 e 18 de novembro de 2026",
    "t": "Pagamento de novembro: NIS final 1, final 2 e finais de 3 a 0."
+  },
+  {
+   "d": "4 de dezembro de 2026",
+   "t": "O IBGE mostra pobreza de 24,8% em 2025, menor da série; sem os programas sociais, seria de 30,1%, segundo a Agência Brasil."
   },
   {
    "d": "10, 11 e 14 de dezembro de 2026",
@@ -105,6 +109,14 @@
   {
    "t": "TSE: ação do Novo",
    "u": "https://www.tse.jus.br/comunicacao/noticias/2026/Novembro/corregedor-geral-admite-acao-do-novo-contra-lula-e-alckmin-por-suposto-abuso-do-poder-politico-nas-eleicoes"
+  },
+  {
+   "t": "Agência Brasil, via Imirante: pobreza no menor nível",
+   "u": "https://imirante.com/noticias/brasil/2026/12/04/pobreza-brasil-atinge-menor-valor-serie-historica"
+  },
+  {
+   "t": "Brasil Inovador: pobreza a 24,8%",
+   "u": "https://brasilinovador.com.br/pobreza-no-brasil-cai-a-248-em-2025-menor-marca-do-ibge-desde-2012/"
   }
  ]
 }

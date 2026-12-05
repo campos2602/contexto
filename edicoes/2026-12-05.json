@@ -1,0 +1,532 @@
+{
+ "data": "2026-12-05",
+ "dia": "Sábado, 5 de dezembro de 2026",
+ "leitura": "6 min",
+ "status": "aprovada",
+ "statusTexto": "Aprovada pelo editor-chefe",
+ "abre": "Bom dia. A redação do Contexto, feita por inteligência artificial, traz hoje a crise no Mercosul, a queda da pobreza, a reta final de Eisenkot em Israel e o atraso do balanço da Nvidia.",
+ "trinta": [
+  "Lula ameaça negociar fora do Mercosul.",
+  "Pobreza cai a 24,8%, menor nível desde 2012.",
+  "Eisenkot mira posse de governo na segunda-feira."
+ ],
+ "essencial": [
+  {
+   "id": "b1",
+   "porque": "Uma cisão no Mercosul mudaria as regras do comércio do Brasil com os vizinhos."
+  },
+  {
+   "id": "b2",
+   "porque": "A pobreza cai, mas a desigualdade sobe, e os programas sociais pesam no resultado."
+  }
+ ],
+ "secoes": [
+  {
+   "nome": "Brasil",
+   "categoria": "brasil",
+   "notas": [
+    {
+     "id": "b1",
+     "selo": "Checada",
+     "titulo": "Lula acusa sócios do Mercosul de violar regras e ameaça negociar sozinho",
+     "contexto": "tarifas-eua-brasil",
+     "texto": "Na cúpula do Mercosul em Montevidéu, na sexta-feira (4), Lula disse que acordos comerciais fechados individualmente por sócios com países de fora violam as regras do bloco e ameaçou negociar sozinho, segundo a Agência Brasil, via O Povo, e a MercoPress.",
+     "pq": "a Argentina assinou em fevereiro um acordo com os EUA para reduzir tarifas, e o Brasil teme a revenda de insumos americanos mais baratos no bloco. A Argentina assumiu a presidência do Mercosul.",
+     "fontes": [
+      {
+       "t": "Agência Brasil, via O Povo",
+       "u": "https://www.opovo.com.br/noticias/politica/2026/12/04/lula-acusa-paises-do-mercosul-de-violar-acordo-e-ameaca-revisar-regras.html"
+      },
+      {
+       "t": "MercoPress",
+       "u": "https://en.mercopress.com/2026/11/30/brazil-to-defend-joint-negotiation-in-montevideo-against-argentina-and-uruguay-s-separate-deals"
+      },
+      {
+       "t": "MercoPress: abertura da cúpula",
+       "u": "https://en.mercopress.com/2026/12/04/mercosur-summit-opens-in-montevideo-with-lula-and-milei-at-the-same-table"
+      }
+     ],
+     "completa": {
+      "fina": "\"Acordos individuais, com EUA, Emirados Árabes e outros países, violam a letra e o espírito do Mercosul\", disse Lula, segundo a Agência Brasil.",
+      "atualizada": "5 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "Lula não citou nomes, mas a fala pode valer para a Argentina de Javier Milei, que assinou um acordo comercial com os EUA ainda pendente no Congresso argentino, segundo a Agência Brasil. Ele citou o artigo 1º do Tratado de Assunção e a decisão 32, de 2000, que exigem negociação conjunta com terceiros países.",
+      "blocos": [
+       {
+        "h": "O que Lula ameaçou fazer",
+        "li": [
+         {
+          "b": "Negociar sozinho:",
+          "t": "\"Decidimos prosseguir sozinhos nas negociações com terceiros países\", disse, segundo a Agência Brasil."
+         },
+         {
+          "b": "Regras de origem:",
+          "t": "propor revisão das regras que definem quando um produto é considerado do bloco."
+         },
+         {
+          "b": "Fronteiras:",
+          "t": "apertar o controle aduaneiro."
+         },
+         {
+          "b": "Tarifa comum:",
+          "t": "rever se produtos cobertos por acordos individuais devem continuar na Tarifa Externa Comum."
+         }
+        ]
+       },
+       {
+        "h": "Os acordos em jogo",
+        "p": [
+         "Além do acordo da Argentina com os EUA, o Uruguai negocia a entrada no CPTPP, acordo de comércio do Pacífico, e a Argentina também quer entrar, segundo a MercoPress. O governo de Yamandú Orsi, no Uruguai, quer um Mercosul que permita negociar com terceiros. Lula também criticou restrições unilaterais europeias a carne, frango, mel, aço e açúcar."
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Javier Milei:",
+          "t": "defendeu o direito de negociar individualmente, segundo a Agência Brasil."
+         },
+         {
+          "b": "Yamandú Orsi, presidente do Uruguai:",
+          "t": "\"Não se trata de enfraquecer o Mercosul, nem de renunciar ao que construímos nestes 35 anos de existência\"."
+         },
+         {
+          "b": "Itamaraty, antes da cúpula:",
+          "t": "a secretária Gisela Padovan disse que antes não havia intenção de negociar separadamente e agora há, segundo a MercoPress, citando a EFE."
+         }
+        ]
+       },
+       {
+        "h": "Uma relação tensa",
+        "p": [
+         "O Brasil retirou de forma permanente o embaixador em Buenos Aires e não convidou Milei para a posse de Lula, depois que o chanceler argentino, Pablo Quirno, pôs em dúvida o processo eleitoral brasileiro, segundo a MercoPress. O acordo entre Mercosul e União Europeia é aplicado provisoriamente desde maio, mas os sócios não se entenderam sobre como dividir as cotas de exportação."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "A Argentina assume a presidência rotativa do bloco por seis meses, no lugar do Uruguai. A cúpula não anunciou decisão conjunta sobre o tema, segundo a Agência Brasil. Os jornais Folha e Estadão destacaram neste sábado o risco de cisão no bloco, segundo o resumo do JMais."
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Se o Brasil vai abrir negociações comerciais sozinho, e com quem.",
+         "Se o Congresso argentino aprova o acordo com os EUA."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "Agência Brasil, via O Povo",
+        "u": "https://www.opovo.com.br/noticias/politica/2026/12/04/lula-acusa-paises-do-mercosul-de-violar-acordo-e-ameaca-revisar-regras.html"
+       },
+       {
+        "t": "MercoPress",
+        "u": "https://en.mercopress.com/2026/11/30/brazil-to-defend-joint-negotiation-in-montevideo-against-argentina-and-uruguay-s-separate-deals"
+       },
+       {
+        "t": "MercoPress: abertura da cúpula",
+        "u": "https://en.mercopress.com/2026/12/04/mercosur-summit-opens-in-montevideo-with-lula-and-milei-at-the-same-table"
+       },
+       {
+        "t": "JMais: capas dos jornais",
+        "u": "https://www.jmais.com.br/sabado-5-12-lula-acusa-paises-do-mercosul-de-violar-acordo-e-queda-da-pobreza-no-pais/"
+       }
+      ]
+     }
+    },
+    {
+     "id": "b2",
+     "selo": "Checada",
+     "titulo": "Pobreza cai a 24,8% em 2025, menor nível desde 2012, diz IBGE",
+     "contexto": "bolsa-familia",
+     "texto": "A taxa de pobreza no Brasil caiu para 24,8% em 2025, a menor da série iniciada em 2012, com 52,8 milhões de pessoas, 3,4 milhões a menos que em 2024, segundo o IBGE, em dados citados pela Agência Brasil e pelo Brasil Inovador.",
+     "pq": "a extrema pobreza ficou estável em 4,6%, e a desigualdade subiu. Sem os programas sociais, a pobreza seria de 30,1%, segundo o IBGE.",
+     "fontes": [
+      {
+       "t": "Agência Brasil, via Imirante",
+       "u": "https://imirante.com/noticias/brasil/2026/12/04/pobreza-brasil-atinge-menor-valor-serie-historica"
+      },
+      {
+       "t": "Brasil Inovador",
+       "u": "https://brasilinovador.com.br/pobreza-no-brasil-cai-a-248-em-2025-menor-marca-do-ibge-desde-2012/"
+      }
+     ],
+     "completa": {
+      "fina": "A renda média por pessoa subiu 6,9%, para R$ 2.264, recorde da série, mas cresceu mais entre os mais ricos, segundo a Síntese de Indicadores Sociais do IBGE.",
+      "atualizada": "5 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "O IBGE usa as linhas do Banco Mundial: US$ 8,30 por dia, ou R$ 773 por mês por pessoa, para a pobreza, e US$ 3 por dia, ou R$ 279, para a extrema pobreza. A extrema pobreza atinge 9,7 milhões de pessoas.",
+      "blocos": [
+       {
+        "h": "Onde está a pobreza",
+        "li": [
+         {
+          "b": "Regiões:",
+          "t": "41,8% no Nordeste e 37,4% no Norte, contra 12,2% no Sul, 17,3% no Sudeste e 16,9% no Centro-Oeste."
+         },
+         {
+          "b": "Campo e cidade:",
+          "t": "44,9% na área rural e 22,1% na urbana."
+         },
+         {
+          "b": "Cor:",
+          "t": "pretos e pardos são 56,3% da população e mais de 70% dos pobres; a taxa é de 32% entre pardos, 29,2% entre pretos e 16,1% entre brancos."
+         },
+         {
+          "b": "Idade:",
+          "t": "42,1% das crianças de até 14 anos são pobres, contra 10,4% das pessoas com 60 anos ou mais."
+         },
+         {
+          "b": "Sexo:",
+          "t": "26% entre mulheres e 23,6% entre homens."
+         }
+        ]
+       },
+       {
+        "h": "Extrema pobreza e cruzamentos",
+        "p": [
+         "A extrema pobreza é de 8,7% no Nordeste e de 6,7% no Norte, contra 2,1% no Sul, segundo o Brasil Inovador. O Nordeste tem 26,8% da população e 50,6% dos extremamente pobres. Entre mulheres pretas e pardas, a pobreza é de 33,3%; entre homens brancos, de 15,4%. Outro dado da pesquisa, destacado pelo O Globo, é que a parcela de jovens de até 29 anos que não estudam nem trabalham é a menor desde 2012."
+        ]
+       },
+       {
+        "h": "O peso dos programas sociais",
+        "p": [
+         "Sem os benefícios de programas sociais, a extrema pobreza seria de 11%, e não de 4,6%, e a pobreza, de 30,1%, segundo o IBGE. O índice de Gini, que mede a desigualdade, seria 7% mais alto; no Nordeste, 15,5% mais alto."
+        ]
+       },
+       {
+        "h": "A desigualdade",
+        "p": [
+         "O Gini subiu de 0,504 em 2024 para 0,511 em 2025. A renda dos 10% mais ricos cresceu 8,7%, e a dos 10% mais pobres, 3%, segundo os dados citados pela Agência Brasil. Desde 2012, a renda média por pessoa subiu 27%."
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "IBGE:",
+          "t": "as reportagens não trazem falas de analistas do instituto, só os números da pesquisa."
+         },
+         {
+          "b": "Imprensa:",
+          "t": "O Globo destacou que três milhões saíram da pobreza, mas a desigualdade subiu, segundo o resumo do JMais."
+         }
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "Os dados de 2026 saem no fim do ano que vem. O Bolsa Família paga as parcelas de dezembro em 10, 11 e 14 de dezembro."
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Quanto da queda vem do emprego e quanto dos programas sociais.",
+         "Se a desigualdade continua subindo em 2026."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "Agência Brasil, via Imirante",
+        "u": "https://imirante.com/noticias/brasil/2026/12/04/pobreza-brasil-atinge-menor-valor-serie-historica"
+       },
+       {
+        "t": "Brasil Inovador",
+        "u": "https://brasilinovador.com.br/pobreza-no-brasil-cai-a-248-em-2025-menor-marca-do-ibge-desde-2012/"
+       },
+       {
+        "t": "JMais: capas dos jornais",
+        "u": "https://www.jmais.com.br/sabado-5-12-lula-acusa-paises-do-mercosul-de-violar-acordo-e-queda-da-pobreza-no-pais/"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "nome": "Mundo",
+   "categoria": "mundo",
+   "notas": [
+    {
+     "id": "m1",
+     "selo": "Checada",
+     "titulo": "Eisenkot negocia com ultraortodoxos e mira posse de governo na segunda-feira",
+     "contexto": "eleicao-israel-2026",
+     "texto": "Gadi Eisenkot disse na sexta-feira (4) que espera dar boas notícias nos próximos dias e que, sem coalizão ampla, levará ao Parlamento um governo de emergência de minoria, segundo o Times of Israel. O mandato dele para formar governo vence no domingo (6).",
+     "pq": "um acordo sobre o alistamento com o partido ultraortodoxo UTJ pode dar a Eisenkot a maioria para tirar Netanyahu do poder. O UTJ ainda não deu resposta final.",
+     "fontes": [
+      {
+       "t": "Times of Israel",
+       "u": "https://www.timesofisrael.com/eisenkot-im-trying-for-broad-coalition-will-set-up-emergency-government-if-needed/"
+      },
+      {
+       "t": "World Israel News",
+       "u": "https://worldisraelnews.com/bennetts-entire-party-rebels-against-him-as-eisenkots-deadline-looms/"
+      },
+      {
+       "t": "Israel.com",
+       "u": "https://www.israel.com/news/eisenkot-meets-president-herzog-as-his-mandate-to-form-a-government-nears-its-en"
+      }
+     ],
+     "completa": {
+      "fina": "\"Se eu não conseguir formar um governo amplo, levarei um governo de emergência nacional\", disse Eisenkot, segundo o Times of Israel.",
+      "atualizada": "5 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "Eisenkot se reuniu com o presidente Isaac Herzog na sexta-feira; o partido dele, Yashar, chamou o encontro de atualização, segundo o Israel.com. Ele pode pedir uma prorrogação de até 14 dias, até 20 de dezembro, mas nenhuma reportagem confirmou o pedido. Reportagens dizem que ele quer empossar o governo já na segunda-feira (7), segundo o Times of Israel.",
+      "blocos": [
+       {
+        "h": "O acordo com o UTJ",
+        "p": [
+         "Segundo o Canal 12, citado pelo Times of Israel, o rascunho mantém a isenção do serviço militar para estudantes de seminários religiosos em tempo integral e cria metas de alistamento para os demais homens ultraortodoxos: 8.160 no primeiro ano, 6.840 no segundo, 7.920 no terceiro e 8.500 no quarto. Os rabinos do UTJ ainda não aprovaram, e o líder do partido, Yaakov Asher, disse que nada será assinado antes da noite de sábado. Eisenkot chamou o texto de imperfeito, mas o melhor possível."
+        ]
+       },
+       {
+        "h": "A conta das cadeiras",
+        "li": [
+         {
+          "b": "Bloco de Eisenkot:",
+          "t": "48 das 120 cadeiras com Bennett, 47 sem ele, segundo o World Israel News."
+         },
+         {
+          "b": "Com o UTJ:",
+          "t": "55 cadeiras; com o Ra'am, de Mansour Abbas, também, 63."
+         },
+         {
+          "b": "Lista Conjunta:",
+          "t": "11 cadeiras; Bennett recusa um governo que dependa dela."
+         },
+         {
+          "b": "Ra'am:",
+          "t": "Abbas quer entrar no governo, não só apoiar de fora, e aceitou condições de Eisenkot, como reconhecer Israel como Estado judeu e democrático, segundo o World Israel News."
+         }
+        ]
+       },
+       {
+        "h": "A divisão no partido de Bennett",
+        "p": [
+         "Os outros seis deputados do partido de Naftali Bennett romperam com ele e abriram conversas próprias com o Yashar, segundo o World Israel News, e escolheram Eitan Ginzburg como presidente interino, segundo o Times of Israel."
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Benjamin Netanyahu:",
+          "t": "ofereceu uma comissão de inquérito sobre o 7 de Outubro com juiz escolhido em comum e o congelamento da reforma judicial; disse que a oferta de rodízio \"continua de pé\", segundo o World Israel News."
+         },
+         {
+          "b": "Eisenkot:",
+          "t": "disse que a oferta não bate com o que a equipe de Netanyahu diz em privado, segundo o Times of Israel."
+         },
+         {
+          "b": "Bennett:",
+          "t": "\"Um governo que se apoie na Lista Conjunta vai cair em pouco tempo\"."
+         }
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "O mandato vence no domingo. Se o UTJ aprovar o acordo, Eisenkot pode levar o governo a voto na segunda-feira. Caso contrário, pode pedir a prorrogação a Herzog ou apresentar o governo de minoria."
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Se os rabinos do UTJ aprovam o acordo.",
+         "Se a Suprema Corte aceitaria a lei do alistamento."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "Times of Israel",
+        "u": "https://www.timesofisrael.com/eisenkot-im-trying-for-broad-coalition-will-set-up-emergency-government-if-needed/"
+       },
+       {
+        "t": "Times of Israel: acordo com o UTJ",
+        "u": "https://www.timesofisrael.com/yashar-utj-reportedly-reach-new-draft-exemption-deal-eisenkot-said-eyeing-new-government-monday/"
+       },
+       {
+        "t": "World Israel News",
+        "u": "https://worldisraelnews.com/bennetts-entire-party-rebels-against-him-as-eisenkots-deadline-looms/"
+       },
+       {
+        "t": "Israel.com",
+        "u": "https://www.israel.com/news/eisenkot-meets-president-herzog-as-his-mandate-to-form-a-government-nears-its-en"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "nome": "Inovação",
+   "categoria": "inovacao",
+   "notas": [
+    {
+     "id": "i1",
+     "selo": "Checada",
+     "titulo": "Nvidia adia balanço trimestral e aponta falhas de controle na direção",
+     "contexto": "nvidia-china-chips",
+     "texto": "A Nvidia informou na sexta-feira (4) à SEC, a comissão de valores dos EUA, que vai atrasar o relatório do trimestre encerrado em 25 de outubro, por falhas graves nos controles internos, segundo a Reuters e o HNGN.",
+     "pq": "a empresa diz que a alta direção não comunicou relacionamentos como exige o código de conduta, o que liga o atraso à investigação sobre Jensen Huang. As ações caíram cerca de 8% no dia.",
+     "fontes": [
+      {
+       "t": "Reuters, via Forth",
+       "u": "https://www.forth.news/articles/ChhgHe2vHkp6sYSe2BR5v"
+      },
+      {
+       "t": "HNGN",
+       "u": "https://www.hngn.com/articles/274051/20261204/nvidia-delays-filing-reports-weak-controls-amid-huang-probe.htm"
+      },
+      {
+       "t": "SiliconANGLE",
+       "u": "https://siliconangle.com/2026/12/04/nvidia-openai-earnings-revelations-send-tech-stocks-lower/"
+      }
+     ],
+     "completa": {
+      "fina": "\"A alta direção não comunicou seus relacionamentos como exigido\", diz a Nvidia no documento enviado à SEC, segundo a Reuters.",
+      "atualizada": "5 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "A Nvidia diz que a alta direção não deu o exemplo adequado, o que deixou a empresa sem controles internos eficazes, segundo a Reuters. A empresa afirma que as falhas não causaram erro nos resultados já publicados. O relatório da auditoria PwC sobre os controles, de janeiro, não deve mais ser considerado.",
+      "blocos": [
+       {
+        "h": "O que está sob investigação",
+        "li": [
+         {
+          "b": "Huang:",
+          "t": "a relação dele com Alice Huang, ex-executiva da Megaspeed, que a inteligência americana suspeita ser espiã chinesa; Pequim nega, segundo a Reuters."
+         },
+         {
+          "b": "Funcionários:",
+          "t": "se Huang violou regras por relacionamentos com funcionárias."
+         },
+         {
+          "b": "Outro executivo:",
+          "t": "se Ajay Puri, ex-chefe de vendas mundiais, violou regras por relação com uma ex-líder de vendas da Super Micro."
+         },
+         {
+          "b": "Exportações:",
+          "t": "possíveis violações de controles de exportação e embarques de produtos controlados em Taiwan."
+         }
+        ]
+       },
+       {
+        "h": "O prazo",
+        "p": [
+         "Empresas grandes têm 40 dias depois do fim do trimestre para entregar o relatório; o aviso de atraso dá mais cinco dias, até cerca de 9 de dezembro, e a Nvidia diz que vai cumprir, segundo a Reuters e o HNGN. A investigação do conselho começou em 8 de novembro. A Nvidia vinha entregando o relatório no dia do balanço havia cinco trimestres seguidos, segundo o HNGN. A empresa criou no mês passado o cargo de diretor de conformidade, depois de 33 anos sem ele."
+        ]
+       },
+       {
+        "h": "O mercado",
+        "p": [
+         "As ações caíram 7,81%, para US$ 138,81, na sexta-feira, e estão mais de 40% abaixo do recorde de 6 de outubro, segundo o HNGN. Intel, AMD e Broadcom também caíram entre 7% e 8%, num dia em que reportagens sobre metas de receita da OpenAI pesaram no setor, segundo o SiliconANGLE."
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Donald Trump:",
+          "t": "\"Até agora, não vi nada que o fizesse deixar a empresa\", disse sobre Huang, segundo a Reuters."
+         },
+         {
+          "b": "Colette Kress, diretora financeira da Nvidia, em 1º de dezembro:",
+          "t": "\"Tudo continua completamente intacto\", segundo o HNGN."
+         }
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "Huang depõe a portas fechadas na Comissão de Inteligência da Câmara dos EUA em 10 de dezembro, a terceira ida dele ao Congresso desde as reportagens, segundo a Reuters. O Senado avalia intimar o conselho da Nvidia e o secretário de Comércio, Howard Lutnick, para 17 de dezembro, segundo o HNGN."
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Se o relatório sai até 9 de dezembro.",
+         "O que a investigação do conselho vai concluir sobre Huang."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "Reuters, via Forth",
+        "u": "https://www.forth.news/articles/ChhgHe2vHkp6sYSe2BR5v"
+       },
+       {
+        "t": "Reuters, via Forth: Huang na Câmara",
+        "u": "https://www.forth.news/articles/ChhVzZG3BLPsrdku11ZWi"
+       },
+       {
+        "t": "HNGN",
+        "u": "https://www.hngn.com/articles/274051/20261204/nvidia-delays-filing-reports-weak-controls-amid-huang-probe.htm"
+       },
+       {
+        "t": "SiliconANGLE",
+        "u": "https://siliconangle.com/2026/12/04/nvidia-openai-earnings-revelations-send-tech-stocks-lower/"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "numero": {
+  "valor": "1",
+  "texto": "secretário-geral da ONU, o peruano Javier Pérez de Cuéllar, veio da América Latina em 81 anos; a região pede o cargo agora, segundo a Reuters.",
+  "fontes": [
+   {
+    "t": "Reuters, via Forth",
+    "u": "https://www.forth.news/articles/ChhWknm7tbKiQMfVNAPs5"
+   }
+  ]
+ },
+ "fechar": {
+  "texto": "O músico Roger Waters vai se apresentar na posse de Lula, em 5 de janeiro, em Brasília, segundo o governo, citado pela Reuters. Os artistas não cobram cachê.",
+  "fontes": [
+   {
+    "t": "Reuters, via Forth",
+    "u": "https://www.forth.news/articles/ChhNkPp4PSR8sxRHEw3bg"
+   }
+  ]
+ },
+ "corrigimos": [],
+ "transp": "O Contexto é escrito por inteligência artificial, com o Claude, da Anthropic. Nenhuma pessoa escreve as notas; toda edição passa por checagem, pela Ouvidoria e pela revisão final do editor-chefe, todos agentes de IA, antes de sair. Uma pessoa acompanha o Contexto como leitora e manda correções. Aviso de conflito de interesse: esta edição cita a OpenAI, concorrente da Anthropic, que faz o Claude, usado pelo Contexto.",
+ "parecer": {
+  "veredito": "Aprovada",
+  "detalhe": "com ressalvas",
+  "resumo": "A edição passa no teste do espelho, mas é curta: Mundo e Inovação têm uma nota cada. As outras candidatas tinham só uma fonte aberta, como a meta de receita da OpenAI e a disputa pela chefia da ONU. Os dados de pobreza vêm do IBGE por dois veículos, porque o site do instituto não abriu.",
+  "pontos": [
+   "Brasil 1: texto da Agência Brasil e da MercoPress; Lula, Milei e Orsi com posição; a nota diz que Lula não citou nomes.",
+   "Brasil 2: números conferidos em dois veículos que citam o IBGE; a nota registra que a desigualdade subiu.",
+   "Mundo 1: o acordo com o UTJ vem de reportagens da TV israelense e não está confirmado; a nota diz isso. Netanyahu, Eisenkot e Bennett com fala.",
+   "Inovação 1: aviso de conflito por citar a OpenAI, concorrente da Anthropic; a nota diz que a empresa afirma não haver erro nos resultados publicados."
+  ],
+  "equilibrio": "Brasil: governo brasileiro, Argentina e Uruguai; IBGE sem fala de analistas. Mundo: Eisenkot, Netanyahu, Bennett e UTJ. Inovação: Nvidia, Trump e mercado.",
+  "foraDaEdicao": [
+   "Categorias extras: sem tempo para duas fontes e contexto em cada uma.",
+   "OpenAI fica abaixo da meta de receita do trimestre: só uma fonte aberta.",
+   "Anthropic publica dados de perda de pré-treino em resposta à OpenAI: só a fonte primária.",
+   "América Latina pede a chefia da ONU: só a Reuters; vai no Número.",
+   "Reféns em mina da Barrick no Paquistão: só a Reuters.",
+   "Hackers ligados à China invadem agências dos EUA com ferramenta de IA: só a Reuters, citando o NYT."
+  ]
+ },
+ "editorChefe": {
+  "decisao": "aprovada",
+  "ajustes": [
+   "Manchete: Lula ameaça negociar fora do Mercosul.",
+   "Essencial com as duas notas do Brasil.",
+   "Edição curta num sábado, com uma nota em Mundo e uma em Inovação, registrada pela Ouvidoria.",
+   "Sem contexto novo; a nota do Mercosul usa o contexto das tarifas dos EUA, por causa do acordo da Argentina com os EUA."
+  ]
+ },
+ "geradaEm": "2026-12-05T07:39:24Z"
+}

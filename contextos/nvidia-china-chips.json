@@ -1,13 +1,9 @@
 {
  "titulo": "Nvidia, China e a disputa pelos chips de inteligência artificial",
- "atualizado": "4 dez 2026",
+ "atualizado": "5 dez 2026",
  "selo": "Com ressalva",
  "frase": "Os chips da Nvidia são a base do treinamento de inteligência artificial. Desde 2022, os EUA limitam a venda dos modelos mais avançados à China, e a China, por sua vez, passou a restringir a compra de alguns deles.",
  "linha": [
-  {
-   "d": "17 e 18 de novembro de 2026",
-   "t": "Colette Kress diz que a Nvidia não envia mais chips Hopper licenciados à China; a previsão de receita exclui o país, segundo a Reuters e a Fox Business."
-  },
   {
    "d": "19 de novembro de 2026",
    "t": "Ações da AMD caem 8% depois de relatório da Hunterbrook, que aposta na queda, sobre firmware em servidores de uma empresa chinesa da lista negra; a AMD nega, segundo a Reuters."
@@ -35,6 +31,10 @@
   {
    "d": "3 de dezembro de 2026",
    "t": "Senadores dos dois partidos criticam Jensen Huang em audiência de mais de três horas; Warren quer levar o caso ao Departamento de Justiça, segundo a Reuters e o TechCrunch."
+  },
+  {
+   "d": "4 de dezembro de 2026",
+   "t": "A Nvidia adia o relatório trimestral e aponta falhas de controle ligadas a relacionamentos não comunicados pela direção; as ações caem cerca de 8%, segundo a Reuters e o HNGN."
   }
  ],
  "termos": [
@@ -112,10 +112,10 @@
   }
  ],
  "observar": [
-  "Se Howard Lutnick comparece à comissão em 17 de dezembro.",
-  "Se o caso de Huang chega ao Departamento de Justiça.",
-  "Se o conselho da Nvidia será chamado a depor.",
-  "Se a Nvidia retoma os envios de servidores ao Sudeste Asiático."
+  "Se a Nvidia entrega o relatório até 9 de dezembro.",
+  "O depoimento de Huang à Comissão de Inteligência da Câmara, em 10 de dezembro.",
+  "Se Howard Lutnick comparece ao Senado em 17 de dezembro.",
+  "Se o caso de Huang chega ao Departamento de Justiça."
  ],
  "fontes": [
   {
@@ -237,6 +237,14 @@
   {
    "t": "TechCrunch: Warren e Huang",
    "u": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/"
+  },
+  {
+   "t": "Reuters, via Forth: Nvidia adia relatório",
+   "u": "https://www.forth.news/articles/ChhgHe2vHkp6sYSe2BR5v"
+  },
+  {
+   "t": "HNGN: Nvidia adia relatório",
+   "u": "https://www.hngn.com/articles/274051/20261204/nvidia-delays-filing-reports-weak-controls-amid-huang-probe.htm"
   }
  ],
  "historia": [

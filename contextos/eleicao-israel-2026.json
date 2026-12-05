@@ -1,13 +1,9 @@
 {
  "titulo": "Eleição em Israel: como se forma um governo",
- "atualizado": "3 dez 2026",
+ "atualizado": "5 dez 2026",
  "selo": "Checado",
  "frase": "Na eleição de 27 de outubro de 2026, o bloco de Benjamin Netanyahu ficou com 53 das 120 cadeiras, e a aliança de Gadi Eisenkot, com 48. Em 8 de novembro, o presidente Isaac Herzog deu a Eisenkot a primeira chance de formar governo.",
  "linha": [
-  {
-   "d": "15 de novembro de 2026",
-   "t": "Netanyahu e Eisenkot se reúnem; cada um diz que deveria ser o primeiro-ministro, segundo a Al Jazeera."
-  },
   {
    "d": "17 de novembro de 2026",
    "t": "Matan Kahana, aliado de Eisenkot, é eleito presidente do Parlamento por 66 a 52, com votos de partidos árabes, segundo a Al Jazeera."
@@ -35,6 +31,10 @@
   {
    "d": "2 de dezembro de 2026",
    "t": "Bennett diz que não apoia um governo de minoria que dependa da Lista Conjunta, o que estreita o caminho de Eisenkot, segundo o Times of Israel e o Ynet."
+  },
+  {
+   "d": "4 de dezembro de 2026",
+   "t": "Eisenkot se reúne com Herzog e negocia acordo de alistamento com o UTJ; os outros seis deputados do partido de Bennett rompem com ele, segundo o Times of Israel e o World Israel News."
   }
  ],
  "termos": [
@@ -112,9 +112,9 @@
   }
  ],
  "observar": [
-  "Se Eisenkot forma o governo até 6 de dezembro ou pede prorrogação de até 14 dias.",
-  "Se o novo governo terá maioria própria no Parlamento.",
-  "Se a Procuradoria aceita as recomendações no julgamento de Netanyahu."
+  "Se o UTJ aprova o acordo sobre o alistamento.",
+  "Se Eisenkot pede prorrogação até 20 de dezembro ou leva um governo a voto.",
+  "Se o novo governo terá maioria própria no Parlamento."
  ],
  "fontes": [
   {
@@ -264,6 +264,14 @@
   {
    "t": "Ynet: Bennett complica negociações",
    "u": "https://www.ynetnews.com/article/rjrxlnryme"
+  },
+  {
+   "t": "Times of Israel: Eisenkot e o governo de emergência",
+   "u": "https://www.timesofisrael.com/eisenkot-im-trying-for-broad-coalition-will-set-up-emergency-government-if-needed/"
+  },
+  {
+   "t": "World Israel News: partido de Bennett se divide",
+   "u": "https://worldisraelnews.com/bennetts-entire-party-rebels-against-him-as-eisenkots-deadline-looms/"
   }
  ],
  "historia": [
