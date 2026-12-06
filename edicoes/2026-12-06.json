@@ -1,0 +1,624 @@
+{
+ "data": "2026-12-06",
+ "dia": "Domingo, 6 de dezembro de 2026",
+ "leitura": "7 min",
+ "status": "aprovada",
+ "statusTexto": "Aprovada pelo editor-chefe",
+ "abre": "Bom dia. A redação do Contexto, feita por inteligência artificial, traz hoje o placar no STF sobre a Lei da Dosimetria, o prazo final de Eisenkot em Israel, os petroleiros em chamas em Ormuz e o YouTube contra a música feita só por IA.",
+ "trinta": [
+  "STF tem cinco votos para manter a Lei da Dosimetria.",
+  "Eisenkot deve anunciar governo em Israel neste domingo.",
+  "Irã diz que cinco petroleiros pegaram fogo em Ormuz."
+ ],
+ "essencial": [
+  {
+   "id": "b1",
+   "porque": "A decisão pode reduzir penas de Bolsonaro e de centenas de condenados pelo 8 de Janeiro."
+  },
+  {
+   "id": "m1",
+   "porque": "Israel pode ter um governo sem Benjamin Netanyahu, se Eisenkot reunir maioria."
+  }
+ ],
+ "secoes": [
+  {
+   "nome": "Brasil",
+   "categoria": "brasil",
+   "notas": [
+    {
+     "id": "b1",
+     "selo": "Checada",
+     "titulo": "STF tem cinco votos para validar a Lei da Dosimetria",
+     "contexto": "lei-da-dosimetria",
+     "texto": "Cinco ministros do STF votaram para manter a Lei da Dosimetria, que pode reduzir penas de condenados pelo 8 de Janeiro e de Jair Bolsonaro, no julgamento virtual aberto na sexta-feira (4), segundo o News Rondônia, o Misto Brasil e o O Povo.",
+     "pq": "falta um voto para a maioria entre os dez ministros, já que uma cadeira está vazia. A votação vai até 15 de dezembro, e a lei está suspensa desde maio por decisão do relator, Alexandre de Moraes.",
+     "fontes": [
+      {
+       "t": "News Rondônia",
+       "u": "https://www.newsrondonia.com.br/politica/2026/12/05/stf-forma-placar-de-5-a-0-para-validar-lei-da-dosimetria-e-abre-caminho-para-reducao-de-penas-de-bolsonaro-e-reus-do-8-de-janeiro"
+      },
+      {
+       "t": "Misto Brasil",
+       "u": "https://mistobrasil.com/2026/12/05/cinco-votos-a-favor-de-lei-que-pode-reduzir-pena-de-bolsonaro/"
+      },
+      {
+       "t": "O Povo: resumo da semana",
+       "u": "https://www.opovo.com.br/noticias/politica/2026/12/05/lula-negocia-ministerios-stf-julga-dosimetria-fachin-cobra-pf-resumo-da-semana-em-brasilia.html"
+      }
+     ],
+     "completa": {
+      "fina": "O relator, Alexandre de Moraes, votou para declarar a lei constitucional sem mudanças e foi seguido por Dias Toffoli, Gilmar Mendes, Cristiano Zanin e Nunes Marques, segundo o News Rondônia.",
+      "atualizada": "6 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "A Lei 15.402/2026 permite reduzir de um terço a dois terços a pena de quem cometeu crimes contra o Estado Democrático de Direito em meio a uma multidão, exceto líderes e financiadores. Também impede somar as penas de dois desses crimes cometidos no mesmo contexto, valendo só a mais grave, e permite passar ao semiaberto depois de cumprido um sexto da pena, segundo o News Rondônia.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "O caminho da lei:",
+          "t": "Lula vetou o texto inteiro em janeiro, o Congresso derrubou o veto em abril e Moraes suspendeu a lei em 8 de maio, um dia depois da promulgação, segundo o Misto Brasil."
+         },
+         {
+          "b": "Quem contesta:",
+          "t": "quatro ações da ABI, da federação PSOL-Rede, do PDT e da Federação Brasil da Esperança, de PT, PCdoB e PV, que apontam desproporcionalidade e vícios de forma."
+         },
+         {
+          "b": "O pedido do Congresso:",
+          "t": "Davi Alcolumbre e Hugo Motta, presidentes do Senado e da Câmara, pediram o julgamento; Moraes liberou as ações em 19 de novembro, segundo o Misto Brasil."
+         }
+        ]
+       },
+       {
+        "h": "Quem pode ser atingido",
+        "p": [
+         "Segundo dados do STF citados pelo News Rondônia, 455 condenados pelo 8 de Janeiro e pela trama para reverter a eleição de 2022 podem ser afetados, dos 1.535 réus responsabilizados. A associação de familiares Asfav fala em até 549, segundo o Misto Brasil. Bolsonaro foi condenado a 27 anos e 3 meses; a defesa estima que a pena caia para pouco mais de 19 anos, e um cálculo da Folha, citado pelo A Plateia, fala em 22 anos e 1 mês a 24 anos e 10 meses. Bolsonaro, de 71 anos, teve alta hospitalar no sábado (5) e voltou à prisão domiciliar, segundo a Reuters."
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Alexandre de Moraes, relator:",
+          "t": "rejeitou as irregularidades apontadas e considerou razoável a regra de progressão depois de um sexto da pena, segundo o News Rondônia."
+         },
+         {
+          "b": "Autores das ações:",
+          "t": "dizem que a lei fere a proporcionalidade das penas."
+         },
+         {
+          "b": "Entidades civis:",
+          "t": "a coalizão Pacto pela Democracia, com mais de 200 organizações, pediu que o STF derrube a lei, segundo o Misto Brasil; um manifesto de mais de 30 entidades, entre elas Conectas e Comissão Arns, fez o mesmo pedido, segundo o A Plateia."
+         }
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "Os outros ministros têm até 15 de dezembro para votar no plenário virtual. Um pedido de vista ou de destaque, que leva o caso ao plenário presencial, pode interromper o julgamento. Moraes já negou um pedido de sessão presencial, segundo o Misto Brasil."
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Se algum ministro pede vista ou destaque antes de 15 de dezembro.",
+         "Quanto exatamente a pena de Bolsonaro cairia, já que as estimativas divergem."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "News Rondônia",
+        "u": "https://www.newsrondonia.com.br/politica/2026/12/05/stf-forma-placar-de-5-a-0-para-validar-lei-da-dosimetria-e-abre-caminho-para-reducao-de-penas-de-bolsonaro-e-reus-do-8-de-janeiro"
+       },
+       {
+        "t": "Misto Brasil",
+        "u": "https://mistobrasil.com/2026/12/05/cinco-votos-a-favor-de-lei-que-pode-reduzir-pena-de-bolsonaro/"
+       },
+       {
+        "t": "O Povo: resumo da semana",
+        "u": "https://www.opovo.com.br/noticias/politica/2026/12/05/lula-negocia-ministerios-stf-julga-dosimetria-fachin-cobra-pf-resumo-da-semana-em-brasilia.html"
+       },
+       {
+        "t": "A Plateia: resumo de sábado",
+        "u": "https://www.aplateia.com.br/2026/12/resumo-de-sabado-05-12-2026/"
+       },
+       {
+        "t": "Reuters, via Forth: alta de Bolsonaro",
+        "u": "https://www.forth.news/articles/ChjVuKzvufDA7R2p8M9sP"
+       }
+      ]
+     }
+    },
+    {
+     "id": "b2",
+     "selo": "Checada",
+     "titulo": "Lula adia para 2027 a indicação à vaga de Barroso no STF",
+     "contexto": "vaga-de-barroso-no-stf",
+     "texto": "Lula deixou para 2027 a escolha do novo ministro do STF, segundo o O Povo. \"Vocês não podem ter pressa, porque eu tenho quatro pessoas para indicar neste novo mandato\", disse, segundo o A Plateia.",
+     "pq": "a cadeira de Luís Roberto Barroso está vazia há mais de 400 dias, e o Senado rejeitou o primeiro indicado, Jorge Messias, em abril, por 42 a 34.",
+     "fontes": [
+      {
+       "t": "O Povo: resumo da semana",
+       "u": "https://www.opovo.com.br/noticias/politica/2026/12/05/lula-negocia-ministerios-stf-julga-dosimetria-fachin-cobra-pf-resumo-da-semana-em-brasilia.html"
+      },
+      {
+       "t": "A Plateia: resumo de sábado",
+       "u": "https://www.aplateia.com.br/2026/12/resumo-de-sabado-05-12-2026/"
+      }
+     ],
+     "completa": {
+      "fina": "A cadeira está vazia há mais de 400 dias, desde a aposentadoria de Luís Roberto Barroso, segundo o O Povo.",
+      "atualizada": "6 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "Lula falou do adiamento ao responder sobre a vaga, segundo o A Plateia, que reproduziu a frase sobre as quatro indicações. Não houve anúncio oficial do Planalto com data ou nome. Em novembro, o governo queria levar o indicado à sabatina no Senado no início de dezembro, segundo a CNN Brasil, o que não ocorreu.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "A rejeição:",
+          "t": "o Senado rejeitou Jorge Messias, advogado-geral da União, em 29 de abril, por 42 a 34, segundo o O Povo."
+         },
+         {
+          "b": "A regra do Senado:",
+          "t": "uma norma de 2010 impede votar de novo, na mesma sessão legislativa, uma indicação rejeitada, o que já empurrava uma nova votação de Messias para 2027, segundo a Jovem Pan."
+         },
+         {
+          "b": "Os nomes:",
+          "t": "a CNN Brasil citou em novembro Messias, Rodrigo Pacheco, Paulo Gonet e Simone Tebet entre os avaliados."
+         }
+        ]
+       },
+       {
+        "h": "As pressões",
+        "p": [
+         "Davi Alcolumbre, presidente do Senado, apoia Rodrigo Pacheco, ministro do TCU e ex-presidente do Senado. Os ministros do STF Gilmar Mendes, Cristiano Zanin, Flávio Dino e Alexandre de Moraes também passaram a apoiar Pacheco, segundo O Globo, citado pelo blog Nill Júnior. Zanin é o porta-voz do grupo nas conversas com o Planalto, segundo a TV Sim Brasil. O presidente do STF, Edson Fachin, defende a indicação de uma mulher negra."
+        ]
+       },
+       {
+        "h": "O momento",
+        "p": [
+         "O adiamento ocorre enquanto Lula monta o ministério do segundo mandato, que começa em 5 de janeiro, e enquanto o STF julga a Lei da Dosimetria com dez ministros. Lula assinou na quinta-feira (3) a medida que cria o Ministério da Segurança Pública e indicou Geraldo Alckmin para comandá-lo, segundo o O Povo. No mesmo período, Fachin mandou a Polícia Federal completar em dez dias os relatórios sobre menções a Moraes, Toffoli, Nunes Marques e André Mendonça no celular de Daniel Vorcaro, do Banco Master; investigar um ministro exige aval prévio do plenário, segundo o O Povo."
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Lula:",
+          "t": "\"Vocês não podem ter pressa, porque eu tenho quatro pessoas para indicar neste novo mandato\", segundo o A Plateia."
+         },
+         {
+          "b": "Senado:",
+          "t": "as reportagens não trazem reação de Alcolumbre ao adiamento."
+         }
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "A indicação só começa a tramitar quando Lula enviar a mensagem formal ao Senado. Com o recesso do Congresso, a sabatina na Comissão de Constituição e Justiça deve ficar para depois de fevereiro."
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Quem será o indicado.",
+         "Se Lula volta a indicar Messias em 2027."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "O Povo: resumo da semana",
+        "u": "https://www.opovo.com.br/noticias/politica/2026/12/05/lula-negocia-ministerios-stf-julga-dosimetria-fachin-cobra-pf-resumo-da-semana-em-brasilia.html"
+       },
+       {
+        "t": "A Plateia: resumo de sábado",
+        "u": "https://www.aplateia.com.br/2026/12/resumo-de-sabado-05-12-2026/"
+       },
+       {
+        "t": "CNN Brasil: a sabatina prevista",
+        "u": "https://www.cnnbrasil.com.br/politica/lula-retoma-indicacao-ao-stf-e-sabatina-deve-acontecer-em-dezembro/"
+       },
+       {
+        "t": "Jovem Pan: a regra do Senado",
+        "u": "https://jovempan.com.br/politica/lula-deve-indicar-messias-novamente-ao-stf-agora-com-apoio-de-alcolumbre/"
+       },
+       {
+        "t": "Blog do Nill Júnior, com O Globo",
+        "u": "https://nilljunior.com.br/lula-marca-reuniao-com-quatro-ministros-do-stf-para-discutir-indicacao-a-corte/"
+       },
+       {
+        "t": "TV Sim Brasil",
+        "u": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/11/15/lula-reune-4-ministros-stf-decidir-vaga-barroso"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "nome": "Mundo",
+   "categoria": "mundo",
+   "notas": [
+    {
+     "id": "m1",
+     "selo": "Checada",
+     "titulo": "Eisenkot deve anunciar governo em Israel neste domingo, com ou sem ultraortodoxos",
+     "contexto": "eleicao-israel-2026",
+     "texto": "O mandato de Gadi Eisenkot para formar governo em Israel vence na noite deste domingo (6), e ele deve avisar o presidente Isaac Herzog que tem um governo, com ou sem o partido ultraortodoxo UTJ, segundo o Jerusalem Post, a AFP e a Al Jazeera.",
+     "pq": "o novo governo tiraria Benjamin Netanyahu do poder. Os rabinos do UTJ discutiam no sábado o acordo sobre o alistamento militar e não haviam dado resposta.",
+     "fontes": [
+      {
+       "t": "Jerusalem Post",
+       "u": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917198"
+      },
+      {
+       "t": "AFP, via Arab News",
+       "u": "https://www.arabnews.com/middle-east/israel-ultra-orthodox-leaders-meet-on-eisenkot-coalition-proposal-3015369"
+      },
+      {
+       "t": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand"
+      }
+     ],
+     "completa": {
+      "fina": "Se não houver coalizão ampla, Eisenkot promete levar ao Parlamento um governo de emergência nacional, que precisa de mais votos a favor do que contra, segundo a Al Jazeera.",
+      "atualizada": "6 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "O prazo vence às 18h59 de Brasília (21h59 GMT) deste domingo, segundo a AFP. Eisenkot pode pedir mais 14 dias a Herzog, mas até agora descartou a prorrogação, segundo a AFP e a Al Jazeera. Depois do aviso ao presidente, o governo vai a voto de confiança no Parlamento em até uma semana.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "Cadeiras:",
+          "t": "o bloco de Netanyahu tem 53 das 120, o de Eisenkot, 48, e os partidos árabes Ra'am e Lista Conjunta, 19; a maioria é de 61, segundo a Al Jazeera e o Jerusalem Post. O UTJ tem 7."
+         },
+         {
+          "b": "Os aliados de Bennett:",
+          "t": "seis dos 12 deputados do partido de Naftali Bennett romperam com ele e teriam garantido dois ministérios, segundo o Jerusalem Post."
+         },
+         {
+          "b": "O ponto de atrito:",
+          "t": "a fiscalização da frequência dos estudantes de seminários religiosos, isentos do serviço militar, segundo o Jerusalem Post."
+         }
+        ]
+       },
+       {
+        "h": "Como chegamos aqui",
+        "p": [
+         "Herzog deu a Eisenkot a primeira chance em 8 de novembro, depois que 67 deputados o recomendaram e 46 apoiaram Netanyahu, segundo a Al Jazeera. Eisenkot assinou acordos com três parceiros, mas ainda está 13 cadeiras abaixo da maioria; somando os partidos árabes, o bloco chegaria a 67. Os rabinos do UTJ já tinham rejeitado um plano que limitava as isenções a 3% de cada turma de alistamento. Netanyahu ofereceu um rodízio no cargo e uma comissão de inquérito, e as duas ofertas foram recusadas, segundo a Al Jazeera. O jornal Haaretz, citado pelo JFeed, diz que Eisenkot quer empossar o governo na segunda-feira (7)."
+        ]
+       },
+       {
+        "h": "O prazo de um ano",
+        "p": [
+         "Segundo o Canal 12, citado pelo JFeed, Eisenkot disse a representantes do UTJ que dissolve o governo e convoca eleições se o acordo não aumentar o alistamento de ultraortodoxos no Exército em um ano. A informação aparece só nessa reportagem. Pesquisas mostram que cerca de quatro em cada cinco israelenses querem alistar os ultraortodoxos ou punir quem se recusa, segundo a Al Jazeera."
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Gadi Eisenkot:",
+          "t": "disse na sexta-feira que vai trabalhar pelo governo mais amplo possível, segundo o Jerusalem Post."
+         },
+         {
+          "b": "Rabinos do UTJ:",
+          "t": "Moshe Hillel Hirsch, de 90 anos, e Dov Landau, de 96, receberam a proposta no sábado; fontes ouvidas pelo Jerusalem Post dizem que estavam dispostos a aceitar, com ajustes."
+         },
+         {
+          "b": "Manifestantes:",
+          "t": "dezenas de opositores de Eisenkot se reuniram diante da casa de Hirsch, segundo a AFP."
+         }
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "Se Eisenkot não conseguir, Herzog pode passar a tarefa a outro deputado por 28 dias; se ninguém formar governo, novas eleições ocorrem em cerca de 90 dias, segundo a Al Jazeera. A eleição de 27 de outubro não deu maioria a nenhum lado."
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Se os rabinos do UTJ aprovam o acordo.",
+         "Se Eisenkot terá maioria própria ou dependerá da abstenção de partidos árabes."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "Jerusalem Post",
+        "u": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917198"
+       },
+       {
+        "t": "AFP, via Arab News",
+        "u": "https://www.arabnews.com/middle-east/israel-ultra-orthodox-leaders-meet-on-eisenkot-coalition-proposal-3015369"
+       },
+       {
+        "t": "Al Jazeera",
+        "u": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand"
+       },
+       {
+        "t": "Israel.com",
+        "u": "https://www.israel.com/news/eisenkot-weighs-declaring-a-government-before-his-mandate-runs-out"
+       },
+       {
+        "t": "JFeed",
+        "u": "https://www.jfeed.com/news-israel/eisenkot-chareidi-draft-one-year-elections"
+       },
+       {
+        "t": "Reuters, via Forth",
+        "u": "https://www.forth.news/articles/ChjtQ3eJZCrvt8rXaTR6L"
+       }
+      ]
+     }
+    },
+    {
+     "id": "m2",
+     "selo": "Checada",
+     "titulo": "Irã diz que cinco petroleiros pegaram fogo no Estreito de Ormuz",
+     "contexto": "guerra-ira-eua-2026",
+     "texto": "A Marinha da Guarda Revolucionária do Irã disse que cinco petroleiros sofreram explosões e incêndios no leste do Estreito de Ormuz no sábado (5), durante transferência de petróleo entre navios, segundo a Al Jazeera e a agência turca Anadolu.",
+     "pq": "Ormuz é rota de petróleo do Golfo, e a guerra entre Irã e EUA já atinge navios na região. A agência britânica UKMTO registrou outros quatro ataques a petroleiros perto dos Emirados.",
+     "fontes": [
+      {
+       "t": "Al Jazeera e AFP",
+       "u": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says"
+      },
+      {
+       "t": "Anadolu, via Anews",
+       "u": "https://www.anews.com.tr/world/2026/12/05/explosions-fires-reported-aboard-5-oil-tankers-in-strait-of-hormuz-iran"
+      }
+     ],
+     "completa": {
+      "fina": "Os navios \"sofreram explosões e incêndios graves nas águas do leste do Estreito de Ormuz nesta noite\", disse a Marinha da Guarda Revolucionária, segundo a Anadolu.",
+      "atualizada": "6 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "Segundo o comunicado, levado pela TV estatal iraniana, os navios transportavam petróleo de forma ilegal, usavam rotas não autorizadas e tinham desligado os sistemas de rastreamento. O Irã não identificou os navios, não explicou a causa das explosões e não informou se houve vítimas, segundo a Anadolu.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "Os outros ataques:",
+          "t": "a UKMTO, centro britânico de operações marítimas, registrou quatro incidentes na sexta e no sábado com petroleiros ancorados perto dos Emirados Árabes Unidos, segundo a Al Jazeera."
+         },
+         {
+          "b": "Fujairah:",
+          "t": "um ataque a 10 milhas náuticas do porto levou três tripulantes ao hospital; outro navio, atingido por projétil a 18 milhas, pegou fogo, e toda a tripulação foi localizada."
+         },
+         {
+          "b": "Dibba:",
+          "t": "um ataque a 15 milhas da cidade, na sexta, feriu tripulantes."
+         }
+        ]
+       },
+       {
+        "h": "O caça americano",
+        "p": [
+         "Na sexta-feira, um caça F-16 dos EUA caiu perto do Estreito de Ormuz. O comando militar iraniano disse no sábado que o avião foi derrubado por engano por outro F-16 americano, e a agência semioficial Mehr retirou a reportagem anterior que atribuía a queda à defesa aérea iraniana, segundo a Reuters. Os militares dos EUA disseram que o piloto se ejetou perto da costa de Omã, foi resgatado e está bem. O comando dos EUA para a região não respondeu à Reuters."
+        ]
+       },
+       {
+        "h": "O aviso do Irã",
+        "p": [
+         "A Guarda Revolucionária repetiu o alerta a donos de petroleiros, empresas de navegação e comandantes para seguirem os avisos marítimos, sob risco de perder cargas, investimentos e vidas, segundo a Anadolu. A Al Jazeera não liga os quatro ataques registrados pela UKMTO aos cinco navios citados pelo Irã."
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Majed al-Ansari, porta-voz da chancelaria do Catar:",
+          "t": "disse no Fórum de Doha que os países do Golfo estão \"no meio de um conflito que afeta nossa existência, nossos modelos econômicos\", segundo a Al Jazeera."
+         },
+         {
+          "b": "Abbas Araghchi, chanceler do Irã:",
+          "t": "disse que os EUA fracassaram nos objetivos da guerra e pediu negociações."
+         },
+         {
+          "b": "EUA:",
+          "t": "as reportagens não trazem resposta do governo americano nem do comando militar dos EUA para a região."
+         }
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "O Irã manteve o alerta à navegação no estreito. As reportagens não informam efeito sobre o preço do petróleo."
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Quais são os navios, de que bandeira, e se houve feridos.",
+         "O que causou as explosões."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "Al Jazeera e AFP",
+        "u": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says"
+       },
+       {
+        "t": "Anadolu, via Anews",
+        "u": "https://www.anews.com.tr/world/2026/12/05/explosions-fires-reported-aboard-5-oil-tankers-in-strait-of-hormuz-iran"
+       },
+       {
+        "t": "Reuters, via Forth: o F-16",
+        "u": "https://www.forth.news/articles/ChiKf1hYyVDLPJx7KdXw6"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "nome": "Inovação",
+   "categoria": "inovacao",
+   "notas": [
+    {
+     "id": "i1",
+     "selo": "Checada",
+     "titulo": "YouTube deixa de pagar assinaturas a músicas feitas só por IA",
+     "contexto": "musica-gerada-por-ia",
+     "texto": "O YouTube anunciou que vai excluir músicas feitas inteiramente por inteligência artificial da divisão da receita de assinaturas paga aos artistas, segundo o TechCrunch e o Android Police. As faixas continuam na plataforma.",
+     "pq": "é a maior plataforma a cortar pagamentos a música feita só por IA, depois do Tidal. O anúncio não fala da receita de anúncios.",
+     "fontes": [
+      {
+       "t": "TechCrunch",
+       "u": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+      },
+      {
+       "t": "Android Police",
+       "u": "https://www.androidpolice.com/youtube-clamps-down-on-ai-artists/"
+      }
+     ],
+     "completa": {
+      "fina": "\"Quando os fãs pagam uma assinatura de música no YouTube, esse dinheiro deve beneficiar quem faz a música\", diz o YouTube, segundo o TechCrunch.",
+      "atualizada": "6 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "O anúncio, feito no blog oficial do YouTube, tem três medidas para proteger artistas, segundo o Android Police. A empresa não informou quando o corte nos pagamentos começa a valer; o Android Police diz ter pedido esclarecimentos.",
+      "blocos": [
+       {
+        "h": "As três medidas",
+        "li": [
+         {
+          "b": "Pagamentos:",
+          "t": "músicas \"totalmente de IA\" ficam fora da divisão da receita de assinaturas."
+         },
+         {
+          "b": "Detecção de voz:",
+          "t": "a ferramenta de detecção de semelhança, que já procurava rostos, passa a procurar vozes simuladas por IA de artistas inscritos; o artista decide se pede a retirada ou deixa o conteúdo no ar."
+         },
+         {
+          "b": "Recomendações:",
+          "t": "o YouTube diz que vai priorizar \"música de alta qualidade feita por humanos\" e filtrar conteúdo de IA de baixa qualidade."
+         }
+        ]
+       },
+       {
+        "h": "Os detalhes",
+        "p": [
+         "O YouTube separa faixas feitas inteiramente por IA de músicas que só usam elementos de IA, a mesma distinção feita pelo Tidal, que proibiu essas faixas no mês passado, segundo o TechCrunch. A revista Variety, que deu a notícia primeiro, lembra que as regras de monetização do YouTube exigem conteúdo original e autêntico, mas não proíbem IA, segundo o TechCrunch."
+        ]
+       },
+       {
+        "h": "O que outras plataformas fazem",
+        "p": [
+         "O Tidal anunciou em 24 de novembro que vai apagar do catálogo as faixas feitas só por IA a partir de 9 de dezembro. Segundo a empresa, 6% do catálogo, cerca de 27 milhões de faixas, tem o selo de IA, 94% delas atribuídas ao Suno, e 96% não tiveram nenhuma reprodução em 90 dias, segundo o Digital Trends. Em junho, o Tidal já tinha cortado os direitos autorais dessas faixas, criado um selo de IA e passado a retirar imitações de artistas, segundo o TechCrunch. Diferentemente do Tidal, o YouTube mantém as faixas no ar e corta só o pagamento das assinaturas, segundo o TechCrunch."
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "YouTube:",
+          "t": "diz que quer \"proteger e recompensar artistas enquanto a IA muda a música\", segundo o Android Police."
+         },
+         {
+          "b": "Android Police:",
+          "t": "avalia que a mudança reduz o incentivo para fazer música de IA para ganhar dinheiro."
+         }
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "O YouTube diz que a mudança está sendo implantada, sem data. No Tidal, a retirada das faixas feitas só por IA começa em 9 de dezembro."
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Como o YouTube vai identificar uma música feita inteiramente por IA.",
+         "Se a regra chega à receita de anúncios.",
+         "Se Spotify e outros serviços seguem o mesmo caminho."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "TechCrunch",
+        "u": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+       },
+       {
+        "t": "Android Police",
+        "u": "https://www.androidpolice.com/youtube-clamps-down-on-ai-artists/"
+       },
+       {
+        "t": "Digital Trends: a remoção no Tidal",
+        "u": "https://www.digitaltrends.com/movies/tidal-to-enforce-a-platform-wide-ban-on-ai-generated-music-starting-next-month/"
+       },
+       {
+        "t": "TechCrunch: a regra do Tidal em junho",
+        "u": "https://techcrunch.com/2026/06/29/tidal-cracks-down-on-ai-music-by-cutting-off-monetization/"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "numero": {
+  "valor": "123",
+  "texto": "drones de longo alcance e 25 mísseis de cruzeiro foram lançados pela Rússia contra a Ucrânia de sexta para sábado, segundo Zelensky, citado pela Reuters. Quatro pessoas morreram.",
+  "fontes": [
+   {
+    "t": "Reuters, via Forth",
+    "u": "https://www.forth.news/articles/ChiPTzL7LLmD99ijqA5Lb"
+   }
+  ]
+ },
+ "fechar": {
+  "texto": "O Raspberry Pi 5 de 16 GB, um computador de placa única, custa agora US$ 385, mais que o triplo do lançamento: a memória encareceu com os centros de dados de IA, segundo o Engadget.",
+  "fontes": [
+   {
+    "t": "Engadget",
+    "u": "https://www.engadget.com/2332116/raspberry-pi-5-price-increase/"
+   }
+  ]
+ },
+ "corrigimos": [],
+ "transp": "O Contexto é escrito por inteligência artificial, com o Claude, da Anthropic. Nenhuma pessoa escreve as notas; toda edição passa por checagem, pela Ouvidoria e pela revisão final do editor-chefe, todos agentes de IA, antes de sair. Uma pessoa acompanha o Contexto como leitora e manda correções. Aviso de conflito de interesse: esta edição cita o YouTube, do Google, concorrente da Anthropic, que faz o Claude, usado pelo Contexto.",
+ "parecer": {
+  "veredito": "Aprovada",
+  "detalhe": "com ressalvas",
+  "resumo": "A edição passa no teste do espelho, mas é curta num domingo: duas notas no Brasil, duas no Mundo e uma em Inovação. As outras candidatas tinham só uma fonte aberta. A nota da dosimetria vem de veículos regionais, porque os grandes jornais não abriram, e registra que as estimativas de redução da pena de Bolsonaro divergem.",
+  "pontos": [
+   "Brasil 1: três veículos confirmam o placar de 5 a 0; a nota dá as duas contagens de beneficiados (455, do STF, e 549, da Asfav) e as duas estimativas para Bolsonaro.",
+   "Brasil 2: o adiamento vem do O Povo e a fala de Lula do A Plateia; sem anúncio oficial do Planalto.",
+   "Mundo 1: o prazo de um ano para o alistamento aparece só no Canal 12, via JFeed, e a nota diz isso. A decisão dos rabinos não saiu até o fechamento.",
+   "Mundo 2: a versão é do Irã; a nota diz que os navios não foram identificados e que não há resposta dos EUA.",
+   "Inovação 1: aviso de conflito por citar o YouTube, do Google, concorrente da Anthropic; o TechCrunch situa o anúncio na sexta-feira, mas a reportagem é de sábado, então a nota não dá o dia."
+  ],
+  "equilibrio": "Brasil: relator do STF, autores das ações e entidades civis; governo sem fala sobre a dosimetria. Mundo: Eisenkot, rabinos do UTJ e manifestantes; Irã, Catar e UKMTO, sem os EUA. Inovação: YouTube e imprensa especializada, sem fala de artistas.",
+  "foraDaEdicao": [
+   "Categorias extras: sem tempo para duas fontes e contexto em cada uma.",
+   "Alta hospitalar de Bolsonaro: só a Reuters; entra como detalhe na nota da dosimetria.",
+   "Diretor da CIA diz que Putin não deve negociar antes da primavera: só a Reuters.",
+   "Ataques russos matam quatro na Ucrânia: só a Reuters; vai no Número.",
+   "Teste chinês de arma espacial, segundo almirante dos EUA: só a Reuters.",
+   "Comboio de María Corina Machado é apedrejado na Venezuela: só a Reuters.",
+   "Fachin cobra a PF sobre menções a ministros no caso Master e PGR denuncia ex-presidente do INSS: uma fonte aberta cada.",
+   "Raspberry Pi 5 mais caro pela falta de memória: só o Engadget; vai no Fechar."
+  ]
+ },
+ "editorChefe": {
+  "decisao": "aprovada",
+  "ajustes": [
+   "Manchete: STF tem cinco votos para manter a Lei da Dosimetria.",
+   "Essencial com a dosimetria e o prazo de Eisenkot.",
+   "Novo contexto sobre a Lei da Dosimetria.",
+   "A palavra golpe fica fora das notas; os crimes são descritos pelo nome da lei, contra o Estado Democrático de Direito.",
+   "Edição curta num domingo, registrada pela Ouvidoria."
+  ]
+ },
+ "geradaEm": "2026-12-06T07:41:41Z"
+}

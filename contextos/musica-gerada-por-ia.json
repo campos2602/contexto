@@ -1,6 +1,6 @@
 {
  "titulo": "Música gerada por IA nas plataformas de streaming",
- "atualizado": "25 nov 2026",
+ "atualizado": "6 dez 2026",
  "selo": "Checado",
  "frase": "Ferramentas como o Suno criam músicas inteiras a partir de comandos de texto, e as faixas chegam aos serviços de streaming aos milhares por dia. As plataformas passaram a marcar, esconder, deixar de pagar e, no caso do Tidal, apagar essas músicas.",
  "historia": [
@@ -33,6 +33,10 @@
   {
    "d": "24 de novembro de 2026",
    "t": "O Tidal anuncia que vai apagar do catálogo as faixas feitas só por IA, segundo o Digital Trends."
+  },
+  {
+   "d": "5 de dezembro de 2026",
+   "t": "O YouTube deixa de pagar a receita de assinaturas a músicas feitas só por IA, mas mantém as faixas, segundo o TechCrunch e o Android Police."
   },
   {
    "d": "9 de dezembro de 2026",
@@ -102,10 +106,9 @@
   }
  ],
  "observar": [
-  "A remoção no Tidal a partir de 9 de dezembro.",
-  "Se outros serviços passam a apagar faixas feitas só por IA.",
-  "Como as plataformas tratam músicas feitas em parte com IA.",
-  "Se as distribuidoras passam a declarar o uso de IA antes do envio das faixas."
+  "A remoção das faixas no Tidal, a partir de 9 de dezembro.",
+  "Quando o corte do YouTube passa a valer.",
+  "Se o Spotify adota regra parecida."
  ],
  "fontes": [
   {
@@ -127,6 +130,14 @@
   {
    "t": "Techloy: a remoção no Tidal",
    "u": "https://www.techloy.com/brief/tidal-bans-ai-music-tracks-from-its-platform-15d9tpx/"
+  },
+  {
+   "t": "TechCrunch: o YouTube e a música de IA",
+   "u": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+  },
+  {
+   "t": "Android Police: o YouTube e a música de IA",
+   "u": "https://www.androidpolice.com/youtube-clamps-down-on-ai-artists/"
   }
  ]
 }

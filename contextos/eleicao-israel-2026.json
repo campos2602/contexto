@@ -1,13 +1,9 @@
 {
  "titulo": "Eleição em Israel: como se forma um governo",
- "atualizado": "5 dez 2026",
+ "atualizado": "6 dez 2026",
  "selo": "Checado",
  "frase": "Na eleição de 27 de outubro de 2026, o bloco de Benjamin Netanyahu ficou com 53 das 120 cadeiras, e a aliança de Gadi Eisenkot, com 48. Em 8 de novembro, o presidente Isaac Herzog deu a Eisenkot a primeira chance de formar governo.",
  "linha": [
-  {
-   "d": "17 de novembro de 2026",
-   "t": "Matan Kahana, aliado de Eisenkot, é eleito presidente do Parlamento por 66 a 52, com votos de partidos árabes, segundo a Al Jazeera."
-  },
   {
    "d": "22 de novembro de 2026",
    "t": "Likud e Yashar conversam por mais de quatro horas sobre um governo de união, sem acordo; devem voltar a se reunir na semana, segundo o Ynet."
@@ -35,6 +31,10 @@
   {
    "d": "4 de dezembro de 2026",
    "t": "Eisenkot se reúne com Herzog e negocia acordo de alistamento com o UTJ; os outros seis deputados do partido de Bennett rompem com ele, segundo o Times of Israel e o World Israel News."
+  },
+  {
+   "d": "5 de dezembro de 2026",
+   "t": "Rabinos do UTJ analisam o acordo de alistamento; Eisenkot deve anunciar governo no domingo, com ou sem o partido, segundo o Jerusalem Post e a AFP."
   }
  ],
  "termos": [
@@ -112,9 +112,9 @@
   }
  ],
  "observar": [
-  "Se o UTJ aprova o acordo sobre o alistamento.",
-  "Se Eisenkot pede prorrogação até 20 de dezembro ou leva um governo a voto.",
-  "Se o novo governo terá maioria própria no Parlamento."
+  "Se Eisenkot avisa Herzog que formou governo até a noite de 6 de dezembro.",
+  "Se os rabinos do UTJ aprovam o acordo.",
+  "A votação de confiança no Parlamento, em até uma semana."
  ],
  "fontes": [
   {
@@ -272,6 +272,14 @@
   {
    "t": "World Israel News: partido de Bennett se divide",
    "u": "https://worldisraelnews.com/bennetts-entire-party-rebels-against-him-as-eisenkots-deadline-looms/"
+  },
+  {
+   "t": "Jerusalem Post: anúncio no domingo",
+   "u": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917198"
+  },
+  {
+   "t": "Al Jazeera: o prazo de 6 de dezembro",
+   "u": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand"
   }
  ],
  "historia": [

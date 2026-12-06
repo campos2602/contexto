@@ -1,6 +1,6 @@
 {
  "titulo": "A vaga de Barroso no STF",
- "atualizado": "19 nov 2026",
+ "atualizado": "6 dez 2026",
  "selo": "Com ressalva",
  "frase": "O Supremo Tribunal Federal tem uma cadeira vazia desde a aposentadoria de Luís Roberto Barroso, em 2025. O Senado rejeitou o primeiro indicado de Lula, Jorge Messias, em abril de 2026, e a escolha segue em aberto.",
  "historia": [
@@ -40,8 +40,8 @@
    "t": "Lula deveria se reunir com Alcolumbre para tratar da vaga e do novo governo, segundo a Folha, citada pelo Brasil 247; não houve anúncio de resultado."
   },
   {
-   "d": "Início de dezembro de 2026",
-   "t": "Data esperada para a sabatina, se a indicação sair em novembro, segundo a TV Sim Brasil."
+   "d": "5 de dezembro de 2026",
+   "t": "Lula adia a indicação para 2027 e diz que terá quatro indicações no novo mandato, segundo o O Povo e o A Plateia."
   }
  ],
  "termos": [
@@ -119,8 +119,8 @@
   }
  ],
  "observar": [
-  "A reunião de Lula com os quatro ministros.",
-  "A indicação formal ao Senado.",
+  "A indicação formal ao Senado, agora prevista para 2027.",
+  "Se Lula volta a indicar Messias.",
   "A data da sabatina.",
   "Se a vaga de Pacheco no TCU entra na negociação."
  ],
@@ -148,6 +148,14 @@
   {
    "t": "Jovem Pan: a regra do Senado",
    "u": "https://jovempan.com.br/politica/lula-deve-indicar-messias-novamente-ao-stf-agora-com-apoio-de-alcolumbre/"
+  },
+  {
+   "t": "O Povo: Lula adia indicação",
+   "u": "https://www.opovo.com.br/noticias/politica/2026/12/05/lula-negocia-ministerios-stf-julga-dosimetria-fachin-cobra-pf-resumo-da-semana-em-brasilia.html"
+  },
+  {
+   "t": "A Plateia: as quatro indicações",
+   "u": "https://www.aplateia.com.br/2026/12/resumo-de-sabado-05-12-2026/"
   }
  ]
 }

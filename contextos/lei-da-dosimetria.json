@@ -1,0 +1,131 @@
+{
+ "titulo": "A Lei da Dosimetria",
+ "atualizado": "6 dez 2026",
+ "selo": "Checado",
+ "frase": "A Lei da Dosimetria, aprovada pelo Congresso em 2026, muda o cálculo das penas por crimes contra o Estado Democrático de Direito e pode reduzir as condenações de Jair Bolsonaro e de centenas de réus do 8 de Janeiro. O STF julga se ela vale.",
+ "historia": [
+  "Depois dos ataques de 8 de janeiro de 2023 às sedes dos Três Poderes, em Brasília, o STF responsabilizou 1.535 réus por crimes contra o Estado Democrático de Direito, segundo o News Rondônia. A corte também condenou Jair Bolsonaro a 27 anos e 3 meses de prisão pela trama para reverter a eleição de 2022. Ele cumpre a pena em prisão domiciliar desde março de 2026, por razões médicas, segundo a Reuters.",
+  "O texto aprovado pelo Congresso não perdoa os crimes: ele muda a forma de calcular as penas. Quem cometeu esses crimes em meio a uma multidão, sem ser líder nem financiador, pode ter a pena reduzida de um terço a dois terços. As penas de tentativa de abolição violenta do Estado de Direito e de tentativa de depor o governo, quando cometidos no mesmo contexto, deixam de ser somadas, e vale só a mais grave. A passagem ao semiaberto pode ocorrer depois de cumprido um sexto da pena, segundo o News Rondônia.",
+  "Lula vetou o texto inteiro em janeiro de 2026, e o Congresso derrubou o veto em abril, segundo o Misto Brasil. A lei, de número 15.402, foi promulgada em maio e suspensa no dia seguinte, 8 de maio, pelo ministro Alexandre de Moraes, relator de quatro ações que pedem que ela seja derrubada. Os autores são a ABI, a federação PSOL-Rede, o PDT e a Federação Brasil da Esperança, de PT, PCdoB e PV.",
+  "Em novembro, depois de se reunir com os presidentes do Senado, Davi Alcolumbre, e da Câmara, Hugo Motta, que pediam o julgamento, Moraes liberou as ações. O julgamento virtual começou em 4 de dezembro, e Moraes votou para manter a lei sem mudanças. Segundo dados do STF, 455 condenados podem ser afetados; a defesa de Bolsonaro estima que a pena dele caia para pouco mais de 19 anos."
+ ],
+ "linha": [
+  {
+   "d": "8 de janeiro de 2023",
+   "t": "Ataques às sedes dos Três Poderes, em Brasília."
+  },
+  {
+   "d": "Janeiro de 2026",
+   "t": "Lula veta integralmente o projeto, segundo o Misto Brasil."
+  },
+  {
+   "d": "Abril de 2026",
+   "t": "O Congresso derruba o veto."
+  },
+  {
+   "d": "8 de maio de 2026",
+   "t": "Moraes suspende a Lei 15.402/2026, um dia depois da promulgação."
+  },
+  {
+   "d": "19 de novembro de 2026",
+   "t": "Moraes libera as quatro ações para julgamento depois de se reunir com Alcolumbre e Motta, segundo o Misto Brasil."
+  },
+  {
+   "d": "4 e 5 de dezembro de 2026",
+   "t": "Começa o julgamento virtual; Moraes, Toffoli, Gilmar Mendes, Zanin e Nunes Marques votam para manter a lei."
+  },
+  {
+   "d": "15 de dezembro de 2026",
+   "t": "Fim do prazo para os votos no plenário virtual."
+  }
+ ],
+ "termos": [
+  {
+   "t": "Dosimetria",
+   "d": "o cálculo da pena pelo juiz, conforme o crime e as circunstâncias."
+  },
+  {
+   "t": "Plenário virtual",
+   "d": "sessão do STF em que os ministros votam por escrito num sistema eletrônico, dentro de um prazo."
+  },
+  {
+   "t": "Pedido de vista",
+   "d": "pedido de um ministro para analisar melhor o caso, que interrompe o julgamento."
+  },
+  {
+   "t": "Destaque",
+   "d": "pedido para levar o caso do plenário virtual ao presencial, onde o julgamento recomeça."
+  },
+  {
+   "t": "ADI",
+   "d": "ação direta de inconstitucionalidade, que pede ao STF que derrube uma lei por contrariar a Constituição."
+  },
+  {
+   "t": "Progressão de pena",
+   "d": "passagem do preso para uma forma mais branda de cumprir a pena, como o semiaberto, depois de cumprir parte dela."
+  }
+ ],
+ "quem": [
+  {
+   "b": "Alexandre de Moraes",
+   "t": "ministro do STF e relator das ações; votou para manter a lei."
+  },
+  {
+   "b": "Jair Bolsonaro",
+   "t": "ex-presidente, condenado a 27 anos e 3 meses; pode ter a pena reduzida."
+  },
+  {
+   "b": "Davi Alcolumbre e Hugo Motta",
+   "t": "presidentes do Senado e da Câmara; pediram o julgamento."
+  },
+  {
+   "b": "Autores das ações",
+   "t": "ABI, PSOL-Rede, PDT e Federação Brasil da Esperança."
+  },
+  {
+   "b": "Asfav",
+   "t": "associação de familiares dos presos do 8 de Janeiro; fala em até 549 beneficiados."
+  }
+ ],
+ "disputa": [
+  {
+   "b": "A favor da lei",
+   "t": "o relator considerou razoáveis as regras e rejeitou as irregularidades apontadas; o Congresso derrubou o veto de Lula."
+  },
+  {
+   "b": "Contra a lei",
+   "t": "os autores das ações dizem que ela fere a proporcionalidade das penas e tem vícios de forma; o Pacto pela Democracia, com mais de 200 organizações, pede que seja derrubada."
+  },
+  {
+   "b": "O tamanho do efeito",
+   "t": "as estimativas divergem: 455 condenados pelos dados do STF, até 549 pela Asfav; para Bolsonaro, pouco mais de 19 anos pela defesa ou de 22 a 24 anos por um cálculo da Folha."
+  }
+ ],
+ "observar": [
+  "Se um ministro pede vista ou destaque até 15 de dezembro.",
+  "Se a lei volta a valer e como os juízes recalculam as penas.",
+  "Quanto cai a pena de Bolsonaro."
+ ],
+ "fontes": [
+  {
+   "t": "News Rondônia: placar de 5 a 0",
+   "u": "https://www.newsrondonia.com.br/politica/2026/12/05/stf-forma-placar-de-5-a-0-para-validar-lei-da-dosimetria-e-abre-caminho-para-reducao-de-penas-de-bolsonaro-e-reus-do-8-de-janeiro"
+  },
+  {
+   "t": "Misto Brasil: cinco votos",
+   "u": "https://mistobrasil.com/2026/12/05/cinco-votos-a-favor-de-lei-que-pode-reduzir-pena-de-bolsonaro/"
+  },
+  {
+   "t": "O Povo: resumo da semana",
+   "u": "https://www.opovo.com.br/noticias/politica/2026/12/05/lula-negocia-ministerios-stf-julga-dosimetria-fachin-cobra-pf-resumo-da-semana-em-brasilia.html"
+  },
+  {
+   "t": "A Plateia: resumo de sábado",
+   "u": "https://www.aplateia.com.br/2026/12/resumo-de-sabado-05-12-2026/"
+  },
+  {
+   "t": "Reuters, via Forth: alta de Bolsonaro",
+   "u": "https://www.forth.news/articles/ChjVuKzvufDA7R2p8M9sP"
+  }
+ ]
+}

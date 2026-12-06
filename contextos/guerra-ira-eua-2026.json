@@ -1,13 +1,9 @@
 {
  "titulo": "A guerra entre Estados Unidos e Irã em 2026",
- "atualizado": "29 nov 2026",
+ "atualizado": "6 dez 2026",
  "selo": "Checado",
  "frase": "Estados Unidos e Israel entraram em guerra com o Irã no fim de fevereiro de 2026. Desde então houve cessar-fogo, um acordo provisório que venceu sem renovação, bloqueio naval e ataques no Estreito de Ormuz, enquanto mediadores tentam um acordo.",
  "linha": [
-  {
-   "d": "11 e 12 de novembro de 2026",
-   "t": "O gabinete de segurança de Israel manda o Exército se preparar para um possível ataque ao Irã, segundo a emissora Kan. Gadi Eisenkot pede a Netanyahu que espere o novo governo. Rezaei ameaça bases americanas até a Europa."
-  },
   {
    "d": "12 de novembro de 2026",
    "t": "Trump escreve que os EUA não precisam de acordo com o Irã e tira JD Vance das negociações. Petroleiros são atingidos em Ormuz, e o Irã diz ter destruído um radar americano no Bahrein, sem confirmação independente."
@@ -35,6 +31,10 @@
   {
    "d": "28 de novembro de 2026",
    "t": "O Washington Post diz que o Irã usou a Starlink para coordenar ataques com drones contra forças americanas; o Pentágono diz não saber do relatório, segundo o TechCrunch."
+  },
+  {
+   "d": "5 de dezembro de 2026",
+   "t": "O Irã diz que cinco petroleiros pegaram fogo no Estreito de Ormuz durante transferência de petróleo; a UKMTO registra quatro ataques a navios perto dos Emirados, segundo a Al Jazeera e a Anadolu."
   }
  ],
  "termos": [
@@ -220,6 +220,14 @@
   {
    "t": "Newsweek: Starlink e o Irã",
    "u": "https://www.newsweek.com/iran-used-elon-musks-starlink-to-attack-us-forces-report-12776137"
+  },
+  {
+   "t": "Al Jazeera: cinco petroleiros em Ormuz",
+   "u": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says"
+  },
+  {
+   "t": "Anadolu, via Anews: petroleiros em Ormuz",
+   "u": "https://www.anews.com.tr/world/2026/12/05/explosions-fires-reported-aboard-5-oil-tankers-in-strait-of-hormuz-iran"
   }
  ],
  "historia": [
