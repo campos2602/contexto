@@ -1,13 +1,9 @@
 {
  "titulo": "Nvidia, China e a disputa pelos chips de inteligência artificial",
- "atualizado": "5 dez 2026",
+ "atualizado": "7 dez 2026",
  "selo": "Com ressalva",
  "frase": "Os chips da Nvidia são a base do treinamento de inteligência artificial. Desde 2022, os EUA limitam a venda dos modelos mais avançados à China, e a China, por sua vez, passou a restringir a compra de alguns deles.",
  "linha": [
-  {
-   "d": "19 de novembro de 2026",
-   "t": "Ações da AMD caem 8% depois de relatório da Hunterbrook, que aposta na queda, sobre firmware em servidores de uma empresa chinesa da lista negra; a AMD nega, segundo a Reuters."
-  },
   {
    "d": "23 de novembro de 2026",
    "t": "O conselho da Nvidia devolve a Jensen Huang o comando da empresa; Colette Kress volta a ser só diretora financeira, segundo a Nvidia."
@@ -35,6 +31,10 @@
   {
    "d": "4 de dezembro de 2026",
    "t": "A Nvidia adia o relatório trimestral e aponta falhas de controle ligadas a relacionamentos não comunicados pela direção; as ações caem cerca de 8%, segundo a Reuters e o HNGN."
+  },
+  {
+   "d": "6 de dezembro de 2026",
+   "t": "Senadores dos dois partidos pressionam o secretário do Comércio, Howard Lutnick; John Kennedy sugere tirar dele o controle de exportações, segundo a Reuters."
   }
  ],
  "termos": [
@@ -113,9 +113,9 @@
  ],
  "observar": [
   "Se a Nvidia entrega o relatório até 9 de dezembro.",
-  "O depoimento de Huang à Comissão de Inteligência da Câmara, em 10 de dezembro.",
-  "Se Howard Lutnick comparece ao Senado em 17 de dezembro.",
-  "Se o caso de Huang chega ao Departamento de Justiça."
+  "O depoimento de Huang à Câmara, em 10 de dezembro.",
+  "A audiência de Lutnick no Senado, em 17 de dezembro.",
+  "Se o Congresso muda quem controla as exportações de chips."
  ],
  "fontes": [
   {
@@ -245,6 +245,14 @@
   {
    "t": "HNGN: Nvidia adia relatório",
    "u": "https://www.hngn.com/articles/274051/20261204/nvidia-delays-filing-reports-weak-controls-amid-huang-probe.htm"
+  },
+  {
+   "t": "Reuters, via Forth: senadores e Lutnick",
+   "u": "https://www.forth.news/articles/ChmG5wqcZMzQvEwaUZATi"
+  },
+  {
+   "t": "NPR, via OPB: Van Hollen",
+   "u": "https://www.opb.org/article/2026/12/04/van-hollen-on-nvidia-political-corruption-and-what-comes-next/"
   }
  ],
  "historia": [

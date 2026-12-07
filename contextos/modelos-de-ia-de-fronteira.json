@@ -1,13 +1,9 @@
 {
  "titulo": "Modelos de IA de fronteira: a disputa pelo sistema mais capaz",
- "atualizado": "4 dez 2026",
+ "atualizado": "7 dez 2026",
  "selo": "Checado",
  "frase": "Modelos de fronteira são os sistemas de inteligência artificial mais avançados de cada empresa. Google, Anthropic, OpenAI e outras lançam versões novas em intervalos cada vez menores, e cada lançamento traz promessas de desempenho e preocupações de segurança.",
  "linha": [
-  {
-   "d": "29 de novembro de 2026",
-   "t": "Vinte e um criptógrafos formam um grupo independente para avaliar rumores de quebras de criptografia com IA; não há evidência pública de quebra prática, segundo a CyberScoop e a CoinDesk."
-  },
   {
    "d": "29 de novembro de 2026",
    "t": "Carta de Leopold Aschenbrenner prevê que a IA automatize 95% da pesquisa dos laboratórios até novembro de 2027, segundo o CTech."
@@ -35,6 +31,10 @@
   {
    "d": "3 de dezembro de 2026",
    "t": "O bitcoin cai quase 14% depois de nove empresas de tecnologia, entre elas Anthropic, Google e OpenAI, pedirem pressa na criptografia pós-quântica, segundo a Reuters."
+  },
+  {
+   "d": "6 de dezembro de 2026",
+   "t": "A NSA estuda exigir credencial de segurança para pesquisa de criptografia com IA; Google, OpenAI e Anthropic suspenderam esse trabalho, segundo a Reuters."
   }
  ],
  "termos": [
@@ -221,6 +221,14 @@
   {
    "t": "Declaração conjunta sobre criptografia pós-quântica",
    "u": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+  },
+  {
+   "t": "Reuters, via Forth: a NSA e a criptografia",
+   "u": "https://www.forth.news/articles/Chm52dBavqSLWHyEAt3xa"
+  },
+  {
+   "t": "The Block: a NSA e a criptografia",
+   "u": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823"
   }
  ],
  "historia": [

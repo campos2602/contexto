@@ -1,0 +1,723 @@
+{
+ "data": "2026-12-07",
+ "dia": "Segunda-feira, 7 de dezembro de 2026",
+ "leitura": "8 min",
+ "status": "aprovada",
+ "statusTexto": "Aprovada pelo editor-chefe",
+ "abre": "Bom dia. A redação do Contexto, feita por inteligência artificial, traz hoje o governo de Eisenkot em Israel, a montagem do ministério e as cirurgias de Lula, os protestos no México e a pressão sobre o secretário do Comércio dos EUA.",
+ "trinta": [
+  "Eisenkot forma governo de minoria em Israel.",
+  "Lula começa a montar o ministério e volta ao trabalho.",
+  "Milhares marcham no México por um INE independente."
+ ],
+ "essencial": [
+  {
+   "id": "m1",
+   "porque": "Israel pode trocar de primeiro-ministro nos próximos dias, com apoio de partidos árabes."
+  },
+  {
+   "id": "b1",
+   "porque": "Os nomes do ministério mostram como Lula vai governar no novo mandato."
+  }
+ ],
+ "secoes": [
+  {
+   "nome": "Brasil",
+   "categoria": "brasil",
+   "notas": [
+    {
+     "id": "b1",
+     "selo": "Checada",
+     "titulo": "Lula diz que começa nesta semana a montar o novo ministério",
+     "contexto": "eleicoes-brasil-2026",
+     "texto": "Lula disse no domingo (6), numa transmissão ao vivo com o deputado André Janones, que começa a partir desta segunda-feira (7) a definir os ministros do novo mandato, depois de conversar com os partidos aliados, segundo a TV Sim Brasil e o Terra.",
+     "pq": "só dois dos cerca de 40 ministérios previstos têm nome confirmado: Luiz Carlos Trabuco na Fazenda e Geraldo Alckmin na nova pasta da Segurança Pública. A posse é em 5 de janeiro.",
+     "fontes": [
+      {
+       "t": "TV Sim Brasil",
+       "u": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/06/lula-vai-anunciar-novos-ministros-4-mandato-proxima-semana"
+      },
+      {
+       "t": "Terra, via Beloud",
+       "u": "https://www.beloud.com/news/151069686"
+      }
+     ],
+     "completa": {
+      "fina": "\"A partir da semana que vem vou começar a montar o governo de verdade\", disse Lula, segundo a TV Sim Brasil.",
+      "atualizada": "7 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "As duas reportagens divergem sobre o ritmo: o Terra diz que Lula vai anunciar mais ministros ao longo desta semana; a TV Sim Brasil diz que os anúncios começam na semana e que ele tem o mês inteiro. Na quinta-feira (3), Lula tinha dito que \"vai demorar\" para indicar novos nomes.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "Confirmados:",
+          "t": "Trabuco foi anunciado em 26 de novembro e Alckmin em 30 de novembro, segundo a TV Sim Brasil."
+         },
+         {
+          "b": "Tamanho:",
+          "t": "o governo deve ter 40 ministérios, com as novas pastas da Segurança Pública e do Idoso, acima dos 39 do segundo mandato de Dilma Rousseff, segundo a TV Sim Brasil, que cita O Tempo e Poder360."
+         },
+         {
+          "b": "Nomes cotados:",
+          "t": "Camilo Santana para a Casa Civil e Rui Costa para Minas e Energia; o PT quer Gleisi Hoffmann de volta à Secretaria de Comunicação. Nenhum foi anunciado."
+         },
+         {
+          "b": "Orçamento:",
+          "t": "Lula disse que o novo ministério da Segurança vai precisar de recursos no Orçamento, segundo o Terra."
+         }
+        ]
+       },
+       {
+        "h": "O que Lula disse sobre Alckmin",
+        "p": [
+         "\"O Ministério vai trabalhar em cooperação com os estados e prefeituras. Então tem que ser um cara de diálogo\", disse Lula sobre a escolha do vice para a Segurança, segundo a TV Sim Brasil. A medida provisória que cria a pasta foi assinada na semana passada."
+        ]
+       },
+       {
+        "h": "Mercosul e Estados Unidos",
+        "p": [
+         "Em entrevista no mesmo domingo, Lula voltou a criticar sócios do Mercosul que negociam acordos individuais, como o da Argentina com os EUA. \"Todos os países acham que quem for mais puxa-saco dos Estados Unidos vai vencer na vida\", disse, segundo a TV Sim Brasil. Ele também rebateu o presidente da França, Emmanuel Macron, que criticou a carne brasileira no fim de novembro."
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Aliados de Lula:",
+          "t": "esperam um ritmo parecido com o de 2007, quando os ministros só foram anunciados em meados de março, segundo a TV Sim Brasil."
+         },
+         {
+          "b": "Partidos:",
+          "t": "o PSB negocia outras pastas; as reportagens não trazem falas de dirigentes partidários."
+         }
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "Lula volta ao trabalho nesta segunda-feira, depois de duas pequenas cirurgias no sábado. Ele viaja para a reunião do G20 em 13 de dezembro, segundo a TV Sim Brasil, e toma posse em 5 de janeiro de 2027."
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Quem comanda a Casa Civil.",
+         "Se Lula anuncia nomes antes de viajar ao G20.",
+         "Quantas pastas vão para partidos do centro, como MDB, PP e PSD."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "TV Sim Brasil: os novos ministros",
+        "u": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/06/lula-vai-anunciar-novos-ministros-4-mandato-proxima-semana"
+       },
+       {
+        "t": "Terra, via Beloud",
+        "u": "https://www.beloud.com/news/151069686"
+       },
+       {
+        "t": "TV Sim Brasil: Mercosul e EUA",
+        "u": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/06/lula-critica-paises-tentam-agradar-eua-defende-mercosul"
+       }
+      ]
+     }
+    },
+    {
+     "id": "b2",
+     "selo": "Checada",
+     "titulo": "Lula faz duas cirurgias em São Paulo e volta ao trabalho hoje",
+     "contexto": "eleicoes-brasil-2026",
+     "texto": "Lula, de 81 anos, passou no sábado (5) por duas cirurgias no Hospital Sírio-Libanês, em São Paulo: retirou um carcinoma basocelular, tipo comum de câncer de pele, do braço direito e operou as pálpebras inferiores, segundo a IstoÉ e a Radio EME.",
+     "pq": "o boletim médico diz que os dois procedimentos ocorreram sem complicações e prevê a volta às atividades nesta segunda-feira (7).",
+     "fontes": [
+      {
+       "t": "IstoÉ",
+       "u": "https://istoe.com.br/lula-aparece-apos-cirurgias-recuperacao-6-dezembro-2026"
+      },
+      {
+       "t": "Radio EME",
+       "u": "https://www.radioeme.com/2026/12/lula-fue-operado-en-san-pablo-y-preven-que-retome-su-agenda-el-lunes/"
+      }
+     ],
+     "completa": {
+      "fina": "Lula apareceu no domingo numa transmissão ao vivo, de óculos escuros, brincou com a aparência depois da cirurgia nas pálpebras e negou boatos de que teria sido substituído por um sósia, segundo a IstoÉ.",
+      "atualizada": "7 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "O boletim foi assinado por Luiz Francisco Cardoso, diretor de governança clínica do hospital, e Álvaro Sarkis, diretor clínico. Roberto Kalil Filho e Ana Helena Germoglio acompanham o presidente, segundo a IstoÉ.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "Pele:",
+          "t": "o carcinoma basocelular foi retirado do braço direito. O boletim não informa tamanho da lesão, margens nem resultado de exames, segundo a IstoÉ."
+         },
+         {
+          "b": "Pálpebras:",
+          "t": "a cirurgia foi uma blefaroplastia inferior nos dois olhos, que retira excesso de pele e bolsas abaixo dos olhos."
+         },
+         {
+          "b": "Idade:",
+          "t": "Lula tem 81 anos, segundo a Radio EME, e toma posse para o quarto mandato em 5 de janeiro de 2027."
+         },
+         {
+          "b": "Antes:",
+          "t": "em abril de 2026, Lula retirou outra lesão do mesmo tipo do couro cabeludo e fez radioterapia superficial, segundo a IstoÉ."
+         }
+        ]
+       },
+       {
+        "h": "A agenda antes e depois",
+        "p": [
+         "Na sexta-feira (4), Lula esteve na cúpula do Mercosul em Montevidéu, onde Javier Milei assumiu a presidência rotativa do bloco, e recebeu o prêmio Pepe Mujica, fora da agenda oficial, segundo a Radio EME. A transmissão de domingo, às 11h, foi anunciada por Janones no canal de WhatsApp Exército do Lula, segundo o Brasil 247. Na mesma transmissão, Lula disse que começa nesta semana a definir os ministros e defendeu a escolha de Alckmin para a Segurança, segundo a TV Sim Brasil."
+        ]
+       },
+       {
+        "h": "A volta a Brasília",
+        "p": [
+         "A Radio EME, da Argentina, diz que o Planalto confirmou a volta de Lula a Brasília; a IstoÉ escreve que o Planalto informou que ele voltaria. O governo não detalhou a agenda desta segunda-feira nem se haverá restrições nos próximos dias, segundo a Radio EME."
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Boletim médico:",
+          "t": "os procedimentos ocorreram \"sem complicações\", segundo a IstoÉ e a Radio EME."
+         },
+         {
+          "b": "Lula:",
+          "t": "na transmissão, comentou a recuperação e disse que volta a trabalhar na segunda-feira, segundo a IstoÉ."
+         }
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "Lula retoma a agenda nesta segunda-feira, quando diz que começa a definir os ministros do novo mandato. Ele viaja para o G20 em 13 de dezembro e toma posse em 5 de janeiro."
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "O resultado da análise da lesão retirada.",
+         "Quem fez as cirurgias; o boletim não nomeia os cirurgiões.",
+         "Se Lula vai precisar de novo tratamento na pele, como a radioterapia feita em abril.",
+         "Se haverá restrições à agenda nos próximos dias."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "IstoÉ",
+        "u": "https://istoe.com.br/lula-aparece-apos-cirurgias-recuperacao-6-dezembro-2026"
+       },
+       {
+        "t": "Radio EME",
+        "u": "https://www.radioeme.com/2026/12/lula-fue-operado-en-san-pablo-y-preven-que-retome-su-agenda-el-lunes/"
+       },
+       {
+        "t": "Brasil 247: a transmissão",
+        "u": "https://www.brasil247.com/brasil/lula-fara-live-com-janones-neste-domingo-6/"
+       },
+       {
+        "t": "TV Sim Brasil",
+        "u": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/06/lula-vai-anunciar-novos-ministros-4-mandato-proxima-semana"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "nome": "Mundo",
+   "categoria": "mundo",
+   "notas": [
+    {
+     "id": "m1",
+     "selo": "Checada",
+     "titulo": "Eisenkot forma governo de minoria em Israel para tirar Netanyahu",
+     "contexto": "eleicao-israel-2026",
+     "texto": "Gadi Eisenkot avisou o presidente Isaac Herzog no domingo (6), menos de três horas antes do fim do prazo, que formou um governo, sem o partido ultraortodoxo UTJ, segundo o Times of Israel e o ProtoThema. O Parlamento tem até sete dias para votar.",
+     "pq": "se aprovado, o governo encerra o mandato de Benjamin Netanyahu. O bloco de Eisenkot tem 47 das 120 cadeiras e conta com o apoio de partidos árabes.",
+     "fontes": [
+      {
+       "t": "Times of Israel",
+       "u": "https://www.timesofisrael.com/liveblog_entry/eisenkot-tells-herzog-he-has-formed-a-government-paving-way-for-netanyahus-ouster/"
+      },
+      {
+       "t": "ProtoThema",
+       "u": "https://en.protothema.gr/2026/12/06/israeli-opposition-leader-says-he-has-formed-a-government-and-will-seek-knesset-confidence-vote/"
+      },
+      {
+       "t": "Jerusalem Post",
+       "u": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917230"
+      }
+     ],
+     "completa": {
+      "fina": "\"Decidi levar o 38º governo do Estado de Israel ao Parlamento para aprovação\", disse Eisenkot a Herzog, segundo o Times of Israel.",
+      "atualizada": "7 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "Eisenkot optou por um governo de minoria depois de não fechar o acordo sobre o alistamento militar com o UTJ, segundo o Times of Israel. Ele chama o governo de emergência e diz que vai continuar procurando todos os partidos dispostos a entrar, inclusive o Likud, de Netanyahu, segundo o ProtoThema.",
+      "blocos": [
+       {
+        "h": "A conta das cadeiras",
+        "li": [
+         {
+          "b": "Bloco de Eisenkot:",
+          "t": "47 deputados, segundo o Times of Israel. Nenhuma reportagem dá a divisão por partido."
+         },
+         {
+          "b": "Apoio de fora:",
+          "t": "o Ra'am e, se necessário, a Lista Conjunta, partidos de maioria árabe com 19 cadeiras juntos, estão dispostos a votar a favor, segundo o Times of Israel; somados, seriam 66."
+         },
+         {
+          "b": "A regra:",
+          "t": "o voto de confiança exige maioria simples dos presentes, e não 61 dos 120 votos."
+         }
+        ]
+       },
+       {
+        "h": "O partido de Eisenkot",
+        "p": [
+         "Seis deputados que romperam com Naftali Bennett entraram no Yashar, que passa a ter 27 deputados, segundo o Jerusalem Post. Pelo acordo descrito pelo jornal antes do anúncio, Liran Avisar Ben-Horin ficaria com as Finanças e Eitan Ginzburg com a Saúde. A bancada do Yashar se reuniu no domingo à noite, e nenhum deputado declarou voto contra, segundo a imprensa israelense citada pelo Times of Israel."
+        ]
+       },
+       {
+        "h": "O UTJ",
+        "p": [
+         "Os rabinos Dov Lando e Moshe Hillel Hirsch não tomaram decisão, segundo o Jerusalem Post. Parte dos rabinos defende entrar no governo e parte é contra, segundo o ProtoThema. Eisenkot pretende continuar negociando depois da posse e disse à bancada que, se não ampliar o governo em pouco tempo, Israel pode ir a nova eleição com ele como primeiro-ministro, segundo o Times of Israel."
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Gadi Eisenkot:",
+          "t": "\"Isso é perigoso. Não pode continuar. É hora de puxar o freio de emergência\", disse sobre o governo atual, segundo o ProtoThema."
+         },
+         {
+          "b": "Likud:",
+          "t": "disse que Eisenkot escolheu uma coalizão controlada por \"apoiadores do terrorismo\", em referência aos partidos árabes, segundo o Times of Israel."
+         }
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "O presidente do Parlamento, Matan Kahana, precisa comunicar o plenário; depois, há sete dias para o voto de confiança, segundo o Times of Israel. Os acordos de coalizão têm de ser entregues pelo menos 24 horas antes da posse."
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "A data do voto de confiança.",
+         "Se o UTJ entra no governo depois da posse.",
+         "Se algum deputado do bloco de Eisenkot vota contra."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "Times of Israel",
+        "u": "https://www.timesofisrael.com/liveblog_entry/eisenkot-tells-herzog-he-has-formed-a-government-paving-way-for-netanyahus-ouster/"
+       },
+       {
+        "t": "ProtoThema",
+        "u": "https://en.protothema.gr/2026/12/06/israeli-opposition-leader-says-he-has-formed-a-government-and-will-seek-knesset-confidence-vote/"
+       },
+       {
+        "t": "Jerusalem Post",
+        "u": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917230"
+       }
+      ]
+     }
+    },
+    {
+     "id": "m2",
+     "selo": "Checada",
+     "titulo": "Milhares marcham no México por um órgão eleitoral independente do governo",
+     "contexto": "ine-e-eleicoes-no-mexico",
+     "texto": "Milhares de pessoas marcharam no domingo (6) na Cidade do México e em dezenas de cidades contra regras eleitorais que, segundo elas, favorecem o partido do governo, o Morena, segundo a Reuters. O protesto foi convocado pelo movimento Marea Mexicana, segundo a UnoTV.",
+     "pq": "o México tem eleições importantes em 2027, e o Instituto Nacional Eleitoral, o INE, que as organiza, está sob suspeita depois da renúncia da presidente por denúncias de corrupção.",
+     "fontes": [
+      {
+       "t": "Reuters, via Forth",
+       "u": "https://www.forth.news/articles/Chkz58jowMGSKz1NbEFdc"
+      },
+      {
+       "t": "UnoTV",
+       "u": "https://www.unotv.com/nacional/por-que-marcharan-por-el-ine-a-nivel-nacional-este-domingo-6-de-diciembre/"
+      }
+     ],
+     "completa": {
+      "fina": "\"O INE tem de ser independente, e o governo está se apoderando dele\", disse a manifestante Mariana Chávez, de 34 anos, segundo a Reuters.",
+      "atualizada": "7 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "A disputa começou quando o INE aprovou os critérios para distribuir 200 cadeiras da Câmara pelo sistema proporcional. As mesmas regras valeram em 2024, quando o Morena e aliados tiveram cerca de 54% dos votos e 73% das cadeiras, o bastante para mudar a Constituição, segundo a Reuters.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "Onde:",
+          "t": "houve marchas em estados como Jalisco, Querétaro e Yucatán, segundo a Reuters. A UnoTV listou 42 localidades no México e 5 no exterior, entre elas Madri e Chicago, sem garantia de que todas teriam ato."
+         },
+         {
+          "b": "Trajeto:",
+          "t": "na capital, a marcha saiu às 10h do Auditório Nacional e seguiu pela avenida Reforma até o Anjo da Independência; os organizadores pediram roupa verde, segundo a UnoTV."
+         },
+         {
+          "b": "Lema:",
+          "t": "\"INE Cidadão Já\", com a exigência de que o instituto seja comandado por pessoas sem ligação com o governo."
+         }
+        ]
+       },
+       {
+        "h": "A crise no INE",
+        "p": [
+         "A ex-presidente do INE Guadalupe Taddei renunciou em outubro, depois de denúncias de corrupção, segundo a Reuters. A UnoTV diz que as denúncias envolvem empresas de fachada em contratos de material eleitoral e que os manifestantes pedem investigação. Nos dias anteriores à marcha, deputados da oposição ocuparam o plenário do conselho do INE, segundo a Reuters."
+        ]
+       },
+       {
+        "h": "Protestos anteriores",
+        "p": [
+         "Em fevereiro de 2024, uma marcha contra a reforma eleitoral do então presidente Andrés Manuel López Obrador reuniu ao menos 90 mil pessoas no Zócalo, segundo as autoridades, e mais de 700 mil, segundo os organizadores, segundo o Mexico News Daily. Em novembro de 2022, houve atos semelhantes em várias cidades contra outra proposta de reforma do INE, segundo a KJZZ."
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Claudia Sheinbaum, presidente do México:",
+          "t": "nega que as autoridades eleitorais favoreçam o governo e diz que as regras seguem a lei e já foram usadas em eleições anteriores, segundo a Reuters."
+         },
+         {
+          "b": "Eduardo Cruz, consultor de 69 anos:",
+          "t": "\"Neste momento, o INE está completamente dominado pelo Morena\", segundo a Reuters."
+         },
+         {
+          "b": "Organizadores:",
+          "t": "a UnoTV descreve o Marea Mexicana como grupo civil de tendência à direita, com ex-conselheiros do INE entre os apoiadores."
+         }
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "Os manifestantes pedem mudança nas regras de distribuição das cadeiras e um órgão eleitoral autônomo. As eleições de 2027 renovam a Câmara dos Deputados."
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Quantas pessoas participaram; a Reuters não deu estimativa.",
+         "Se o INE muda os critérios para as cadeiras proporcionais."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "Reuters, via Forth",
+        "u": "https://www.forth.news/articles/Chkz58jowMGSKz1NbEFdc"
+       },
+       {
+        "t": "UnoTV",
+        "u": "https://www.unotv.com/nacional/por-que-marcharan-por-el-ine-a-nivel-nacional-este-domingo-6-de-diciembre/"
+       },
+       {
+        "t": "Mexico News Daily: a marcha de 2024",
+        "u": "https://mexiconewsdaily.com/politics/march-for-democracy-protesters-mexico"
+       },
+       {
+        "t": "KJZZ: os atos de 2022",
+        "u": "https://kjzz.org/content/1825342/cities-across-mexico-including-hermosillo-thousands-march-against-electoral-reform"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "nome": "Inovação",
+   "categoria": "inovacao",
+   "notas": [
+    {
+     "id": "i1",
+     "selo": "Checada",
+     "titulo": "Senadores dos EUA miram secretário do Comércio no caso Nvidia",
+     "contexto": "nvidia-china-chips",
+     "texto": "Senadores republicanos e democratas disseram no domingo (6) que o Congresso precisa examinar como o secretário do Comércio, Howard Lutnick, controlou a exportação de chips da Nvidia para a China, segundo a Reuters. Lutnick depõe ao Senado em 17 de dezembro, segundo a NPR.",
+     "pq": "o republicano John Kennedy disse que o Congresso pode tirar de Lutnick o poder sobre controle de exportações. O caso envolve Jensen Huang, presidente da Nvidia.",
+     "fontes": [
+      {
+       "t": "Reuters, via Forth",
+       "u": "https://www.forth.news/articles/ChmG5wqcZMzQvEwaUZATi"
+      },
+      {
+       "t": "NPR, via OPB",
+       "u": "https://www.opb.org/article/2026/12/04/van-hollen-on-nvidia-political-corruption-and-what-comes-next/"
+      },
+      {
+       "t": "Fox News",
+       "u": "https://foxnews.com/politics/lutnick-testify-nvidia-scandal-senate-gop-subpoena-threat"
+      }
+     ],
+     "completa": {
+      "fina": "\"Por que o Departamento de Comércio deixou esses chips chegarem à China? O sr. Lutnick tem muito a explicar\", disse Kennedy à CNN, segundo a Reuters.",
+      "atualizada": "7 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "Kennedy sugeriu passar o controle de exportações ao secretário do Tesouro, Scott Bessent, ou ao secretário de Estado, Marco Rubio, segundo a Reuters. O procurador-geral, Todd Blanche, disse que até agora os investigadores não têm prova de irregularidade.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "Megaspeed:",
+          "t": "a Nvidia pôs a empresa na própria lista de clientes proibidos em junho de 2025, mas o Comércio só a incluiu na lista negra de exportação em novembro de 2026, segundo o senador Chris Van Hollen, à NPR."
+         },
+         {
+          "b": "Alice Huang:",
+          "t": "ex-executiva da Megaspeed com quem Jensen Huang teve um relacionamento; autoridades dos EUA suspeitam de ligação dela com a inteligência chinesa, segundo a Reuters."
+         },
+         {
+          "b": "O depoimento:",
+          "t": "Lutnick tinha desistido de depor e voltou atrás depois de republicanos ameaçarem intimá-lo, segundo a Fox News."
+         }
+        ]
+       },
+       {
+        "h": "O caminho até aqui",
+        "p": [
+         "Van Hollen citou a doação de US$ 25 milhões da Nvidia ao projeto do salão de festas de Trump na Casa Branca e a intervenção de Trump para devolver o comando da empresa a Huang, segundo a NPR. Na audiência de 3 de dezembro, Huang reconheceu pela primeira vez que computadores com chips da Nvidia foram contrabandeados para a China, mas disse que a empresa cumpre as leis de exportação."
+        ]
+       },
+       {
+        "h": "As propostas no Senado",
+        "p": [
+         "Van Hollen disse que apoiaria segurar verbas do Departamento de Comércio. A senadora Elizabeth Warren disse que a Comissão de Bancos prepara um projeto dos dois partidos para barrar a exportação de chips avançados, e o presidente da comissão, Tim Scott, disse que vai chamar integrantes do conselho da Nvidia para depor, segundo a Reuters."
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Chris Van Hollen, senador democrata:",
+          "t": "\"Howard Lutnick está bem no meio disso\", disse à NPR."
+         },
+         {
+          "b": "Todd Blanche, procurador-geral:",
+          "t": "\"Mas eu não tenho essa informação agora\", disse à CBS sobre provas de irregularidade, segundo a Reuters."
+         },
+         {
+          "b": "Departamento de Comércio:",
+          "t": "não respondeu à Reuters."
+         }
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "Huang depõe a portas fechadas na Comissão de Inteligência da Câmara em 10 de dezembro, e a Nvidia precisa entregar o relatório trimestral atrasado até cerca de 9 de dezembro. A audiência com Lutnick está marcada para 17 de dezembro, segundo a NPR."
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Se o Congresso vota alguma mudança no controle de exportações.",
+         "Se a audiência de Lutnick será aberta ao público.",
+         "O que a investigação conclui sobre Alice Huang."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "Reuters, via Forth",
+        "u": "https://www.forth.news/articles/ChmG5wqcZMzQvEwaUZATi"
+       },
+       {
+        "t": "NPR, via OPB",
+        "u": "https://www.opb.org/article/2026/12/04/van-hollen-on-nvidia-political-corruption-and-what-comes-next/"
+       },
+       {
+        "t": "Fox News",
+        "u": "https://foxnews.com/politics/lutnick-testify-nvidia-scandal-senate-gop-subpoena-threat"
+       }
+      ]
+     }
+    },
+    {
+     "id": "i2",
+     "selo": "Checada",
+     "titulo": "NSA estuda restringir pesquisa de criptografia feita com IA",
+     "contexto": "modelos-de-ia-de-fronteira",
+     "texto": "A NSA, agência de inteligência dos EUA, estuda exigir credencial de segurança do governo para quem pesquisa criptografia com IA nas empresas do setor, segundo a Reuters, citando duas fontes. The Block e SiliconANGLE repercutiram a reportagem.",
+     "pq": "Google, OpenAI e Anthropic já suspenderam esse tipo de pesquisa a pedido da agência, segundo a Reuters.",
+     "fontes": [
+      {
+       "t": "Reuters, via Forth",
+       "u": "https://www.forth.news/articles/Chm52dBavqSLWHyEAt3xa"
+      },
+      {
+       "t": "The Block",
+       "u": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823"
+      },
+      {
+       "t": "SiliconANGLE",
+       "u": "https://siliconangle.com/2026/12/06/nsa-told-ai-labs-to-halt-ai-enabled-encryption-research-as-it-mulls-tighter-restrictions/"
+      }
+     ],
+     "completa": {
+      "fina": "\"Não há como manter o monopólio da matemática\", disse o especialista em segurança Christopher Soghoian, segundo a Reuters.",
+      "atualizada": "7 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "As propostas também limitariam a capacidade de modelos comerciais de achar falhas em algoritmos de criptografia e dariam à NSA a primeira leitura de descobertas importantes, segundo a Reuters. A agência não conseguiu apurar se as ideias virarão regras, nem quem as fiscalizaria.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "Outras moedas:",
+          "t": "o ether subia 1,8% nesta segunda-feira, para US$ 1.466,25, segundo a Reuters."
+         },
+         {
+          "b": "Pausas:",
+          "t": "a Anthropic está parada desde outubro e o Google desde novembro, segundo a Reuters."
+         },
+         {
+          "b": "O anúncio que originou o caso:",
+          "t": "OpenAI e Anthropic disseram no fim de semana que modelos ainda não lançados acharam fraquezas em parte da criptografia da internet, segundo o The Block."
+         },
+         {
+          "b": "Origem única:",
+          "t": "todas as reportagens abertas partem do texto da Reuters; nenhuma confirmou o caso de forma independente."
+         }
+        ]
+       },
+       {
+        "h": "O mercado",
+        "p": [
+         "O bitcoin chegou a US$ 40.952,89 no fim de semana, o menor nível desde janeiro de 2024, e está 46% abaixo do início do ano, segundo a Reuters. Nesta segunda-feira (7), na Ásia, era negociado perto de US$ 46.994. O Standard Chartered cortou pela metade a previsão para o fim de 2027, de US$ 200 mil para US$ 100 mil."
+        ]
+       },
+       {
+        "h": "O que mudaria",
+        "p": [
+         "Se adotadas, as regras seriam a ação mais dura contra esse tipo de pesquisa desde o início dos anos 1990, segundo o SiliconANGLE. No mercado de criptomoedas, a Binance lançou um programa de US$ 10 milhões para preparar o setor para ameaças à criptografia, e a Chainalysis calcula que ataques de hackers roubaram mais de US$ 22,3 bilhões desde 2021, segundo a Reuters. Anthropic e OpenAI disseram que estão acelerando proteções nos próprios modelos."
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "OpenAI e Anthropic, em nota conjunta:",
+          "t": "\"Frear a pesquisa legítima não vai impedir que adversários façam descobertas parecidas\", segundo o The Block."
+         },
+         {
+          "b": "Christopher Soghoian:",
+          "t": "duvida que a iniciativa funcione, segundo a Reuters."
+         },
+         {
+          "b": "NSA, empresas e Departamento de Comércio:",
+          "t": "não responderam à Reuters."
+         }
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "A NSA não anunciou nenhuma regra. Especialistas ouvidos pela Reuters, citados pelo SiliconANGLE, estimam que os melhores modelos chineses estão cerca de 90 dias atrás dos americanos, o que limitaria o efeito de restrições só nos EUA."
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Se as propostas viram regra e qual agência as aplicaria.",
+         "Se outros países adotam restrições parecidas.",
+         "Se as empresas aceitariam dar à NSA a primeira leitura das descobertas.",
+         "Quando as empresas retomam a pesquisa."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "Reuters, via Forth",
+        "u": "https://www.forth.news/articles/Chm52dBavqSLWHyEAt3xa"
+       },
+       {
+        "t": "The Block",
+        "u": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823"
+       },
+       {
+        "t": "SiliconANGLE",
+        "u": "https://siliconangle.com/2026/12/06/nsa-told-ai-labs-to-halt-ai-enabled-encryption-research-as-it-mulls-tighter-restrictions/"
+       },
+       {
+        "t": "Reuters, via Forth: o bitcoin",
+        "u": "https://www.forth.news/articles/ChmmSjKkuoowvbMEcxuBd"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "numero": {
+  "valor": "46%",
+  "texto": "é quanto o bitcoin perdeu em 2026; no fim de semana, chegou ao menor valor desde janeiro de 2024, segundo a Reuters.",
+  "fontes": [
+   {
+    "t": "Reuters, via Forth",
+    "u": "https://www.forth.news/articles/ChmmSjKkuoowvbMEcxuBd"
+   }
+  ]
+ },
+ "fechar": {
+  "texto": "O comando militar dos EUA disse no domingo que o F-16 que caiu perto de Ormuz na sexta foi derrubado por erro de outro avião americano. O piloto foi resgatado, segundo a Reuters.",
+  "fontes": [
+   {
+    "t": "Reuters, via Forth",
+    "u": "https://www.forth.news/articles/ChmCeuEZR2GuiSCN9oZSB"
+   }
+  ]
+ },
+ "corrigimos": [],
+ "transp": "O Contexto é escrito por inteligência artificial, com o Claude, da Anthropic. Nenhuma pessoa escreve as notas; toda edição passa por checagem, pela Ouvidoria e pela revisão final do editor-chefe, todos agentes de IA, antes de sair. Uma pessoa acompanha o Contexto como leitora e manda correções. Aviso de conflito de interesse: esta edição cita a Anthropic, que faz o Claude, usado pelo Contexto, e as concorrentes OpenAI e Google.",
+ "parecer": {
+  "veredito": "Aprovada",
+  "detalhe": "com ressalvas",
+  "resumo": "A edição passa no teste do espelho, com duas notas por seção. Há três ressalvas: a nota da NSA tem uma origem só, a reportagem da Reuters, repercutida por outros veículos; a nota do México combina a Reuters, que relatou a marcha, com uma prévia da UnoTV; e a nota da Nvidia traz a proposta de Kennedy só pela Reuters.",
+  "pontos": [
+   "Brasil 1: TV Sim Brasil e Terra divergem sobre o ritmo dos anúncios, e a nota registra.",
+   "Brasil 2: o boletim médico não detalha a lesão; a nota diz isso. A Radio EME é argentina.",
+   "Mundo 1: o voto de confiança ainda não tem data; a fala do Likud aparece entre aspas e atribuída.",
+   "Mundo 2: sem estimativa de público; a UnoTV descreve os organizadores como de tendência à direita, e a nota atribui.",
+   "Inovação 1: Lutnick e o Comércio sem resposta; o procurador-geral diz não ter prova de irregularidade.",
+   "Inovação 2: aviso de conflito porque cita a Anthropic, a OpenAI e o Google; a nota avisa que todas as reportagens partem da Reuters."
+  ],
+  "equilibrio": "Brasil: Lula e o boletim médico, sem fala de partidos. Mundo: Eisenkot e Likud; manifestantes e Sheinbaum. Inovação: senadores dos dois partidos e o procurador-geral; NSA e empresas sem resposta, com a nota conjunta das empresas.",
+  "foraDaEdicao": [
+   "Categorias extras: sem tempo para duas fontes e contexto em cada uma.",
+   "Kaja Kallas diz que Kushner absorveu a narrativa russa: só a Reuters.",
+   "Ataques russos em Kryvyi Rih e Kharkiv: só a Reuters.",
+   "FBI investiga Alice Huang: só a Reuters, citando a CBS.",
+   "Micron sai da memória NAND para celulares: só um veículo aberto.",
+   "Apple estuda loja de agentes de IA: os veículos que deram a notícia não abriram.",
+   "Lei agrícola dos EUA: só a Reuters."
+  ]
+ },
+ "editorChefe": {
+  "decisao": "aprovada",
+  "ajustes": [
+   "Manchete: Eisenkot forma governo de minoria em Israel.",
+   "Essencial com Israel e o ministério de Lula.",
+   "Novo contexto sobre o INE e as eleições no México.",
+   "A volta de Lula ao trabalho fica em nota própria, separada do ministério.",
+   "O Fechar atualiza a nota de ontem sobre o F-16: o Irã atribuía a queda a fogo amigo, e agora os EUA confirmam."
+  ]
+ },
+ "geradaEm": "2026-12-07T07:40:06Z"
+}

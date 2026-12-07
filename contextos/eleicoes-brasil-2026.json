@@ -1,13 +1,9 @@
 {
  "titulo": "Eleições de 2026 no Brasil: quem foi eleito e o que vem agora",
- "atualizado": "4 dez 2026",
+ "atualizado": "7 dez 2026",
  "selo": "Checado",
  "frase": "Em 2026, os brasileiros escolheram presidente, governadores, senadores e deputados em dois turnos, em 4 e 25 de outubro. Os eleitos tomam posse em datas novas em 2027, por causa de uma emenda constitucional de 2021.",
  "linha": [
-  {
-   "d": "21 de novembro de 2026",
-   "t": "O chanceler argentino, Pablo Quirno, diz que situações puseram em dúvida a eleição; Milei segue sem cumprimentar Lula, segundo o Agora Litoral."
-  },
   {
    "d": "25 de novembro de 2026",
    "t": "Lula recebe Dino e Tarso Genro para discutir o novo Ministério da Segurança Pública, a ser criado por medida provisória, segundo o Metrópoles."
@@ -27,6 +23,10 @@
   {
    "d": "3 de dezembro de 2026",
    "t": "O Congresso promulga a PEC da Segurança, e Lula cria por medida provisória o ministério de Alckmin; ele diz que \"vai demorar\" para indicar novos ministros, segundo a Agência Senado e o Estadão Conteúdo."
+  },
+  {
+   "d": "6 de dezembro de 2026",
+   "t": "Um dia depois de duas cirurgias em São Paulo, Lula diz que começa nesta semana a definir os ministros; só Trabuco e Alckmin estão confirmados, segundo a TV Sim Brasil e a IstoÉ."
   },
   {
    "d": "5 e 6 de janeiro de 2027",
@@ -128,10 +128,10 @@
   }
  ],
  "observar": [
-  "Os próximos ministros do novo governo, como a Casa Civil.",
+  "Os próximos ministros, como a Casa Civil.",
   "A votação da medida provisória do Ministério da Segurança Pública.",
-  "O julgamento no STF do pedido de segundo turno no Rio.",
-  "A diplomação dos eleitos, em dezembro."
+  "A diplomação dos eleitos, em dezembro.",
+  "A viagem de Lula ao G20, em 13 de dezembro."
  ],
  "fontes": [
   {
@@ -285,6 +285,14 @@
   {
    "t": "Estadão Conteúdo, via O Liberal: Lula diz que vai demorar",
    "u": "https://www.oliberal.com/politica/lula-diz-vai-demorar-para-anunciar-novos-ministros-e-que-havera-muitas-mulheres-no-stf-1.1200913"
+  },
+  {
+   "t": "TV Sim Brasil: os novos ministros",
+   "u": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/06/lula-vai-anunciar-novos-ministros-4-mandato-proxima-semana"
+  },
+  {
+   "t": "IstoÉ: as cirurgias de Lula",
+   "u": "https://istoe.com.br/lula-aparece-apos-cirurgias-recuperacao-6-dezembro-2026"
   }
  ],
  "historia": [
