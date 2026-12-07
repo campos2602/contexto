@@ -1,5 +1,23 @@
 [
  {
+  "id": "2026-12-07",
+  "arquivos": [
+   "carrossel-01.png",
+   "carrossel-02.png",
+   "carrossel-03.png",
+   "carrossel-04.png",
+   "carrossel-05.png",
+   "carrossel-06.png",
+   "carrossel-07.png",
+   "carrossel-08.png",
+   "carrossel-09.png",
+   "legenda.txt",
+   "reels.mp4",
+   "story-numero.png",
+   "whatsapp.txt"
+  ]
+ },
+ {
   "id": "2026-12-06",
   "arquivos": [
    "carrossel-01.png",
@@ -11,7 +29,6 @@
    "carrossel-07.png",
    "carrossel-08.png",
    "legenda.txt",
-   "reels.mp4",
    "story-numero.png",
    "whatsapp.txt"
   ]
@@ -83,22 +100,6 @@
  },
  {
   "id": "2026-12-01",
-  "arquivos": [
-   "carrossel-01.png",
-   "carrossel-02.png",
-   "carrossel-03.png",
-   "carrossel-04.png",
-   "carrossel-05.png",
-   "carrossel-06.png",
-   "carrossel-07.png",
-   "carrossel-08.png",
-   "legenda.txt",
-   "story-numero.png",
-   "whatsapp.txt"
-  ]
- },
- {
-  "id": "2026-11-30",
   "arquivos": [
    "carrossel-01.png",
    "carrossel-02.png",
