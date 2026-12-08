@@ -1,13 +1,9 @@
 {
  "titulo": "Ajuste fiscal de 2027: o pacote para equilibrar as contas",
- "atualizado": "4 dez 2026",
+ "atualizado": "8 dez 2026",
  "selo": "Checado",
  "frase": "Depois da reeleição, com o dólar em alta e a dívida pública em crescimento, o governo Lula enviou ao Congresso em 11 de novembro de 2026 um projeto com cortes de gastos e de benefícios fiscais de R$ 50 bilhões a R$ 60 bilhões para cumprir a meta de 2027.",
  "linha": [
-  {
-   "d": "18 de novembro de 2026",
-   "t": "O Senado rejeita três destaques, fecha acordo sobre a Lei Kandir e aprova o texto final por 69 a 2. O projeto vai à Câmara, segundo a Agência Senado."
-  },
   {
    "d": "19 de novembro de 2026",
    "t": "O relator na Câmara, Mauro Benevides Filho, mantém o texto do Senado, e Hugo Motta marca a votação para 23 de novembro, segundo a Gazeta do Povo e a CNN Brasil."
@@ -31,6 +27,10 @@
   {
    "d": "3 de dezembro de 2026",
    "t": "O Planalto diz que Lula nunca cogitou pôr os gastos com saúde e educação sob o teto e nega recuo; a segunda etapa do ajuste deve chegar ao Congresso até o dia 7, segundo a Reuters e o TMC."
+  },
+  {
+   "d": "7 de dezembro de 2026",
+   "t": "O governo apresenta a segunda etapa do ajuste: limite de 1,8% para o aumento real dos gastos quando a dívida subir, corte de 30% nas emendas e novos impostos, com efeito de R$ 100,4 bilhões em 2027, segundo o Estado de Minas e a Agência Brasil."
   },
   {
    "d": "2030",
@@ -96,9 +96,9 @@
   }
  ],
  "observar": [
-  "O tamanho do contingenciamento no relatório bimestral de 2026.",
-  "A votação da regulamentação dos supersalários em até 60 dias.",
-  "Os percentuais de limite ao uso de créditos tributários, a serem definidos pelo Executivo."
+  "A tramitação da PEC no Senado e na Câmara.",
+  "Se o Congresso aceita cortar as emendas.",
+  "A votação dos novos impostos sobre bancos, agronegócio e big techs."
  ],
  "fontes": [
   {
@@ -228,6 +228,14 @@
   {
    "t": "TMC: segunda etapa do ajuste",
    "u": "https://tmc.com.br/politica/planalto-nega-recuo-de-lula-sobre-pisos-da-saude-e-educacao-e-descarta-cortes-no-bpc-e-na-previdencia/"
+  },
+  {
+   "t": "Estado de Minas: o novo pacote",
+   "u": "https://www.em.com.br/politica/2026/12/7550638-pacote-fiscal-inclui-corte-de-30-nas-emendas-parlamentares.html"
+  },
+  {
+   "t": "Agência Brasil, via O Povo: o novo pacote",
+   "u": "https://mais.opovo.com.br/jornal/economia/2026/12/07/pacote-fiscal-preve-aperto-em-limite-de-gastos-e-economia-de-rs-2978-bi-ate-2030.html"
   }
  ],
  "historia": [

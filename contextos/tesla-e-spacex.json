@@ -1,0 +1,113 @@
+{
+ "titulo": "Tesla, SpaceX e a fusão que não saiu",
+ "atualizado": "8 dez 2026",
+ "selo": "Checado",
+ "frase": "Elon Musk comanda a Tesla, de carros elétricos, e a SpaceX, de foguetes e satélites, que em 2026 absorveu a xAI, de inteligência artificial. As duas negociaram uma fusão que criaria uma empresa de cerca de US$ 3,4 trilhões, mas desistiram em dezembro de 2026.",
+ "historia": [
+  "Musk comanda várias empresas, entre elas a Tesla e a SpaceX. Em fevereiro de 2026, a xAI, criadora de modelos de inteligência artificial, foi incorporada à SpaceX, segundo o TechCrunch. Em junho, a SpaceX abriu capital na bolsa, numa das maiores ofertas de ações do ano, e passou a valer cerca de US$ 1,8 trilhão, a sexta maior empresa do mundo, segundo a Fast Company.",
+  "Depois da união com a xAI, cresceram os rumores de uma fusão entre a SpaceX e a Tesla. Em outubro, a Tesla criou um comitê especial de conselheiros para negociar, e Musk disse ver \"muito mérito\" em combinar as empresas, por estarmos, nas palavras dele, praticamente na singularidade da superinteligência. As duas já trabalhavam juntas no Terafab, um projeto de fabricação de chips.",
+  "A operação tinha obstáculos. Reportagens citadas pelo TechCrunch diziam que a Tesla teria de vender o negócio na China, por causa dos contratos de defesa da SpaceX com o governo dos EUA. Na assembleia de acionistas da Tesla, em Austin, a presidente do conselho, Robyn Denholm, disse que não havia garantia de acordo. Musk queria concluir a fusão antes do Natal, segundo a CNBC, citada pela Fast Company.",
+  "Em 7 de dezembro de 2026, a Tesla informou à SEC, a comissão de valores dos EUA, que as conversas terminaram sem acordo sobre os termos, entre eles o valor, e dissolveu o comitê especial. As ações da Tesla caíam cerca de 9% antes da abertura do mercado.",
+  "Antes do anúncio, a Tesla valia US$ 1,62 trilhão e acumulava queda de 6,26% no ano até 4 de dezembro, enquanto o índice Nasdaq subia 4,09%, segundo a Fast Company. Juntas, Tesla e SpaceX valeriam cerca de US$ 3,4 trilhões, o que faria da nova empresa a terceira maior do mundo, atrás de Apple e Alphabet. O analista Dan Ives chamou o fim das conversas de surpresa, mas disse que ainda há chance de acordo."
+ ],
+ "linha": [
+  {
+   "d": "Fevereiro de 2026",
+   "t": "A xAI é incorporada à SpaceX, segundo o TechCrunch."
+  },
+  {
+   "d": "Junho de 2026",
+   "t": "A SpaceX abre capital na bolsa."
+  },
+  {
+   "d": "Outubro de 2026",
+   "t": "A Tesla cria um comitê especial para negociar a fusão; Musk defende a união."
+  },
+  {
+   "d": "Início de dezembro de 2026",
+   "t": "Na assembleia da Tesla, Robyn Denholm diz que não há garantia de fusão."
+  },
+  {
+   "d": "4 de dezembro de 2026",
+   "t": "A ação da Tesla fecha a semana com queda de 6,26% no ano, contra alta de 4,09% do Nasdaq, segundo a Fast Company."
+  },
+  {
+   "d": "7 de dezembro de 2026",
+   "t": "A Tesla anuncia o fim das conversas por desacordo sobre o valor; as ações caem cerca de 9% no pré-mercado, segundo a Fast Company."
+  }
+ ],
+ "termos": [
+  {
+   "t": "Fusão",
+   "d": "união de duas empresas em uma só, com troca ou compra de ações."
+  },
+  {
+   "t": "Comitê especial",
+   "d": "grupo de conselheiros independentes criado para avaliar um negócio em que o controlador está dos dois lados, como Musk neste caso."
+  },
+  {
+   "t": "Valor de mercado",
+   "d": "preço da ação multiplicado pelo número de ações; mede quanto a bolsa diz que a empresa vale."
+  },
+  {
+   "t": "SEC",
+   "d": "Securities and Exchange Commission, a comissão de valores mobiliários dos EUA, que recebe os comunicados das empresas abertas."
+  },
+  {
+   "t": "Singularidade",
+   "d": "termo usado por Musk e outros para o momento em que a inteligência artificial superaria a humana."
+  },
+  {
+   "t": "Pré-mercado",
+   "d": "negociação antes da abertura oficial da bolsa, com menos volume."
+  }
+ ],
+ "quem": [
+  {
+   "b": "Elon Musk",
+   "t": "comanda a Tesla e a SpaceX."
+  },
+  {
+   "b": "Robyn Denholm",
+   "t": "presidente do conselho da Tesla."
+  },
+  {
+   "b": "Tesla",
+   "t": "fabricante de carros elétricos, avaliada em US$ 1,62 trilhão antes do anúncio, segundo a Fast Company."
+  },
+  {
+   "b": "SpaceX",
+   "t": "empresa de foguetes e satélites que incorporou a xAI; cerca de US$ 1,8 trilhão."
+  },
+  {
+   "b": "Dan Ives",
+   "t": "analista de tecnologia; acha que a ação da Tesla precisaria passar de US$ 475 para um acordo sair."
+  }
+ ],
+ "disputa": [
+  {
+   "b": "A favor da fusão",
+   "t": "Musk via ganhos em unir carros, foguetes, satélites e inteligência artificial numa só empresa."
+  },
+  {
+   "b": "Os obstáculos",
+   "t": "o valor de cada empresa na troca de ações e a possível venda do negócio da Tesla na China, por causa dos contratos de defesa da SpaceX."
+  }
+ ],
+ "observar": [
+  "Se as conversas voltam, como sugere Dan Ives.",
+  "O desempenho das ações da Tesla depois do anúncio.",
+  "O andamento do projeto conjunto de chips Terafab.",
+  "Se Musk busca outra forma de aproximar as duas empresas."
+ ],
+ "fontes": [
+  {
+   "t": "TechCrunch: fim da fusão",
+   "u": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
+  },
+  {
+   "t": "Fast Company: fim da fusão",
+   "u": "https://www.fastcompany.com/91654253/tesla-stock-falls-spacex-merger-called-off-what-happened"
+  }
+ ]
+}

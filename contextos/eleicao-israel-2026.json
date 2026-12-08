@@ -1,13 +1,9 @@
 {
  "titulo": "Eleição em Israel: como se forma um governo",
- "atualizado": "7 dez 2026",
+ "atualizado": "8 dez 2026",
  "selo": "Checado",
  "frase": "Na eleição de 27 de outubro de 2026, o bloco de Benjamin Netanyahu ficou com 53 das 120 cadeiras, e a aliança de Gadi Eisenkot, com 48. Em 8 de novembro, o presidente Isaac Herzog deu a Eisenkot a primeira chance de formar governo.",
  "linha": [
-  {
-   "d": "24 de novembro de 2026",
-   "t": "Yashar e Israel Nossa Casa concordam em assinar um acordo de coalizão; os Democratas suspendem as conversas, segundo a Reuters."
-  },
   {
    "d": "25 de novembro de 2026",
    "t": "Juízes recomendam retirar o Caso 4000 contra Netanyahu e reavaliar o Caso 2000; a procuradora-geral vai analisar, segundo a Reuters."
@@ -35,6 +31,10 @@
   {
    "d": "6 de dezembro de 2026",
    "t": "Eisenkot avisa Herzog que formou um governo de minoria, com 47 deputados e apoio de partidos árabes, sem o UTJ, segundo o Times of Israel e o ProtoThema."
+  },
+  {
+   "d": "7 de dezembro de 2026",
+   "t": "Eisenkot comunica ao presidente do Parlamento que formou governo; o voto de confiança deve ocorrer até 14 de dezembro, não antes de quinta-feira, segundo o Times of Israel e o Ynet."
   }
  ],
  "termos": [
@@ -112,9 +112,9 @@
   }
  ],
  "observar": [
-  "A data do voto de confiança, em até sete dias.",
-  "Se o UTJ entra no governo depois da posse.",
-  "Se deputados do bloco de Eisenkot votam contra."
+  "A data do voto de confiança, até 14 de dezembro.",
+  "Se o UTJ entra no governo.",
+  "Se deputados do Yashar renunciam antes do voto."
  ],
  "fontes": [
   {
@@ -288,6 +288,14 @@
   {
    "t": "ProtoThema: Eisenkot forma governo",
    "u": "https://en.protothema.gr/2026/12/06/israeli-opposition-leader-says-he-has-formed-a-government-and-will-seek-knesset-confidence-vote/"
+  },
+  {
+   "t": "Times of Israel: aviso ao Parlamento",
+   "u": "https://www.timesofisrael.com/liveblog_entry/eisenkot-formally-notifies-knesset-speaker-he-has-formed-government-paving-way-for-swearing-in-within-a-week-report/"
+  },
+  {
+   "t": "Ynet: posse adiada",
+   "u": "https://www.ynetnews.com/article/hjmkmk4lqg"
   }
  ],
  "historia": [

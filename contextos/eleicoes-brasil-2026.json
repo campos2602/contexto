@@ -1,13 +1,9 @@
 {
  "titulo": "Eleições de 2026 no Brasil: quem foi eleito e o que vem agora",
- "atualizado": "7 dez 2026",
+ "atualizado": "8 dez 2026",
  "selo": "Checado",
  "frase": "Em 2026, os brasileiros escolheram presidente, governadores, senadores e deputados em dois turnos, em 4 e 25 de outubro. Os eleitos tomam posse em datas novas em 2027, por causa de uma emenda constitucional de 2021.",
  "linha": [
-  {
-   "d": "25 de novembro de 2026",
-   "t": "Lula recebe Dino e Tarso Genro para discutir o novo Ministério da Segurança Pública, a ser criado por medida provisória, segundo o Metrópoles."
-  },
   {
    "d": "26 de novembro de 2026",
    "t": "Trabuco, do Bradesco, aceita convite de Lula para a Fazenda, segundo a CNN Brasil e a Gazeta do Povo; o STF marca para 4 de dezembro o julgamento do pedido de segundo turno no Rio."
@@ -27,6 +23,10 @@
   {
    "d": "6 de dezembro de 2026",
    "t": "Um dia depois de duas cirurgias em São Paulo, Lula diz que começa nesta semana a definir os ministros; só Trabuco e Alckmin estão confirmados, segundo a TV Sim Brasil e a IstoÉ."
+  },
+  {
+   "d": "7 de dezembro de 2026",
+   "t": "Lula volta ao trabalho e negocia ministérios com União Brasil e MDB; a TV Sim Brasil diz que ele escolheu dois nomes do União Brasil, sem anúncio oficial."
   },
   {
    "d": "5 e 6 de janeiro de 2027",
@@ -293,6 +293,14 @@
   {
    "t": "IstoÉ: as cirurgias de Lula",
    "u": "https://istoe.com.br/lula-aparece-apos-cirurgias-recuperacao-6-dezembro-2026"
+  },
+  {
+   "t": "TV Sim Brasil: União Brasil e MDB",
+   "u": "https://tvsimbrasil.com.br/df/brasilia/politica/noticia/2026/12/07/lula-oferece-ministerios-uniao-brasil-mdb-base-senado"
+  },
+  {
+   "t": "A Crítica: a agenda de Lula",
+   "u": "https://acritica.net/politica/agenda-lula-semana-7-dezembro-anuncio-ministros-g20-estados-unidos/"
   }
  ],
  "historia": [
