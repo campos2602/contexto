@@ -1,13 +1,9 @@
 {
  "titulo": "Eleição em Israel: como se forma um governo",
- "atualizado": "8 dez 2026",
+ "atualizado": "9 dez 2026",
  "selo": "Checado",
  "frase": "Na eleição de 27 de outubro de 2026, o bloco de Benjamin Netanyahu ficou com 53 das 120 cadeiras, e a aliança de Gadi Eisenkot, com 48. Em 8 de novembro, o presidente Isaac Herzog deu a Eisenkot a primeira chance de formar governo.",
  "linha": [
-  {
-   "d": "25 de novembro de 2026",
-   "t": "Juízes recomendam retirar o Caso 4000 contra Netanyahu e reavaliar o Caso 2000; a procuradora-geral vai analisar, segundo a Reuters."
-  },
   {
    "d": "28 de novembro de 2026",
    "t": "Netanyahu oferece a Eisenkot ser primeiro-ministro primeiro num rodízio; Eisenkot dá 24 horas para o Likud mostrar que a oferta é séria, segundo a Al Jazeera."
@@ -35,6 +31,10 @@
   {
    "d": "7 de dezembro de 2026",
    "t": "Eisenkot comunica ao presidente do Parlamento que formou governo; o voto de confiança deve ocorrer até 14 de dezembro, não antes de quinta-feira, segundo o Times of Israel e o Ynet."
+  },
+  {
+   "d": "9 de dezembro de 2026",
+   "t": "O presidente do Knesset, Matan Kahana, marca para quinta-feira (10), às 14h, a sessão que vota o governo de Eisenkot, segundo o Times of Israel."
   }
  ],
  "termos": [
@@ -112,9 +112,9 @@
   }
  ],
  "observar": [
-  "A data do voto de confiança, até 14 de dezembro.",
-  "Se o UTJ entra no governo.",
-  "Se deputados do Yashar renunciam antes do voto."
+  "O voto de confiança na quinta-feira (10).",
+  "Se o Judaísmo Unido da Torá assina acordo e entra no governo.",
+  "Quem serão os ministros de Eisenkot."
  ],
  "fontes": [
   {
@@ -296,6 +296,14 @@
   {
    "t": "Ynet: posse adiada",
    "u": "https://www.ynetnews.com/article/hjmkmk4lqg"
+  },
+  {
+   "t": "Times of Israel",
+   "u": "https://www.timesofisrael.com/liveblog_entry/knesset-vote-on-formation-of-eisenkot-government-set-for-tomorrow-at-2-p-m"
+  },
+  {
+   "t": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/8/palestine-weekly-eisenkot-announces-new-coalition-amid-settler-pogroms"
   }
  ],
  "historia": [

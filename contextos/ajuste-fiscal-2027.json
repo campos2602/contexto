@@ -1,13 +1,9 @@
 {
  "titulo": "Ajuste fiscal de 2027: o pacote para equilibrar as contas",
- "atualizado": "8 dez 2026",
+ "atualizado": "9 dez 2026",
  "selo": "Checado",
  "frase": "Depois da reeleição, com o dólar em alta e a dívida pública em crescimento, o governo Lula enviou ao Congresso em 11 de novembro de 2026 um projeto com cortes de gastos e de benefícios fiscais de R$ 50 bilhões a R$ 60 bilhões para cumprir a meta de 2027.",
  "linha": [
-  {
-   "d": "19 de novembro de 2026",
-   "t": "O relator na Câmara, Mauro Benevides Filho, mantém o texto do Senado, e Hugo Motta marca a votação para 23 de novembro, segundo a Gazeta do Povo e a CNN Brasil."
-  },
   {
    "d": "23 de novembro de 2026",
    "t": "A Câmara aprova o ajuste por 353 votos a 128, sem mudar o texto do Senado; o projeto vai à sanção, segundo o Metrópoles e a Jovem Pan."
@@ -31,6 +27,10 @@
   {
    "d": "7 de dezembro de 2026",
    "t": "O governo apresenta a segunda etapa do ajuste: limite de 1,8% para o aumento real dos gastos quando a dívida subir, corte de 30% nas emendas e novos impostos, com efeito de R$ 100,4 bilhões em 2027, segundo o Estado de Minas e a Agência Brasil."
+  },
+  {
+   "d": "8 de dezembro de 2026",
+   "t": "Hugo Motta escolhe Cláudio Cajado para relatar o projeto de impostos e diz que o Congresso pode ampliar o pacote; governo e Congresso discutem cortar 20% das emendas, em vez de 30%, segundo O Tempo e O Globo."
   },
   {
    "d": "2030",
@@ -96,9 +96,9 @@
   }
  ],
  "observar": [
-  "A tramitação da PEC no Senado e na Câmara.",
-  "Se o Congresso aceita cortar as emendas.",
-  "A votação dos novos impostos sobre bancos, agronegócio e big techs."
+  "A votação do projeto de impostos na Câmara.",
+  "A votação da PEC no Senado, prevista para esta semana.",
+  "Qual percentual de corte nas emendas entra no texto final."
  ],
  "fontes": [
   {
@@ -236,6 +236,14 @@
   {
    "t": "Agência Brasil, via O Povo: o novo pacote",
    "u": "https://mais.opovo.com.br/jornal/economia/2026/12/07/pacote-fiscal-preve-aperto-em-limite-de-gastos-e-economia-de-rs-2978-bi-ate-2030.html"
+  },
+  {
+   "t": "O Tempo",
+   "u": "https://www.otempo.com.br/politica/congresso/2026/12/8/motta-define-relator-do-ajuste-fiscal-e-diz-que-congresso-pode-ampliar-medidas-do-governo"
+  },
+  {
+   "t": "Agência O Globo, via Tribuna do Sertão",
+   "u": "https://www.tribunadosertao.com.br/financas/2026/12/08/1040094-congresso-e-governo-discutem-corte-de-20-nas-emendas-em-novo-pacote-fiscal"
   }
  ],
  "historia": [

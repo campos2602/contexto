@@ -1,13 +1,9 @@
 {
  "titulo": "Nvidia, China e a disputa pelos chips de inteligência artificial",
- "atualizado": "8 dez 2026",
+ "atualizado": "9 dez 2026",
  "selo": "Com ressalva",
  "frase": "Os chips da Nvidia são a base do treinamento de inteligência artificial. Desde 2022, os EUA limitam a venda dos modelos mais avançados à China, e a China, por sua vez, passou a restringir a compra de alguns deles.",
  "linha": [
-  {
-   "d": "24 de novembro de 2026",
-   "t": "Huang diz a funcionários que violou o código de conduta; as ações caem 5,9%, segundo a Reuters."
-  },
   {
    "d": "25 de novembro de 2026",
    "t": "O Washington Post diz que o Pentágono cogitou lei de 1950 para pressionar a Nvidia; a Nvidia suspende envios de servidores a quatro países asiáticos, segundo a Reuters."
@@ -35,6 +31,10 @@
   {
    "d": "7 de dezembro de 2026",
    "t": "A Câmara divulga o depoimento de Tim Teter, diretor jurídico da Nvidia, que diverge de Huang sobre o controle de exportações; Vance diz que Huang não está sob investigação, segundo a CBS News e a Reuters."
+  },
+  {
+   "d": "8 de dezembro de 2026",
+   "t": "Promotores de Nova York acusam o empresário chinês Shuwei Shao de financiar o desvio de servidores da Nvidia para a Megaspeed; o texto final da lei de defesa proíbe por 18 meses a venda de chips Blackwell à China, segundo o TechCrunch e a Reuters."
   }
  ],
  "termos": [
@@ -112,10 +112,10 @@
   }
  ],
  "observar": [
-  "Se a Nvidia entrega o relatório até 9 de dezembro.",
-  "O depoimento de Huang à Câmara, em 10 de dezembro.",
+  "O depoimento de Jensen Huang na Câmara, em 10 de dezembro.",
+  "A votação da lei de defesa com a proibição dos chips Blackwell.",
   "A audiência de Lutnick no Senado, em 17 de dezembro.",
-  "Se o Congresso muda quem controla as exportações de chips."
+  "O andamento do processo contra Shuwei Shao."
  ],
  "fontes": [
   {
@@ -261,6 +261,18 @@
   {
    "t": "The National: depoimento de Teter",
    "u": "https://www.thenationalnews.com/future/technology/2026/12/07/tim-teter-testimony-nvidia-jensen-huang/"
+  },
+  {
+   "t": "TechCrunch",
+   "u": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"
+  },
+  {
+   "t": "Tom's Hardware",
+   "u": "https://www.tomshardware.com/tech-industry/big-tech/chinese-electronics-ceo-indicted-over-claims-he-worked-with-megaspeed-to-finance-nvidia-chip-smuggling-unsealed-indictment-the-first-to-directly-allege-megaspeed-involved-in-export-control-dodging"
+  },
+  {
+   "t": "Reuters, via Forth",
+   "u": "https://www.forth.news/articles/ChqSacx3f5zYFh6z9ey3n"
   }
  ],
  "historia": [

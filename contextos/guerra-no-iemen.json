@@ -1,13 +1,13 @@
 {
  "titulo": "A guerra no Iêmen e o estreito de Bab al-Mandeb",
- "atualizado": "17 nov 2026",
+ "atualizado": "9 dez 2026",
  "selo": "Checada",
  "frase": "Desde 2014, o governo do Iêmen, apoiado pela Arábia Saudita, luta contra os houthis, grupo próximo do Irã. Em 2026, os combates voltaram e chegaram ao estreito de Bab al-Mandeb, na saída do Mar Vermelho.",
  "historia": [
   "O Iêmen fica no sul da Península Arábica, na entrada do Mar Vermelho. Os houthis, um grupo xiita zaidita também chamado Ansar Allah e próximo do Irã, tomaram a capital, Sanaa, em setembro de 2014. O governo reconhecido internacionalmente foi obrigado a se mudar para o sul e passou a funcionar em Áden, segundo a Al Jazeera.",
   "Em março de 2015, a Arábia Saudita lançou uma campanha com uma coalizão de países árabes para apoiar o governo, com milhares de ataques aéreos. A guerra dividiu o país entre o norte, sob os houthis, e o sul e o leste, sob o governo e grupos aliados, entre eles o Conselho de Transição do Sul. Seguiram-se anos de combates e períodos de trégua.",
   "Os combates voltaram em julho de 2026, depois que aviões do governo bombardearam o aeroporto de Sanaa para impedir o pouso de uma delegação houthi. Em setembro, uma ofensiva houthi tomou a costa do Mar Vermelho, incluindo o porto de Mocha, e depois cercou a cidade de Taiz. No mesmo mês, as forças do governo retomaram Dhubab, perto do estreito.",
-  "Em 15 de novembro, o governo anunciou a retirada de Dhubab e de áreas próximas a Bab al-Mandeb para defender Áden, e os houthis avançaram. A rota ganhou peso porque o Estreito de Ormuz está praticamente fechado pela guerra dos EUA e de Israel contra o Irã. O governo chama o recuo de manobra tática; analistas ouvidos pela Al Jazeera dizem que os houthis passam a controlar parte da rota para Áden."
+  "Em 15 de novembro, o governo anunciou a retirada de Dhubab e de áreas próximas a Bab al-Mandeb para defender Áden, e os houthis avançaram. A rota ganhou peso porque o Estreito de Ormuz está praticamente fechado pela guerra dos EUA e de Israel contra o Irã. O governo chama o recuo de manobra tática; analistas ouvidos pela Al Jazeera dizem que os houthis passam a controlar parte da rota para Áden. Desde novembro, projéteis lançados do Iêmen passaram a atingir Riad, a capital saudita. Em 8 de dezembro, uma torre no bairro de Olaya foi atingida e 13 pessoas ficaram feridas, no sexto impacto na cidade desde novembro, segundo a Reuters."
  ],
  "linha": [
   {
@@ -33,6 +33,14 @@
   {
    "d": "16 de novembro de 2026",
    "t": "Os houthis chegam a Tor al-Baha, a cerca de 80 km de Áden, segundo um analista ouvido pela Al Jazeera; o Democracy Now fala em cerca de 64 km."
+  },
+  {
+   "d": "Novembro de 2026",
+   "t": "Projéteis lançados pelos houthis começam a atingir Riad, segundo a Reuters."
+  },
+  {
+   "d": "8 de dezembro de 2026",
+   "t": "Um projétil houthi atinge uma torre no bairro de Olaya, em Riad, e fere 13 pessoas; é o sexto impacto na cidade desde novembro, segundo a Reuters."
   }
  ],
  "termos": [
@@ -94,10 +102,10 @@
   }
  ],
  "observar": [
+  "Se a Arábia Saudita responde aos ataques contra Riad.",
   "Se os houthis avançam sobre Áden.",
   "Se o tráfego de navios em Bab al-Mandeb é afetado.",
-  "A reação da Arábia Saudita.",
-  "O número de mortos e deslocados, ainda sem dados nas reportagens."
+  "O número de mortos e deslocados."
  ],
  "fontes": [
   {
@@ -107,6 +115,18 @@
   {
    "t": "Democracy Now: manchetes de 16 de novembro",
    "u": "https://www.democracynow.org/2026/11/16/headlines"
+  },
+  {
+   "t": "Reuters, via Forth",
+   "u": "https://www.forth.news/articles/ChqSCWRXPJmphYb4n9fHt"
+  },
+  {
+   "t": "Times of Israel",
+   "u": "https://www.timesofisrael.com/liveblog-december-09-2026"
+  },
+  {
+   "t": "AFP, via Khaleej Times",
+   "u": "https://www.khaleejtimes.com/world/gulf/saudi-arabia-houthi-attacks-wounded-react-firmly"
   }
  ]
 }

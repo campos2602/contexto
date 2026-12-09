@@ -1,13 +1,9 @@
 {
  "titulo": "Modelos de IA de fronteira: a disputa pelo sistema mais capaz",
- "atualizado": "7 dez 2026",
+ "atualizado": "9 dez 2026",
  "selo": "Checado",
  "frase": "Modelos de fronteira são os sistemas de inteligência artificial mais avançados de cada empresa. Google, Anthropic, OpenAI e outras lançam versões novas em intervalos cada vez menores, e cada lançamento traz promessas de desempenho e preocupações de segurança.",
  "linha": [
-  {
-   "d": "29 de novembro de 2026",
-   "t": "Carta de Leopold Aschenbrenner prevê que a IA automatize 95% da pesquisa dos laboratórios até novembro de 2027, segundo o CTech."
-  },
   {
    "d": "30 de novembro de 2026",
    "t": "A Anthropic publica ataque teórico à criptografia em reticulados; revisores dizem que não há risco prático, segundo a CoinDesk."
@@ -35,6 +31,10 @@
   {
    "d": "6 de dezembro de 2026",
    "t": "A NSA estuda exigir credencial de segurança para pesquisa de criptografia com IA; Google, OpenAI e Anthropic suspenderam esse trabalho, segundo a Reuters."
+  },
+  {
+   "d": "8 de dezembro de 2026",
+   "t": "A Anthropic proíbe o uso do Claude para criar formas novas de quebrar a criptografia amplamente usada, depois de um alerta da NSA, segundo o TechCrunch e o The Register."
   }
  ],
  "termos": [
@@ -229,6 +229,14 @@
   {
    "t": "The Block: a NSA e a criptografia",
    "u": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823"
+  },
+  {
+   "t": "TechCrunch",
+   "u": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+  },
+  {
+   "t": "The Register",
+   "u": "https://www.theregister.com/ai-and-ml/2026/12/08/anthropic-forbids-claude-from-being-used-to-conjure-hostile-math/5315434"
   }
  ],
  "historia": [

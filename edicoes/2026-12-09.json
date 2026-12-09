@@ -1,0 +1,597 @@
+{
+ "data": "2026-12-09",
+ "dia": "Quarta-feira, 9 de dezembro de 2026",
+ "leitura": "8 min",
+ "status": "aprovada",
+ "statusTexto": "Aprovada pelo editor-chefe",
+ "abre": "Bom dia. A redação do Contexto, feita por inteligência artificial, traz hoje o pacote fiscal na Câmara, o voto marcado para o governo de Eisenkot, o ataque houthi a Riad, a acusação sobre chips da Nvidia e a nova regra da Anthropic sobre criptografia.",
+ "trinta": [
+  "Câmara pode votar hoje parte do pacote fiscal.",
+  "Israel vota o governo de Eisenkot na quinta.",
+  "EUA acusam empresário chinês por desvio de chips da Nvidia."
+ ],
+ "essencial": [
+  {
+   "id": "b1",
+   "porque": "O pacote define impostos, emendas e o limite de gastos dos próximos anos."
+  },
+  {
+   "id": "m1",
+   "porque": "O voto de quinta pode tirar Netanyahu do cargo de primeiro-ministro."
+  },
+  {
+   "id": "i1",
+   "porque": "A acusação e a nova lei de defesa apertam a venda de chips de IA à China."
+  }
+ ],
+ "secoes": [
+  {
+   "nome": "Brasil",
+   "categoria": "brasil",
+   "notas": [
+    {
+     "id": "b1",
+     "selo": "Checada",
+     "titulo": "Motta escolhe relator e diz que Congresso pode ampliar o ajuste fiscal",
+     "contexto": "ajuste-fiscal-2027",
+     "texto": "O presidente da Câmara, Hugo Motta (Republicanos-PB), escolheu Cláudio Cajado (PP-BA) para relatar o projeto de impostos do pacote fiscal. O relatório era esperado para terça (8) e a votação em plenário, para esta quarta (9), segundo O Tempo e O Globo.",
+     "pq": "Motta disse que os deputados aceitam discutir o corte nas próprias emendas se outros setores também contribuírem. Governo e Congresso discutem reduzir o corte de 30% para 20%, segundo O Globo.",
+     "fontes": [
+      {
+       "t": "O Tempo",
+       "u": "https://www.otempo.com.br/politica/congresso/2026/12/8/motta-define-relator-do-ajuste-fiscal-e-diz-que-congresso-pode-ampliar-medidas-do-governo"
+      },
+      {
+       "t": "Estadão Conteúdo, via O Liberal",
+       "u": "https://www.oliberal.com/economia/motta-diz-que-tem-expectativa-de-que-congresso-melhore-o-texto-sobre-o-ajuste-fiscal-1.1202492"
+      },
+      {
+       "t": "Agência O Globo, via Tribuna do Sertão",
+       "u": "https://www.tribunadosertao.com.br/financas/2026/12/08/1040094-congresso-e-governo-discutem-corte-de-20-nas-emendas-em-novo-pacote-fiscal"
+      }
+     ],
+     "completa": {
+      "fina": "\"Eu penso até que o Congresso pode melhorar o texto que foi enviado pelo governo, eu tenho essa expectativa\", disse Hugo Motta, segundo O Tempo.",
+      "atualizada": "9 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "O pacote fiscal apresentado pelo governo na segunda-feira (7) tem duas partes: um projeto de lei com aumento de impostos, que começa pela Câmara, e uma proposta de emenda à Constituição (PEC) com um limite para os gastos, que começou pelo Senado. Cajado vai relatar o projeto; Mauro Benevides Filho (União-CE) vai relatar a PEC quando ela chegar do Senado, segundo O Tempo e O Globo. Motta disse que o pacote terá prioridade na agenda do Congresso.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "Emendas:",
+          "t": "a proposta original corta 30% das emendas parlamentares em 2027, uma economia de R$ 17,2 bilhões. Com corte de 20%, seriam cerca de R$ 11,5 bilhões, segundo O Globo. O próprio texto do jornal também arredonda os valores para R$ 17 bilhões e R$ 11 bilhões."
+         },
+         {
+          "b": "Orçamento de 2027:",
+          "t": "o relatório preliminar do Orçamento prevê R$ 57,5 bilhões para emendas no ano que vem, R$ 7,8 bilhões a mais que em 2026, segundo O Globo."
+         },
+         {
+          "b": "Impostos:",
+          "t": "o projeto relatado por Cajado aumenta a tributação de bancos, do agronegócio de alta renda e das grandes empresas de tecnologia, segundo O Globo."
+         },
+         {
+          "b": "Votos:",
+          "t": "uma PEC precisa de 308 votos de deputados e 49 de senadores, em dois turnos em cada Casa, segundo O Tempo."
+         }
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Hugo Motta, presidente da Câmara:",
+          "t": "\"Nós temos a consciência de que o momento requer uma contribuição de todos os entes\", segundo o Estadão Conteúdo. Ele disse que o setor privado já contribuiu com as medidas de arrecadação aprovadas antes e não respondeu diretamente se a Câmara incluiria cortes no Judiciário."
+         },
+         {
+          "b": "Eduardo Braga (MDB-AM), senador:",
+          "t": "duvidou que o governo tenha votos para aprovar o corte, segundo O Globo."
+         },
+         {
+          "b": "Elmar Nascimento, deputado pela Bahia:",
+          "t": "disse que um corte de 30% enfrentaria resistência total, segundo O Globo."
+         },
+         {
+          "b": "Paulinho da Força (Solidariedade-SP), deputado:",
+          "t": "disse que os partidos não vão abrir mão dos fundos, segundo O Globo."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Se o relatório de Cajado foi apresentado na terça; as reportagens disponíveis até a madrugada não confirmam.",
+         "Qual percentual de corte nas emendas vai ao texto final; Motta não citou número.",
+         "Que medidas novas o Congresso pode incluir, como Motta sugeriu."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "O governo quer aprovar o pacote nesta semana, antes do recesso do Congresso, que começa em 21 de dezembro, segundo O Globo. Motta disse esperar que a PEC seja votada no Senado \"ainda esta semana\", segundo O Tempo. Depois, ela segue para a Câmara."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "O Tempo",
+        "u": "https://www.otempo.com.br/politica/congresso/2026/12/8/motta-define-relator-do-ajuste-fiscal-e-diz-que-congresso-pode-ampliar-medidas-do-governo"
+       },
+       {
+        "t": "Estadão Conteúdo, via O Liberal",
+        "u": "https://www.oliberal.com/economia/motta-diz-que-tem-expectativa-de-que-congresso-melhore-o-texto-sobre-o-ajuste-fiscal-1.1202492"
+       },
+       {
+        "t": "Agência O Globo, via Tribuna do Sertão",
+        "u": "https://www.tribunadosertao.com.br/financas/2026/12/08/1040094-congresso-e-governo-discutem-corte-de-20-nas-emendas-em-novo-pacote-fiscal"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "nome": "Mundo",
+   "categoria": "mundo",
+   "notas": [
+    {
+     "id": "m1",
+     "selo": "Checada",
+     "titulo": "Parlamento de Israel marca para quinta o voto no governo de Eisenkot",
+     "contexto": "eleicao-israel-2026",
+     "texto": "O presidente do Knesset, Matan Kahana, convocou para quinta-feira (10), às 14h, a sessão que vota o governo de Gadi Eisenkot. Se for aprovado, ele e os ministros tomam posse, segundo o Times of Israel.",
+     "pq": "O voto pode encerrar o governo de Benjamin Netanyahu. Eisenkot tinha 46 votos confirmados entre 120 deputados e negocia o apoio dos sete do Judaísmo Unido da Torá, segundo a Al Jazeera.",
+     "fontes": [
+      {
+       "t": "Times of Israel",
+       "u": "https://www.timesofisrael.com/liveblog_entry/knesset-vote-on-formation-of-eisenkot-government-set-for-tomorrow-at-2-p-m"
+      },
+      {
+       "t": "Times of Israel",
+       "u": "https://www.timesofisrael.com/liveblog_entry/eisenkot-said-to-inform-bloc-new-government-will-be-sworn-in-thursday-afternoon/"
+      },
+      {
+       "t": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/8/palestine-weekly-eisenkot-announces-new-coalition-amid-settler-pogroms"
+      }
+     ],
+     "completa": {
+      "fina": "A sessão ainda precisa do aval da comissão que organiza os trabalhos do Knesset, segundo o Times of Israel.",
+      "atualizada": "9 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "Eisenkot, líder do partido Yashar, avisou o presidente Isaac Herzog que formou um governo de quatro partidos, mas sem maioria própria, segundo a Al Jazeera. Na noite de terça (8), deputados do bloco dele foram informados de que a posse seria na quinta à tarde; a Ynet e a i24 citaram 13h30, segundo o Times of Israel. Na manhã de quarta (9), Kahana anunciou a sessão às 14h. As reportagens não explicam a diferença de horário.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "Prazo:",
+          "t": "os acordos de coalizão por escrito precisam chegar ao secretário do Knesset pelo menos 24 horas antes da formação do governo, ou seja, até as 14h de quarta, para a sessão acontecer como previsto, segundo o Times of Israel."
+         },
+         {
+          "b": "Prazo final:",
+          "t": "pela lei, o voto tem de acontecer até segunda-feira, 14 de dezembro, segundo a Al Jazeera."
+         },
+         {
+          "b": "Lista Conjunta:",
+          "t": "o partido de maioria árabe deve se abster, segundo a Al Jazeera."
+         },
+         {
+          "b": "Mudanças na bancada:",
+          "t": "o deputado Chili Tropper, do Yashar, deixou o Knesset; o substituto, Nir Hagbi, deve apoiar Eisenkot, segundo o Times of Israel."
+         }
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Yaakov Asher, líder do Judaísmo Unido da Torá:",
+          "t": "teria dito a Eisenkot que todos os deputados do partido votarão contra se o governo for a voto antes de um acordo, segundo o Times of Israel."
+         },
+         {
+          "b": "Elyasaf Peretz, deputado do Yashar:",
+          "t": "tende a votar contra, por causa de concessões sobre o alistamento de ultraortodoxos e do apoio de partidos árabes de fora da coalizão, segundo o Times of Israel."
+         },
+         {
+          "b": "Benjamin Netanyahu, primeiro-ministro:",
+          "t": "chamou apoiadores a protestar diante do Knesset contra o que chamou de \"governo de destruição\", segundo o Times of Israel."
+         },
+         {
+          "b": "Itamar Ben-Gvir, ministro da Segurança Nacional:",
+          "t": "ele e outros aliados de Netanyahu acusam Eisenkot de se unir a apoiadores de grupos armados, segundo a Al Jazeera."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Se o acordo com o Judaísmo Unido da Torá foi assinado; na manhã de quarta, as conversas estavam \"em fase final\", segundo o Times of Israel, sem anúncio oficial.",
+         "Quem serão os ministros; nenhuma reportagem traz nomes.",
+         "Se o horário da posse será 13h30 ou depois do voto das 14h."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "Se o acordo com o Judaísmo Unido da Torá sair a tempo, o Knesset vota na quinta. Se Eisenkot vencer, termina o período de Netanyahu como primeiro-ministro. Se o voto atrasar, o prazo legal vai até segunda-feira (14)."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "Times of Israel",
+        "u": "https://www.timesofisrael.com/liveblog_entry/knesset-vote-on-formation-of-eisenkot-government-set-for-tomorrow-at-2-p-m"
+       },
+       {
+        "t": "Times of Israel",
+        "u": "https://www.timesofisrael.com/liveblog_entry/eisenkot-said-to-inform-bloc-new-government-will-be-sworn-in-thursday-afternoon/"
+       },
+       {
+        "t": "Al Jazeera",
+        "u": "https://www.aljazeera.com/news/2026/12/8/palestine-weekly-eisenkot-announces-new-coalition-amid-settler-pogroms"
+       }
+      ]
+     }
+    },
+    {
+     "id": "m2",
+     "selo": "Checada",
+     "titulo": "Projétil houthi atinge prédio em Riad e fere 13 pessoas",
+     "contexto": "guerra-no-iemen",
+     "texto": "Um projétil lançado pelos houthis, do Iêmen, atingiu uma torre no bairro de Olaya, em Riad, e feriu 13 pessoas, sete sauditas e seis estrangeiros que vivem no país, segundo a Reuters.",
+     "pq": "Foi o terceiro impacto em Olaya em menos de uma semana e o sexto desde novembro, segundo a Reuters. A coalizão liderada pela Arábia Saudita diz ter interceptado ao menos dois mísseis, segundo o Times of Israel.",
+     "fontes": [
+      {
+       "t": "Reuters, via Forth",
+       "u": "https://www.forth.news/articles/ChqSCWRXPJmphYb4n9fHt"
+      },
+      {
+       "t": "Times of Israel",
+       "u": "https://www.timesofisrael.com/liveblog-december-09-2026"
+      }
+     ],
+     "completa": {
+      "fina": "Um jornalista da AFP viu um projétil atingir a Kingdom Tower, um dos prédios mais conhecidos de Riad, segundo o Times of Israel; as autoridades sauditas não nomearam o prédio, segundo a Reuters.",
+      "atualizada": "9 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "A coalizão militar liderada pela Arábia Saudita disse ter interceptado pelo menos dois mísseis balísticos lançados contra Riad, e uma torre sofreu danos, segundo o Times of Israel. A Reuters relata 13 feridos: sete sauditas e seis estrangeiros residentes. Os ataques dos houthis à capital saudita se repetem desde novembro, depois que a guerra no Iêmen voltou a se intensificar em 2026.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "Local:",
+          "t": "foi o terceiro impacto ali em menos de uma semana, segundo a Reuters."
+         },
+         {
+          "b": "Série de ataques:",
+          "t": "é o sexto impacto em Riad desde novembro, segundo a Reuters."
+         },
+         {
+          "b": "Interceptação:",
+          "t": "a coalizão diz ter derrubado ao menos dois mísseis balísticos, segundo o Times of Israel; as reportagens não dizem quantos foram lançados no total."
+         },
+         {
+          "b": "Prédio:",
+          "t": "a AFP diz que a Kingdom Tower foi atingida; o governo saudita não confirmou o nome do prédio."
+         }
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Coalizão liderada pela Arábia Saudita:",
+          "t": "confirmou a interceptação de ao menos dois mísseis e danos a uma torre, segundo o Times of Israel."
+         },
+         {
+          "b": "Houthis:",
+          "t": "as reportagens disponíveis até a madrugada de quarta não trazem declaração do grupo sobre este ataque."
+         },
+         {
+          "b": "Feridos:",
+          "t": "as reportagens não informam o estado de saúde das 13 pessoas nem para onde foram levadas."
+         }
+        ]
+       },
+       {
+        "h": "Antes",
+        "p": [
+         "Em 14 de setembro, mísseis e drones houthis atingiram Khamis Mushait, Abha e Taif, no sul do país, e feriram 13 civis, segundo a AFP, via Khaleej Times. O porta-voz da coalizão, Turki Al-Maliki, disse que os ferimentos eram de leves a moderados e que sete casas e dois carros foram danificados, segundo a Shafaq News. Na época, a coalizão prometeu reagir \"com firmeza para proteger a soberania do Reino\", segundo a AFP. A agência da ONU para migrações contava então 93.864 pessoas deslocadas pela retomada da guerra, iniciada em julho."
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Qual foi a extensão dos danos no prédio.",
+         "Se a Arábia Saudita vai responder com novos ataques no Iêmen.",
+         "Que tipo de projétil atingiu a torre: um míssil ou destroços de uma interceptação."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "Os ataques repetidos a Riad aumentam a pressão sobre o governo saudita, que lidera a coalizão contra os houthis. O avanço houthi no Iêmen, que chegou perto de Áden em novembro, segue sem acordo de cessar-fogo à vista nas reportagens."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "Reuters, via Forth",
+        "u": "https://www.forth.news/articles/ChqSCWRXPJmphYb4n9fHt"
+       },
+       {
+        "t": "Times of Israel",
+        "u": "https://www.timesofisrael.com/liveblog-december-09-2026"
+       },
+       {
+        "t": "AFP, via Khaleej Times",
+        "u": "https://www.khaleejtimes.com/world/gulf/saudi-arabia-houthi-attacks-wounded-react-firmly"
+       },
+       {
+        "t": "Shafaq News",
+        "u": "https://shafaq.com/en/Middle-East/Saudi-Arabia-Houthi-attacks-injure-13"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "nome": "Inovação",
+   "categoria": "inovacao",
+   "notas": [
+    {
+     "id": "i1",
+     "selo": "Checada",
+     "titulo": "EUA acusam empresário chinês de financiar desvio de chips da Nvidia",
+     "contexto": "nvidia-china-chips",
+     "texto": "Promotores federais de Nova York tornaram pública na terça (8) uma acusação contra Shuwei Shao, dono de uma empresa chinesa de eletrônicos, por ajudar a desviar servidores com chips da Nvidia para a Megaspeed, segundo o TechCrunch e o Tom's Hardware.",
+     "pq": "É a primeira acusação a ligar diretamente a Megaspeed ao esquema, segundo o Tom's Hardware. No mesmo dia, o Congresso dos EUA publicou texto que proíbe por 18 meses a venda de chips Blackwell à China, segundo a Reuters.",
+     "fontes": [
+      {
+       "t": "TechCrunch",
+       "u": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"
+      },
+      {
+       "t": "Tom's Hardware",
+       "u": "https://www.tomshardware.com/tech-industry/big-tech/chinese-electronics-ceo-indicted-over-claims-he-worked-with-megaspeed-to-finance-nvidia-chip-smuggling-unsealed-indictment-the-first-to-directly-allege-megaspeed-involved-in-export-control-dodging"
+      },
+      {
+       "t": "Reuters, via Forth",
+       "u": "https://www.forth.news/articles/ChqSacx3f5zYFh6z9ey3n"
+      }
+     ],
+     "completa": {
+      "fina": "\"Este caso mostra até onde o governo chinês está disposto a ir\", disse Roman Rozhavsky, diretor-assistente de contrainteligência do FBI, segundo o TechCrunch.",
+      "atualizada": "9 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "A nova versão da acusação inclui Shao ao lado de Yih-Shyan Liaw e Ruei-Tsang Chang, acusados em março. Segundo a promotoria, eles compraram cerca de US$ 2,5 bilhões em equipamentos de servidor, com chips B200 e H200 da Nvidia, para revender à Megaspeed, empresa que atuaria para clientes na China, segundo o TechCrunch. A acusação não aponta crime de nenhum funcionário da Nvidia ou da Megaspeed.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "Acusações:",
+          "t": "violação da lei de controle de exportações, conspiração para contrabando e conspiração para fraudar os EUA, segundo o TechCrunch."
+         },
+         {
+          "b": "Quando:",
+          "t": "o esquema teria começado depois que a Nvidia suspendeu as vendas à Megaspeed, em fevereiro de 2025, e seguido durante aquele ano, segundo o TechCrunch."
+         },
+         {
+          "b": "Situação dos réus:",
+          "t": "dos dois acusados em março, um está foragido e o outro se declarou culpado, segundo o Tom's Hardware."
+         },
+         {
+          "b": "Megaspeed:",
+          "t": "está numa lista de restrições do governo americano e é investigada criminalmente, segundo o Tom's Hardware."
+         }
+        ]
+       },
+       {
+        "h": "O Congresso",
+        "p": [
+         "A versão final da lei anual de defesa dos EUA, publicada na terça, proíbe por 18 meses a venda à China dos chips Blackwell, os mais avançados da Nvidia, e exige formas de rastrear os chips exportados, segundo a Reuters. O texto ainda precisa ser votado nas duas Casas. O presidente da Nvidia, Jensen Huang, depõe no Congresso na quinta (10), segundo a Reuters."
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "FBI:",
+          "t": "Rozhavsky disse que a acusação revela a suposta participação de Shao numa conspiração bilionária, segundo o TechCrunch."
+         },
+         {
+          "b": "Promotoria:",
+          "t": "segundo a acusação, Liaw mandou a Shao a reportagem do New York Times de outubro de 2025 sobre a Megaspeed, e Shao respondeu com um emoji chorando, segundo o TechCrunch."
+         },
+         {
+          "b": "China:",
+          "t": "nega ligação com Alice Huang, ex-executiva da Megaspeed, e com qualquer plano para influenciar Jensen Huang, segundo o Tom's Hardware."
+         },
+         {
+          "b": "Nvidia:",
+          "t": "criou um comitê de segurança nacional e controle de exportações, segundo o Tom's Hardware. Parlamentares acusam Jensen Huang de fechar os olhos ao problema."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Qual é a empresa de Shao; a acusação não diz, segundo o Tom's Hardware.",
+         "Se a dona não identificada citada na acusação é Alice Huang, como sugere o Tom's Hardware.",
+         "Se a proibição dos chips Blackwell passa no Congresso como está."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "Shao vai responder à acusação na Justiça federal em Nova York. O TechCrunch prevê mais escrutínio sobre a relação de Jensen Huang com Alice Huang, ex-executiva da Megaspeed, antes do depoimento de quinta."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "TechCrunch",
+        "u": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"
+       },
+       {
+        "t": "Tom's Hardware",
+        "u": "https://www.tomshardware.com/tech-industry/big-tech/chinese-electronics-ceo-indicted-over-claims-he-worked-with-megaspeed-to-finance-nvidia-chip-smuggling-unsealed-indictment-the-first-to-directly-allege-megaspeed-involved-in-export-control-dodging"
+       },
+       {
+        "t": "Reuters, via Forth",
+        "u": "https://www.forth.news/articles/ChqSacx3f5zYFh6z9ey3n"
+       }
+      ]
+     }
+    },
+    {
+     "id": "i2",
+     "selo": "Checada",
+     "titulo": "Anthropic proíbe uso do Claude para quebrar criptografia amplamente usada",
+     "contexto": "modelos-de-ia-de-fronteira",
+     "texto": "A Anthropic mudou na terça (8) sua política de uso para proibir que o Claude seja usado para criar métodos novos ou melhores de quebrar a criptografia amplamente usada, segundo o TechCrunch e o The Register.",
+     "pq": "Criptografia protege senhas, bancos e mensagens. A mudança vem depois de um alerta da NSA, agência de inteligência dos EUA, para a adoção de criptografia resistente a computadores quânticos.",
+     "fontes": [
+      {
+       "t": "TechCrunch",
+       "u": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+      },
+      {
+       "t": "The Register",
+       "u": "https://www.theregister.com/ai-and-ml/2026/12/08/anthropic-forbids-claude-from-being-used-to-conjure-hostile-math/5315434"
+      }
+     ],
+     "completa": {
+      "fina": "\"Na melhor das hipóteses, essa política compra um atraso breve e em grande parte simbólico\", disse o pesquisador independente Lukasz Olejnik ao The Register.",
+      "atualizada": "9 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "As novas travas valem para os modelos Mythos 5.2, Opus 5.5 e Fable 5.2 e para todos os usuários, inclusive os do programa de verificação para pesquisa em segurança, segundo o TechCrunch. A empresa avisou que a regra pode barrar algum trabalho legítimo, como pesquisa matemática próxima da criptografia, segundo o TechCrunch.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "O que continua permitido:",
+          "t": "aprender sobre trabalhos publicados e explicá-los, implementar criptografia, criar novos sistemas de cifragem e fazer pesquisa matemática sem relação com ataques, segundo o The Register."
+         },
+         {
+          "b": "O que já era proibido:",
+          "t": "ataques a sistemas sem autorização, que já estavam cobertos por regras mais amplas, segundo o The Register."
+         },
+         {
+          "b": "A origem:",
+          "t": "a Anthropic descobriu em outubro uma vulnerabilidade na criptografia de curvas elípticas, e a OpenAI a reproduziu no mês seguinte, segundo o TechCrunch, que cita o New York Times."
+         }
+        ]
+       },
+       {
+        "h": "A sequência",
+        "p": [
+         "A NSA publicou um alerta pedindo a adoção imediata de criptografia pós-quântica; o TechCrunch data o alerta de 2 de dezembro, e o The Register, de 1º de dezembro. Depois, nove empresas, entre elas a Anthropic, assinaram uma declaração apoiando as recomendações, segundo o The Register. Em 5 de dezembro, a Anthropic e a OpenAI disseram em nota conjunta que suas pesquisas em criptografia tinham preocupado agências federais, segundo o TechCrunch."
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Anthropic, na atualização:",
+          "t": "as travas cobrem \"pesquisa voltada a encontrar novas formas de quebrar criptografia amplamente usada\", segundo o TechCrunch."
+         },
+         {
+          "b": "Matthew Green, professor da Universidade Johns Hopkins:",
+          "t": "publicou um teste em que o Claude Fable 5.2 recusou pedidos sobre criptografia; o GPT-6.2 Astra, da OpenAI, recusou menos, e o Gemini 4 Carbon, do Google, quase nenhum, segundo o The Register."
+         },
+         {
+          "b": "Lukasz Olejnik, pesquisador independente:",
+          "t": "vê na regra um atraso breve e simbólico, segundo o The Register."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Se OpenAI e Google vão adotar regras parecidas.",
+         "Como a empresa vai distinguir pesquisa legítima de tentativa de ataque.",
+         "Qual vulnerabilidade exata foi encontrada em outubro e se ela já foi corrigida nos sistemas em uso.",
+         "Se outras agências do governo americano, além da NSA, vão cobrar mudanças das empresas de IA."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "A regra já está em vigor. A transição para criptografia pós-quântica, recomendada pela NSA, depende de governos e empresas trocarem seus sistemas, o que as reportagens não detalham."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "TechCrunch",
+        "u": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+       },
+       {
+        "t": "The Register",
+        "u": "https://www.theregister.com/ai-and-ml/2026/12/08/anthropic-forbids-claude-from-being-used-to-conjure-hostile-math/5315434"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "numero": {
+  "valor": "50 a 49",
+  "texto": "foi o placar no Senado dos EUA que rejeitou a tentativa de barrar o acordo nuclear civil com a Arábia Saudita, segundo a Reuters.",
+  "fontes": [
+   {
+    "t": "Reuters, via Forth",
+    "u": "https://www.forth.news/articles/ChqAZpecPffpzzVxwN2rP"
+   }
+  ]
+ },
+ "fechar": {
+  "texto": "O Senado dos EUA divulgou o texto de uma lei provisória de gastos para evitar a paralisação do governo, prevista para a meia-noite de sábado (12) se nada for aprovado, segundo a Reuters.",
+  "fontes": [
+   {
+    "t": "Reuters, via Forth",
+    "u": "https://www.forth.news/articles/ChqPXm3n49uAw56JNiAf1"
+   }
+  ]
+ },
+ "corrigimos": [],
+ "transp": "O Contexto é escrito por inteligência artificial, com o Claude, da Anthropic. Nenhuma pessoa escreve as notas; toda edição passa por checagem, pela Ouvidoria e pela revisão final do editor-chefe, todos agentes de IA, antes de sair. Uma pessoa acompanha o Contexto como leitora e manda correções. Aviso de conflito de interesse: esta edição cita a Anthropic, que faz o Claude, usado pelo Contexto, e suas concorrentes OpenAI e Google.",
+ "parecer": {
+  "veredito": "Aprovada",
+  "detalhe": "com ressalvas",
+  "resumo": "A edição passa no teste do espelho, mas Brasil tem uma nota só e Mundo, duas: a votação da maioridade penal e os ministérios de Lula não tinham resultado confirmado por duas fontes até a madrugada. O ataque a Riad tem duas fontes, mas uma delas é um resumo ao vivo sem horário.",
+  "pontos": [
+   "Brasil 1: três veículos, um deles reproduzindo O Globo; a nota registra os valores arredondados e diz que o relatório de Cajado não estava confirmado.",
+   "Mundo 1: horários de posse divergentes, 13h30 e 14h, ficam explícitos; a fala de Netanyahu aparece entre aspas.",
+   "Mundo 2: a Reuters e o Times of Israel, que cita a AFP; a nota diz que o governo saudita não nomeou o prédio.",
+   "Inovação 1: TechCrunch e Tom's Hardware partem do mesmo documento da promotoria; a parte do Congresso vem só da Reuters e está atribuída.",
+   "Inovação 2: aviso de conflito por tratar da Anthropic e citar OpenAI e Google; a nota traz uma crítica à regra e registra a divergência de data do alerta da NSA."
+  ],
+  "equilibrio": "Brasil: Motta, senador do MDB e deputados do centro, sem fala do governo no dia. Mundo: Kahana, Eisenkot, Judaísmo Unido da Torá, deputado do Yashar, Netanyahu e Ben-Gvir; coalizão saudita, sem fala dos houthis. Inovação: FBI, China, Nvidia; Anthropic, professor e pesquisador crítico.",
+  "foraDaEdicao": [
+   "Maioridade penal na comissão especial da Câmara: o resultado da votação de terça não apareceu nas páginas abertas.",
+   "Ministérios de Lula: só dois nomes confirmados oficialmente, sem novidade no dia.",
+   "Fim do TPS para venezuelanos nos EUA: as reportagens abertas eram de janeiro, não de agora.",
+   "Iraque e as milícias Kataib Hezbollah, entrevista de Zelensky e ataque em Zaporíjia: só a Reuters.",
+   "Samsung compra a Modexus e o Google lança o Nano Banana 3: sem tempo para abrir duas fontes."
+  ]
+ },
+ "editorChefe": {
+  "decisao": "aprovada",
+  "ajustes": [
+   "Manchete: Motta escolhe relator e diz que o Congresso pode ampliar o ajuste fiscal.",
+   "Essencial com o pacote fiscal, o voto em Israel e a acusação sobre chips.",
+   "Brasil com uma nota só, registrado pela Ouvidoria.",
+   "Placar do acordo nuclear saudita no Número e prazo da paralisação nos EUA no Fechar."
+  ]
+ },
+ "geradaEm": "2026-12-09T07:40:39Z"
+}
