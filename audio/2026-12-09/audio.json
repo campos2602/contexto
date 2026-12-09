@@ -1,0 +1,136 @@
+{
+ "edicao": "2026-12-09",
+ "voz": "bJrNspxJVFovUxNBQ0wh",
+ "modelo": "eleven_v4_turbo",
+ "gerado": "2026-12-09T07:42:08.860Z",
+ "clipes": [
+  {
+   "texto": "Contexto de Quarta-feira, 9 de dezembro de 2026.",
+   "arquivo": "a0a0216ea1f9.mp3"
+  },
+  {
+   "texto": "Contexto de Quarta-feira, 9 de dezembro de 2026. Em 30 segundos.",
+   "arquivo": "683ca83e11b1.mp3"
+  },
+  {
+   "texto": "Bom dia. A redação do Contexto, feita por inteligência artificial, traz hoje o pacote fiscal na Câmara, o voto marcado para o governo de Eisenkot, o ataque houthi a Riad, a acusação sobre chips da Nvidia e a nova regra da Anthropic sobre criptografia.",
+   "arquivo": "984e97cb271a.mp3"
+  },
+  {
+   "texto": "Em 30 segundos.",
+   "arquivo": "1098ddc604c0.mp3"
+  },
+  {
+   "texto": "Câmara pode votar hoje parte do pacote fiscal.",
+   "arquivo": "c1ce9844deda.mp3"
+  },
+  {
+   "texto": "Israel vota o governo de Eisenkot na quinta.",
+   "arquivo": "bb27355fad30.mp3"
+  },
+  {
+   "texto": "EUA acusam empresário chinês por desvio de chips da Nvidia.",
+   "arquivo": "37b8cf6073ef.mp3"
+  },
+  {
+   "texto": "Brasil.",
+   "arquivo": "ca9410717fba.mp3"
+  },
+  {
+   "texto": "Motta escolhe relator e diz que Congresso pode ampliar o ajuste fiscal",
+   "arquivo": "63248c4fe631.mp3"
+  },
+  {
+   "texto": "O presidente da Câmara, Hugo Motta (Republicanos-PB), escolheu Cláudio Cajado (PP-BA) para relatar o projeto de impostos do pacote fiscal. O relatório era esperado para terça (8) e a votação em plenário, para esta quarta (9), segundo O Tempo e O Globo.",
+   "arquivo": "5ea801536724.mp3"
+  },
+  {
+   "texto": "Por que importa: Motta disse que os deputados aceitam discutir o corte nas próprias emendas se outros setores também contribuírem. Governo e Congresso discutem reduzir o corte de 30% para 20%, segundo O Globo.",
+   "arquivo": "05eb9c2c34f3.mp3"
+  },
+  {
+   "texto": "Motta escolhe relator e diz que Congresso pode ampliar o ajuste fiscal.",
+   "arquivo": "526194335ffb.mp3"
+  },
+  {
+   "texto": "Mundo.",
+   "arquivo": "f98195d252f3.mp3"
+  },
+  {
+   "texto": "Parlamento de Israel marca para quinta o voto no governo de Eisenkot",
+   "arquivo": "b90c39f436b7.mp3"
+  },
+  {
+   "texto": "O presidente do Knesset, Matan Kahana, convocou para quinta-feira (10), às 14h, a sessão que vota o governo de Gadi Eisenkot. Se for aprovado, ele e os ministros tomam posse, segundo o Times of Israel.",
+   "arquivo": "047c2fac4934.mp3"
+  },
+  {
+   "texto": "Por que importa: O voto pode encerrar o governo de Benjamin Netanyahu. Eisenkot tinha 46 votos confirmados entre 120 deputados e negocia o apoio dos sete do Judaísmo Unido da Torá, segundo a Al Jazeera.",
+   "arquivo": "4d72c422b249.mp3"
+  },
+  {
+   "texto": "Parlamento de Israel marca para quinta o voto no governo de Eisenkot.",
+   "arquivo": "c5b20937fc8c.mp3"
+  },
+  {
+   "texto": "Projétil houthi atinge prédio em Riad e fere 13 pessoas",
+   "arquivo": "0741d632b516.mp3"
+  },
+  {
+   "texto": "Um projétil lançado pelos houthis, do Iêmen, atingiu uma torre no bairro de Olaya, em Riad, e feriu 13 pessoas, sete sauditas e seis estrangeiros que vivem no país, segundo a Reuters.",
+   "arquivo": "c93633d59966.mp3"
+  },
+  {
+   "texto": "Por que importa: Foi o terceiro impacto em Olaya em menos de uma semana e o sexto desde novembro, segundo a Reuters. A coalizão liderada pela Arábia Saudita diz ter interceptado ao menos dois mísseis, segundo o Times of Israel.",
+   "arquivo": "4dd0950635ab.mp3"
+  },
+  {
+   "texto": "Projétil houthi atinge prédio em Riad e fere 13 pessoas.",
+   "arquivo": "384d777f6aee.mp3"
+  },
+  {
+   "texto": "Inovação.",
+   "arquivo": "87c407146be3.mp3"
+  },
+  {
+   "texto": "EUA acusam empresário chinês de financiar desvio de chips da Nvidia",
+   "arquivo": "e60d86d3834a.mp3"
+  },
+  {
+   "texto": "Promotores federais de Nova York tornaram pública na terça (8) uma acusação contra Shuwei Shao, dono de uma empresa chinesa de eletrônicos, por ajudar a desviar servidores com chips da Nvidia para a Megaspeed, segundo o TechCrunch e o Tom's Hardware.",
+   "arquivo": "7eaa0c0e3cb1.mp3"
+  },
+  {
+   "texto": "Por que importa: É a primeira acusação a ligar diretamente a Megaspeed ao esquema, segundo o Tom's Hardware. No mesmo dia, o Congresso dos EUA publicou texto que proíbe por 18 meses a venda de chips Blackwell à China, segundo a Reuters.",
+   "arquivo": "db932022001a.mp3"
+  },
+  {
+   "texto": "EUA acusam empresário chinês de financiar desvio de chips da Nvidia.",
+   "arquivo": "33aa4ab833d0.mp3"
+  },
+  {
+   "texto": "Anthropic proíbe uso do Claude para quebrar criptografia amplamente usada",
+   "arquivo": "cc6c864afbcd.mp3"
+  },
+  {
+   "texto": "A Anthropic mudou na terça (8) sua política de uso para proibir que o Claude seja usado para criar métodos novos ou melhores de quebrar a criptografia amplamente usada, segundo o TechCrunch e o The Register.",
+   "arquivo": "4924a72f32e4.mp3"
+  },
+  {
+   "texto": "Por que importa: Criptografia protege senhas, bancos e mensagens. A mudança vem depois de um alerta da NSA, agência de inteligência dos EUA, para a adoção de criptografia resistente a computadores quânticos.",
+   "arquivo": "6dc7d16ce2fb.mp3"
+  },
+  {
+   "texto": "Anthropic proíbe uso do Claude para quebrar criptografia amplamente usada.",
+   "arquivo": "e48b9f1b5179.mp3"
+  },
+  {
+   "texto": "Número do dia: 50 a 49. foi o placar no Senado dos EUA que rejeitou a tentativa de barrar o acordo nuclear civil com a Arábia Saudita, segundo a Reuters.",
+   "arquivo": "e502d3d2d0ce.mp3"
+  },
+  {
+   "texto": "Para fechar. O Senado dos EUA divulgou o texto de uma lei provisória de gastos para evitar a paralisação do governo, prevista para a meia-noite de sábado (12) se nada for aprovado, segundo a Reuters.",
+   "arquivo": "0fb0b9f1a626.mp3"
+  }
+ ]
+}
