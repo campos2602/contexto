@@ -1,6 +1,6 @@
 {
  "titulo": "Maioridade penal: a proposta de punir como adultos jovens de 16 anos",
- "atualizado": "11 nov 2026",
+ "atualizado": "10 dez 2026",
  "selo": "Checado",
  "frase": "Pela Constituição, menores de 18 anos não respondem ao Código Penal, e sim ao Estatuto da Criança e do Adolescente. A Proposta de Emenda à Constituição 32/2015, em análise numa comissão especial da Câmara, reduz essa idade para 16 anos.",
  "linha": [
@@ -25,12 +25,12 @@
    "t": "Na primeira audiência, o Ministério da Justiça aceita reduzir a maioridade penal só para crimes hediondos. O relator anuncia parecer favorável e diz que Hugo Motta prometeu votar no plenário na primeira semana de dezembro."
   },
   {
-   "d": "Primeira semana de dezembro de 2026",
-   "t": "Votação prevista no plenário da Câmara, segundo o relator."
+   "d": "2 de dezembro de 2026",
+   "t": "Um pedido de vista coletivo adia a votação do parecer de Mendonça Filho, que reduz a idade penal para 16 anos em todos os crimes, segundo a Gazeta do Povo."
   },
   {
-   "d": "Fim de novembro de 2026",
-   "t": "Prazo do relator, Mendonça Filho (PL-PE), para apresentar o parecer."
+   "d": "8 de dezembro de 2026",
+   "t": "A comissão especial aprova o parecer por 22 votos a 7; a votação no plenário, prevista para 9 de dezembro, é adiada, segundo a Agência Brasil e o GCMais."
   }
  ],
  "termos": [
@@ -108,9 +108,9 @@
   }
  ],
  "observar": [
-  "A segunda audiência, em 11 de novembro.",
-  "Se o parecer limita a redução a crimes hediondos.",
-  "A votação na comissão, até o fim de novembro, e no plenário, em dezembro.",
+  "A reunião de líderes de 15 de dezembro, que pode marcar a votação no plenário.",
+  "Se o plenário reúne 308 votos em dois turnos.",
+  "Se o Senado mantém a redução para todos os crimes ou só para hediondos.",
   "Se a mudança chega ao Supremo como possível cláusula pétrea."
  ],
  "fontes": [
@@ -133,6 +133,22 @@
   {
    "t": "Diário do Pará: governo defende redução para crimes hediondos",
    "u": "https://diariodopara.com.br/noticias/brasil/governo-defende-reducao-da-maioridade-penal-para-16-anos-em-crimes-hediondos"
+  },
+  {
+   "t": "Agência Brasil",
+   "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/comissao-aprova-reducao-da-maioridade-penal-para-16-anos"
+  },
+  {
+   "t": "GCMais",
+   "u": "https://gcmais.com.br/noticias/2026/12/09/pec-que-reduz-maioridade-penal-para-16-anos-avanca-na-camara-entenda-o-que-falta"
+  },
+  {
+   "t": "Gazeta do Povo",
+   "u": "https://www.gazetadopovo.com.br/republica/comissao-da-camara-adia-votacao-da-pec-que-reduz-maioridade-penal/"
+  },
+  {
+   "t": "Migalhas",
+   "u": "https://www.migalhas.com.br/quentes/470128/reducao-da-maioridade-penal-entenda-o-que-esta-em-jogo"
   }
  ]
 }

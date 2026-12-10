@@ -1,13 +1,9 @@
 {
  "titulo": "Leis que limitam redes sociais para crianças e adolescentes",
- "atualizado": "11 nov 2026",
+ "atualizado": "10 dez 2026",
  "selo": "Checado",
  "frase": "Governos tentam restringir recursos das redes sociais considerados viciantes para menores, como feeds personalizados e reprodução automática. Na Califórnia, Google, Meta e TikTok foram à Justiça contra a lei AB 1709, que vale a partir de janeiro de 2027. Aviso de conflito de interesse: o Contexto é escrito com o Claude, da Anthropic, empresa de inteligência artificial que concorre com Google, Meta e outras citadas nesta nota.",
  "linha": [
-  {
-   "d": "2024",
-   "t": "A Califórnia aprova a SB 976, que restringe feeds personalizados para menores de 18 anos sem consentimento dos pais. Meta, TikTok e Google contestam a lei na Justiça."
-  },
   {
    "d": "Agosto de 2026",
    "t": "Um juiz federal nega suspender a parte da SB 976 sobre feeds personalizados enquanto os recursos andam, segundo o Colombia One."
@@ -27,6 +23,14 @@
   {
    "d": "9 de novembro de 2026",
    "t": "A Meta leva a todo o mundo, no Instagram, a IA que estima idade e põe em contas de adolescente usuários que parecem ter de 13 a 17 anos. No Brasil, a tecnologia já era usada."
+  },
+  {
+   "d": "10 de dezembro de 2025",
+   "t": "Entra em vigor na Austrália a primeira proibição nacional de redes sociais para menores de 16 anos, que cobre inicialmente dez plataformas, segundo a SBS News."
+  },
+  {
+   "d": "10 de dezembro de 2026",
+   "t": "A proibição australiana faz um ano: o uso de contas por menores caiu de 49% para 42% em seis meses, e o TikTok recebe a primeira multa, segundo a Reuters."
   },
   {
    "d": "1º de janeiro de 2027",
@@ -98,8 +102,8 @@
  "observar": [
   "Se a Justiça suspende a AB 1709 antes de 1º de janeiro de 2027.",
   "O julgamento dos recursos contra a SB 976.",
-  "Como as plataformas mudam as contas de adolescentes.",
-  "Aviso de conflito de interesse: o Contexto é escrito com o Claude, da Anthropic, empresa de inteligência artificial que concorre com Google, Meta e outras citadas nesta nota."
+  "As ações contra a lei australiana na Suprema Corte do país.",
+  "A proibição do Reino Unido, prevista para maio de 2027."
  ],
  "fontes": [
   {
@@ -117,6 +121,14 @@
   {
    "t": "Meta: proteções das contas de adolescente",
    "u": "https://about.fb.com/br/news/2026/11/expandindo-as-protecoes-das-contas-de-adolescente-para-jovens-de-todo-o-mundo/"
+  },
+  {
+   "t": "Reuters, via Forth",
+   "u": "https://www.forth.news/articles/ChsTFdVtiXvmUcFr9Uaro"
+  },
+  {
+   "t": "SBS News",
+   "u": "https://www.sbs.com.au/news/article/one-year-on-australias-social-media-ban-faces-its-biggest-test/pblq7fjdv"
   }
  ]
 }

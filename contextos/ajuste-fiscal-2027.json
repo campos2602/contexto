@@ -1,13 +1,9 @@
 {
  "titulo": "Ajuste fiscal de 2027: o pacote para equilibrar as contas",
- "atualizado": "9 dez 2026",
+ "atualizado": "10 dez 2026",
  "selo": "Checado",
  "frase": "Depois da reeleição, com o dólar em alta e a dívida pública em crescimento, o governo Lula enviou ao Congresso em 11 de novembro de 2026 um projeto com cortes de gastos e de benefícios fiscais de R$ 50 bilhões a R$ 60 bilhões para cumprir a meta de 2027.",
  "linha": [
-  {
-   "d": "23 de novembro de 2026",
-   "t": "A Câmara aprova o ajuste por 353 votos a 128, sem mudar o texto do Senado; o projeto vai à sanção, segundo o Metrópoles e a Jovem Pan."
-  },
   {
    "d": "24 de novembro de 2026",
    "t": "Lula sanciona a Lei Complementar 239/2026, que já entra em vigor; parte das medidas vale a partir de 2027, segundo o Congresso em Foco."
@@ -31,6 +27,10 @@
   {
    "d": "8 de dezembro de 2026",
    "t": "Hugo Motta escolhe Cláudio Cajado para relatar o projeto de impostos e diz que o Congresso pode ampliar o pacote; governo e Congresso discutem cortar 20% das emendas, em vez de 30%, segundo O Tempo e O Globo."
+  },
+  {
+   "d": "9 de dezembro de 2026",
+   "t": "A Câmara aprova por 361 a 122 o projeto que sobe a CSLL dos bancos para 25% e cria a Cide-Digital de 5%; o Senado adia a votação da PEC dos gastos para 10 de dezembro, segundo o Estadão Conteúdo e a CartaCapital."
   },
   {
    "d": "2030",
@@ -96,9 +96,10 @@
   }
  ],
  "observar": [
-  "A votação do projeto de impostos na Câmara.",
-  "A votação da PEC no Senado, prevista para esta semana.",
-  "Qual percentual de corte nas emendas entra no texto final."
+  "A votação da PEC no Senado, em 10 de dezembro.",
+  "A análise do projeto de impostos pelo Senado.",
+  "Qual percentual de corte nas emendas entra no texto final.",
+  "O recesso do Congresso, em 21 de dezembro."
  ],
  "fontes": [
   {
@@ -244,6 +245,18 @@
   {
    "t": "Agência O Globo, via Tribuna do Sertão",
    "u": "https://www.tribunadosertao.com.br/financas/2026/12/08/1040094-congresso-e-governo-discutem-corte-de-20-nas-emendas-em-novo-pacote-fiscal"
+  },
+  {
+   "t": "Estadão Conteúdo, via O Sul",
+   "u": "https://www.osul.com.br/camara-dos-deputados-aprova-projeto-de-ajuste-fiscal-que-tributa-bancos-e-big-techs/"
+  },
+  {
+   "t": "CartaCapital",
+   "u": "https://www.cartacapital.com.br/politica/senado-adia-votacao-da-pec-que-limita-crescimento-dos-gastos-publicos/"
+  },
+  {
+   "t": "Agência Brasil, via Paladino da Verdade",
+   "u": "https://paladinodaverdade.com.br/2026/12/09/camara-aprova-projeto-de-pacote-fiscal-do-governo/"
   }
  ],
  "historia": [

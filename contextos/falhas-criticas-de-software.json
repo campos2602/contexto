@@ -1,6 +1,6 @@
 {
  "titulo": "Falhas críticas em software usado no mundo todo",
- "atualizado": "28 nov 2026",
+ "atualizado": "10 dez 2026",
  "selo": "Checada",
  "frase": "Alguns programas estão por trás de milhões de sistemas, como o Java. Quando aparece uma falha grave num deles, empresas e governos precisam atualizar tudo às pressas, antes que criminosos a explorem.",
  "historia": [
@@ -11,10 +11,6 @@
   "A resposta segue um roteiro conhecido: o fornecedor publica a correção, empresas de segurança criam regras de bloqueio e equipes de tecnologia correm para atualizar e reiniciar serviços. Até 17 de novembro, não havia sinais de exploração, segundo a Cloudflare. A Calif diz que vai publicar os detalhes técnicos depois da correção, o que costuma aumentar a pressão para atualizar. A mesma lógica vale para serviços de IA: em 22 de novembro, o OpenRouter retirou três fornecedores depois que a Dragos achou invasores lendo pedidos de usuários e roubando chaves, segundo o The Hacker News. Em 27 de novembro, a Reuters informou que hackers chegaram ao painel de controle da Cloud One, plataforma de nuvem da Força Aérea dos EUA, por uma vulnerabilidade que pode estar em programas usados por outras organizações, segundo o SiliconANGLE. A Força Aérea suspendeu atualizações, o que impede corrigir outras falhas."
  ],
  "linha": [
-  {
-   "d": "2021",
-   "t": "Sai o OpenJDK 17.0.6, primeira versão afetada pela Java4Shell, segundo a Semgrep."
-  },
   {
    "d": "Novembro de 2026",
    "t": "A Calif encontra e relata a falha no decodificador de Base64 do Java."
@@ -42,6 +38,10 @@
   {
    "d": "27 de novembro de 2026",
    "t": "Hackers usam uma falha de software para invadir a Cloud One, plataforma de nuvem da Força Aérea dos EUA, segundo a Reuters, citada pelo SiliconANGLE."
+  },
+  {
+   "d": "9 de dezembro de 2026",
+   "t": "A NemesIIS, falha no servidor web IIS da Microsoft, é explorada horas depois da correção; a Huntress conta 1.579 servidores invadidos em 36 horas, segundo o The Register e o Cybersecurity Dive."
   }
  ],
  "termos": [
@@ -111,9 +111,9 @@
   }
  ],
  "observar": [
-  "Se a Java4Shell passa a ser explorada por criminosos.",
-  "A investigação da invasão à Cloud One e se a falha usada está em programas de outras organizações.",
-  "As versões corrigidas de outros fornecedores de Java."
+  "Quem está por trás dos ataques à NemesIIS.",
+  "Se aplicações de outras empresas que usam o ASP.NET também ficam expostas.",
+  "Se a Java4Shell passa a ser explorada por criminosos."
  ],
  "fontes": [
   {
@@ -139,6 +139,14 @@
   {
    "t": "Security Affairs: Cloud One",
    "u": "https://securityaffairs.com/204136/security/air-force-cloud-one-breach-updates-blocked-migration-paused-scope-unknown.html"
+  },
+  {
+   "t": "The Register",
+   "u": "https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704"
+  },
+  {
+   "t": "Cybersecurity Dive",
+   "u": "https://www.cybersecuritydive.com/news/attackers-critical-microsoft-vulnerability-hours-disclosure/876837/"
   }
  ]
 }

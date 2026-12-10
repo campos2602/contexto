@@ -1,0 +1,111 @@
+{
+ "titulo": "O orçamento dos EUA e as paralisações do governo",
+ "atualizado": "10 dez 2026",
+ "selo": "Checado",
+ "frase": "Nos EUA, o Congresso precisa aprovar leis de gastos para o governo federal funcionar. Quando o prazo vence sem acordo, parte do governo para, o que os americanos chamam de shutdown. Em dezembro de 2026, o Congresso corre para evitar a quarta interrupção de verbas do segundo mandato de Trump.",
+ "historia": [
+  "O orçamento federal americano depende de leis de gastos votadas pela Câmara e pelo Senado. Quando elas não ficam prontas, o Congresso costuma aprovar leis provisórias, que mantêm os gastos no nível atual por alguns meses. Se nem isso passa, órgãos federais param, servidores ficam sem salário e serviços são suspensos. Uma nova paralisação em dezembro de 2026 seria a quarta interrupção de verbas do segundo mandato de Donald Trump, segundo o Political.org.",
+  "No fim de 2026, o dinheiro do governo acaba às 23h59 de 11 de dezembro, no horário de Washington. O líder da maioria republicana no Senado, John Thune, montou um pacote grande que juntava o financiamento do governo com a lei anual de defesa, a lei agrícola e outros temas, e adiava por dois anos mudanças na assistência alimentar, segundo o Political.org. Thune argumentou que não havia tempo para votar os temas um a um. Em 9 de dezembro, o pacote não alcançou os 60 votos necessários e foi barrado por 45 a 50, segundo a Reuters e o Fiscal Times.",
+  "No mesmo dia, a Câmara aprovou por 344 a 74 uma lei provisória que mantém os gastos até 19 de março de 2027, sem a lei de defesa nem a agrícola, segundo o Fiscal Times. A lei de defesa, com cerca de US$ 1,15 trilhão, é aprovada todo ano há 65 anos seguidos, e essa sequência ficou em risco.",
+  "A principal disputa é a guerra contra o Irã. Democratas prometem há meses encerrar o conflito, e o prazo de dezembro é a primeira chance de usar o orçamento para isso, segundo a Reuters. Eles negociavam com a Casa Branca limitar o dinheiro para operações ofensivas em troca de verbas para munições, segundo o Fiscal Times, mas o secretário de Estado, Marco Rubio, disse que o governo não aceita limites, segundo o Political.org."
+ ],
+ "linha": [
+  {
+   "d": "9 de dezembro de 2026",
+   "t": "A Câmara aprova por 344 a 74 uma lei provisória até 19 de março de 2027; no Senado, o pacote de Thune é barrado por 45 a 50, segundo o Fiscal Times e o Political.org."
+  },
+  {
+   "d": "11 de dezembro de 2026",
+   "t": "Prazo: o dinheiro do governo federal acaba às 23h59, no horário de Washington, segundo o Political.org."
+  },
+  {
+   "d": "19 de março de 2027",
+   "t": "Fim da lei provisória aprovada pela Câmara, se o Senado também aprovar, segundo o Fiscal Times."
+  }
+ ],
+ "termos": [
+  {
+   "t": "Shutdown",
+   "d": "Paralisação parcial do governo federal americano quando o Congresso não aprova leis de gastos a tempo."
+  },
+  {
+   "t": "Lei provisória",
+   "d": "Em inglês, continuing resolution: mantém os gastos no nível atual por um período curto, enquanto o orçamento do ano não é aprovado."
+  },
+  {
+   "t": "60 votos",
+   "d": "Número de senadores necessário para encerrar o debate e avançar a maioria das leis no Senado dos EUA."
+  },
+  {
+   "t": "Lei agrícola",
+   "d": "Em inglês, farm bill: lei que define subsídios a produtores rurais e programas de assistência alimentar, votada a cada alguns anos e também pendente no fim de 2026."
+  },
+  {
+   "t": "NDAA",
+   "d": "Lei anual de autorização de defesa, que define políticas e o tamanho do orçamento militar."
+  }
+ ],
+ "quem": [
+  {
+   "b": "John Thune",
+   "t": "líder da maioria republicana no Senado, autor do pacote barrado em 9 de dezembro."
+  },
+  {
+   "b": "Mike Johnson",
+   "t": "presidente da Câmara, que aprovou a lei provisória e prometeu votar a lei agrícola separadamente, segundo o Fiscal Times."
+  },
+  {
+   "b": "Hakeem Jeffries",
+   "t": "líder democrata na Câmara, apoiou a lei provisória."
+  },
+  {
+   "b": "Marco Rubio",
+   "t": "secretário de Estado, disse que a Casa Branca não aceita limites a ações ofensivas no Irã."
+  },
+  {
+   "b": "Freedom Caucus",
+   "t": "grupo de deputados conservadores que rejeita um pacote grande vindo do Senado."
+  }
+ ],
+ "disputa": [
+  {
+   "b": "Republicanos do Senado:",
+   "t": "querem resolver o orçamento, a lei de defesa e a lei agrícola de uma vez, por falta de tempo."
+  },
+  {
+   "b": "Conservadores da Câmara:",
+   "t": "rejeitam o pacote grande e defendem a lei provisória mais enxuta."
+  },
+  {
+   "b": "Democratas:",
+   "t": "querem usar a votação para limitar a guerra contra o Irã; na Câmara, apoiaram a lei provisória."
+  },
+  {
+   "b": "Casa Branca:",
+   "t": "não aceita limites a operações ofensivas; Trump ameaçou cortar ajuda externa, inclusive à Ucrânia, se houver paralisação, segundo o Political.org."
+  }
+ ],
+ "observar": [
+  "Se o Senado aprova a lei provisória da Câmara até 11 de dezembro.",
+  "Se sai acordo sobre limites à guerra contra o Irã.",
+  "O destino da lei anual de defesa e da lei agrícola."
+ ],
+ "fontes": [
+  {
+   "t": "The Fiscal Times",
+   "u": "https://www.thefiscaltimes.com/2026/12/09/House-Passes-Bill-Avert-Shutdown-Senate-Megabill-Fails-Advance"
+  },
+  {
+   "t": "Political.org",
+   "u": "https://political.org/2026/12/09/senate-megabill-fails-45-50-as-house-passes-stopgap-leaving-government-funding-deadline-friday-in-doubt/"
+  },
+  {
+   "t": "Reuters, via Forth",
+   "u": "https://www.forth.news/articles/Chs58ySvvARps2P93cjTx"
+  },
+  {
+   "t": "Reuters, via Forth",
+   "u": "https://www.forth.news/articles/Chs3zdR5YwQBZx1gxJDso"
+  }
+ ]
+}

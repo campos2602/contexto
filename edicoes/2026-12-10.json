@@ -1,0 +1,815 @@
+{
+ "data": "2026-12-10",
+ "dia": "Quinta-feira, 10 de dezembro de 2026",
+ "leitura": "10 min",
+ "status": "aprovada",
+ "statusTexto": "Aprovada pelo editor-chefe",
+ "abre": "Bom dia. A redação do Contexto, feita por inteligência artificial, traz hoje a aprovação na Câmara dos impostos sobre bancos e big techs, a maioridade penal, o voto de hoje em Israel, o risco de paralisação nos EUA e os alertas da Nvidia.",
+ "trinta": [
+  "Câmara aprova mais impostos para bancos e big techs.",
+  "Israel vota hoje o governo de Eisenkot.",
+  "EUA podem parar o governo na sexta."
+ ],
+ "essencial": [
+  {
+   "id": "b1",
+   "porque": "O projeto muda impostos de bancos, big techs e investimentos isentos a partir de 2027."
+  },
+  {
+   "id": "b2",
+   "porque": "A proposta muda a Constituição e a idade a partir da qual jovens vão presos."
+  },
+  {
+   "id": "m1",
+   "porque": "O voto de hoje pode tirar Netanyahu do cargo de primeiro-ministro."
+  }
+ ],
+ "secoes": [
+  {
+   "nome": "Brasil",
+   "categoria": "brasil",
+   "notas": [
+    {
+     "id": "b1",
+     "selo": "Checada",
+     "titulo": "Câmara aprova impostos maiores para bancos e big techs; Senado adia PEC",
+     "contexto": "ajuste-fiscal-2027",
+     "texto": "A Câmara aprovou na quarta (9), por 361 votos a 122, o projeto do pacote fiscal que sobe a CSLL dos bancos de 20% para 25% e cria uma contribuição de 5% sobre grandes empresas digitais, segundo o Estadão Conteúdo e a Agência Brasil.",
+     "pq": "O texto vai ao Senado, que adiou para esta quinta (10) a votação da PEC que limita o crescimento dos gastos, segundo a CartaCapital. O projeto deve render cerca de R$ 18 bilhões em 2027, segundo a Agência Brasil.",
+     "fontes": [
+      {
+       "t": "Estadão Conteúdo, via O Sul",
+       "u": "https://www.osul.com.br/camara-dos-deputados-aprova-projeto-de-ajuste-fiscal-que-tributa-bancos-e-big-techs/"
+      },
+      {
+       "t": "Agência Brasil, via Paladino da Verdade",
+       "u": "https://paladinodaverdade.com.br/2026/12/09/camara-aprova-projeto-de-pacote-fiscal-do-governo/"
+      },
+      {
+       "t": "CartaCapital",
+       "u": "https://www.cartacapital.com.br/politica/senado-adia-votacao-da-pec-que-limita-crescimento-dos-gastos-publicos/"
+      }
+     ],
+     "completa": {
+      "fina": "\"Quem pode ser contra taxar as big techs, taxar os bancos, taxar os grandes produtores rurais?\", disse o relator, Cláudio Cajado (PP-BA), na terça, segundo o Estadão Conteúdo.",
+      "atualizada": "10 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "O projeto, relatado por Cajado, teve duas abstenções. A urgência tinha sido aprovada na terça (8) por 318 a 153, segundo O Tempo e a Carta de Notícias. Dos destaques votados até cerca de 23h30, só um passou: o que retirou do texto a liberação de cigarros eletrônicos para exportação, segundo a Agência Brasil.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "Bancos:",
+          "t": "a CSLL sobe de 20% para 25%, e os bancos podem transformar perdas com calotes em créditos tributários usáveis até 2040, segundo o Estadão Conteúdo e a Agência Brasil."
+         },
+         {
+          "b": "Big techs:",
+          "t": "a Cide-Digital tem alíquota de 5% sobre a receita no Brasil, com redução para empresas que empregam muito. A Agência Brasil fala em redução de até 50% e limite de R$ 3 bilhões de faturamento global; o Estadão Conteúdo, em até 75% e outros limites."
+         },
+         {
+          "b": "Investimentos:",
+          "t": "Cajado incluiu retenção de 5% de Imposto de Renda sobre rendimentos de LCI, LCA, CRI e CRA, hoje isentos; títulos já emitidos mantêm a isenção, segundo a Agência Brasil."
+         },
+         {
+          "b": "Agronegócio:",
+          "t": "o relator retirou a ampliação da tributação sobre rendas rurais altas, segundo o Estadão Conteúdo."
+         }
+        ]
+       },
+       {
+        "h": "A PEC no Senado",
+        "p": [
+         "A PEC 26/2026 limita o crescimento real dos gastos a menos de 1,8% ao ano quando a dívida pública subir em relação ao PIB. Nesse caso, valem cortes de 30% em despesas administrativas, emendas parlamentares e fundos Partidário e Eleitoral, além de corte de 20% em benefícios fiscais, segundo a CartaCapital. O relator, Camilo Santana (PT-CE), negociou mudanças, mas não conseguiu votar na quarta."
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Pedro Lupion (Republicanos-PR), da frente do agronegócio:",
+          "t": "\"Não aceitaremos isso de forma alguma\", sobre a tributação do setor, segundo o Estadão Conteúdo."
+         },
+         {
+          "b": "Davi Alcolumbre, presidente do Senado:",
+          "t": "queria a PEC como \"o primeiro item da pauta\" de quarta, segundo O Tempo."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Qual será o corte final nas emendas; nenhuma das reportagens lidas confirma um acordo.",
+         "Se o Senado muda o projeto da Câmara.",
+         "Quanto o texto final rende; a estimativa de R$ 18 bilhões é anterior às mudanças."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "O Senado vota a PEC nesta quinta e depois analisa o projeto de impostos. A PEC ainda precisa passar pela Câmara, onde o relator será Mauro Benevides Filho (União-CE). O Congresso entra em recesso em 21 de dezembro."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "Estadão Conteúdo, via O Sul",
+        "u": "https://www.osul.com.br/camara-dos-deputados-aprova-projeto-de-ajuste-fiscal-que-tributa-bancos-e-big-techs/"
+       },
+       {
+        "t": "Agência Brasil, via Paladino da Verdade",
+        "u": "https://paladinodaverdade.com.br/2026/12/09/camara-aprova-projeto-de-pacote-fiscal-do-governo/"
+       },
+       {
+        "t": "CartaCapital",
+        "u": "https://www.cartacapital.com.br/politica/senado-adia-votacao-da-pec-que-limita-crescimento-dos-gastos-publicos/"
+       },
+       {
+        "t": "O Tempo",
+        "u": "https://www.otempo.com.br/politica/congresso/2026/12/9/congresso-deve-votar-novo-pacote-de-ajuste-fiscal-do-governo-lula-nesta-quarta-9-12"
+       },
+       {
+        "t": "Carta de Notícias",
+        "u": "https://cartadenoticias.com.br/2026/brasil/camara-aprova-urgencia-para-pl-do-ajuste-fiscal-por-318-votos-a-153/"
+       }
+      ]
+     }
+    },
+    {
+     "id": "b2",
+     "selo": "Checada",
+     "titulo": "Comissão da Câmara aprova reduzir a maioridade penal para 16 anos",
+     "contexto": "maioridade-penal",
+     "texto": "A comissão especial da Câmara aprovou na terça (8), por 22 votos a 7, o parecer de Mendonça Filho (PL-PE) que torna jovens a partir de 16 anos responsáveis penalmente por todos os crimes, segundo a Agência Brasil e o OJornalismo.",
+     "pq": "A proposta muda a Constituição e ainda precisa de 308 votos em dois turnos no plenário da Câmara e de 49 no Senado. A votação em plenário, prevista para quarta (9), foi adiada, segundo o GCMais.",
+     "fontes": [
+      {
+       "t": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/comissao-aprova-reducao-da-maioridade-penal-para-16-anos"
+      },
+      {
+       "t": "GCMais",
+       "u": "https://gcmais.com.br/noticias/2026/12/09/pec-que-reduz-maioridade-penal-para-16-anos-avanca-na-camara-entenda-o-que-falta"
+      },
+      {
+       "t": "OJornalismo",
+       "u": "https://ojornalismo.com.br/noticia/221233/comissao-da-camara-aprova-reducao-da-maioridade-penal-para-16-anos-em-todos-os-crimes/"
+      },
+      {
+       "t": "Migalhas",
+       "u": "https://www.migalhas.com.br/quentes/470128/reducao-da-maioridade-penal-entenda-o-que-esta-em-jogo"
+      }
+     ],
+     "completa": {
+      "fina": "\"A aprovação pela comissão especial, contudo, não altera imediatamente a legislação vigente\", explica o site jurídico Migalhas.",
+      "atualizada": "10 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "O parecer é um substitutivo à PEC 32/2015 e junta outras duas propostas de 2026, segundo o GCMais. Ele muda o artigo 228 da Constituição, que hoje fixa a responsabilidade penal aos 18 anos. A votação na comissão tinha sido adiada em 2 de dezembro por um pedido de vista coletivo, segundo a Gazeta do Povo.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "Onde cumprem pena:",
+          "t": "jovens de 16 e 17 anos condenados ficariam em unidades separadas dos adultos, em condições menos severas, e as penas podem ser menores que as de adultos, segundo o Migalhas e o OJornalismo."
+         },
+         {
+          "b": "Prazo:",
+          "t": "uma lei específica teria de ser aprovada em até 180 dias depois da promulgação; até lá, valem as regras do Estatuto da Criança e do Adolescente, segundo a Agência Brasil e o GCMais."
+         },
+         {
+          "b": "Dinheiro:",
+          "t": "o texto prevê recursos de loterias e do Fundo Social do Pré-Sal, segundo o OJornalismo; o Migalhas cita cerca de R$ 9,6 bilhões a mais até 2029."
+         },
+         {
+          "b": "Hoje:",
+          "t": "12.203 adolescentes cumpriam medidas socioeducativas, segundo dados do Sinase de 2025 citados pelo Migalhas."
+         }
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Mendonça Filho (PL-PE), relator:",
+          "t": "defendeu que a responsabilização acompanhe a gravidade dos crimes, segundo o GCMais."
+         },
+         {
+          "b": "Talíria Petrone (PSOL-RJ), deputada:",
+          "t": "se opôs à mudança, que, segundo ela, pode levar à prisão jovens de 16 e 17 anos até por crimes sem violência, como furto, segundo o OJornalismo."
+         },
+         {
+          "b": "Partidos de esquerda:",
+          "t": "apresentaram emendas para ampliar o tempo máximo de internação de adolescentes, rejeitadas, segundo o OJornalismo."
+         },
+         {
+          "b": "Aluísio Mendes (Republicanos-MA), presidente da comissão:",
+          "t": "mandou retirar estudantes da sala durante a sessão, segundo o OJornalismo."
+         },
+         {
+          "b": "Lula:",
+          "t": "em outubro, defendeu a redução só para crimes hediondos, segundo a Agência Brasil."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Se os destaques ainda pendentes na comissão mudam o texto; a Agência Brasil diz que eles podiam alterar o conteúdo.",
+         "Quando o plenário vota; depende de Hugo Motta, presidente da Câmara.",
+         "Se o Supremo vai considerar a idade penal uma cláusula pétrea, que não pode ser mudada por emenda, como discute o Migalhas."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "Uma reunião de líderes na terça (15) deve tratar da data do plenário, segundo o GCMais e a Agência Brasil. Depois da Câmara, o texto vai ao Senado, onde Davi Alcolumbre tirou da pauta uma proposta parecida para esperar os deputados, segundo a Agência Brasil. Emendas à Constituição não passam por sanção ou veto do presidente, segundo o Migalhas."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "Agência Brasil",
+        "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/comissao-aprova-reducao-da-maioridade-penal-para-16-anos"
+       },
+       {
+        "t": "GCMais",
+        "u": "https://gcmais.com.br/noticias/2026/12/09/pec-que-reduz-maioridade-penal-para-16-anos-avanca-na-camara-entenda-o-que-falta"
+       },
+       {
+        "t": "OJornalismo",
+        "u": "https://ojornalismo.com.br/noticia/221233/comissao-da-camara-aprova-reducao-da-maioridade-penal-para-16-anos-em-todos-os-crimes/"
+       },
+       {
+        "t": "Migalhas",
+        "u": "https://www.migalhas.com.br/quentes/470128/reducao-da-maioridade-penal-entenda-o-que-esta-em-jogo"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "nome": "Mundo",
+   "categoria": "mundo",
+   "notas": [
+    {
+     "id": "m1",
+     "selo": "Checada",
+     "titulo": "Israel vota hoje o governo de Eisenkot, que pode tirar Netanyahu",
+     "contexto": "eleicao-israel-2026",
+     "texto": "O Parlamento de Israel faz nesta quinta (10), às 17h30 locais (12h30 em Brasília), o voto de confiança no governo de Gadi Eisenkot, que deve vencer por margem estreita, segundo a Reuters.",
+     "pq": "O partido ultraortodoxo Judaísmo Unido da Torá, com sete deputados, aceitou na quarta (9) entrar no governo, segundo a Reuters. Dois deles não assinaram o acordo, segundo o Times of Israel.",
+     "fontes": [
+      {
+       "t": "Reuters, via Forth",
+       "u": "https://www.forth.news/articles/ChsU1q6dCJskQNtZfBrEa"
+      },
+      {
+       "t": "Times of Israel",
+       "u": "https://www.timesofisrael.com/liveblog-december-10-2026"
+      }
+     ],
+     "completa": {
+      "fina": "Benjamin Netanyahu, de 77 anos, chamou a nova coalizão de \"governo da esquerda e de apoiadores do terror, os inimigos de Israel\", em nota na noite de quarta, segundo a Reuters.",
+      "atualizada": "10 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "O bloco de Eisenkot tem 47 das 120 cadeiras do Knesset. Para formar um governo de minoria, ele precisa do apoio ou da abstenção de dois partidos liderados por árabes, o Ra'am e a Lista Conjunta, segundo a Reuters. Na véspera, o presidente do Knesset tinha anunciado a sessão para as 14h; a Reuters informa agora 17h30.",
+      "blocos": [
+       {
+        "h": "As contas",
+        "li": [
+         {
+          "b": "Votos esperados:",
+          "t": "mesmo que votem contra os ultraortodoxos Eliakim Stark e Meir Porush, o deputado Elyasaf Peretz e Naftali Bennett, Eisenkot ainda teria 59 votos, somando 46 do bloco, 5 do Judaísmo Unido da Torá e 8 do Ra'am, contra 50, segundo o Times of Israel."
+         },
+         {
+          "b": "Lista Conjunta:",
+          "t": "não seria necessária nessa conta, segundo o Times of Israel."
+         },
+         {
+          "b": "Dissidentes:",
+          "t": "Stark deve votar contra por orientação do rabino da corrente Belz, segundo a imprensa em hebraico citada pelo Times of Israel; Porush não disse como vai votar."
+         }
+        ]
+       },
+       {
+        "h": "Antes",
+        "p": [
+         "Eisenkot avisou o presidente Isaac Herzog no começo de dezembro que tinha formado um governo de quatro partidos, sem maioria própria, segundo a Al Jazeera. Nesta semana, o deputado Chili Tropper, do Yashar, deixou o Knesset, e o substituto deve apoiar Eisenkot. Na quarta pela manhã, as conversas com o Judaísmo Unido da Torá ainda estavam \"em fase final\", segundo o Times of Israel."
+        ]
+       },
+       {
+        "h": "Os ministros",
+        "p": [
+         "O gabinete esperado inclui Avigdor Lieberman na Defesa, Yair Lapid nas Relações Exteriores e Liran Avisar Ben-Horin nas Finanças, segundo a Reuters. Os nomes só ficam oficiais na sessão, quando Eisenkot apresenta o programa e os ministros."
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Benjamin Netanyahu, primeiro-ministro:",
+          "t": "criticou a coalizão em nota e responde a um processo por corrupção, segundo a Reuters."
+         },
+         {
+          "b": "Udi Sommer, cientista político da Universidade de Tel Aviv:",
+          "t": "\"Netanyahu é um jogador político muito sofisticado\", disse à Reuters."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Quantos votos Eisenkot terá de fato; as contas publicadas são estimativas.",
+         "Se Ra'am e Lista Conjunta confirmam apoio ou abstenção na hora do voto.",
+         "Qual horário vale: as reportagens citaram 13h30, 14h e 17h30 nos últimos dias."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "Se o governo for aprovado, Eisenkot e os ministros tomam posse logo depois da votação, e Netanyahu deixa o cargo de primeiro-ministro. Se for rejeitado, o prazo legal para um voto vai até segunda (14), segundo o Times of Israel e a Al Jazeera. O resultado sai depois do fechamento desta edição."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "Reuters, via Forth",
+        "u": "https://www.forth.news/articles/ChsU1q6dCJskQNtZfBrEa"
+       },
+       {
+        "t": "Times of Israel",
+        "u": "https://www.timesofisrael.com/liveblog-december-10-2026"
+       },
+       {
+        "t": "Times of Israel",
+        "u": "https://www.timesofisrael.com/liveblog_entry/knesset-vote-on-formation-of-eisenkot-government-set-for-tomorrow-at-2-p-m"
+       },
+       {
+        "t": "Al Jazeera",
+        "u": "https://www.aljazeera.com/news/2026/12/8/palestine-weekly-eisenkot-announces-new-coalition-amid-settler-pogroms"
+       }
+      ]
+     }
+    },
+    {
+     "id": "m2",
+     "selo": "Checada",
+     "titulo": "Senado dos EUA trava pacote de gastos a dois dias da paralisação",
+     "contexto": "orcamento-e-paralisacao-eua",
+     "texto": "O Senado dos EUA rejeitou por 45 a 50, na quarta (9), avançar o pacote de gastos de John Thune, líder da maioria. A Câmara aprovou por 344 a 74 uma lei provisória até 19 de março, segundo o Fiscal Times e o Political.org.",
+     "pq": "Sem lei aprovada, o governo federal para às 23h59 de sexta (11), hora de Washington. A principal disputa é se o Congresso limita operações militares ofensivas contra o Irã, segundo o Political.org.",
+     "fontes": [
+      {
+       "t": "The Fiscal Times",
+       "u": "https://www.thefiscaltimes.com/2026/12/09/House-Passes-Bill-Avert-Shutdown-Senate-Megabill-Fails-Advance"
+      },
+      {
+       "t": "Political.org",
+       "u": "https://political.org/2026/12/09/senate-megabill-fails-45-50-as-house-passes-stopgap-leaving-government-funding-deadline-friday-in-doubt/"
+      },
+      {
+       "t": "Reuters, via Forth",
+       "u": "https://www.forth.news/articles/Chs58ySvvARps2P93cjTx"
+      }
+     ],
+     "completa": {
+      "fina": "\"Não temos tempo para analisar esses itens um a um\", disse Thune, segundo o Fiscal Times.",
+      "atualizada": "10 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "A votação no Senado era processual e precisava de 60 votos, segundo a Reuters. O pacote de Thune juntava o financiamento do governo com a lei anual de defesa, a lei agrícola e outros temas. A lei provisória da Câmara, aprovada por mais de dois terços, mantém os gastos atuais até 19 de março de 2027 e não inclui a lei de defesa nem a agrícola, segundo o Fiscal Times.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "Prazo:",
+          "t": "o dinheiro acaba às 23h59 de sexta, 11 de dezembro, no horário de Washington; a paralisação começaria no sábado (12), segundo o Political.org."
+         },
+         {
+          "b": "Lei da Câmara:",
+          "t": "além de estender os gastos, aprova o orçamento do ano inteiro para obras militares, veteranos e o próprio Legislativo, segundo o Fiscal Times."
+         },
+         {
+          "b": "Lei de defesa:",
+          "t": "as versões da Câmara e do Senado preveem cerca de US$ 1,15 trilhão; a lei é aprovada todo ano há 65 anos seguidos, sequência agora em risco, segundo o Fiscal Times."
+         },
+         {
+          "b": "Seria a quarta:",
+          "t": "uma paralisação agora seria a quarta interrupção de verbas do segundo mandato de Trump, segundo o Political.org."
+         }
+        ]
+       },
+       {
+        "h": "A disputa sobre o Irã",
+        "p": [
+         "Democratas e a Casa Branca discutiam um acordo que limitaria o dinheiro para operações ofensivas contra o Irã em troca de verbas para munições do Pentágono, segundo o Fiscal Times. O secretário de Estado, Marco Rubio, disse que a Casa Branca não aceita limites a ações militares ofensivas, segundo o Political.org. Democratas prometem há meses encerrar a guerra, e o prazo de sexta é a primeira chance de agir, segundo a Reuters."
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "John Kennedy, senador republicano:",
+          "t": "\"Não vou votar em uma lei vazia até saber o que tem nela\", segundo o Fiscal Times."
+         },
+         {
+          "b": "Hakeem Jeffries, líder democrata na Câmara:",
+          "t": "apoiou a lei provisória e disse que o Senado deve votá-la rapidamente, segundo o Political.org."
+         },
+         {
+          "b": "Bancada conservadora da Câmara:",
+          "t": "deputados do Freedom Caucus dizem que qualquer pacote grande do Senado morre ao chegar à Câmara, segundo o Political.org."
+         },
+         {
+          "b": "Trump:",
+          "t": "ameaçou cortar ajuda externa, inclusive à Ucrânia, se houver paralisação, segundo o Political.org."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Se o Senado aceita votar a lei provisória da Câmara antes de sexta.",
+         "Se sai algum acordo sobre o Irã."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "Para evitar a paralisação, o Senado precisa aprovar a lei da Câmara sem mudanças; qualquer alteração faz o texto voltar aos deputados, segundo o Political.org."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "The Fiscal Times",
+        "u": "https://www.thefiscaltimes.com/2026/12/09/House-Passes-Bill-Avert-Shutdown-Senate-Megabill-Fails-Advance"
+       },
+       {
+        "t": "Political.org",
+        "u": "https://political.org/2026/12/09/senate-megabill-fails-45-50-as-house-passes-stopgap-leaving-government-funding-deadline-friday-in-doubt/"
+       },
+       {
+        "t": "Reuters, via Forth",
+        "u": "https://www.forth.news/articles/Chs58ySvvARps2P93cjTx"
+       }
+      ]
+     }
+    },
+    {
+     "id": "m3",
+     "selo": "Checada",
+     "titulo": "Proibição de redes para menores de 16 faz um ano na Austrália",
+     "contexto": "redes-sociais-e-menores",
+     "texto": "A proibição de redes sociais para menores de 16 anos completa um ano na Austrália nesta quinta (10). O uso de contas por menores caiu de 49% para 42% em seis meses e ficou estável nos últimos três, segundo a Reuters.",
+     "pq": "A Austrália foi o primeiro país a adotar a regra, e outros seguem o modelo: no Reino Unido, uma proibição começa em maio de 2027, segundo a Reuters.",
+     "fontes": [
+      {
+       "t": "Reuters, via Forth",
+       "u": "https://www.forth.news/articles/ChsTFdVtiXvmUcFr9Uaro"
+      },
+      {
+       "t": "SBS News",
+       "u": "https://www.sbs.com.au/news/article/one-year-on-australias-social-media-ban-faces-its-biggest-test/pblq7fjdv"
+      }
+     ],
+     "completa": {
+      "fina": "\"É uma batalha de Davi contra Golias\", disse a ministra das Comunicações, Anika Wells, à SBS News.",
+      "atualizada": "10 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "A lei entrou em vigor em 10 de dezembro de 2025 e cobria inicialmente dez plataformas, segundo a SBS News. A Austrália aplicou a primeira multa da proibição ao TikTok, de 364 mil dólares australianos, por não entregar documentos de cumprimento da lei, segundo a Reuters. As plataformas podem ser multadas em até 109 milhões de dólares australianos, segundo a Reuters.",
+      "blocos": [
+       {
+        "h": "Os números",
+        "li": [
+         {
+          "b": "Contas desativadas:",
+          "t": "cerca de 30% das crianças abaixo da idade tiveram uma conta desativada, segundo dados do órgão regulador citados pela Reuters."
+         },
+         {
+          "b": "Uso sem conta:",
+          "t": "as crianças que usam redes sem ter conta subiram de 31% para 34%; as que dizem não usar, de 14% para 17%, segundo a Reuters."
+         },
+         {
+          "b": "Primeiros meses:",
+          "t": "mais de 5 milhões de contas de menores de 16 foram removidas, desativadas ou restringidas, segundo o órgão eSafety, citado pela SBS News."
+         },
+         {
+          "b": "Avaliação de julho:",
+          "t": "a parcela de jovens de 10 a 15 anos que usaram ao menos uma plataforma proibida caiu de 85,9% para 81,5%; a de quem tem conta, de 52,4% para 42,1%; o uso diário, de 61% para cerca de 58%, segundo o eSafety, citado pela SBS News."
+         },
+         {
+          "b": "Estudo:",
+          "t": "uma pesquisa da Universidade de Newcastle com mais de 400 adolescentes encontrou cerca de 86% que tinham acessado ao menos uma plataforma proibida na semana anterior, com contas falsas e VPNs, segundo a SBS News."
+         }
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Anthony Albanese, primeiro-ministro:",
+          "t": "\"Nosso plano de tirar as crianças com menos de 16 anos das redes sociais está funcionando\", disse em nota, segundo a Reuters."
+         },
+         {
+          "b": "Anika Wells, ministra das Comunicações:",
+          "t": "culpa as grandes empresas de tecnologia, e não a lei, pelas falhas de fiscalização, segundo a SBS News."
+         },
+         {
+          "b": "Meta:",
+          "t": "diz que determinar a idade com precisão é um desafio de todo o setor, segundo a SBS News."
+         },
+         {
+          "b": "Mia Bannister, mãe que perdeu um filho:",
+          "t": "apoia a lei, mas chama a implantação de desajeitada, segundo a SBS News."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Se a lei reduziu o cyberbullying; os primeiros relatórios do eSafety não viram mudança relevante, segundo a SBS News.",
+         "O resultado de duas ações na Suprema Corte australiana, do Digital Freedom Project e do Reddit, que dizem que a lei restringe a comunicação política, segundo a SBS News."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "O eSafety investiga Facebook, Instagram, Snapchat, TikTok e YouTube, segundo a SBS News. O mandato da comissária Julie Inman Grant termina em janeiro."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "Reuters, via Forth",
+        "u": "https://www.forth.news/articles/ChsTFdVtiXvmUcFr9Uaro"
+       },
+       {
+        "t": "SBS News",
+        "u": "https://www.sbs.com.au/news/article/one-year-on-australias-social-media-ban-faces-its-biggest-test/pblq7fjdv"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "nome": "Inovação",
+   "categoria": "inovacao",
+   "notas": [
+    {
+     "id": "i1",
+     "selo": "Checada",
+     "titulo": "Nvidia prevê possíveis multas e corta salário de Huang para US$ 1",
+     "contexto": "nvidia-china-chips",
+     "texto": "A Nvidia entregou na quarta (9), com atraso, seu balanço trimestral à SEC, a comissão de valores dos EUA. O documento lista investigações federais e estaduais, ao menos oito ações de acionistas e possíveis multas por exportação, segundo a Reuters e o TechCrunch.",
+     "pq": "A maior fabricante de chips de IA do mundo enfrenta investigações sobre a relação de seu presidente com a Megaspeed, suspeita de desviar chips para a China, segundo o SiliconANGLE.",
+     "fontes": [
+      {
+       "t": "Reuters, via Forth",
+       "u": "https://www.forth.news/articles/Chs1Kpx3pWcCeodGuonUA"
+      },
+      {
+       "t": "TechCrunch",
+       "u": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
+      },
+      {
+       "t": "SiliconANGLE",
+       "u": "https://siliconangle.com/2026/12/09/nvidias-delayed-10-q-probes-potential-fines-jensen-huangs-pay-cut/"
+      }
+     ],
+     "completa": {
+      "fina": "Multas ligadas às exportações são \"razoavelmente possíveis e podem ser relevantes\", diz a Nvidia no documento, segundo a Reuters.",
+      "atualizada": "10 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "O salário-base de Huang caiu de US$ 1,5 milhão para US$ 1 depois que ele voltou ao cargo, em 23 de novembro, e ele não receberá bônus em dinheiro até 2028, segundo o SiliconANGLE e a Reuters. Ele já tinha perdido cerca de US$ 189 milhões em ações ao se afastar. A diretora financeira, Colette Kress, e o diretor jurídico, Tim Teter, vão receber US$ 15 milhões cada em bônus de permanência.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "Investigações:",
+          "t": "a SEC, os departamentos de Justiça e de Comércio e autoridades estaduais investigam a relação de Huang com a Megaspeed, o cumprimento das regras de exportação e a decisão do conselho de reconduzi-lo, segundo o SiliconANGLE."
+         },
+         {
+          "b": "Riscos:",
+          "t": "a seção de riscos passou de cerca de seis para 14 páginas, segundo a Reuters; o TechCrunch conta 11 alertas novos, contra três no trimestre anterior."
+         },
+         {
+          "b": "Taiwan:",
+          "t": "a empresa revisa entregas de seus chips mais potentes, sujeitos a controle de exportação, a Taiwan, segundo o SiliconANGLE e o TechCrunch."
+         },
+         {
+          "b": "Brasil:",
+          "t": "novas regras de licença de exportação dos EUA passam a cobrir Brasil, Indonésia, Malásia, Singapura e Tailândia, segundo o TechCrunch."
+         },
+         {
+          "b": "China:",
+          "t": "as vendas do chip H200 à China renderam US$ 2,4 bilhões, mas a empresa registrou perda de US$ 0,4 bilhão com estoque, segundo o TechCrunch."
+         }
+        ]
+       },
+       {
+        "h": "As ações",
+        "p": [
+         "As ações caíram mais de 4% desde o adiamento do balanço, em 4 de dezembro, segundo a Reuters. Desde outubro, a queda é de cerca de 39%, segundo a Reuters, ou de 44% em relação ao recorde do mês, segundo o SiliconANGLE. Depois do fechamento de quarta, subiam cerca de 1%."
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Nvidia, no documento:",
+          "t": "\"Não podemos estimar uma perda razoavelmente possível\", dado o estágio inicial do caso, segundo o SiliconANGLE."
+         },
+         {
+          "b": "Nvidia, sobre os relatos de desvio:",
+          "t": "diz que eles, \"mesmo quando infundados e falsos\", já prejudicaram os negócios, segundo a Reuters."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "O valor de eventuais multas; a empresa diz não conseguir estimar.",
+         "O que a revisão das vendas a Taiwan vai encontrar.",
+         "Se auditorias de clientes vão suspender vendas, como a Nvidia admite ser possível."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "As investigações seguem, e a Nvidia avisa no documento que \"outros assuntos podem vir à tona\" com o avanço da revisão interna e da investigação independente, segundo a Reuters. As ações de acionistas correm na Justiça."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "Reuters, via Forth",
+        "u": "https://www.forth.news/articles/Chs1Kpx3pWcCeodGuonUA"
+       },
+       {
+        "t": "TechCrunch",
+        "u": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
+       },
+       {
+        "t": "SiliconANGLE",
+        "u": "https://siliconangle.com/2026/12/09/nvidias-delayed-10-q-probes-potential-fines-jensen-huangs-pay-cut/"
+       }
+      ]
+     }
+    },
+    {
+     "id": "i2",
+     "selo": "Checada",
+     "titulo": "Falha crítica em servidores da Microsoft é explorada horas após o alerta",
+     "contexto": "falhas-criticas-de-software",
+     "texto": "Atacantes passaram a explorar a NemesIIS, falha que permite rodar código à distância em servidores web IIS da Microsoft, menos de 24 horas depois da divulgação, na terça (8), segundo o The Register e o Cybersecurity Dive.",
+     "pq": "A empresa de segurança Huntress viu 1.579 servidores invadidos em 1.437 organizações em 36 horas, segundo o The Register. A falha tem nota de gravidade 9,8 em 10.",
+     "fontes": [
+      {
+       "t": "The Register",
+       "u": "https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704"
+      },
+      {
+       "t": "Cybersecurity Dive",
+       "u": "https://www.cybersecuritydive.com/news/attackers-critical-microsoft-vulnerability-hours-disclosure/876837/"
+      }
+     ],
+     "completa": {
+      "fina": "\"Basta uma única requisição web com um caminho especialmente criado para explorar a falha\", disseram analistas da watchTowr ao The Register.",
+      "atualizada": "10 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "A falha, registrada como CVE-2026-142748, atinge o IIS e o .NET Framework e não exige senha, segundo o The Register. A Microsoft a corrigiu no pacote mensal de atualizações de terça, que trazia mais de 1.300 correções, segundo o Cybersecurity Dive. Quem descobriu foram a Searchlight Cyber e a OpenAI, concorrente da Anthropic, que a relataram em 2 de dezembro; a OpenAI diz que o pesquisador Adam Kues usou ferramentas de IA da empresa, segundo os dois veículos.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "Escala:",
+          "t": "os números cresceram rápido: o Cybersecurity Dive citava mais de 400 servidores em 200 organizações; mais tarde, o The Register relatou 1.579 servidores."
+         },
+         {
+          "b": "O que os atacantes fazem:",
+          "t": "instalam programas de acesso remoto e de mineração de criptomoedas e roubam credenciais da AWS e chaves do ASP.NET, segundo o The Register."
+         },
+         {
+          "b": "Onde está o problema:",
+          "t": "a falha fica na etapa em que o ASP.NET compila páginas ao rodar, por isso aplicações de outras empresas também podem ser afetadas, segundo o The Register."
+         },
+         {
+          "b": "Varredura:",
+          "t": "a Shadowserver, que monitora a internet, viu \"tentativas de exploração em larga escala\" com programas maliciosos e pediu atualização imediata ou desligamento dos sistemas, segundo o Cybersecurity Dive."
+         },
+         {
+          "b": "Governos:",
+          "t": "a CISA, agência de cibersegurança dos EUA, deu prazo até sábado para órgãos federais corrigirem; o centro britânico NCSC pediu o isolamento dos sistemas afetados, segundo o The Register."
+         }
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Charles Carmakal, da Mandiant:",
+          "t": "\"Esperamos exploração ampla e oportunista por vários tipos de atacantes\", segundo o Cybersecurity Dive. Ele diz que só aplicar a correção não expulsa quem já entrou."
+         },
+         {
+          "b": "Ben Bernstein, da Huntress:",
+          "t": "empresas devem tratar a falha como \"prioridade imediata, não motivo para pânico\", segundo o Cybersecurity Dive."
+         },
+         {
+          "b": "Microsoft:",
+          "t": "pediu a quem usa Exchange Server, SharePoint Server ou aplicações .NET próprias que atualize e reinicie os servidores; não disse quantas organizações foram atingidas."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Quem está por trás dos ataques; nenhum grupo foi identificado.",
+         "Quantas organizações no Brasil usam os sistemas afetados.",
+         "Se aplicações de outras empresas que usam o ASP.NET também ficam expostas, como sugere o The Register."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "Especialistas recomendam aplicar a correção, trocar as chaves do ASP.NET e procurar sinais de invasão, já que atacantes podem usar chaves roubadas para continuar dentro dos sistemas, segundo o The Register e o Cybersecurity Dive."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "The Register",
+        "u": "https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704"
+       },
+       {
+        "t": "Cybersecurity Dive",
+        "u": "https://www.cybersecuritydive.com/news/attackers-critical-microsoft-vulnerability-hours-disclosure/876837/"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "numero": {
+  "valor": "344 a 74",
+  "texto": "foi o placar da Câmara dos EUA que aprovou a lei provisória para manter o governo funcionando até 19 de março, segundo o Fiscal Times e o Political.org.",
+  "fontes": [
+   {
+    "t": "The Fiscal Times",
+    "u": "https://www.thefiscaltimes.com/2026/12/09/House-Passes-Bill-Avert-Shutdown-Senate-Megabill-Fails-Advance"
+   },
+   {
+    "t": "Political.org",
+    "u": "https://political.org/2026/12/09/senate-megabill-fails-45-50-as-house-passes-stopgap-leaving-government-funding-deadline-friday-in-doubt/"
+   }
+  ]
+ },
+ "fechar": {
+  "texto": "A Câmara dos EUA aprovou, em votação simbólica, proibir carros chineses no país até pelo menos 2042; o futuro no Senado é incerto, segundo a Reuters.",
+  "fontes": [
+   {
+    "t": "Reuters, via Forth",
+    "u": "https://www.forth.news/articles/ChrsKSZDzER2vXSiZSVps"
+   }
+  ]
+ },
+ "corrigimos": [],
+ "transp": "O Contexto é escrito por inteligência artificial, com o Claude, da Anthropic. Nenhuma pessoa escreve as notas; toda edição passa por checagem, pela Ouvidoria e pela revisão final do editor-chefe, todos agentes de IA, antes de sair. Uma pessoa acompanha o Contexto como leitora e manda correções. Aviso de conflito de interesse: esta edição cita a OpenAI, concorrente da Anthropic, que faz o Claude, usado pelo Contexto.",
+ "parecer": {
+  "veredito": "Aprovada",
+  "detalhe": "com ressalvas",
+  "resumo": "A edição passa no teste do espelho. As principais ressalvas: o voto em Israel e a PEC no Senado acontecem depois do fechamento, e a nota sobre a Nvidia usa estimativas de queda das ações que divergem entre fontes, o que a nota registra.",
+  "pontos": [
+   "Brasil 1: Estadão Conteúdo, Agência Brasil e CartaCapital, que se descreve como progressista; as divergências sobre a Cide-Digital estão no texto.",
+   "Brasil 2: a votação foi na terça, mas só foi confirmada por duas fontes na quarta; a nota traz relator e oposição.",
+   "Mundo 1: o horário mudou de 14h para 17h30 locais, e a nota diz isso; a fala de Netanyahu aparece entre aspas e atribuída.",
+   "Mundo 2: dois veículos americanos e a Reuters concordam no placar de 45 a 50 e de 344 a 74.",
+   "Mundo 3: dados da Reuters e da SBS; governo, Meta e críticos ouvidos.",
+   "Inovação 1: Reuters, TechCrunch e SiliconANGLE leram o mesmo documento da empresa.",
+   "Inovação 2: aviso de conflito por citar a OpenAI, que ajudou a descobrir a falha."
+  ],
+  "equilibrio": "Brasil: relator, agronegócio, presidente do Senado; relator e oposição na maioridade penal, mais a posição de Lula. Mundo: Netanyahu, analista, dissidentes; republicanos e democratas; governo australiano, Meta e críticos. Inovação: documento da Nvidia; Microsoft e empresas de segurança.",
+  "foraDaEdicao": [
+   "Reunião de Trump com assessores sobre ataques de hackers com IA e queda de sites de seguro-desemprego nos EUA: só a Reuters.",
+   "Restrição dos EUA à exportação de chips para o Brasil e o Sudeste Asiático: citada dentro da nota da Nvidia, sem segunda fonte própria.",
+   "Lançamentos da Anthropic e parceria com a Rivian: envolvem a empresa que faz o Claude e não foram abertos em duas fontes.",
+   "Corte de emendas reduzido a 10%: só um título de chamada, sem reportagem aberta."
+  ]
+ },
+ "editorChefe": {
+  "decisao": "aprovada",
+  "ajustes": [
+   "Manchete: Câmara aprova impostos maiores para bancos e big techs.",
+   "Essencial com o pacote fiscal, a maioridade penal e o voto em Israel.",
+   "Novo contexto sobre o orçamento e as paralisações do governo dos EUA.",
+   "Placar da Câmara dos EUA no Número e proibição de carros chineses no Fechar."
+  ]
+ },
+ "geradaEm": "2026-12-10T07:39:44Z"
+}

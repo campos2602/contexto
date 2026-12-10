@@ -1,13 +1,9 @@
 {
  "titulo": "Nvidia, China e a disputa pelos chips de inteligência artificial",
- "atualizado": "9 dez 2026",
+ "atualizado": "10 dez 2026",
  "selo": "Com ressalva",
  "frase": "Os chips da Nvidia são a base do treinamento de inteligência artificial. Desde 2022, os EUA limitam a venda dos modelos mais avançados à China, e a China, por sua vez, passou a restringir a compra de alguns deles.",
  "linha": [
-  {
-   "d": "25 de novembro de 2026",
-   "t": "O Washington Post diz que o Pentágono cogitou lei de 1950 para pressionar a Nvidia; a Nvidia suspende envios de servidores a quatro países asiáticos, segundo a Reuters."
-  },
   {
    "d": "27 de novembro de 2026",
    "t": "Chips Blackwell aparecem em documentos de empresas de um data center em Xangai ligado a Alice Huang, segundo a Bloomberg, citada pelo The Decoder."
@@ -35,6 +31,10 @@
   {
    "d": "8 de dezembro de 2026",
    "t": "Promotores de Nova York acusam o empresário chinês Shuwei Shao de financiar o desvio de servidores da Nvidia para a Megaspeed; o texto final da lei de defesa proíbe por 18 meses a venda de chips Blackwell à China, segundo o TechCrunch e a Reuters."
+  },
+  {
+   "d": "9 de dezembro de 2026",
+   "t": "A Nvidia entrega com atraso o balanço trimestral, lista investigações e possíveis multas por exportação e corta o salário de Jensen Huang para US$ 1, segundo a Reuters e o SiliconANGLE."
   }
  ],
  "termos": [
@@ -112,8 +112,8 @@
   }
  ],
  "observar": [
-  "O depoimento de Jensen Huang na Câmara, em 10 de dezembro.",
-  "A votação da lei de defesa com a proibição dos chips Blackwell.",
+  "O valor de eventuais multas por exportação.",
+  "A revisão das vendas de chips a Taiwan.",
   "A audiência de Lutnick no Senado, em 17 de dezembro.",
   "O andamento do processo contra Shuwei Shao."
  ],
@@ -273,6 +273,18 @@
   {
    "t": "Reuters, via Forth",
    "u": "https://www.forth.news/articles/ChqSacx3f5zYFh6z9ey3n"
+  },
+  {
+   "t": "Reuters, via Forth",
+   "u": "https://www.forth.news/articles/Chs1Kpx3pWcCeodGuonUA"
+  },
+  {
+   "t": "TechCrunch",
+   "u": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
+  },
+  {
+   "t": "SiliconANGLE",
+   "u": "https://siliconangle.com/2026/12/09/nvidias-delayed-10-q-probes-potential-fines-jensen-huangs-pay-cut/"
   }
  ],
  "historia": [
