@@ -1,0 +1,136 @@
+{
+ "edicao": "2026-12-11",
+ "voz": "bJrNspxJVFovUxNBQ0wh",
+ "modelo": "eleven_v4_turbo",
+ "gerado": "2026-12-11T07:39:16.569Z",
+ "clipes": [
+  {
+   "texto": "Contexto de Sexta-feira, 11 de dezembro de 2026.",
+   "arquivo": "69cc09d986b4.mp3"
+  },
+  {
+   "texto": "Contexto de Sexta-feira, 11 de dezembro de 2026. Em 30 segundos.",
+   "arquivo": "86426f1100a6.mp3"
+  },
+  {
+   "texto": "Bom dia. A redação do Contexto, feita por inteligência artificial, traz hoje a PEC do ajuste fiscal aprovada no Senado, a diplomação de Lula, o novo governo de Israel, o prazo para evitar a paralisação nos EUA e o plano da Nvidia contra desvios de chips.",
+   "arquivo": "87aafab74af2.mp3"
+  },
+  {
+   "texto": "Em 30 segundos.",
+   "arquivo": "1098ddc604c0.mp3"
+  },
+  {
+   "texto": "Senado aprova PEC do ajuste fiscal; Câmara vota hoje o 2º turno.",
+   "arquivo": "7d3e2f2bd46a.mp3"
+  },
+  {
+   "texto": "Eisenkot assume em Israel e Netanyahu vai para a oposição.",
+   "arquivo": "31a3f4bfe2fd.mp3"
+  },
+  {
+   "texto": "Senado dos EUA vota hoje lei para evitar paralisação.",
+   "arquivo": "fc27812274d2.mp3"
+  },
+  {
+   "texto": "Brasil.",
+   "arquivo": "ca9410717fba.mp3"
+  },
+  {
+   "texto": "Senado aprova PEC do ajuste fiscal, e Câmara vota o 1º turno",
+   "arquivo": "c9272d8644fc.mp3"
+  },
+  {
+   "texto": "O Senado aprovou na quinta (10) a PEC que limita o crescimento dos gastos, por 68 a 7 e 66 a 8. À noite, a Câmara aprovou o texto-base em primeiro turno, por 356 a 116, segundo a Agência Senado, O Tempo e a Gazeta Brasil.",
+   "arquivo": "f4222193a07e.mp3"
+  },
+  {
+   "texto": "Por que importa: O corte nas emendas parlamentares caiu de 30% para 10%, e a economia estimada passou de R$ 78 bilhões para cerca de R$ 70 bilhões por ano, segundo O Tempo e a CartaCapital.",
+   "arquivo": "ea1c50761047.mp3"
+  },
+  {
+   "texto": "Senado aprova PEC do ajuste fiscal, e Câmara vota o 1º turno.",
+   "arquivo": "11b1b46bc8bc.mp3"
+  },
+  {
+   "texto": "TSE diploma Lula e Alckmin; posse será em 5 de janeiro",
+   "arquivo": "67b0843e8ed6.mp3"
+  },
+  {
+   "texto": "O Tribunal Superior Eleitoral entregou na quinta (10) os diplomas a Lula e a Geraldo Alckmin, reeleitos presidente e vice. A cerimônia foi presidida por Kassio Nunes Marques, segundo a Agência Brasil e a CNN Brasil.",
+   "arquivo": "316d374da4cb.mp3"
+  },
+  {
+   "texto": "Por que importa: O diploma encerra o processo eleitoral e permite a posse diante do Congresso em 5 de janeiro de 2027. Lula disse que vai mandar nesta semana um projeto sobre altos salários no serviço público, segundo o Broadcast.",
+   "arquivo": "af13cb449f48.mp3"
+  },
+  {
+   "texto": "TSE diploma Lula e Alckmin; posse será em 5 de janeiro.",
+   "arquivo": "fc93328f345a.mp3"
+  },
+  {
+   "texto": "Mundo.",
+   "arquivo": "f98195d252f3.mp3"
+  },
+  {
+   "texto": "Eisenkot vence voto no Parlamento e tira Netanyahu do poder em Israel",
+   "arquivo": "5971cddc4bfb.mp3"
+  },
+  {
+   "texto": "O Knesset aprovou na quinta (10), por 58 votos a 50 e 11 abstenções, o governo de Gadi Eisenkot, que tomou posse logo depois como primeiro-ministro de Israel, segundo a Al Jazeera e o The New Arab.",
+   "arquivo": "f172b09110b8.mp3"
+  },
+  {
+   "texto": "Por que importa: Termina o governo de Benjamin Netanyahu, que vai para a oposição. Eisenkot comanda um governo de minoria, que depende do apoio e da abstenção de partidos árabes, segundo a Al Jazeera e o DNE.",
+   "arquivo": "279838454bdd.mp3"
+  },
+  {
+   "texto": "Eisenkot vence voto no Parlamento e tira Netanyahu do poder em Israel.",
+   "arquivo": "2aca0c732403.mp3"
+  },
+  {
+   "texto": "Senado dos EUA deve aprovar hoje lei que evita paralisação do governo",
+   "arquivo": "b9931a269c9f.mp3"
+  },
+  {
+   "texto": "O líder republicano no Senado, John Thune, desistiu do pacote amplo de fim de ano e vai votar nesta sexta (11) a lei provisória da Câmara, que mantém o governo funcionando até 19 de março, segundo a AP e o HNGN.",
+   "arquivo": "ba5081959ac0.mp3"
+  },
+  {
+   "texto": "Por que importa: O líder democrata, Chuck Schumer, apoiou o texto, o que deve garantir os votos. O dinheiro do governo acaba à meia-noite desta sexta, segundo a AP.",
+   "arquivo": "61ec1c2287f6.mp3"
+  },
+  {
+   "texto": "Senado dos EUA deve aprovar hoje lei que evita paralisação do governo.",
+   "arquivo": "edcfd53f643a.mp3"
+  },
+  {
+   "texto": "Inovação.",
+   "arquivo": "87c407146be3.mp3"
+  },
+  {
+   "texto": "Huang promete que Nvidia manterá posse dos chips para evitar desvios",
+   "arquivo": "a513a8214887.mp3"
+  },
+  {
+   "texto": "Em audiência fechada no comitê de Inteligência da Câmara dos EUA na quinta (10), o presidente da Nvidia disse que a empresa vai fornecer sistemas completos e continuar dona deles durante todo o uso, segundo o TechCrunch e o SiliconANGLE.",
+   "arquivo": "0834cb5d1f7a.mp3"
+  },
+  {
+   "texto": "Por que importa: A Nvidia tenta responder às investigações sobre a Megaspeed, suspeita de desviar chips para a China. Provedores de nuvem terão de revelar todos os clientes finais, segundo o TechCrunch.",
+   "arquivo": "dba397fe60cd.mp3"
+  },
+  {
+   "texto": "Huang promete que Nvidia manterá posse dos chips para evitar desvios.",
+   "arquivo": "dec1644837a0.mp3"
+  },
+  {
+   "texto": "Número do dia: 20 reais. é o valor máximo da taxa por noite para turistas aprovada pelos vereadores do Rio; a cidade estima arrecadar ao menos R$ 511 milhões por ano, segundo a Reuters.",
+   "arquivo": "4fea7f14184b.mp3"
+  },
+  {
+   "texto": "Para fechar. Morreu aos 81 anos o cantor americano Don McLean, autor de \"American Pie\", segundo a Reuters.",
+   "arquivo": "00e615212c95.mp3"
+  }
+ ]
+}
