@@ -1,6 +1,6 @@
 {
  "titulo": "O orçamento dos EUA e as paralisações do governo",
- "atualizado": "10 dez 2026",
+ "atualizado": "11 dez 2026",
  "selo": "Checado",
  "frase": "Nos EUA, o Congresso precisa aprovar leis de gastos para o governo federal funcionar. Quando o prazo vence sem acordo, parte do governo para, o que os americanos chamam de shutdown. Em dezembro de 2026, o Congresso corre para evitar a quarta interrupção de verbas do segundo mandato de Trump.",
  "historia": [
@@ -13,6 +13,10 @@
   {
    "d": "9 de dezembro de 2026",
    "t": "A Câmara aprova por 344 a 74 uma lei provisória até 19 de março de 2027; no Senado, o pacote de Thune é barrado por 45 a 50, segundo o Fiscal Times e o Political.org."
+  },
+  {
+   "d": "10 de dezembro de 2026",
+   "t": "Thune desiste do pacote amplo e marca para 11 de dezembro a votação da lei provisória da Câmara, apoiada por Schumer, segundo a AP e o HNGN."
   },
   {
    "d": "11 de dezembro de 2026",
@@ -86,9 +90,9 @@
   }
  ],
  "observar": [
-  "Se o Senado aprova a lei provisória da Câmara até 11 de dezembro.",
-  "Se sai acordo sobre limites à guerra contra o Irã.",
-  "O destino da lei anual de defesa e da lei agrícola."
+  "A votação da lei provisória no Senado, em 11 de dezembro.",
+  "A votação da lei agrícola na Câmara.",
+  "O destino da lei anual de defesa."
  ],
  "fontes": [
   {
@@ -106,6 +110,14 @@
   {
    "t": "Reuters, via Forth",
    "u": "https://www.forth.news/articles/Chs3zdR5YwQBZx1gxJDso"
+  },
+  {
+   "t": "AP, via Yahoo News",
+   "u": "https://www.yahoo.com/news/politics/articles/senate-poised-pass-bill-avoid-200246640.html"
+  },
+  {
+   "t": "HNGN",
+   "u": "https://www.hngn.com/articles/274104/20261210/shutdown-nearly-averted-schumer-backs-house-stopgap.htm"
   }
  ]
 }

@@ -1,13 +1,9 @@
 {
  "titulo": "Eleição em Israel: como se forma um governo",
- "atualizado": "10 dez 2026",
+ "atualizado": "11 dez 2026",
  "selo": "Checado",
  "frase": "Na eleição de 27 de outubro de 2026, o bloco de Benjamin Netanyahu ficou com 53 das 120 cadeiras, e a aliança de Gadi Eisenkot, com 48. Em 8 de novembro, o presidente Isaac Herzog deu a Eisenkot a primeira chance de formar governo.",
  "linha": [
-  {
-   "d": "30 de novembro de 2026",
-   "t": "Trump conversa por telefone com Eisenkot pela primeira vez; os dois falam de Irã, Hamas e Acordos de Abraão, segundo a Reuters e a Anadolu."
-  },
   {
    "d": "2 de dezembro de 2026",
    "t": "Bennett diz que não apoia um governo de minoria que dependa da Lista Conjunta, o que estreita o caminho de Eisenkot, segundo o Times of Israel e o Ynet."
@@ -35,6 +31,10 @@
   {
    "d": "9 de dezembro de 2026",
    "t": "O Judaísmo Unido da Torá aceita entrar no governo de Eisenkot; o voto de confiança é marcado para 10 de dezembro, às 17h30 locais, segundo a Reuters."
+  },
+  {
+   "d": "10 de dezembro de 2026",
+   "t": "O Knesset aprova o governo de Eisenkot por 58 a 50, com 11 abstenções; Eisenkot toma posse como primeiro-ministro e Netanyahu vai para a oposição, segundo a Al Jazeera e o The New Arab."
   }
  ],
  "termos": [
@@ -112,9 +112,9 @@
   }
  ],
  "observar": [
-  "O resultado do voto de confiança em 10 de dezembro.",
-  "Como votam os ultraortodoxos Eliakim Stark e Meir Porush.",
-  "A posse dos ministros, se o governo for aprovado."
+  "Se o governo de minoria se sustenta sem maioria no Knesset.",
+  "A criação da comissão de inquérito sobre 7 de outubro, prevista em até 14 dias.",
+  "A decisão sobre a isenção militar dos ultraortodoxos."
  ],
  "fontes": [
   {
@@ -312,6 +312,18 @@
   {
    "t": "Times of Israel",
    "u": "https://www.timesofisrael.com/liveblog-december-10-2026"
+  },
+  {
+   "t": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+  },
+  {
+   "t": "The New Arab",
+   "u": "https://www.newarab.com/news/eisenkot-wins-knesset-vote-ending-netanyahus-premiership"
+  },
+  {
+   "t": "DNE Africa",
+   "u": "https://africa.dailynewsegypt.com/eisenkot-government-israel/"
   }
  ],
  "historia": [

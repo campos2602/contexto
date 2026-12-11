@@ -1,13 +1,9 @@
 {
  "titulo": "Nvidia, China e a disputa pelos chips de inteligência artificial",
- "atualizado": "10 dez 2026",
+ "atualizado": "11 dez 2026",
  "selo": "Com ressalva",
  "frase": "Os chips da Nvidia são a base do treinamento de inteligência artificial. Desde 2022, os EUA limitam a venda dos modelos mais avançados à China, e a China, por sua vez, passou a restringir a compra de alguns deles.",
  "linha": [
-  {
-   "d": "27 de novembro de 2026",
-   "t": "Chips Blackwell aparecem em documentos de empresas de um data center em Xangai ligado a Alice Huang, segundo a Bloomberg, citada pelo The Decoder."
-  },
   {
    "d": "1º de dezembro de 2026",
    "t": "Jensen Huang diz à Câmara dos EUA que não acreditava que Alice Huang fosse espiã e que a Nvidia cumpriu as leis de exportação, segundo o Decrypt e a Reuters."
@@ -35,6 +31,10 @@
   {
    "d": "9 de dezembro de 2026",
    "t": "A Nvidia entrega com atraso o balanço trimestral, lista investigações e possíveis multas por exportação e corta o salário de Jensen Huang para US$ 1, segundo a Reuters e o SiliconANGLE."
+  },
+  {
+   "d": "10 de dezembro de 2026",
+   "t": "Em audiência fechada na Câmara, Jensen Huang promete que a Nvidia vai manter a posse dos sistemas vendidos e monitorar clientes de nuvem; a Reuters revela negócios entre a Megaspeed e Shuwei Shao."
   }
  ],
  "termos": [
@@ -112,8 +112,8 @@
   }
  ],
  "observar": [
+  "Se Huang volta ao Senado em janeiro.",
   "O valor de eventuais multas por exportação.",
-  "A revisão das vendas de chips a Taiwan.",
   "A audiência de Lutnick no Senado, em 17 de dezembro.",
   "O andamento do processo contra Shuwei Shao."
  ],
@@ -285,6 +285,18 @@
   {
    "t": "SiliconANGLE",
    "u": "https://siliconangle.com/2026/12/09/nvidias-delayed-10-q-probes-potential-fines-jensen-huangs-pay-cut/"
+  },
+  {
+   "t": "TechCrunch",
+   "u": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
+  },
+  {
+   "t": "SiliconANGLE",
+   "u": "https://siliconangle.com/2026/12/10/jensen-huang-pledges-to-tackle-chip-smuggling-in-latest-congressional-hearing/"
+  },
+  {
+   "t": "Reuters, via Forth",
+   "u": "https://www.forth.news/articles/Chu1EbcEaYPTzVpoh7bGi"
   }
  ],
  "historia": [

@@ -1,13 +1,9 @@
 {
  "titulo": "Ajuste fiscal de 2027: o pacote para equilibrar as contas",
- "atualizado": "10 dez 2026",
+ "atualizado": "11 dez 2026",
  "selo": "Checado",
  "frase": "Depois da reeleição, com o dólar em alta e a dívida pública em crescimento, o governo Lula enviou ao Congresso em 11 de novembro de 2026 um projeto com cortes de gastos e de benefícios fiscais de R$ 50 bilhões a R$ 60 bilhões para cumprir a meta de 2027.",
  "linha": [
-  {
-   "d": "24 de novembro de 2026",
-   "t": "Lula sanciona a Lei Complementar 239/2026, que já entra em vigor; parte das medidas vale a partir de 2027, segundo o Congresso em Foco."
-  },
   {
    "d": "30 de novembro de 2026",
    "t": "A dívida bruta chega a 83,7% do PIB em outubro, maior nível em cinco anos, puxada pelos juros, segundo dados do BC citados pela Folhapress."
@@ -31,6 +27,10 @@
   {
    "d": "9 de dezembro de 2026",
    "t": "A Câmara aprova por 361 a 122 o projeto que sobe a CSLL dos bancos para 25% e cria a Cide-Digital de 5%; o Senado adia a votação da PEC dos gastos para 10 de dezembro, segundo o Estadão Conteúdo e a CartaCapital."
+  },
+  {
+   "d": "10 de dezembro de 2026",
+   "t": "O Senado aprova a PEC dos gastos por 68 a 7 e 66 a 8, com corte de emendas reduzido a 10%; à noite, a Câmara aprova o texto-base em primeiro turno, por 356 a 116, segundo a Agência Senado e O Tempo."
   },
   {
    "d": "2030",
@@ -96,9 +96,9 @@
   }
  ],
  "observar": [
-  "A votação da PEC no Senado, em 10 de dezembro.",
-  "A análise do projeto de impostos pelo Senado.",
-  "Qual percentual de corte nas emendas entra no texto final.",
+  "O segundo turno da PEC na Câmara, em 11 de dezembro.",
+  "Se a PEC volta ao Senado por causa da mudança nos repasses a estados.",
+  "A votação do projeto de impostos no Senado.",
   "O recesso do Congresso, em 21 de dezembro."
  ],
  "fontes": [
@@ -257,6 +257,18 @@
   {
    "t": "Agência Brasil, via Paladino da Verdade",
    "u": "https://paladinodaverdade.com.br/2026/12/09/camara-aprova-projeto-de-pacote-fiscal-do-governo/"
+  },
+  {
+   "t": "Agência Senado",
+   "u": "https://www12.senado.leg.br/noticias/materias/2026/12/10/senado-aprova-pec-do-ajuste-fiscal-texto-vai-a-camara"
+  },
+  {
+   "t": "O Tempo",
+   "u": "https://www.otempo.com.br/politica/congresso/2026/12/10/camara-dos-deputados-aprova-pec-do-ajuste-fiscal-em-primeiro-turno"
+  },
+  {
+   "t": "Gazeta Brasil",
+   "u": "https://gazetabrasil.com.br/politica/2026/12/11/camara-aprova-1o-turno-da-pec-do-ajuste-fiscal-apos-acordo-sobre-repasses-a-estados/"
   }
  ],
  "historia": [

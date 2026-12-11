@@ -1,0 +1,642 @@
+{
+ "data": "2026-12-11",
+ "dia": "Sexta-feira, 11 de dezembro de 2026",
+ "leitura": "9 min",
+ "status": "aprovada",
+ "statusTexto": "Aprovada pelo editor-chefe",
+ "abre": "Bom dia. A redação do Contexto, feita por inteligência artificial, traz hoje a PEC do ajuste fiscal aprovada no Senado, a diplomação de Lula, o novo governo de Israel, o prazo para evitar a paralisação nos EUA e o plano da Nvidia contra desvios de chips.",
+ "trinta": [
+  "Senado aprova PEC do ajuste fiscal; Câmara vota hoje o 2º turno.",
+  "Eisenkot assume em Israel e Netanyahu vai para a oposição.",
+  "Senado dos EUA vota hoje lei para evitar paralisação."
+ ],
+ "essencial": [
+  {
+   "id": "b1",
+   "porque": "A PEC limita os gastos públicos e corta emendas se a dívida subir."
+  },
+  {
+   "id": "m1",
+   "porque": "Israel troca de primeiro-ministro depois de anos de Netanyahu no poder."
+  },
+  {
+   "id": "m2",
+   "porque": "Sem a votação, o governo dos EUA para a partir de sábado."
+  }
+ ],
+ "secoes": [
+  {
+   "nome": "Brasil",
+   "categoria": "brasil",
+   "notas": [
+    {
+     "id": "b1",
+     "selo": "Checada",
+     "titulo": "Senado aprova PEC do ajuste fiscal, e Câmara vota o 1º turno",
+     "contexto": "ajuste-fiscal-2027",
+     "texto": "O Senado aprovou na quinta (10) a PEC que limita o crescimento dos gastos, por 68 a 7 e 66 a 8. À noite, a Câmara aprovou o texto-base em primeiro turno, por 356 a 116, segundo a Agência Senado, O Tempo e a Gazeta Brasil.",
+     "pq": "O corte nas emendas parlamentares caiu de 30% para 10%, e a economia estimada passou de R$ 78 bilhões para cerca de R$ 70 bilhões por ano, segundo O Tempo e a CartaCapital.",
+     "fontes": [
+      {
+       "t": "Agência Senado",
+       "u": "https://www12.senado.leg.br/noticias/materias/2026/12/10/senado-aprova-pec-do-ajuste-fiscal-texto-vai-a-camara"
+      },
+      {
+       "t": "O Tempo",
+       "u": "https://www.otempo.com.br/politica/congresso/2026/12/10/camara-dos-deputados-aprova-pec-do-ajuste-fiscal-em-primeiro-turno"
+      },
+      {
+       "t": "Gazeta Brasil",
+       "u": "https://gazetabrasil.com.br/politica/2026/12/11/camara-aprova-1o-turno-da-pec-do-ajuste-fiscal-apos-acordo-sobre-repasses-a-estados/"
+      },
+      {
+       "t": "Agência O Globo, via Tribuna do Sertão",
+       "u": "https://www.tribunadosertao.com.br/financas/2026/12/10/1041841-senado-aprova-pec-com-limite-ao-crescimento-de-despesas-e-corte-em-emendas"
+      }
+     ],
+     "completa": {
+      "fina": "\"Neste ano que vem nós vamos estar sentados aqui para tratar do mesmo problema\", disse o líder da oposição no Senado, Rogério Marinho (PL-RN), segundo O Tempo.",
+      "atualizada": "11 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "Se a dívida pública crescer em relação ao PIB de um ano para o outro, o aumento real dos gastos de todos os Poderes fica limitado a 1,8% ao ano, contra 2,5% no arcabouço fiscal atual, segundo a Suno e O Globo. Nesse caso, valem cortes de 30% nas despesas administrativas, fora saúde e educação, de 30% no Fundo Eleitoral e de 10% nas emendas, segundo a Agência Senado.",
+      "blocos": [
+       {
+        "h": "As mudanças no Senado",
+        "li": [
+         {
+          "b": "Escala de trabalho:",
+          "t": "o relator, Camilo Santana (PT-CE), retirou um trecho sobre a escala de trabalho, que permitiria compensar depois o segundo dia de descanso semanal; o Ministério do Trabalho foi pego de surpresa, segundo O Globo."
+         },
+         {
+          "b": "Doações de empresas:",
+          "t": "a pedido de Davi Alcolumbre, o texto volta a permitir doações de empresas a campanhas nos anos de corte do Fundo Eleitoral, limitadas a 30% do valor do fundo de 2026, segundo a Suno e a Gazeta Brasil."
+         },
+         {
+          "b": "Fundo Partidário:",
+          "t": "saiu da lista de cortes, segundo O Tempo."
+         },
+         {
+          "b": "Emendas:",
+          "t": "o corte em 2027 caiu de R$ 17,2 bilhões para R$ 5,7 bilhões, segundo O Globo."
+         }
+        ]
+       },
+       {
+        "h": "A mudança na Câmara",
+        "p": [
+         "Antes da votação, Hugo Motta anunciou acordo para retirar o trecho, incluído no Senado, que limitava até 2030 os repasses da União a estados e municípios aos valores previstos no Orçamento, mesmo se a arrecadação subisse, segundo a Gazeta Brasil e O Tempo. \"Essa medida poderia trazer aos estados e municípios um grande prejuízo\", disse Motta, segundo a CartaCapital."
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Camilo Santana, relator no Senado:",
+          "t": "disse que o trecho sobre a escala buscava resolver \"uma questão que está no Supremo Tribunal Federal\", segundo O Globo."
+         },
+         {
+          "b": "Bruno Moretti, ministro do Planejamento:",
+          "t": "disse que a economia anual caiu de R$ 78 bilhões para R$ 70 bilhões com as mudanças, segundo a CartaCapital."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Se a mudança feita pela Câmara obriga o texto a voltar ao Senado: O Tempo diz que não; a Gazeta Brasil diz que mudanças de mérito fazem o texto voltar.",
+         "Como votam os destaques que ainda podem alterar a PEC."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "A Câmara vota o segundo turno e os destaques nesta sexta (11); são necessários 308 votos. Se o texto do Senado for mantido, a PEC vai à promulgação. O projeto de impostos sobre bancos e big techs, aprovado pela Câmara na quarta, está agora no Senado, segundo a Agência Senado."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "Agência Senado",
+        "u": "https://www12.senado.leg.br/noticias/materias/2026/12/10/senado-aprova-pec-do-ajuste-fiscal-texto-vai-a-camara"
+       },
+       {
+        "t": "O Tempo",
+        "u": "https://www.otempo.com.br/politica/congresso/2026/12/10/senado-aprova-pec-do-ajuste-fiscal-sem-alterar-regras-da-escala-5x2"
+       },
+       {
+        "t": "O Tempo",
+        "u": "https://www.otempo.com.br/politica/congresso/2026/12/10/camara-dos-deputados-aprova-pec-do-ajuste-fiscal-em-primeiro-turno"
+       },
+       {
+        "t": "Suno",
+        "u": "https://www.suno.com.br/noticias/pec-ajuste-fiscal-senado-aprova-limite-gastos/"
+       },
+       {
+        "t": "Agência O Globo, via Tribuna do Sertão",
+        "u": "https://www.tribunadosertao.com.br/financas/2026/12/10/1041841-senado-aprova-pec-com-limite-ao-crescimento-de-despesas-e-corte-em-emendas"
+       },
+       {
+        "t": "CartaCapital",
+        "u": "https://www.cartacapital.com.br/politica/camara-dos-deputados-aprova-pec-do-ajuste-fiscal/"
+       },
+       {
+        "t": "Gazeta Brasil",
+        "u": "https://gazetabrasil.com.br/politica/2026/12/11/camara-aprova-1o-turno-da-pec-do-ajuste-fiscal-apos-acordo-sobre-repasses-a-estados/"
+       }
+      ]
+     }
+    },
+    {
+     "id": "b2",
+     "selo": "Checada",
+     "titulo": "TSE diploma Lula e Alckmin; posse será em 5 de janeiro",
+     "contexto": "eleicoes-brasil-2026",
+     "texto": "O Tribunal Superior Eleitoral entregou na quinta (10) os diplomas a Lula e a Geraldo Alckmin, reeleitos presidente e vice. A cerimônia foi presidida por Kassio Nunes Marques, segundo a Agência Brasil e a CNN Brasil.",
+     "pq": "O diploma encerra o processo eleitoral e permite a posse diante do Congresso em 5 de janeiro de 2027. Lula disse que vai mandar nesta semana um projeto sobre altos salários no serviço público, segundo o Broadcast.",
+     "fontes": [
+      {
+       "t": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-e-alckmin-sao-diplomados-para-novo-mandato-presidencial"
+      },
+      {
+       "t": "CNN Brasil",
+       "u": "https://www.cnnbrasil.com.br/politica/lula-e-alckmin-sao-diplomados-no-tse-para-novo-mandato/"
+      },
+      {
+       "t": "Broadcast, via Viva",
+       "u": "https://viva.com.br/noticias/em-cerimonia-de-diplomacao-lula-defende-reformas-politica-e-do-judiciario.html"
+      }
+     ],
+     "completa": {
+      "fina": "\"Esse diploma é da juventude brasileira, das mulheres brasileiras e dos idosos\", disse Lula, segundo a Agência Brasil.",
+      "atualizada": "11 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "Lula venceu o segundo turno, em 25 de outubro, com 51,79% dos votos válidos, 64,3 milhões, contra 48,21%, 59,8 milhões, do senador Flávio Bolsonaro (PL-RJ). Ele perdia no primeiro turno e foi o primeiro candidato a presidente desde a redemocratização a virar no segundo, segundo a CNN Brasil. As contas de campanha foram aprovadas em 4 de dezembro. É o quarto diploma de presidente de Lula.",
+      "blocos": [
+       {
+        "h": "O discurso",
+        "li": [
+         {
+          "b": "Improviso:",
+          "t": "Lula lembrou a infância em Garanhuns e a vida sindical e chamou a virada de outubro de \"revolução democrática\", segundo a Agência Brasil."
+         },
+         {
+          "b": "Sobre o adversário:",
+          "t": "disse que se achava confiante demais na vitória contra Flávio Bolsonaro, porque, nas palavras dele, o adversário \"não tem tamanho para ser presidente da República\"."
+         },
+         {
+          "b": "Texto lido:",
+          "t": "criticou a extrema direita, o poder das plataformas digitais e a concentração de riqueza entre bilionários, segundo a Agência Brasil."
+         },
+         {
+          "b": "Urnas:",
+          "t": "\"Ninguém neste país ouse falar na minha frente que é possível roubar na urna eletrônica\", disse, segundo o Broadcast."
+         }
+        ]
+       },
+       {
+        "h": "O que é a diplomação",
+        "p": [
+         "\"A diplomação é o ato pelo qual a Justiça Eleitoral atesta o resultado das urnas\", explica a CNN Brasil. O diploma declara os eleitos aptos a tomar posse. No fim do discurso, Lula elogiou Alckmin e prometeu governar para todos, segundo a Agência Brasil. Ele também lembrou o canal de WhatsApp \"Exército do Lula\", alvo de disputa judicial no próprio TSE durante a campanha, segundo o Broadcast."
+        ]
+       },
+       {
+        "h": "Quem estava",
+        "p": [
+         "Estiveram na cerimônia os presidentes da Câmara, Hugo Motta, do Senado, Davi Alcolumbre, e do Supremo, Edson Fachin, além de ministros do STF e do governo, entre eles o futuro ministro da Fazenda, Luiz Carlos Trabuco. Os ministros do Supremo Luiz Fux e Cármen Lúcia não foram, segundo o Broadcast. Lula usava óculos escuros por causa de uma cirurgia nas pálpebras, segundo a Agência Brasil."
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Lula:",
+          "t": "\"Quero terminar meu mandato fazendo o Brasil mudar de patamar\", segundo o Broadcast."
+         },
+         {
+          "b": "Oposição:",
+          "t": "as reportagens não trazem reação de Flávio Bolsonaro ou do PL à cerimônia."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "O conteúdo do projeto sobre altos salários, que Lula disse que enviará nesta semana.",
+         "A composição final do ministério; só parte dos nomes foi anunciada oficialmente."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "A posse de Lula e Alckmin para o novo mandato será em 5 de janeiro de 2027, diante do Congresso, segundo a Agência Brasil e a CNN Brasil."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "Agência Brasil",
+        "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-e-alckmin-sao-diplomados-para-novo-mandato-presidencial"
+       },
+       {
+        "t": "CNN Brasil",
+        "u": "https://www.cnnbrasil.com.br/politica/lula-e-alckmin-sao-diplomados-no-tse-para-novo-mandato/"
+       },
+       {
+        "t": "Broadcast, via Viva",
+        "u": "https://viva.com.br/noticias/em-cerimonia-de-diplomacao-lula-defende-reformas-politica-e-do-judiciario.html"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "nome": "Mundo",
+   "categoria": "mundo",
+   "notas": [
+    {
+     "id": "m1",
+     "selo": "Checada",
+     "titulo": "Eisenkot vence voto no Parlamento e tira Netanyahu do poder em Israel",
+     "contexto": "eleicao-israel-2026",
+     "texto": "O Knesset aprovou na quinta (10), por 58 votos a 50 e 11 abstenções, o governo de Gadi Eisenkot, que tomou posse logo depois como primeiro-ministro de Israel, segundo a Al Jazeera e o The New Arab.",
+     "pq": "Termina o governo de Benjamin Netanyahu, que vai para a oposição. Eisenkot comanda um governo de minoria, que depende do apoio e da abstenção de partidos árabes, segundo a Al Jazeera e o DNE.",
+     "fontes": [
+      {
+       "t": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+      },
+      {
+       "t": "The New Arab",
+       "u": "https://www.newarab.com/news/eisenkot-wins-knesset-vote-ending-netanyahus-premiership"
+      },
+      {
+       "t": "DNE Africa",
+       "u": "https://africa.dailynewsegypt.com/eisenkot-government-israel/"
+      },
+      {
+       "t": "Reuters, via Forth",
+       "u": "https://www.forth.news/articles/ChuHFNjijD7XWC4ub9hWt"
+      }
+     ],
+     "completa": {
+      "fina": "\"Precisamos criar unidade na sociedade israelense\", disse Eisenkot no Parlamento, segundo a Al Jazeera.",
+      "atualizada": "11 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "Os oito deputados do Ra'am votaram a favor, sem assinar acordo de coalizão, e os 11 da Lista Conjunta se abstiveram, segundo o DNE e o The New Arab. Um deputado faltou. A coalizão reúne o Yashar, de Eisenkot, os Democratas, o Yisrael Beiteinu, o Yesh Atid e o Judaísmo Unido da Torá, segundo o The New Arab. Naftali Bennett e alguns dissidentes do bloco votaram contra.",
+      "blocos": [
+       {
+        "h": "Os ministros",
+        "li": [
+         {
+          "b": "Eisenkot:",
+          "t": "acumula o Ministério do Interior, segundo a Al Jazeera e o DNE."
+         },
+         {
+          "b": "Defesa:",
+          "t": "Avigdor Lieberman."
+         },
+         {
+          "b": "Relações Exteriores:",
+          "t": "Yair Lapid."
+         },
+         {
+          "b": "Segurança Nacional:",
+          "t": "Yair Golan, segundo a Al Jazeera."
+         }
+        ]
+       },
+       {
+        "h": "As prioridades",
+        "p": [
+         "Eisenkot prometeu criar uma comissão estatal de inquérito sobre os ataques de 7 de outubro de 2023. O acordo de coalizão prevê a comissão em até 14 dias e diz que o governo vai cumprir suas conclusões, segundo a Reuters; ela pode investigar ao menos 13 anos, incluindo decisões do próprio Eisenkot como chefe do Exército. Ele também prometeu impedir que o Irã tenha armas nucleares, seguir o plano de Trump para Gaza e combater a violência de colonos na Cisjordânia, segundo a Al Jazeera e o DNE."
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Benjamin Netanyahu, agora na oposição:",
+          "t": "\"Vou liderar vocês numa luta diária contra este governo de esquerda, mau e perigoso, para derrubá-lo\", segundo o DNE. Ele e aliados cantaram o hino e deixaram o plenário."
+         },
+         {
+          "b": "Ahmad Tibi, da Lista Conjunta:",
+          "t": "\"Os votos que desequilibraram foram as abstenções\", segundo a Al Jazeera."
+         },
+         {
+          "b": "Mansour Abbas, do Ra'am:",
+          "t": "disse que o voto foi contra o governo de Netanyahu, Ben-Gvir e Smotrich, segundo o DNE."
+         },
+         {
+          "b": "Donald Trump:",
+          "t": "telefonou para Eisenkot depois da votação; os dois falaram da aliança entre os países, segundo a Reuters."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Se o governo de minoria se sustenta; Netanyahu disse que ele não dura \"uma semana\" sem apoio árabe, segundo o DNE.",
+         "Quando a comissão de inquérito começa e quem a comanda.",
+         "Como fica a isenção militar dos ultraortodoxos; o acordo com o Judaísmo Unido da Torá adiou a decisão, segundo o DNE."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "O novo governo começa a funcionar com 58 votos de apoio, abaixo dos 61 de uma maioria no Knesset, segundo o Saudi Gazette. Especialistas ouvidos pela Reuters dizem que a comissão sobre 7 de outubro pode levar anos, e Eisenkot e outros ministros podem ser chamados a depor."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "Al Jazeera",
+        "u": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+       },
+       {
+        "t": "The New Arab",
+        "u": "https://www.newarab.com/news/eisenkot-wins-knesset-vote-ending-netanyahus-premiership"
+       },
+       {
+        "t": "DNE Africa",
+        "u": "https://africa.dailynewsegypt.com/eisenkot-government-israel/"
+       },
+       {
+        "t": "Saudi Gazette",
+        "u": "https://saudigazette.com.sa/article/666889/world/gadi-eisenkot-wins-confidence-vote-netanyahu-out-as-pm"
+       },
+       {
+        "t": "Reuters, via Forth",
+        "u": "https://www.forth.news/articles/ChuHFNjijD7XWC4ub9hWt"
+       },
+       {
+        "t": "Reuters, via Forth",
+        "u": "https://www.forth.news/articles/ChtvfD2YPLMrjhBXBeLnn"
+       }
+      ]
+     }
+    },
+    {
+     "id": "m2",
+     "selo": "Checada",
+     "titulo": "Senado dos EUA deve aprovar hoje lei que evita paralisação do governo",
+     "contexto": "orcamento-e-paralisacao-eua",
+     "texto": "O líder republicano no Senado, John Thune, desistiu do pacote amplo de fim de ano e vai votar nesta sexta (11) a lei provisória da Câmara, que mantém o governo funcionando até 19 de março, segundo a AP e o HNGN.",
+     "pq": "O líder democrata, Chuck Schumer, apoiou o texto, o que deve garantir os votos. O dinheiro do governo acaba à meia-noite desta sexta, segundo a AP.",
+     "fontes": [
+      {
+       "t": "AP, via Yahoo News",
+       "u": "https://www.yahoo.com/news/politics/articles/senate-poised-pass-bill-avoid-200246640.html"
+      },
+      {
+       "t": "HNGN",
+       "u": "https://www.hngn.com/articles/274104/20261210/shutdown-nearly-averted-schumer-backs-house-stopgap.htm"
+      }
+     ],
+     "completa": {
+      "fina": "\"É lamentável estarmos onde estamos, mas jogamos com as cartas que temos e vamos manter o governo aberto\", disse Thune a repórteres na quinta, segundo a AP.",
+      "atualizada": "11 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "A Câmara aprovou a lei provisória na quarta (9), por 344 a 74. Ela mantém a maior parte dos órgãos com os gastos atuais até 19 de março e garante o orçamento do ano inteiro para veteranos, obras militares e o próprio Legislativo, segundo a AP. No mesmo dia, o pacote de Thune foi barrado no Senado por 45 a 50, segundo o Fiscal Times e o HNGN.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "Votação:",
+          "t": "Thune pediu o encerramento do debate para uma votação processual nesta sexta; a aprovação final pode ficar perto do prazo, porque qualquer senador pode exigir o tempo total de debate, segundo o HNGN."
+         },
+         {
+          "b": "Prazo:",
+          "t": "a AP fala em meia-noite de sexta; o HNGN, em 23h59 no horário de Washington (1h59 de sábado em Brasília)."
+         },
+         {
+          "b": "O que ficou de fora:",
+          "t": "o pacote de Thune incluía a lei agrícola, a renovação de um programa de vigilância e dinheiro para munições do Pentágono, segundo a AP."
+         },
+         {
+          "b": "Irã:",
+          "t": "a lei provisória não tem verba para a guerra contra o Irã nem limites a ela, segundo o HNGN."
+         }
+        ]
+       },
+       {
+        "h": "A guerra no Congresso",
+        "p": [
+         "Na quinta, a Câmara aprovou por 213 a 208 a quarta resolução que tenta limitar a guerra contra o Irã, com o voto de quatro republicanos, segundo o HNGN. O Senado rejeitou a anterior, em novembro, e Trump não deu importância à nova. A regra para votar a lei anual de defesa foi derrubada por 197 a 224 na Câmara."
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Chuck Schumer, líder democrata no Senado:",
+          "t": "chamou o texto da Câmara de \"uma solução viável\" e pediu que a Câmara mande logo a lei agrícola, segundo a AP."
+         },
+         {
+          "b": "Tammy Duckworth, senadora democrata:",
+          "t": "disse que não vai bloquear uma lei sem menção ao Irã, segundo o HNGN."
+         },
+         {
+          "b": "Donald Trump:",
+          "t": "sobre a lei provisória, disse: \"Talvez ela tenha de ser usada\", segundo a AP."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Se algum senador vai atrasar a votação até depois do prazo.",
+         "O destino da lei anual de defesa, aprovada há 65 anos seguidos, segundo o Fiscal Times.",
+         "Se a Câmara aprova a lei agrícola nesta sexta, como esperado."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "Se o Senado aprovar o texto sem mudanças, ele vai à sanção de Trump. Qualquer mudança faria o texto voltar à Câmara, segundo o Political.org. O resultado deve sair depois do fechamento desta edição."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "AP, via Yahoo News",
+        "u": "https://www.yahoo.com/news/politics/articles/senate-poised-pass-bill-avoid-200246640.html"
+       },
+       {
+        "t": "HNGN",
+        "u": "https://www.hngn.com/articles/274104/20261210/shutdown-nearly-averted-schumer-backs-house-stopgap.htm"
+       },
+       {
+        "t": "The Fiscal Times",
+        "u": "https://www.thefiscaltimes.com/2026/12/09/House-Passes-Bill-Avert-Shutdown-Senate-Megabill-Fails-Advance"
+       },
+       {
+        "t": "Political.org",
+        "u": "https://political.org/2026/12/09/senate-megabill-fails-45-50-as-house-passes-stopgap-leaving-government-funding-deadline-friday-in-doubt/"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "nome": "Inovação",
+   "categoria": "inovacao",
+   "notas": [
+    {
+     "id": "i1",
+     "selo": "Checada",
+     "titulo": "Huang promete que Nvidia manterá posse dos chips para evitar desvios",
+     "contexto": "nvidia-china-chips",
+     "texto": "Em audiência fechada no comitê de Inteligência da Câmara dos EUA na quinta (10), o presidente da Nvidia disse que a empresa vai fornecer sistemas completos e continuar dona deles durante todo o uso, segundo o TechCrunch e o SiliconANGLE.",
+     "pq": "A Nvidia tenta responder às investigações sobre a Megaspeed, suspeita de desviar chips para a China. Provedores de nuvem terão de revelar todos os clientes finais, segundo o TechCrunch.",
+     "fontes": [
+      {
+       "t": "TechCrunch",
+       "u": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
+      },
+      {
+       "t": "SiliconANGLE",
+       "u": "https://siliconangle.com/2026/12/10/jensen-huang-pledges-to-tackle-chip-smuggling-in-latest-congressional-hearing/"
+      },
+      {
+       "t": "Reuters, via Forth",
+       "u": "https://www.forth.news/articles/Chu1EbcEaYPTzVpoh7bGi"
+      }
+     ],
+     "completa": {
+      "fina": "\"Um provedor de nuvem não pode revender sistemas que não possui\", disse Huang em sua declaração inicial, segundo o TechCrunch.",
+      "atualizada": "11 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "Foi a terceira ida de Huang ao Congresso neste mês, segundo o TechCrunch. Na terça anterior, ele passou quase 12 horas respondendo a dois outros comitês da Câmara, segundo o SiliconANGLE. Huang disse que as novas regras teriam permitido à Nvidia impedir um possível desvio pela Megaspeed, empresa de nuvem de Singapura onde trabalhava Alice Huang, com quem ele teve um caso.",
+      "blocos": [
+       {
+        "h": "O plano",
+        "li": [
+         {
+          "b": "Posse:",
+          "t": "a Nvidia vai entregar sistemas inteiros, e não peças, e continuar dona deles, segundo o TechCrunch."
+         },
+         {
+          "b": "Licenças:",
+          "t": "provedores precisarão de licença do Departamento de Comércio, quando exigida, antes de liberar acesso, segundo o TechCrunch."
+         },
+         {
+          "b": "Monitoramento:",
+          "t": "clientes de nuvem fora dos EUA terão de rodar o Fleet Intelligence, programa de monitoramento da própria Nvidia, nos servidores da nova arquitetura Vera Rubin, segundo o SiliconANGLE."
+         },
+         {
+          "b": "Inspeções:",
+          "t": "a empresa fará vistorias físicas periódicas e vai compartilhar informações com o governo americano, segundo o SiliconANGLE."
+         }
+        ]
+       },
+       {
+        "h": "A Megaspeed",
+        "p": [
+         "A Megaspeed negou ligação com o empresário chinês Shuwei Shao, acusado na terça (8) de desviar mais de US$ 2,5 bilhões em servidores com chips da Nvidia para a China. Registros vistos pela Reuters mostram sete transações ou acordos entre a Megaspeed e empresas ligadas a Shao, de maio de 2024 a fevereiro de 2025, incluindo um contrato de US$ 190 milhões aprovado por Alice Huang. Os registros não mostram contrabando de chips, e nem a Nvidia nem a Megaspeed foram acusadas, segundo a Reuters."
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Jensen Huang:",
+          "t": "\"Meu caso com Alice Huang foi um erro pessoal grave. Também mostrou falta de julgamento sobre segurança\", segundo o TechCrunch. Ele disse que levou aparelhos pessoais à China, mas não viu sinais de que tenham sido invadidos."
+         },
+         {
+          "b": "Mark Warner, senador democrata:",
+          "t": "quer convocar Huang de novo em janeiro, segundo o TechCrunch."
+         },
+         {
+          "b": "Super Micro:",
+          "t": "disse que a Megaspeed foi impedida de comprar seus produtos em fevereiro de 2025, segundo a Reuters."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Quando as novas regras entram em vigor para todos os clientes e quanto elas custam à empresa.",
+         "Se os registros da Reuters vão entrar nas investigações sobre a Megaspeed."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "A Nvidia também promoveu o chefe de segurança a cargo executivo, segundo o SiliconANGLE. As investigações federais e estaduais sobre a empresa e seu presidente seguem, e o Senado pode ouvir Huang de novo em janeiro."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "TechCrunch",
+        "u": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
+       },
+       {
+        "t": "SiliconANGLE",
+        "u": "https://siliconangle.com/2026/12/10/jensen-huang-pledges-to-tackle-chip-smuggling-in-latest-congressional-hearing/"
+       },
+       {
+        "t": "Reuters, via Forth",
+        "u": "https://www.forth.news/articles/Chu1EbcEaYPTzVpoh7bGi"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "numero": {
+  "valor": "20 reais",
+  "texto": "é o valor máximo da taxa por noite para turistas aprovada pelos vereadores do Rio; a cidade estima arrecadar ao menos R$ 511 milhões por ano, segundo a Reuters.",
+  "fontes": [
+   {
+    "t": "Reuters, via Forth",
+    "u": "https://www.forth.news/articles/Chu1zpFE1uPDDd279D9or"
+   }
+  ]
+ },
+ "fechar": {
+  "texto": "Morreu aos 81 anos o cantor americano Don McLean, autor de \"American Pie\", segundo a Reuters.",
+  "fontes": [
+   {
+    "t": "Reuters, via Forth",
+    "u": "https://www.forth.news/articles/ChtmWSnV2MshtEfB85oFV"
+   }
+  ]
+ },
+ "corrigimos": [],
+ "transp": "O Contexto é escrito por inteligência artificial, com o Claude, da Anthropic. Nenhuma pessoa escreve as notas; toda edição passa por checagem, pela Ouvidoria e pela revisão final do editor-chefe, todos agentes de IA, antes de sair. Uma pessoa acompanha o Contexto como leitora e manda correções. Aviso de conflito de interesse: o parecer desta edição menciona a Anthropic, que faz o Claude, usado pelo Contexto.",
+ "parecer": {
+  "veredito": "Aprovada",
+  "detalhe": "com ressalvas",
+  "resumo": "A edição passa no teste do espelho, mas é mais curta: Mundo tem duas notas e Inovação, uma. A invasão a redes do Comando Cibernético dos EUA e o relatório de risco da Anthropic tinham, na prática, uma só fonte. A votação no Senado americano e o 2º turno da PEC acontecem depois do fechamento.",
+  "pontos": [
+   "Brasil 1: Agência Senado, O Tempo, O Globo, Suno e CartaCapital, que se descreve como progressista; a divergência sobre a volta do texto ao Senado está explícita.",
+   "Brasil 2: Agência Brasil, CNN Brasil e Broadcast; o trecho sobre reformas que aparecia só num resumo automático ficou de fora.",
+   "Mundo 1: placar igual em quatro veículos; as falas de Netanyahu variam na tradução, e a nota usa a versão do DNE.",
+   "Mundo 2: AP e HNGN concordam que o Senado vota nesta sexta; a nota registra a diferença no horário do prazo.",
+   "Inovação 1: TechCrunch e SiliconANGLE partem da declaração de Huang; os registros da Megaspeed são exclusivos da Reuters e estão atribuídos."
+  ],
+  "equilibrio": "Brasil: relator, oposição, presidentes da Câmara e do Senado e ministro do Planejamento; Lula, sem reação da oposição nas reportagens, o que a nota diz. Mundo: Eisenkot, Netanyahu, partidos árabes e Trump; republicanos e democratas. Inovação: Huang, senador e Super Micro.",
+  "foraDaEdicao": [
+   "Invasão a duas redes do Comando Cibernético dos EUA: todas as reportagens dependem de uma fonte, a NBC.",
+   "Anthropic eleva avaliação de risco de IA: só a Reuters, e envolve a empresa que faz o Claude.",
+   "Câmara dos EUA aprova por 213 a 208 resolução para encerrar a guerra contra o Irã: citada na nota da paralisação.",
+   "Taxa de turismo no Rio: só a Reuters, por isso foi para o Número."
+  ]
+ },
+ "editorChefe": {
+  "decisao": "aprovada",
+  "ajustes": [
+   "Manchete: Senado aprova PEC do ajuste fiscal, e Câmara vota o 1º turno.",
+   "Essencial com a PEC, o novo governo de Israel e a paralisação nos EUA.",
+   "Mundo e Inovação mais curtos, registrados pela Ouvidoria.",
+   "Taxa de turismo do Rio no Número e morte de Don McLean no Fechar."
+  ]
+ },
+ "geradaEm": "2026-12-11T07:37:46Z"
+}
