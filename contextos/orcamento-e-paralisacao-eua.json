@@ -1,6 +1,6 @@
 {
  "titulo": "O orçamento dos EUA e as paralisações do governo",
- "atualizado": "11 dez 2026",
+ "atualizado": "12 dez 2026",
  "selo": "Checado",
  "frase": "Nos EUA, o Congresso precisa aprovar leis de gastos para o governo federal funcionar. Quando o prazo vence sem acordo, parte do governo para, o que os americanos chamam de shutdown. Em dezembro de 2026, o Congresso corre para evitar a quarta interrupção de verbas do segundo mandato de Trump.",
  "historia": [
@@ -20,7 +20,7 @@
   },
   {
    "d": "11 de dezembro de 2026",
-   "t": "Prazo: o dinheiro do governo federal acaba às 23h59, no horário de Washington, segundo o Political.org."
+   "t": "O Senado aprova a lei provisória da Câmara e evita a paralisação do governo, segundo a Reuters e o GovExec."
   },
   {
    "d": "19 de março de 2027",
@@ -90,9 +90,10 @@
   }
  ],
  "observar": [
-  "A votação da lei provisória no Senado, em 11 de dezembro.",
+  "A sanção de Trump à lei provisória.",
   "A votação da lei agrícola na Câmara.",
-  "O destino da lei anual de defesa."
+  "O destino da lei anual de defesa.",
+  "O novo prazo, em 19 de março de 2027."
  ],
  "fontes": [
   {
@@ -118,6 +119,14 @@
   {
    "t": "HNGN",
    "u": "https://www.hngn.com/articles/274104/20261210/shutdown-nearly-averted-schumer-backs-house-stopgap.htm"
+  },
+  {
+   "t": "Reuters, via Forth",
+   "u": "https://www.forth.news/articles/Chw1XRynKEnmjhDtuUYEt"
+  },
+  {
+   "t": "GovExec",
+   "u": "https://www.govexec.com/management/2026/12/stopgap-funding-bill-avert-government-shutdown-clears-early-senate-vote/417736/"
   }
  ]
 }

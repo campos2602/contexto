@@ -1,13 +1,9 @@
 {
  "titulo": "Modelos de IA de fronteira: a disputa pelo sistema mais capaz",
- "atualizado": "9 dez 2026",
+ "atualizado": "12 dez 2026",
  "selo": "Checado",
  "frase": "Modelos de fronteira são os sistemas de inteligência artificial mais avançados de cada empresa. Google, Anthropic, OpenAI e outras lançam versões novas em intervalos cada vez menores, e cada lançamento traz promessas de desempenho e preocupações de segurança.",
  "linha": [
-  {
-   "d": "30 de novembro de 2026",
-   "t": "A Anthropic publica ataque teórico à criptografia em reticulados; revisores dizem que não há risco prático, segundo a CoinDesk."
-  },
   {
    "d": "30 de novembro de 2026",
    "t": "A Anthropic adia de novembro para janeiro o treino do próximo modelo, e Amodei pede leis com períodos de espera, segundo o TechCrunch."
@@ -35,6 +31,10 @@
   {
    "d": "8 de dezembro de 2026",
    "t": "A Anthropic proíbe o uso do Claude para criar formas novas de quebrar a criptografia amplamente usada, depois de um alerta da NSA, segundo o TechCrunch e o The Register."
+  },
+  {
+   "d": "11 de dezembro de 2026",
+   "t": "A OpenAI lança o GPT-6.3 Astra, que analisa áudio e vídeo e trabalha em tarefas por mais de um dia, segundo o SiliconANGLE e a Fortune."
   }
  ],
  "termos": [
@@ -237,6 +237,14 @@
   {
    "t": "The Register",
    "u": "https://www.theregister.com/ai-and-ml/2026/12/08/anthropic-forbids-claude-from-being-used-to-conjure-hostile-math/5315434"
+  },
+  {
+   "t": "SiliconANGLE",
+   "u": "https://siliconangle.com/2026/12/11/openai-launches-flagship-gpt-6-3-model-with-efficiency-video-processing-improvements/"
+  },
+  {
+   "t": "Fortune",
+   "u": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/"
   }
  ],
  "historia": [

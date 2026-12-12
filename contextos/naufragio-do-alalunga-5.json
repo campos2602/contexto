@@ -1,0 +1,111 @@
+{
+ "titulo": "O naufrágio do Alalunga 5 no litoral gaúcho",
+ "atualizado": "12 dez 2026",
+ "selo": "Checado",
+ "frase": "O Alalunga 5, barco de pesca de atum que saiu de Itajaí (SC), afundou no litoral norte do Rio Grande do Sul em dezembro de 2026. Dez das 25 pessoas a bordo foram resgatadas, e 15 estavam desaparecidas.",
+ "historia": [
+  "A pesca de atum em alto-mar leva barcos de Santa Catarina a passar semanas longe da costa. O Alalunga 5 saiu de Itajaí para pescar atum, segundo a Folhapress, e, segundo a Reuters, estava fora havia cerca de um mês e voltava para a terra quando afundou, na madrugada de quarta-feira, 9 de dezembro de 2026.",
+  "O desaparecimento só chegou à Marinha às 7h53 de quinta-feira, 10, segundo a Folhapress. O capitão dos Portos do Rio Grande do Sul, Gutemberg da Silva Ferreira, disse à Reuters que o dono do barco avisou na quinta de manhã, mas que o naufrágio aconteceu na véspera. A última posição registrada do barco ficava a cerca de 40 milhas náuticas, ou 74 km, de Tramandaí.",
+  "Dez tripulantes ficaram cerca de 36 horas à deriva, segundo a Reuters. Foram achados na tarde de quinta a cerca de 70 km da costa. A Folhapress diz que o pesqueiro Eduarda 2 passava pelo local e os encontrou; a Reuters diz que a Marinha os achou perto dos destroços. Um navio da Transpetro os levou até Imbé, e os feridos foram para hospitais e unidades de pronto atendimento de Tramandaí e Imbé.",
+  "A Marinha e a FAB começaram a procurar os outros 15 tripulantes com um helicóptero e um avião de patrulha P-95 Bandeirante. A causa do naufrágio não tinha sido divulgada, e a Marinha abriu investigação, segundo a Reuters.",
+  "Em Imbé, quatro ambulâncias da prefeitura e uma equipe do Samu esperavam os resgatados, segundo a Folhapress. A Marinha não divulgou os nomes dos tripulantes nem o estado de saúde dos feridos. Em nota, disse que \"permanece empenhada na busca e salvamento de todos os tripulantes da embarcação\". A busca usa um helicóptero do 1º Esquadrão de Helicópteros de Emprego Geral do Sul e o avião P-95 Bandeirante Patrulha, da FAB, segundo a Folhapress.",
+  "As reportagens divergem em alguns pontos. Além de quem encontrou os sobreviventes, elas descrevem a viagem de modos diferentes: a Folhapress diz apenas que o barco saiu para pescar atum, e a Reuters diz que ele voltava depois de um mês no mar. As distâncias citadas também se referem a pontos diferentes: a última posição registrada do barco e o local onde os sobreviventes foram achados. Nenhuma das reportagens fala das condições do tempo no mar."
+ ],
+ "linha": [
+  {
+   "d": "9 de dezembro de 2026",
+   "t": "O Alalunga 5 desaparece de madrugada no litoral norte gaúcho, segundo a Folhapress."
+  },
+  {
+   "d": "10 de dezembro de 2026",
+   "t": "A Marinha é avisada às 7h53; à tarde, dez tripulantes são resgatados, segundo a Folhapress e a Reuters."
+  },
+  {
+   "d": "11 de dezembro de 2026",
+   "t": "A Marinha e a FAB seguem buscando 15 desaparecidos e investigam a causa, segundo a Reuters."
+  }
+ ],
+ "termos": [
+  {
+   "t": "Milha náutica",
+   "d": "Medida de distância no mar, igual a 1.852 metros."
+  },
+  {
+   "t": "Capitania dos Portos",
+   "d": "Órgão da Marinha que fiscaliza a navegação e investiga acidentes no mar."
+  },
+  {
+   "t": "5º Distrito Naval",
+   "d": "Comando da Marinha responsável pelo litoral do Sul do país."
+  },
+  {
+   "t": "À deriva",
+   "d": "Sem controle, levado pelas correntes e pelo vento."
+  },
+  {
+   "t": "P-95 Bandeirante Patrulha",
+   "d": "Avião da FAB usado para vigiar o mar e procurar pessoas e barcos."
+  },
+  {
+   "t": "Samu",
+   "d": "Serviço público de atendimento médico de urgência."
+  }
+ ],
+ "quem": [
+  {
+   "b": "Marinha do Brasil",
+   "t": "coordena a busca e investiga o naufrágio."
+  },
+  {
+   "b": "Gutemberg da Silva Ferreira",
+   "t": "capitão dos Portos do Rio Grande do Sul."
+  },
+  {
+   "b": "Eduarda 2",
+   "t": "barco de pesca que, segundo a Folhapress, encontrou os sobreviventes."
+  },
+  {
+   "b": "Transpetro",
+   "t": "subsidiária de transporte da Petrobras, cujo navio levou os resgatados a Imbé."
+  },
+  {
+   "b": "Força Aérea Brasileira",
+   "t": "participa da busca com um avião de patrulha."
+  }
+ ],
+ "disputa": [
+  {
+   "b": "Quem achou os sobreviventes",
+   "t": "a Folhapress diz que foi o pesqueiro Eduarda 2; a Reuters diz que foi a Marinha."
+  },
+  {
+   "b": "A demora no aviso",
+   "t": "o barco afundou na quarta, mas a Marinha só soube na quinta de manhã."
+  },
+  {
+   "b": "A viagem",
+   "t": "a Reuters diz que o barco voltava depois de um mês no mar; a Folhapress diz só que ele saiu para pescar atum."
+  }
+ ],
+ "observar": [
+  "O resultado da busca pelos 15 desaparecidos.",
+  "A conclusão da investigação sobre a causa.",
+  "Os nomes e o estado de saúde dos resgatados.",
+  "Se a investigação aponta falha no barco ou nas condições do mar.",
+  "Se a Marinha divulga por que o aviso só chegou na quinta-feira."
+ ],
+ "fontes": [
+  {
+   "t": "Folhapress, via O Tempo",
+   "u": "https://www.otempo.com.br/brasil/2026/12/11/o-que-se-sabe-sobre-naufragio-de-barco-pesqueiro-no-rs-marinha-busca-15-desaparecidos"
+  },
+  {
+   "t": "Folhapress, via Bem Paraná",
+   "u": "https://www.bemparana.com.br/noticias/brasil/embarcacao-com-25-pessoas-naufraga-no-litoral-do-rio-grande-do-sul/"
+  },
+  {
+   "t": "Reuters, via Forth",
+   "u": "https://www.forth.news/articles/ChvohtxswAkTz1PXF28mR"
+  }
+ ]
+}

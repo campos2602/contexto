@@ -1,13 +1,9 @@
 {
  "titulo": "Eleição em Israel: como se forma um governo",
- "atualizado": "11 dez 2026",
+ "atualizado": "12 dez 2026",
  "selo": "Checado",
  "frase": "Na eleição de 27 de outubro de 2026, o bloco de Benjamin Netanyahu ficou com 53 das 120 cadeiras, e a aliança de Gadi Eisenkot, com 48. Em 8 de novembro, o presidente Isaac Herzog deu a Eisenkot a primeira chance de formar governo.",
  "linha": [
-  {
-   "d": "2 de dezembro de 2026",
-   "t": "Bennett diz que não apoia um governo de minoria que dependa da Lista Conjunta, o que estreita o caminho de Eisenkot, segundo o Times of Israel e o Ynet."
-  },
   {
    "d": "4 de dezembro de 2026",
    "t": "Eisenkot se reúne com Herzog e negocia acordo de alistamento com o UTJ; os outros seis deputados do partido de Bennett rompem com ele, segundo o Times of Israel e o World Israel News."
@@ -35,6 +31,10 @@
   {
    "d": "10 de dezembro de 2026",
    "t": "O Knesset aprova o governo de Eisenkot por 58 a 50, com 11 abstenções; Eisenkot toma posse como primeiro-ministro e Netanyahu vai para a oposição, segundo a Al Jazeera e o The New Arab."
+  },
+  {
+   "d": "11 de dezembro de 2026",
+   "t": "Na primeira reunião, o governo de Eisenkot aprova um gabinete de segurança de oito ministros, segundo o Times of Israel e o Jewish Chronicle."
   }
  ],
  "termos": [
@@ -113,8 +113,9 @@
  ],
  "observar": [
   "Se o governo de minoria se sustenta sem maioria no Knesset.",
-  "A criação da comissão de inquérito sobre 7 de outubro, prevista em até 14 dias.",
-  "A decisão sobre a isenção militar dos ultraortodoxos."
+  "A criação da comissão de inquérito sobre 7 de outubro.",
+  "A decisão sobre a isenção militar dos ultraortodoxos.",
+  "Se Eisenkot aceita o convite de Trump para ir aos EUA."
  ],
  "fontes": [
   {
@@ -324,6 +325,14 @@
   {
    "t": "DNE Africa",
    "u": "https://africa.dailynewsegypt.com/eisenkot-government-israel/"
+  },
+  {
+   "t": "Times of Israel",
+   "u": "https://www.timesofisrael.com/liveblog_entry/in-first-decision-eisenkot-government-approves-8-member-national-security-cabinet/"
+  },
+  {
+   "t": "The Jewish Chronicle",
+   "u": "https://www.thejc.com/news/israel/eisenkot-approves-security-cabinet-and-vows-to-govern-for-all-israelis-e8ebmyo2"
   }
  ],
  "historia": [

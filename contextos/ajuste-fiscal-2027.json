@@ -1,13 +1,9 @@
 {
  "titulo": "Ajuste fiscal de 2027: o pacote para equilibrar as contas",
- "atualizado": "11 dez 2026",
+ "atualizado": "12 dez 2026",
  "selo": "Checado",
  "frase": "Depois da reeleição, com o dólar em alta e a dívida pública em crescimento, o governo Lula enviou ao Congresso em 11 de novembro de 2026 um projeto com cortes de gastos e de benefícios fiscais de R$ 50 bilhões a R$ 60 bilhões para cumprir a meta de 2027.",
  "linha": [
-  {
-   "d": "30 de novembro de 2026",
-   "t": "A dívida bruta chega a 83,7% do PIB em outubro, maior nível em cinco anos, puxada pelos juros, segundo dados do BC citados pela Folhapress."
-  },
   {
    "d": "1º de dezembro de 2026",
    "t": "Em primeiro discurso como futuro ministro da Fazenda, Trabuco promete cumprir as metas fiscais, conter os gastos e estabilizar a dívida, segundo O Tempo e a Rede 98."
@@ -31,6 +27,10 @@
   {
    "d": "10 de dezembro de 2026",
    "t": "O Senado aprova a PEC dos gastos por 68 a 7 e 66 a 8, com corte de emendas reduzido a 10%; à noite, a Câmara aprova o texto-base em primeiro turno, por 356 a 116, segundo a Agência Senado e O Tempo."
+  },
+  {
+   "d": "11 de dezembro de 2026",
+   "t": "A Câmara aprova a PEC em segundo turno por 362 a 121, e o Congresso a promulga; técnicos estimam economia de R$ 45 bilhões a R$ 50 bilhões em 2027, segundo O Tempo."
   },
   {
    "d": "2030",
@@ -96,9 +96,8 @@
   }
  ],
  "observar": [
-  "O segundo turno da PEC na Câmara, em 11 de dezembro.",
-  "Se a PEC volta ao Senado por causa da mudança nos repasses a estados.",
-  "A votação do projeto de impostos no Senado.",
+  "A votação do projeto de impostos sobre bancos e big techs no Senado.",
+  "A lei que vai regular doações de empresas a campanhas.",
   "O recesso do Congresso, em 21 de dezembro."
  ],
  "fontes": [
@@ -269,6 +268,18 @@
   {
    "t": "Gazeta Brasil",
    "u": "https://gazetabrasil.com.br/politica/2026/12/11/camara-aprova-1o-turno-da-pec-do-ajuste-fiscal-apos-acordo-sobre-repasses-a-estados/"
+  },
+  {
+   "t": "O Tempo",
+   "u": "https://otempo.com.br/politica/congresso/2026/12/11/congresso-promulga-pec-do-ajuste-fiscal-com-corte-menor-nas-emendas-e-economia-abaixo-do-previsto"
+  },
+  {
+   "t": "Agência Câmara, via O Povo",
+   "u": "https://www.opovo.com.br/noticias/economia/2026/12/11/camara-aprova-pec-do-ajuste-fiscal-em-segundo-turno-proposta-sera-promulgada-hoje.html"
+  },
+  {
+   "t": "WSCOM",
+   "u": "https://wscom.com.br/economia/2026/12/11/camara-aprova-pec-do-ajuste-fiscal-em-2o-turno-por-362-votos-a-121-promulgacao-ocorre-as-17h-no-senado/"
   }
  ],
  "historia": [

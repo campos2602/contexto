@@ -1,0 +1,120 @@
+{
+ "titulo": "Ciberataques com inteligência artificial",
+ "atualizado": "12 dez 2026",
+ "selo": "Checado",
+ "frase": "Criminosos começaram a usar inteligência artificial para atacar sistemas de empresas e governos. Em dezembro de 2026, sistemas de seguro-desemprego de vários estados americanos saíram do ar depois de ataques atribuídos à IA.",
+ "historia": [
+  "Ferramentas de inteligência artificial ficaram capazes de escrever código, achar falhas e repetir tarefas em grande escala. Isso preocupa especialistas em segurança, porque reduz o custo de ataques. No início de dezembro de 2026, o FBI alertou que criminosos fazem campanhas com ajuda de IA contra organizações no mundo todo, segundo o Stateline.",
+  "Dias depois, ao menos 17 estados americanos tiveram os sistemas de seguro-desemprego atacados em seis dias, segundo o Stateline e o GovTech. O eSecurity Planet diz que esse número é estimativa de um funcionário anônimo, e não uma contagem federal. Kansas, Maryland, Missouri, Nova Jersey, Texas e Wisconsin tiraram sites do ar, e o da Pensilvânia entrou em manutenção, segundo o Washington Post.",
+  "Os estados viram alta de pedidos de benefício em nome de pessoas mortas e mudanças incomuns em e-mails e dados bancários de beneficiários, segundo o Washington Post e a AP, citada pelo GovTech. O Departamento do Trabalho abriu investigação criminal, conduzida pelo seu inspetor-geral.",
+  "Cada estado reagiu de um jeito. Nova Jersey diz ter impedido tentativas de exportar dados de beneficiários, segundo o Stateline. Kansas confirmou atividade suspeita e bloqueou o acesso público ao site. Wisconsin tirou o portal do ar para proteger dados e seguiu processando pedidos. Utah avisou que pagamentos podem atrasar, e Iowa tirou do ar o sistema de pagamentos por precaução, depois de atividade suspeita num servidor de um fornecedor, segundo o GovTech e o Stateline. Os pedidos semanais de seguro-desemprego subiram pouco e seguem baixos, talvez por causa das quedas dos sites, segundo o Washington Post.",
+  "O incidente na CGI atingiu outros sistemas. Segundo a AP, citada pela Reuters, Arizona, Colorado, Illinois, Iowa, Michigan e Wyoming disseram que a empresa tirou do ar certos sistemas financeiros. Michigan disse que a CGI derrubou seu sistema na terça, 8, por precaução, depois de atividade suspeita nos servidores da empresa. A CGI disse que conteve o incidente e trabalha para restabelecer os serviços.",
+  "Em 11 de dezembro, o governador de Maryland, Wes Moore, decretou estado de emergência e disse que os incidentes cibernéticos no estado subiram 60% em poucos meses, segundo a Reuters. Ao mesmo tempo, a empresa canadense CGI tirou do ar sistemas financeiros de vários estados por um incidente próprio, que diz ser separado. O Washington Post e o eSecurity Planet ressalvam que não está claro se a IA foi de fato usada nos ataques."
+ ],
+ "linha": [
+  {
+   "d": "Início de dezembro de 2026",
+   "t": "O FBI alerta para campanhas de ataque feitas com ajuda de IA, segundo o Stateline."
+  },
+  {
+   "d": "2 de dezembro de 2026",
+   "t": "Nova Jersey fecha sistemas de seguro-desemprego depois de atividade incomum, segundo o Stateline."
+  },
+  {
+   "d": "8 de dezembro de 2026",
+   "t": "Maryland tira seu sistema do ar para proteger dados, segundo o Washington Post."
+  },
+  {
+   "d": "10 de dezembro de 2026",
+   "t": "Reportagens apontam ao menos 17 estados atacados e sete sistemas fora do ar, segundo o Stateline e o GovTech."
+  },
+  {
+   "d": "11 de dezembro de 2026",
+   "t": "Wes Moore decreta estado de emergência em Maryland, segundo a Reuters."
+  }
+ ],
+ "termos": [
+  {
+   "t": "Seguro-desemprego",
+   "d": "Benefício pago pelos estados americanos a quem perde o emprego."
+  },
+  {
+   "t": "Inspetor-geral",
+   "d": "Órgão de controle interno de um departamento do governo dos EUA, que pode abrir investigações criminais."
+  },
+  {
+   "t": "FBI",
+   "d": "Polícia federal dos EUA, que também investiga crimes digitais."
+  },
+  {
+   "t": "CISA",
+   "d": "Agência americana de segurança cibernética e de infraestrutura."
+  },
+  {
+   "t": "Fraude de identidade",
+   "d": "Uso de dados de outra pessoa, viva ou morta, para receber benefícios ou dinheiro."
+  }
+ ],
+ "quem": [
+  {
+   "b": "Wes Moore",
+   "t": "governador de Maryland, que decretou emergência."
+  },
+  {
+   "b": "Departamento do Trabalho dos EUA",
+   "t": "coordena os estados e investiga os ataques."
+  },
+  {
+   "b": "CGI",
+   "t": "empresa canadense de tecnologia que tirou sistemas estaduais do ar."
+  },
+  {
+   "b": "Anthony D'Esposito",
+   "t": "inspetor-geral do Departamento do Trabalho, que conduz a investigação criminal."
+  },
+  {
+   "b": "FBI",
+   "t": "alertou para campanhas com IA e é consultado por Maryland."
+  }
+ ],
+ "disputa": [
+  {
+   "b": "O papel da IA",
+   "t": "Moore e o Stateline falam em ataques feitos com IA; o Washington Post e o eSecurity Planet dizem que isso não está claro."
+  },
+  {
+   "b": "Quantos estados",
+   "t": "de ao menos uma dúzia a ao menos 17, conforme a fonte."
+  }
+ ],
+ "observar": [
+  "O resultado da investigação do Departamento do Trabalho.",
+  "Quando os sistemas voltam ao ar.",
+  "Se surgem provas do uso de IA nos ataques.",
+  "Se outros estados decretam emergência.",
+  "Se o incidente na CGI tem ligação com os ataques.",
+  "Quanto dinheiro foi pago a fraudadores, se algum."
+ ],
+ "fontes": [
+  {
+   "t": "Stateline",
+   "u": "https://stateline.org/2026/12/10/at-least-17-state-unemployment-systems-hit-by-ai-cyberattacks/"
+  },
+  {
+   "t": "GovTech",
+   "u": "https://www.govtech.com/security/report-ai-powered-cyber-attacks-hit-employment-systems-in-17-states"
+  },
+  {
+   "t": "Washington Post, via The Daily Record",
+   "u": "https://thedailyrecord.com/2026/12/10/maryland-states-cyberattacks-unemployment-sites/"
+  },
+  {
+   "t": "Reuters, via Forth",
+   "u": "https://www.forth.news/articles/ChvprHJsiixYzZmGNd1Xg"
+  },
+  {
+   "t": "eSecurity Planet",
+   "u": "https://www.esecurityplanet.com/threats/news-state-unemployment-portal-outages-cyberattacks/"
+  }
+ ]
+}
