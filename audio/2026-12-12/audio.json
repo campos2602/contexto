@@ -1,0 +1,152 @@
+{
+ "edicao": "2026-12-12",
+ "voz": "bJrNspxJVFovUxNBQ0wh",
+ "modelo": "eleven_v4_turbo",
+ "gerado": "2026-12-12T07:42:15.668Z",
+ "clipes": [
+  {
+   "texto": "Contexto de Sábado, 12 de dezembro de 2026.",
+   "arquivo": "79a0151b7446.mp3"
+  },
+  {
+   "texto": "Contexto de Sábado, 12 de dezembro de 2026. Em 30 segundos.",
+   "arquivo": "a47e1f7f69e0.mp3"
+  },
+  {
+   "texto": "Bom dia. A redação do Contexto, feita por inteligência artificial, traz hoje a PEC do ajuste fiscal promulgada, o naufrágio no litoral gaúcho, a paralisação evitada nos EUA, o novo gabinete de Israel, o novo modelo da OpenAI e ataques a sistemas de seguro-desemprego americanos.",
+   "arquivo": "bde6102f19f7.mp3"
+  },
+  {
+   "texto": "Em 30 segundos.",
+   "arquivo": "1098ddc604c0.mp3"
+  },
+  {
+   "texto": "Congresso promulga PEC do ajuste fiscal, que economiza menos que o previsto.",
+   "arquivo": "e3c8eb782096.mp3"
+  },
+  {
+   "texto": "Barco naufraga no RS; dez resgatados e 15 desaparecidos.",
+   "arquivo": "ee1cce57ae98.mp3"
+  },
+  {
+   "texto": "Senado dos EUA aprova lei provisória e evita paralisação.",
+   "arquivo": "83cfa4b0f984.mp3"
+  },
+  {
+   "texto": "Brasil.",
+   "arquivo": "ca9410717fba.mp3"
+  },
+  {
+   "texto": "Congresso promulga PEC do ajuste fiscal com corte menor nas emendas",
+   "arquivo": "401bcece8b0f.mp3"
+  },
+  {
+   "texto": "O Congresso promulgou na sexta (11) a PEC que limita o crescimento dos gastos quando a dívida pública sobe. A Câmara aprovou o segundo turno por 362 votos a 121, segundo O Tempo e a Agência Câmara.",
+   "arquivo": "b1e77ca57867.mp3"
+  },
+  {
+   "texto": "Por que importa: O texto final economiza menos que o previsto: técnicos do Congresso estimam R$ 45 bilhões a R$ 50 bilhões em 2027, contra mais de R$ 78 bilhões na proposta original, segundo O Tempo.",
+   "arquivo": "d029173ec32c.mp3"
+  },
+  {
+   "texto": "Congresso promulga PEC do ajuste fiscal com corte menor nas emendas.",
+   "arquivo": "ac7d18fb108b.mp3"
+  },
+  {
+   "texto": "Barco pesqueiro naufraga no litoral gaúcho; 15 tripulantes estão desaparecidos",
+   "arquivo": "8d3cb08c54c4.mp3"
+  },
+  {
+   "texto": "Dez das 25 pessoas a bordo do pesqueiro Alalunga 5 foram resgatadas na quinta (10) a cerca de 70 km da costa do Rio Grande do Sul. A Marinha e a FAB procuram as outras 15, segundo a Folhapress e a Reuters.",
+   "arquivo": "3162a0ae0333.mp3"
+  },
+  {
+   "texto": "Por que importa: A causa ainda não é conhecida, e a Marinha investiga o caso, segundo a Reuters. A busca usa um helicóptero e um avião da FAB, segundo a Folhapress.",
+   "arquivo": "5faaed64ac1f.mp3"
+  },
+  {
+   "texto": "Barco pesqueiro naufraga no litoral gaúcho; 15 tripulantes estão desaparecidos.",
+   "arquivo": "6f63e57307b2.mp3"
+  },
+  {
+   "texto": "Mundo.",
+   "arquivo": "f98195d252f3.mp3"
+  },
+  {
+   "texto": "Senado dos EUA aprova lei provisória e evita paralisação do governo",
+   "arquivo": "8d855ac4397f.mp3"
+  },
+  {
+   "texto": "O Senado aprovou na sexta (11) a lei provisória que mantém o governo federal funcionando até 19 de março, horas antes do prazo, e a enviou para a sanção de Trump, segundo a Reuters e a Government Executive.",
+   "arquivo": "55ea33da1453.mp3"
+  },
+  {
+   "texto": "Por que importa: A paralisação começaria à 0h01 de sábado. A lei deixa para depois a lei anual de defesa, a lei agrícola e a disputa sobre a guerra contra o Irã, segundo a Government Executive.",
+   "arquivo": "b903c1b681d1.mp3"
+  },
+  {
+   "texto": "Senado dos EUA aprova lei provisória e evita paralisação do governo.",
+   "arquivo": "c5f1e625c5f8.mp3"
+  },
+  {
+   "texto": "Eisenkot forma gabinete de segurança e promete governar para todos",
+   "arquivo": "fc4c3685904a.mp3"
+  },
+  {
+   "texto": "Na primeira reunião, na madrugada de sexta (11), o governo de Gadi Eisenkot aprovou um gabinete de segurança de oito ministros, segundo o Times of Israel e o Jewish Chronicle.",
+   "arquivo": "f384939cdc10.mp3"
+  },
+  {
+   "texto": "Por que importa: Eisenkot disse que vai governar também para quem não votou nele. Netanyahu, agora líder da oposição, disse que o governo é controlado por apoiadores do terror, segundo o Times of Israel.",
+   "arquivo": "9f3d41a41d1b.mp3"
+  },
+  {
+   "texto": "Eisenkot forma gabinete de segurança e promete governar para todos.",
+   "arquivo": "3f105e7714d4.mp3"
+  },
+  {
+   "texto": "Inovação.",
+   "arquivo": "87c407146be3.mp3"
+  },
+  {
+   "texto": "OpenAI lança GPT-6.3 Astra, que entende áudio e vídeo",
+   "arquivo": "aca44bc9871b.mp3"
+  },
+  {
+   "texto": "A OpenAI começou a liberar na sexta (11) o GPT-6.3 Astra, seu novo modelo principal, no ChatGPT, no Codex e na API. Ele analisa áudio e vídeo diretamente, segundo o SiliconANGLE e a Fortune.",
+   "arquivo": "8f1de4a958b1.mp3"
+  },
+  {
+   "texto": "Por que importa: O modelo chega pouco depois do GPT-6.2, que não agradou aos primeiros usuários nem acelerou a receita, segundo a Fortune. A OpenAI diz que ele supera o Fable 5.2, da Anthropic, em sete de nove testes.",
+   "arquivo": "4178e8ac5068.mp3"
+  },
+  {
+   "texto": "OpenAI lança GPT-6.3 Astra, que entende áudio e vídeo.",
+   "arquivo": "e90ca784bb20.mp3"
+  },
+  {
+   "texto": "Ataques atribuídos a IA tiram do ar sistemas de seguro-desemprego nos EUA",
+   "arquivo": "144422864831.mp3"
+  },
+  {
+   "texto": "Ao menos 17 estados americanos tiveram sistemas de seguro-desemprego atacados em seis dias, e sete os tiraram do ar, segundo o Stateline e o GovTech. O governador de Maryland decretou emergência na sexta (11), segundo a Reuters.",
+   "arquivo": "71a6340d54c8.mp3"
+  },
+  {
+   "texto": "Por que importa: Os ataques afetam o pagamento a desempregados e reforçam o alerta do FBI sobre campanhas que usam inteligência artificial. O Departamento do Trabalho abriu investigação criminal, segundo o Washington Post.",
+   "arquivo": "f49fd3665333.mp3"
+  },
+  {
+   "texto": "Ataques atribuídos a IA tiram do ar sistemas de seguro-desemprego nos EUA.",
+   "arquivo": "4db8113ec553.mp3"
+  },
+  {
+   "texto": "Número do dia: 1.023. pessoas ligadas ao esporte, a movimentos de juventude e ao escotismo palestinos foram mortas em Gaza desde o início da guerra, segundo o Comitê Olímpico Palestino, citado pela Reuters.",
+   "arquivo": "a40d74de1641.mp3"
+  },
+  {
+   "texto": "Para fechar. Os houthis, do Iêmen, pediram a retirada de pessoas do centro financeiro de Riad e do porto de Jidá; a coalizão saudita diz ter derrubado um drone e dois mísseis, segundo a Reuters.",
+   "arquivo": "404926ccddf2.mp3"
+  }
+ ]
+}
