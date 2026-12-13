@@ -1,0 +1,126 @@
+{
+ "titulo": "A cúpula do G20 em Miami",
+ "atualizado": "13 dez 2026",
+ "selo": "Checado",
+ "frase": "O G20 reúne as maiores economias do mundo. Em dezembro de 2026, os EUA recebem a cúpula de líderes no clube de golfe de Donald Trump em Doral, perto de Miami, com uma agenda mais curta e sem a Ucrânia.",
+ "historia": [
+  "O G20 reúne as maiores economias do mundo. A presidência muda a cada ano, e o país que preside escolhe a agenda e organiza a cúpula dos líderes. Os EUA assumiram a presidência em dezembro de 2025, e a cúpula de Miami é a primeira no país em 17 anos, segundo o Valley News Live.",
+  "Ao assumir, o governo Trump reduziu a agenda a três prioridades: cortar regras que pesam sobre empresas, garantir o fornecimento de energia e liderar em inteligência artificial e outras tecnologias, segundo análise do Chicago Council on Global Affairs. A África do Sul, que presidiu o grupo antes, foi excluída das reuniões de ministros e não foi convidada para a cúpula. Os EUA chamaram como convidados a Polônia, a Armênia, o Azerbaijão, o Cazaquistão e o Uzbequistão.",
+  "A lista de presença virou disputa. Volodimir Zelenski, da Ucrânia, não foi convidado; Trump disse que ele seria o primeiro a ser chamado se acabasse com a guerra, segundo o Valley News Live. Em 4 de dezembro, Trump disse que Vladimir Putin seria representado pelo chanceler Serguei Lavrov; em 12 de dezembro, disse que Putin participaria por vídeo, segundo a agência tcheca ČTK. Aliados europeus se opõem à presença do presidente russo, segundo o Chicago Council.",
+  "O encontro mais esperado é entre Trump e Xi Jinping. A China confirmou a viagem de Xi entre 13 e 16 de dezembro, segundo o South China Morning Post. Os dois devem jantar no fim da cúpula, na terça, 15, e discutir a trégua comercial que vence em 10 de janeiro e o fornecimento de terras raras, segundo a Reuters. Será o quarto encontro deles no ano.",
+  "Na véspera, o vice-presidente JD Vance falou a empresários no clube de Trump. Segundo trechos divulgados pelo gabinete dele e citados pela Reuters, Vance diria que \"a era do globalismo acabou\", criticaria os vistos H-1B e a transferência de fábricas para fora dos EUA e defenderia trazer a indústria de volta. Segundo o Axios, citado pela Reuters, ele também alertaria que, se a alta de produtividade trazida pela inteligência artificial não vier com salários maiores, haverá \"uma revolução\".",
+  "Depois de Miami, o Reino Unido assume a presidência, com a cúpula de 2027 em Manchester. O primeiro-ministro britânico, Andy Burnham, quer pôr os riscos da inteligência artificial de fronteira no centro das discussões, segundo a Reuters."
+ ],
+ "linha": [
+  {
+   "d": "Dezembro de 2025",
+   "t": "Os EUA assumem a presidência do G20 e reduzem a agenda a três prioridades, segundo o Chicago Council."
+  },
+  {
+   "d": "4 de dezembro de 2026",
+   "t": "Trump diz que a Rússia será representada por Lavrov, segundo o Valley News Live."
+  },
+  {
+   "d": "11 de dezembro de 2026",
+   "t": "A China confirma a viagem de Xi Jinping, segundo o SCMP."
+  },
+  {
+   "d": "12 de dezembro de 2026",
+   "t": "A Casa Branca anuncia jantar de Trump e Xi; Trump diz que Putin participará por vídeo, segundo a Reuters e a ČTK."
+  },
+  {
+   "d": "14 e 15 de dezembro de 2026",
+   "t": "Cúpula de líderes em Doral, perto de Miami."
+  }
+ ],
+ "termos": [
+  {
+   "t": "G20",
+   "d": "Grupo que reúne as maiores economias do mundo e se encontra uma vez por ano."
+  },
+  {
+   "t": "Declaração da presidência",
+   "d": "Texto assinado só pelo país anfitrião quando os líderes não chegam a um consenso."
+  },
+  {
+   "t": "Trégua comercial",
+   "d": "Acordo temporário entre EUA e China para suspender aumentos de tarifas."
+  },
+  {
+   "t": "Terras raras",
+   "d": "Grupo de minerais usados em eletrônicos, ímãs e armamentos, cuja produção a China domina."
+  }
+ ],
+ "quem": [
+  {
+   "b": "Donald Trump",
+   "t": "presidente dos EUA e anfitrião da cúpula."
+  },
+  {
+   "b": "Xi Jinping",
+   "t": "presidente da China."
+  },
+  {
+   "b": "Andy Burnham",
+   "t": "primeiro-ministro do Reino Unido, próximo presidente do G20."
+  },
+  {
+   "b": "JD Vance",
+   "t": "vice-presidente dos EUA, que falou a empresários antes da cúpula."
+  },
+  {
+   "b": "Vladimir Putin",
+   "t": "presidente da Rússia; Trump disse que ele participará da cúpula por vídeo."
+  }
+ ],
+ "disputa": [
+  {
+   "b": "A Rússia",
+   "t": "Trump disse primeiro que Lavrov iria e depois que Putin falaria por vídeo; aliados europeus se opõem à presença dele."
+  },
+  {
+   "b": "A Ucrânia",
+   "t": "Zelenski queria ir e não foi convidado."
+  },
+  {
+   "b": "A agenda",
+   "t": "o governo Trump reduziu os temas a três prioridades e deixou a África do Sul de fora."
+  }
+ ],
+ "observar": [
+  "O jantar de Trump e Xi, em 15 de dezembro.",
+  "Se a trégua comercial entre EUA e China será prorrogada.",
+  "Se haverá texto final assinado pelos líderes.",
+  "A presidência britânica, a partir de dezembro de 2026."
+ ],
+ "fontes": [
+  {
+   "t": "Valley News Live",
+   "u": "https://www.valleynewslive.com/2026/12/11/see-who-is-attending-g20-summit-trump-is-hosting-miami/"
+  },
+  {
+   "t": "Chicago Council on Global Affairs",
+   "u": "https://globalaffairs.org/commentary/analysis/g20-leaders-are-headed-miami-what-expect-2026-summit"
+  },
+  {
+   "t": "South China Morning Post",
+   "u": "https://scmp.com/news/china/diplomacy/article/3377716/china-confirms-xi-jinping-will-travel-miami-g20-summit-latest-donald-trump-meeting"
+  },
+  {
+   "t": "Reuters, via Forth",
+   "u": "https://www.forth.news/articles/Chx3PNLGNkYWMJqJoc4Jp"
+  },
+  {
+   "t": "Reuters, via Forth",
+   "u": "https://www.forth.news/articles/ChxkZk1ZHFgrzT66aGZyP"
+  },
+  {
+   "t": "ČTK",
+   "u": "https://www.ceskenoviny.cz/zpravy/trump-putin-se-pres-video-pripoji-k-summitu-g20-v-miami/2910967"
+  },
+  {
+   "t": "Reuters, via Forth",
+   "u": "https://www.forth.news/articles/ChxVK9kPijduLPmWewh6j"
+  }
+ ]
+}

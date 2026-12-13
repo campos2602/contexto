@@ -1,13 +1,9 @@
 {
  "titulo": "O fim da escala 6x1: o que muda na jornada de trabalho",
- "atualizado": "20 nov 2026",
+ "atualizado": "13 dez 2026",
  "selo": "Checado",
  "frase": "Uma emenda à Constituição reduz a jornada máxima de 44 para 42 horas semanais e torna obrigatórias duas folgas por semana a partir de 16 de dezembro de 2026. O governo prepara um decreto que define como as empresas podem organizar as escalas.",
  "linha": [
-  {
-   "d": "16 de outubro de 2026",
-   "t": "O Congresso promulga a Emenda Constitucional 141/2026: jornada máxima de 42 horas na transição, duas folgas remuneradas por semana e queda gradual para 40 horas, sem corte de salário."
-  },
   {
    "d": "5 de novembro de 2026",
    "t": "O ministro do Trabalho, Luiz Marinho, anuncia que o decreto de regulamentação sairia na segunda (9), segundo O Antagonista."
@@ -31,6 +27,10 @@
   {
    "d": "19 de novembro de 2026",
    "t": "Lula assina o Decreto 13.173/2026: salário mantido, divisor de 210 horas e depois 200, folga extra só em caráter excepcional e compensada, segundo o ConJur."
+  },
+  {
+   "d": "12 de dezembro de 2026",
+   "t": "A AGU pede ao STF que rejeite a ação da CNI contra as regras da jornada 5x2; na véspera, a Procuradoria apoiou um possível adiamento, segundo a Agência Brasil e o Jornal GGN."
   },
   {
    "d": "16 de dezembro de 2026",
@@ -100,9 +100,9 @@
   }
  ],
  "observar": [
-  "As normas do Ministério do Trabalho para marítimos e trabalhadores de plataformas.",
-  "O julgamento das ações da CNC e da CNI no plenário do STF.",
-  "Os acordos coletivos, que precisam sair até 15 de dezembro."
+  "O julgamento no STF, de 14 a 15 de dezembro.",
+  "O início da jornada de 42 horas, em 16 de dezembro.",
+  "A jornada de 40 horas, prevista para dezembro de 2027."
  ],
  "fontes": [
   {
@@ -156,6 +156,18 @@
   {
    "t": "Tribuna do Sertão, com O Globo: as regras",
    "u": "https://www.tribunadosertao.com.br/financas/2026/11/19/1025584-lula-assina-decreto-que-regulamenta-o-fim-da-escala-6x1"
+  },
+  {
+   "t": "Agência Brasil",
+   "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-pede-ao-stf-rejeicao-de-acoes-contra-jornada-5x2"
+  },
+  {
+   "t": "Jornal GGN",
+   "u": "https://jornalggn.com.br/politica/lula-contesta-adiamento-jornada-5x2-stf/"
+  },
+  {
+   "t": "SpaceMoney",
+   "u": "https://www.spacemoney.com.br/politica/jornada-5x2-agu-pede-rejeicao-stf"
   }
  ],
  "historia": [

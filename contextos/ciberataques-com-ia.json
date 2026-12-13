@@ -1,6 +1,6 @@
 {
  "titulo": "Ciberataques com inteligência artificial",
- "atualizado": "12 dez 2026",
+ "atualizado": "13 dez 2026",
  "selo": "Checado",
  "frase": "Criminosos começaram a usar inteligência artificial para atacar sistemas de empresas e governos. Em dezembro de 2026, sistemas de seguro-desemprego de vários estados americanos saíram do ar depois de ataques atribuídos à IA.",
  "historia": [
@@ -31,6 +31,10 @@
   {
    "d": "11 de dezembro de 2026",
    "t": "Wes Moore decreta estado de emergência em Maryland, segundo a Reuters."
+  },
+  {
+   "d": "12 de dezembro de 2026",
+   "t": "A Previdência Social dos EUA corta conexões com os sistemas estaduais de seguro-desemprego; Trump ordena revisão da segurança cibernética federal, segundo a AP e a Time."
   }
  ],
  "termos": [
@@ -88,12 +92,9 @@
   }
  ],
  "observar": [
+  "Quando a Previdência volta a se conectar aos estados.",
   "O resultado da investigação do Departamento do Trabalho.",
-  "Quando os sistemas voltam ao ar.",
-  "Se surgem provas do uso de IA nos ataques.",
-  "Se outros estados decretam emergência.",
-  "Se o incidente na CGI tem ligação com os ataques.",
-  "Quanto dinheiro foi pago a fraudadores, se algum."
+  "Se surgem provas do uso de IA nos ataques."
  ],
  "fontes": [
   {
@@ -115,6 +116,14 @@
   {
    "t": "eSecurity Planet",
    "u": "https://www.esecurityplanet.com/threats/news-state-unemployment-portal-outages-cyberattacks/"
+  },
+  {
+   "t": "AP, via WSLS",
+   "u": "https://www.wsls.com/tech/2026/12/12/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/"
+  },
+  {
+   "t": "Time",
+   "u": "https://time.com/article/2026/12/12/maryland-s-cyber-emergency-highlights-a-growing-threat-to-government-systems/"
   }
  ]
 }

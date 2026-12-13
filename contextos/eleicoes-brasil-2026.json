@@ -1,13 +1,9 @@
 {
  "titulo": "Eleições de 2026 no Brasil: quem foi eleito e o que vem agora",
- "atualizado": "11 dez 2026",
+ "atualizado": "13 dez 2026",
  "selo": "Checado",
  "frase": "Em 2026, os brasileiros escolheram presidente, governadores, senadores e deputados em dois turnos, em 4 e 25 de outubro. Os eleitos tomam posse em datas novas em 2027, por causa de uma emenda constitucional de 2021.",
  "linha": [
-  {
-   "d": "30 de novembro de 2026",
-   "t": "Lula confirma Geraldo Alckmin no futuro Ministério da Segurança Pública, segundo o Congresso em Foco e a CartaCapital."
-  },
   {
    "d": "2 de dezembro de 2026",
    "t": "Lula indica que quer anunciar os ministros até a próxima semana, antes da viagem ao G20 em 13 de dezembro, segundo o Valor, citado pelo ParaibaOnline."
@@ -27,6 +23,10 @@
   {
    "d": "10 de dezembro de 2026",
    "t": "O TSE diploma Lula e Alckmin para o novo mandato, em cerimônia presidida por Kassio Nunes Marques, segundo a Agência Brasil e a CNN Brasil."
+  },
+  {
+   "d": "12 de dezembro de 2026",
+   "t": "O governo anuncia mais 31 atrações para o \"Festival do Brasil\" na posse, entre elas Zeca Pagodinho e Tom Morello, segundo a Agência Brasil e a Reuters."
   },
   {
    "d": "5 e 6 de janeiro de 2027",
@@ -129,8 +129,7 @@
  ],
  "observar": [
   "Os próximos ministros, como a Casa Civil.",
-  "O projeto sobre altos salários no serviço público que Lula prometeu enviar.",
-  "A viagem de Lula ao G20, em 13 de dezembro.",
+  "A viagem de Lula à cúpula do G20, em Miami.",
   "A posse, em 5 de janeiro de 2027."
  ],
  "fontes": [
@@ -309,6 +308,14 @@
   {
    "t": "CNN Brasil",
    "u": "https://www.cnnbrasil.com.br/politica/lula-e-alckmin-sao-diplomados-no-tse-para-novo-mandato/"
+  },
+  {
+   "t": "Agência Brasil",
+   "u": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/governo-confirma-mais-31-atracoes-musicais-para-posse-de-lula"
+  },
+  {
+   "t": "Reuters, via Forth",
+   "u": "https://www.forth.news/articles/Chx9VCKd4hcp3pKsbm7Mi"
   }
  ],
  "historia": [

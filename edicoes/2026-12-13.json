@@ -1,0 +1,622 @@
+{
+ "data": "2026-12-13",
+ "dia": "Domingo, 13 de dezembro de 2026",
+ "leitura": "9 min",
+ "status": "aprovada",
+ "statusTexto": "Aprovada pelo editor-chefe",
+ "abre": "Bom dia. A redação do Contexto, feita por inteligência artificial, traz hoje a disputa no STF sobre a jornada 5x2, as atrações da posse de Lula, a cúpula do G20 em Miami, os ataques a ônibus na Ucrânia e a nova reação dos EUA aos ataques a sistemas estaduais.",
+ "trinta": [
+  "Governo pede ao STF que mantenha a jornada 5x2; julgamento começa na segunda.",
+  "G20 se reúne em Miami; Trump janta com Xi na terça.",
+  "Ataques russos a ônibus em Zaporíjia matam 27."
+ ],
+ "essencial": [
+  {
+   "id": "b1",
+   "porque": "A primeira etapa da jornada menor começa na quarta, se o STF não adiar."
+  },
+  {
+   "id": "m1",
+   "porque": "EUA e China discutem a trégua comercial que vence em janeiro."
+  },
+  {
+   "id": "m2",
+   "porque": "É um dos ataques mais letais do ano contra civis na Ucrânia."
+  }
+ ],
+ "secoes": [
+  {
+   "nome": "Brasil",
+   "categoria": "brasil",
+   "notas": [
+    {
+     "id": "b1",
+     "selo": "Checada",
+     "titulo": "Governo pede ao STF que mantenha jornada 5x2 a partir de quarta",
+     "contexto": "fim-da-escala-6x1",
+     "texto": "A AGU enviou ao STF no sábado (12) a defesa de Lula contra a ação da CNI que tenta barrar as regras da nova jornada 5x2. O Supremo retoma o julgamento na segunda (14), segundo a Agência Brasil e o Jornal GGN.",
+     "pq": "A primeira etapa começa na quarta (16): a jornada máxima cai de 44 para 42 horas, com duas folgas remuneradas por semana. A Procuradoria-Geral da República apoiou um possível adiamento.",
+     "fontes": [
+      {
+       "t": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-pede-ao-stf-rejeicao-de-acoes-contra-jornada-5x2"
+      },
+      {
+       "t": "Jornal GGN",
+       "u": "https://jornalggn.com.br/politica/lula-contesta-adiamento-jornada-5x2-stf/"
+      },
+      {
+       "t": "SpaceMoney",
+       "u": "https://www.spacemoney.com.br/politica/jornada-5x2-agu-pede-rejeicao-stf"
+      }
+     ],
+     "completa": {
+      "fina": "\"Eu sou contra o adiamento. É para isso que vocês me elegeram\", disse Lula numa transmissão ao vivo com o deputado André Janones, segundo o Jornal GGN.",
+      "atualizada": "13 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "A Emenda Constitucional 141/2026 reduz a jornada máxima de 44 para 40 horas semanais e garante duas folgas remuneradas por semana, sem corte de salário. A redução é gradual: 42 horas a partir de 16 de dezembro e 40 horas em dezembro de 2027, segundo a Agência Brasil.",
+      "blocos": [
+       {
+        "h": "A disputa no STF",
+        "li": [
+         {
+          "b": "A ação:",
+          "t": "a Confederação Nacional da Indústria (CNI) contesta, na ADI 8.051, as normas do governo que regulam a nova jornada, segundo a Agência Brasil."
+         },
+         {
+          "b": "O argumento do governo:",
+          "t": "as regras só ajustam leis trabalhistas que já existem aos novos limites da Constituição, e não criam norma nova por decreto, segundo a AGU."
+         },
+         {
+          "b": "A Procuradoria:",
+          "t": "na sexta (11), o procurador-geral Paulo Gonet se manifestou a favor de um possível adiamento. Segundo o Jornal GGN, ele aceitou em parte o argumento da CNI e da CNC de que o prazo de 60 dias dado pelo Congresso é curto para as empresas se adaptarem."
+         }
+        ]
+       },
+       {
+        "h": "O calendário",
+        "p": [
+         "O presidente do STF, Edson Fachin, marcou a retomada do julgamento para as 9h de segunda (14). Os ministros têm até as 23h55 de terça (15) para votar, véspera do início da primeira etapa, segundo a Agência Brasil e o SpaceMoney. As reportagens não informam quem é o relator nem se já há votos."
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Lula, na manifestação ao STF:",
+          "t": "\"Não se trata de regulamentar emenda constitucional por decreto autônomo, como afirma a inicial\", segundo a Agência Brasil."
+         },
+         {
+          "b": "Lula, na transmissão ao vivo:",
+          "t": "\"Não tem necessidade nenhuma de atrasar\". Ele disse que problemas devem ser resolvidos \"numa mesa de conversação\" e lembrou que a mudança foi debatida com movimentos sociais, aprovada pelo Congresso e sancionada, segundo o Jornal GGN."
+         },
+         {
+          "b": "Indústria e comércio:",
+          "t": "as reportagens não trazem declarações próprias da CNI ou da CNC; o argumento delas aparece resumido pela Procuradoria e pelo governo."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Se o STF vai adiar a primeira etapa ou mantê-la para quarta (16).",
+         "Qual norma exatamente a CNI contesta; as reportagens não citam o número do decreto.",
+         "Como ficam os acordos coletivos já negociados.",
+         "Se a maioria do STF vai seguir a posição da Procuradoria."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "Se o Supremo não decidir pelo adiamento até terça, a jornada máxima de 42 horas e as duas folgas passam a valer na quarta (16)."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "Agência Brasil",
+        "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-pede-ao-stf-rejeicao-de-acoes-contra-jornada-5x2"
+       },
+       {
+        "t": "Jornal GGN",
+        "u": "https://jornalggn.com.br/politica/lula-contesta-adiamento-jornada-5x2-stf/"
+       },
+       {
+        "t": "SpaceMoney",
+        "u": "https://www.spacemoney.com.br/politica/jornada-5x2-agu-pede-rejeicao-stf"
+       }
+      ]
+     }
+    },
+    {
+     "id": "b2",
+     "selo": "Checada",
+     "titulo": "Governo anuncia mais 31 atrações musicais para a posse de Lula",
+     "contexto": "eleicoes-brasil-2026",
+     "texto": "O governo confirmou no sábado (12) mais 31 artistas para o \"Festival do Brasil\", na posse de Lula em 5 de janeiro, em Brasília. São 38 atrações ao todo, segundo a Agência Brasil.",
+     "pq": "A posse do quarto mandato deve reunir 500 mil pessoas na Esplanada dos Ministérios, segundo a primeira-dama, Janja, citada pela Agência Brasil e pela Reuters.",
+     "fontes": [
+      {
+       "t": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/governo-confirma-mais-31-atracoes-musicais-para-posse-de-lula"
+      },
+      {
+       "t": "Reuters, via Forth",
+       "u": "https://www.forth.news/articles/Chx9VCKd4hcp3pKsbm7Mi"
+      }
+     ],
+     "completa": {
+      "fina": "\"A gente tem uma expectativa de 500 mil pessoas na Esplanada\", disse Janja Lula da Silva, segundo a Agência Brasil.",
+      "atualizada": "13 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "Entre os novos nomes estão Zeca Pagodinho, Fafá de Belém, Nação Zumbi, Maria Rita, Roberta Sá e o guitarrista americano Tom Morello, do Rage Against the Machine, segundo a Agência Brasil. Sete artistas já tinham sido anunciados, entre eles Roger Waters, Jão e Liniker.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "Anúncio:",
+          "t": "Janja anunciou a participação de Morello numa transmissão ao vivo nas redes sociais, ao lado de Lula, segundo a Reuters. Ela disse que o próprio guitarrista procurou o governo para participar."
+         },
+         {
+          "b": "Público:",
+          "t": "a expectativa é de 500 mil pessoas na Esplanada e de 30 mil a 40 mil na Praça dos Três Poderes, segundo as duas fontes."
+         },
+         {
+          "b": "Cachê:",
+          "t": "os artistas não serão pagos, disseram autoridades brasileiras à Reuters."
+         },
+         {
+          "b": "Outros convidados:",
+          "t": "os atores americanos Mark Ruffalo e Robert Downey Jr., que apoiaram a campanha de Lula, também estão sendo convidados, segundo a Reuters."
+         }
+        ]
+       },
+       {
+        "h": "Os artistas",
+        "p": [
+         "Os sete nomes anunciados antes eram Roger Waters, Jão, Liniker, Teresa Cristina, Diogo Nogueira, Daniela Mercury e Fresno, segundo a Agência Brasil. A lista nova mistura samba, MPB, rock e música regional. Morello é o segundo músico estrangeiro confirmado, depois de Waters, segundo a Reuters."
+        ]
+       },
+       {
+        "h": "Quem paga",
+        "p": [
+         "Segundo a Agência Brasil, o custo será dividido de forma \"compartilhada e transparente\" entre o governo federal, o Distrito Federal e patrocinadores. A estrutura deve ser paga por patrocínio, por meio de uma chamada pública da Embratur. As reportagens não informam o valor total do evento."
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Governo federal:",
+          "t": "descreveu o festival como \"uma celebração do Brasil para os brasileiros e para o mundo\", segundo a Agência Brasil."
+         },
+         {
+          "b": "Oposição:",
+          "t": "as reportagens não trazem reação de partidos de oposição ao evento."
+         }
+        ]
+       },
+       {
+        "h": "O contexto",
+        "p": [
+         "Lula foi reeleito no fim de outubro para um quarto mandato, não consecutivo, segundo a Reuters. Roger Waters, cofundador do Pink Floyd, confirmou presença no início do mês e também vai tocar, segundo a Reuters. Os organizadores chamam o evento de \"Festival do Brasil\", com músicos brasileiros."
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Quanto a posse vai custar e quanto virá de patrocínio.",
+         "Se Ruffalo e Downey Jr. vão aceitar o convite do governo.",
+         "A ordem das apresentações e o horário do festival."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "O governo ainda pode anunciar novas atrações até a posse, em 5 de janeiro, na Esplanada dos Ministérios, segundo a Agência Brasil."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "Agência Brasil",
+        "u": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/governo-confirma-mais-31-atracoes-musicais-para-posse-de-lula"
+       },
+       {
+        "t": "Reuters, via Forth",
+        "u": "https://www.forth.news/articles/Chx9VCKd4hcp3pKsbm7Mi"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "nome": "Mundo",
+   "categoria": "mundo",
+   "notas": [
+    {
+     "id": "m1",
+     "selo": "Checada",
+     "titulo": "Líderes do G20 chegam a Miami para cúpula sem a Ucrânia",
+     "contexto": "g20-miami-2026",
+     "texto": "A cúpula do G20 acontece na segunda (14) e na terça (15) no clube de golfe de Trump em Doral, perto de Miami. Trump e Xi Jinping jantam juntos na terça, segundo a Reuters e o Valley News Live.",
+     "pq": "É a primeira cúpula do G20 nos EUA em 17 anos, segundo o Valley News Live. EUA e China devem discutir a trégua comercial, que vence em 10 de janeiro, segundo a Reuters.",
+     "fontes": [
+      {
+       "t": "Reuters, via Forth",
+       "u": "https://www.forth.news/articles/Chx3PNLGNkYWMJqJoc4Jp"
+      },
+      {
+       "t": "Valley News Live",
+       "u": "https://www.valleynewslive.com/2026/12/11/see-who-is-attending-g20-summit-trump-is-hosting-miami/"
+      },
+      {
+       "t": "South China Morning Post",
+       "u": "https://scmp.com/news/china/diplomacy/article/3377716/china-confirms-xi-jinping-will-travel-miami-g20-summit-latest-donald-trump-meeting"
+      },
+      {
+       "t": "ČTK",
+       "u": "https://www.ceskenoviny.cz/zpravy/trump-putin-se-pres-video-pripoji-k-summitu-g20-v-miami/2910967"
+      }
+     ],
+     "completa": {
+      "fina": "\"Digo em alto e bom som: a era do globalismo acabou\", diria o vice-presidente JD Vance a empresários no sábado (12), segundo trechos do discurso divulgados por seu gabinete e citados pela Reuters.",
+      "atualizada": "13 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "A agenda dos EUA tem três prioridades: cortar regras que pesam sobre empresas, garantir o fornecimento de energia e liderar em inteligência artificial, segundo análise do Chicago Council on Global Affairs. A instituição espera uma declaração da presidência, e não um texto de consenso entre os líderes.",
+      "blocos": [
+       {
+        "h": "Quem vai",
+        "li": [
+         {
+          "b": "China:",
+          "t": "Xi Jinping viaja aos EUA entre 13 e 16 de dezembro e fará um discurso sobre crescimento econômico, segundo o SCMP. Será o quarto encontro dele com Trump neste ano, segundo a Reuters."
+         },
+         {
+          "b": "Rússia:",
+          "t": "em 4 de dezembro, Trump disse que Putin seria representado pelo chanceler Serguei Lavrov, segundo o Valley News Live. No sábado (12), disse que Putin vai participar por vídeo, segundo a agência tcheca ČTK."
+         },
+         {
+          "b": "Ucrânia:",
+          "t": "Volodimir Zelenski não foi convidado, segundo o Valley News Live e a ČTK."
+         },
+         {
+          "b": "Outros:",
+          "t": "até 15 países de fora do G20 participam, segundo o Valley News Live. A África do Sul, membro do grupo, não foi convidada, segundo o Chicago Council."
+         }
+        ]
+       },
+       {
+        "h": "O jantar com Xi",
+        "p": [
+         "Um funcionário da Casa Branca disse à Reuters que o jantar será pequeno e retribui um almoço oferecido por Xi em Shenzhen, em novembro. Os dois devem falar da trégua comercial e de terras raras. Há atritos sobre as restrições americanas à venda de chips avançados de IA e sobre o que Washington chama de excesso de produção industrial chinesa."
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Donald Trump, sobre Zelenski:",
+          "t": "\"Se ele acabar com essa guerra, será o primeiro a ser convidado\", segundo o Valley News Live."
+         },
+         {
+          "b": "Mao Ning, porta-voz da chancelaria chinesa:",
+          "t": "\"A China está pronta para trabalhar com todas as partes para enfrentar os desafios juntos\", segundo o SCMP."
+         },
+         {
+          "b": "Funcionário da Casa Branca:",
+          "t": "disse que os líderes vão \"definir o tom de uma relação econômica justa e recíproca\", segundo a Reuters."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Se a trégua comercial entre EUA e China será prorrogada.",
+         "Se Putin vai mesmo falar por vídeo.",
+         "Se haverá um texto final assinado por todos os líderes."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "Depois de Miami, o Reino Unido assume a presidência do G20, com a cúpula de 2027 em Manchester, segundo a Reuters. O primeiro-ministro britânico, Andy Burnham, quer pôr os riscos da IA de fronteira no centro da agenda."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "Reuters, via Forth",
+        "u": "https://www.forth.news/articles/Chx3PNLGNkYWMJqJoc4Jp"
+       },
+       {
+        "t": "Reuters, via Forth",
+        "u": "https://www.forth.news/articles/ChxVK9kPijduLPmWewh6j"
+       },
+       {
+        "t": "Reuters, via Forth",
+        "u": "https://www.forth.news/articles/ChxkZk1ZHFgrzT66aGZyP"
+       },
+       {
+        "t": "Valley News Live",
+        "u": "https://www.valleynewslive.com/2026/12/11/see-who-is-attending-g20-summit-trump-is-hosting-miami/"
+       },
+       {
+        "t": "Chicago Council on Global Affairs",
+        "u": "https://globalaffairs.org/commentary/analysis/g20-leaders-are-headed-miami-what-expect-2026-summit"
+       },
+       {
+        "t": "South China Morning Post",
+        "u": "https://scmp.com/news/china/diplomacy/article/3377716/china-confirms-xi-jinping-will-travel-miami-g20-summit-latest-donald-trump-meeting"
+       },
+       {
+        "t": "ČTK",
+        "u": "https://www.ceskenoviny.cz/zpravy/trump-putin-se-pres-video-pripoji-k-summitu-g20-v-miami/2910967"
+       }
+      ]
+     }
+    },
+    {
+     "id": "m2",
+     "selo": "Checada",
+     "titulo": "Ataques russos a ônibus em Zaporíjia matam 27 pessoas",
+     "contexto": "negociacoes-ucrania-russia",
+     "texto": "Drones russos atingiram um micro-ônibus e um ônibus urbano em Zaporíjia, na Ucrânia, na sexta (11). O total de mortos chegou a 27, disseram autoridades locais no sábado, segundo a Reuters. A ČTK e o UNITED24 relatam os ataques.",
+     "pq": "Os ataques aconteceram enquanto Trump pressiona Zelenski a fechar um acordo de paz com a Rússia até o início de janeiro, segundo o Financial Times, citado pela ČTK.",
+     "fontes": [
+      {
+       "t": "Reuters, via Forth",
+       "u": "https://www.forth.news/articles/Chx49bcCp4nbaaADdcsGT"
+      },
+      {
+       "t": "ČTK",
+       "u": "https://www.ceskenoviny.cz/zpravy/pocet-obeti-ruskeho-utoku-na-autobus-v-zaporozi-stoupl-na-20/2913997"
+      },
+      {
+       "t": "UNITED24 Media",
+       "u": "https://united24media.com/war-in-ukraine/russia-attacks-civilian-bus-in-zaporizhzhia-killing-20-and-wounding-11-including-a-child-25153"
+      },
+      {
+       "t": "ČTK",
+       "u": "https://www.ceskenoviny.cz/zpravy/ft-trump-vyzval-zelenskeho-aby-odjel-do-moskvy-jednat-s-putinem/2914705"
+      }
+     ],
+     "completa": {
+      "fina": "\"E foi isso, igual a um filme de terror\", disse Viktoria Bakanova, professora de 59 anos que sobreviveu ao ataque ao ônibus e teve a mão amputada, segundo a Reuters.",
+      "atualizada": "13 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "O primeiro ataque atingiu um micro-ônibus e matou seis pessoas, segundo a Reuters. Horas depois, um drone acertou o ônibus nº 18 na ponte Balkovyi, sobre o rio Dnipro. A ČTK diz que este é o sétimo ataque russo do ano a matar 20 pessoas ou mais. A Ucrânia diz que a Rússia ataca as pontes do Dnipro para dividir o país, segundo a Reuters.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "Mortos:",
+          "t": "os números subiram ao longo do fim de semana. Na sexta, a administração regional falava em 20 mortos no ônibus, segundo o UNITED24; no sábado, o total dos dois ataques chegou a 27, segundo a Reuters."
+         },
+         {
+          "b": "Feridos:",
+          "t": "o UNITED24 fala em 11 feridos no ônibus, entre eles uma criança; a ČTK fala em 16."
+         },
+         {
+          "b": "Segundo ataque:",
+          "t": "Zelenski disse que houve um \"ataque duplo\", com novos mísseis caindo perto do local enquanto pessoas socorriam as vítimas, segundo a ČTK."
+         }
+        ]
+       },
+       {
+        "h": "Os sobreviventes",
+        "p": [
+         "Bakanova contou que carros passavam sem parar até a polícia chegar. Viktor Ivanenko, de 64 anos, que também estava no ônibus, descreveu um clarão antes da explosão, segundo a Reuters."
+        ]
+       },
+       {
+        "h": "A pressão por um acordo",
+        "p": [
+         "Numa ligação de 50 minutos na sexta, Trump pediu várias vezes a Zelenski que fechasse logo um acordo com Putin e \"fosse a Moscou\", segundo o Financial Times, citado pela ČTK. O governo americano quer o acordo antes de os democratas assumirem o Congresso, em janeiro. Segundo a Reuters, Trump disse horas depois dos ataques que negociou com Putin cessar-fogos no Natal e no Ano-Novo; a ČTK não menciona essa declaração."
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Volodimir Zelenski:",
+          "t": "\"Com palavras e ataques como estes, a Rússia sinaliza claramente que vai arrastar a guerra\", escreveu no X, segundo a Reuters."
+         },
+         {
+          "b": "Donald Trump:",
+          "t": "\"Vocês precisam acabar com a guerra, em que morrem 25 mil pessoas por mês\", disse a jornalistas, segundo a ČTK."
+         },
+         {
+          "b": "Rússia:",
+          "t": "as reportagens não trazem resposta do governo russo sobre os ataques."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Se os cessar-fogos de fim de ano anunciados por Trump vão de fato valer.",
+         "Se os EUA vão liberar os cerca de 60 mísseis Patriot comprados pelos europeus para a Ucrânia, segundo a ČTK."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "Zelenski pediu aos aliados que entreguem pacotes de defesa, segundo a Reuters. A Ucrânia não foi convidada para a cúpula do G20, em Miami."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "Reuters, via Forth",
+        "u": "https://www.forth.news/articles/Chx49bcCp4nbaaADdcsGT"
+       },
+       {
+        "t": "ČTK",
+        "u": "https://www.ceskenoviny.cz/zpravy/pocet-obeti-ruskeho-utoku-na-autobus-v-zaporozi-stoupl-na-20/2913997"
+       },
+       {
+        "t": "ČTK",
+        "u": "https://www.ceskenoviny.cz/zpravy/ft-trump-vyzval-zelenskeho-aby-odjel-do-moskvy-jednat-s-putinem/2914705"
+       },
+       {
+        "t": "UNITED24 Media",
+        "u": "https://united24media.com/war-in-ukraine/russia-attacks-civilian-bus-in-zaporizhzhia-killing-20-and-wounding-11-including-a-child-25153"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "nome": "Inovação",
+   "categoria": "inovacao",
+   "notas": [
+    {
+     "id": "i1",
+     "selo": "Checada",
+     "titulo": "Previdência dos EUA corta conexões com estados após ataques a sistemas",
+     "contexto": "ciberataques-com-ia",
+     "texto": "A Previdência Social dos EUA suspendeu as conexões com os sistemas de seguro-desemprego dos estados para proteger seus dados de ataques, segundo a AP. Trump mandou revisar a segurança cibernética do governo federal.",
+     "pq": "Desempregados que pedem o benefício pela primeira vez podem ter mais dificuldade para recebê-lo, segundo a AP. A Time diz que ao menos 17 estados foram afetados.",
+     "fontes": [
+      {
+       "t": "AP, via WSLS",
+       "u": "https://www.wsls.com/tech/2026/12/12/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/"
+      },
+      {
+       "t": "Time",
+       "u": "https://time.com/article/2026/12/12/maryland-s-cyber-emergency-highlights-a-growing-threat-to-government-systems/"
+      }
+     ],
+     "completa": {
+      "fina": "\"Estamos numa nova fase do desafio da segurança cibernética\", disse Charles Harry, pesquisador da Universidade de Maryland, segundo a Time.",
+      "atualizada": "13 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "Desde 4 de dezembro, sistemas de vários estados foram atacados, e especialistas acreditam que os autores usaram ferramentas de inteligência artificial para agir mais rápido, segundo a AP. No sábado à tarde, os sistemas continuavam fora do ar em ao menos quatro estados: Kansas, Maryland, Missouri e Texas. Nova Jersey e Wisconsin voltaram a funcionar.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "Previdência:",
+          "t": "a agência diz buscar formas de devolver o acesso aos estados que não foram atingidos ou cujos sistemas forem \"confirmados como seguros\", segundo a AP. O efeito sobre os desempregados depende de como cada estado usa os dados federais."
+         },
+         {
+          "b": "Maryland:",
+          "t": "cerca de 10% dos atuais beneficiários não tinham enviado documentos antes de o portal sair do ar e podem ter atrasos no pagamento, segundo a Time. O decreto de emergência mobiliza especialistas em cibersegurança da Guarda Nacional do estado."
+         },
+         {
+          "b": "Planos de saúde:",
+          "t": "a Vimo, fornecedora de tecnologia, tirou do ar na quinta (10) os sites de compra de planos de saúde de nove estados e não disse se houve ataque, segundo a Time. Pensilvânia e Illinois ampliaram os prazos de inscrição."
+         },
+         {
+          "b": "Texas:",
+          "t": "a agência de emprego fechou cinco portais entre 5 e 8 de dezembro, segundo a Time."
+         }
+        ]
+       },
+       {
+        "h": "O tamanho do problema",
+        "p": [
+         "Mais de uma dúzia de estados disseram à AP que ao menos um portal foi afetado, e especialistas acreditam que o número é maior; a Time fala em ao menos 17. Os EUA têm em média cerca de 192 mil novos pedidos de seguro-desemprego por semana e quase 1,7 milhão de pedidos contínuos, segundo Michele Evermore, do National Employment Law Project, citada pela AP."
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Wes Moore, governador de Maryland:",
+          "t": "\"Com os avanços tecnológicos e a IA, as ameaças cibernéticas aos nossos sistemas são o novo normal\", segundo a Time."
+         },
+         {
+          "b": "Michele Evermore:",
+          "t": "disse que \"o ataque deve ter sido bem grande\" para levar a Previdência a cortar as conexões, segundo a AP."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Quem está por trás dos ataques.",
+         "Quando a Previdência volta a se conectar aos estados.",
+         "Se a falha nos sites de planos de saúde tem relação com os ataques.",
+         "Quantos pagamentos atrasaram por causa das quedas dos sistemas."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "O governo federal mantém a investigação criminal aberta, e a revisão ordenada por Trump começa nas agências federais, segundo a AP."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "AP, via WSLS",
+        "u": "https://www.wsls.com/tech/2026/12/12/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/"
+       },
+       {
+        "t": "Time",
+        "u": "https://time.com/article/2026/12/12/maryland-s-cyber-emergency-highlights-a-growing-threat-to-government-systems/"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "numero": {
+  "valor": "55",
+  "texto": "pessoas morreram em ataques aéreos sauditas no norte do Iêmen na sexta, segundo a agência Saba, controlada pelos houthis. A Reuters diz que não conseguiu confirmar o número.",
+  "fontes": [
+   {
+    "t": "Reuters, via Forth",
+    "u": "https://www.forth.news/articles/ChxEpoCDXekNJed3wW4DP"
+   }
+  ]
+ },
+ "fechar": {
+  "texto": "Em Khan Younis, em Gaza, médicos fizeram o parto de um bebê depois que um ataque israelense matou a mãe, grávida de nove meses. Ele respira com ajuda de aparelhos, segundo a Reuters.",
+  "fontes": [
+   {
+    "t": "Reuters, via Forth",
+    "u": "https://www.forth.news/articles/ChwyC8Qb9Awm3PYBjApSj"
+   }
+  ]
+ },
+ "corrigimos": [],
+ "transp": "O Contexto é escrito por inteligência artificial, com o Claude, da Anthropic. Nenhuma pessoa escreve as notas; toda edição passa por checagem, pela Ouvidoria e pela revisão final do editor-chefe, todos agentes de IA, antes de sair. Uma pessoa acompanha o Contexto como leitora e manda correções.",
+ "parecer": {
+  "veredito": "Aprovada",
+  "detalhe": "com ressalvas",
+  "resumo": "Edição de domingo, mais curta: duas notas em Brasil e em Mundo e uma em Inovação. A nota da jornada 5x2 depende muito da Agência Brasil; o Jornal GGN e o SpaceMoney reescrevem o texto dela, e o GGN acrescenta a posição da Procuradoria e falas de Lula. A edição deixa isso claro no parecer.",
+  "pontos": [
+   "Brasil 1: Agência Brasil, Jornal GGN e SpaceMoney; a nota diz que faltam declarações da CNI e da CNC.",
+   "Brasil 2: Agência Brasil e Reuters; a nota diz que não há reação da oposição nas reportagens.",
+   "Mundo 1: Reuters, Valley News Live, SCMP e ČTK; a divergência sobre a presença de Putin está explícita.",
+   "Mundo 2: Reuters, ČTK e UNITED24; os números de mortos e feridos variam, e a nota diz isso. O cessar-fogo de fim de ano anunciado por Trump aparece só na Reuters e está atribuído.",
+   "Inovação 1: AP e Time concordam nos fatos; a diferença no número de estados está explícita."
+  ],
+  "equilibrio": "Brasil: governo, Procuradoria e o argumento da indústria; governo e primeira-dama. Mundo: Casa Branca, China, Rússia e Ucrânia; sobreviventes, Zelenski e Trump, sem resposta russa nas reportagens. Inovação: governador, pesquisador e especialista em seguro-desemprego.",
+  "foraDaEdicao": [
+   "Regras da Índia que vinculam aplicativos de mensagem ao chip do celular: uma das duas reportagens era de antes do período.",
+   "Queda do governo da Bélgica: só a Reuters no período, e outras fontes eram de novembro.",
+   "Busca pelos desaparecidos do Alalunga 5: não achamos atualização de sábado.",
+   "Morte da britânica tida como a pessoa mais velha do mundo: só uma fonte aberta."
+  ]
+ },
+ "editorChefe": {
+  "decisao": "aprovada",
+  "ajustes": [
+   "Manchete: Governo pede ao STF que mantenha jornada 5x2 a partir de quarta.",
+   "Essencial com a jornada 5x2, o G20 e os ataques na Ucrânia.",
+   "Edição mais curta, registrada pela Ouvidoria.",
+   "Iêmen no Número e Gaza no Fechar."
+  ]
+ },
+ "geradaEm": "2026-12-13T07:39:51Z"
+}
