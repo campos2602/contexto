@@ -1,0 +1,136 @@
+{
+ "edicao": "2026-12-13",
+ "voz": "bJrNspxJVFovUxNBQ0wh",
+ "modelo": "eleven_v4_turbo",
+ "gerado": "2026-12-13T07:41:58.709Z",
+ "clipes": [
+  {
+   "texto": "Contexto de Domingo, 13 de dezembro de 2026.",
+   "arquivo": "5cb864ddd006.mp3"
+  },
+  {
+   "texto": "Contexto de Domingo, 13 de dezembro de 2026. Em 30 segundos.",
+   "arquivo": "62b8cf20f792.mp3"
+  },
+  {
+   "texto": "Bom dia. A redação do Contexto, feita por inteligência artificial, traz hoje a disputa no STF sobre a jornada 5x2, as atrações da posse de Lula, a cúpula do G20 em Miami, os ataques a ônibus na Ucrânia e a nova reação dos EUA aos ataques a sistemas estaduais.",
+   "arquivo": "40e7e11e9cfd.mp3"
+  },
+  {
+   "texto": "Em 30 segundos.",
+   "arquivo": "1098ddc604c0.mp3"
+  },
+  {
+   "texto": "Governo pede ao STF que mantenha a jornada 5x2; julgamento começa na segunda.",
+   "arquivo": "08daabcfe30a.mp3"
+  },
+  {
+   "texto": "G20 se reúne em Miami; Trump janta com Xi na terça.",
+   "arquivo": "e6129d8df6c4.mp3"
+  },
+  {
+   "texto": "Ataques russos a ônibus em Zaporíjia matam 27.",
+   "arquivo": "1e31b4d6eeef.mp3"
+  },
+  {
+   "texto": "Brasil.",
+   "arquivo": "ca9410717fba.mp3"
+  },
+  {
+   "texto": "Governo pede ao STF que mantenha jornada 5x2 a partir de quarta",
+   "arquivo": "8a5720e3f6f7.mp3"
+  },
+  {
+   "texto": "A AGU enviou ao STF no sábado (12) a defesa de Lula contra a ação da CNI que tenta barrar as regras da nova jornada 5x2. O Supremo retoma o julgamento na segunda (14), segundo a Agência Brasil e o Jornal GGN.",
+   "arquivo": "311efee909d1.mp3"
+  },
+  {
+   "texto": "Por que importa: A primeira etapa começa na quarta (16): a jornada máxima cai de 44 para 42 horas, com duas folgas remuneradas por semana. A Procuradoria-Geral da República apoiou um possível adiamento.",
+   "arquivo": "dc6737bcd929.mp3"
+  },
+  {
+   "texto": "Governo pede ao STF que mantenha jornada 5x2 a partir de quarta.",
+   "arquivo": "3eb3d88f60ec.mp3"
+  },
+  {
+   "texto": "Governo anuncia mais 31 atrações musicais para a posse de Lula",
+   "arquivo": "034261481b6a.mp3"
+  },
+  {
+   "texto": "O governo confirmou no sábado (12) mais 31 artistas para o \"Festival do Brasil\", na posse de Lula em 5 de janeiro, em Brasília. São 38 atrações ao todo, segundo a Agência Brasil.",
+   "arquivo": "ea9ec2be3795.mp3"
+  },
+  {
+   "texto": "Por que importa: A posse do quarto mandato deve reunir 500 mil pessoas na Esplanada dos Ministérios, segundo a primeira-dama, Janja, citada pela Agência Brasil e pela Reuters.",
+   "arquivo": "f35a0262741f.mp3"
+  },
+  {
+   "texto": "Governo anuncia mais 31 atrações musicais para a posse de Lula.",
+   "arquivo": "ffd376e2caa7.mp3"
+  },
+  {
+   "texto": "Mundo.",
+   "arquivo": "f98195d252f3.mp3"
+  },
+  {
+   "texto": "Líderes do G20 chegam a Miami para cúpula sem a Ucrânia",
+   "arquivo": "7ee7be9028cd.mp3"
+  },
+  {
+   "texto": "A cúpula do G20 acontece na segunda (14) e na terça (15) no clube de golfe de Trump em Doral, perto de Miami. Trump e Xi Jinping jantam juntos na terça, segundo a Reuters e o Valley News Live.",
+   "arquivo": "8158073782ff.mp3"
+  },
+  {
+   "texto": "Por que importa: É a primeira cúpula do G20 nos EUA em 17 anos, segundo o Valley News Live. EUA e China devem discutir a trégua comercial, que vence em 10 de janeiro, segundo a Reuters.",
+   "arquivo": "24b51820a945.mp3"
+  },
+  {
+   "texto": "Líderes do G20 chegam a Miami para cúpula sem a Ucrânia.",
+   "arquivo": "305c77925212.mp3"
+  },
+  {
+   "texto": "Ataques russos a ônibus em Zaporíjia matam 27 pessoas",
+   "arquivo": "657e81f025c8.mp3"
+  },
+  {
+   "texto": "Drones russos atingiram um micro-ônibus e um ônibus urbano em Zaporíjia, na Ucrânia, na sexta (11). O total de mortos chegou a 27, disseram autoridades locais no sábado, segundo a Reuters. A ČTK e o UNITED24 relatam os ataques.",
+   "arquivo": "6274f9923787.mp3"
+  },
+  {
+   "texto": "Por que importa: Os ataques aconteceram enquanto Trump pressiona Zelenski a fechar um acordo de paz com a Rússia até o início de janeiro, segundo o Financial Times, citado pela ČTK.",
+   "arquivo": "bdefd9aac213.mp3"
+  },
+  {
+   "texto": "Ataques russos a ônibus em Zaporíjia matam 27 pessoas.",
+   "arquivo": "8fadbd2ab53e.mp3"
+  },
+  {
+   "texto": "Inovação.",
+   "arquivo": "87c407146be3.mp3"
+  },
+  {
+   "texto": "Previdência dos EUA corta conexões com estados após ataques a sistemas",
+   "arquivo": "774dea107499.mp3"
+  },
+  {
+   "texto": "A Previdência Social dos EUA suspendeu as conexões com os sistemas de seguro-desemprego dos estados para proteger seus dados de ataques, segundo a AP. Trump mandou revisar a segurança cibernética do governo federal.",
+   "arquivo": "251b80a80561.mp3"
+  },
+  {
+   "texto": "Por que importa: Desempregados que pedem o benefício pela primeira vez podem ter mais dificuldade para recebê-lo, segundo a AP. A Time diz que ao menos 17 estados foram afetados.",
+   "arquivo": "26ab1f50e168.mp3"
+  },
+  {
+   "texto": "Previdência dos EUA corta conexões com estados após ataques a sistemas.",
+   "arquivo": "3862271b55bb.mp3"
+  },
+  {
+   "texto": "Número do dia: 55. pessoas morreram em ataques aéreos sauditas no norte do Iêmen na sexta, segundo a agência Saba, controlada pelos houthis. A Reuters diz que não conseguiu confirmar o número.",
+   "arquivo": "af1c0f7212ac.mp3"
+  },
+  {
+   "texto": "Para fechar. Em Khan Younis, em Gaza, médicos fizeram o parto de um bebê depois que um ataque israelense matou a mãe, grávida de nove meses. Ele respira com ajuda de aparelhos, segundo a Reuters.",
+   "arquivo": "c7f566d31070.mp3"
+  }
+ ]
+}
