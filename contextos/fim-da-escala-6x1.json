@@ -1,13 +1,9 @@
 {
  "titulo": "O fim da escala 6x1: o que muda na jornada de trabalho",
- "atualizado": "13 dez 2026",
+ "atualizado": "14 dez 2026",
  "selo": "Checado",
  "frase": "Uma emenda à Constituição reduz a jornada máxima de 44 para 42 horas semanais e torna obrigatórias duas folgas por semana a partir de 16 de dezembro de 2026. O governo prepara um decreto que define como as empresas podem organizar as escalas.",
  "linha": [
-  {
-   "d": "5 de novembro de 2026",
-   "t": "O ministro do Trabalho, Luiz Marinho, anuncia que o decreto de regulamentação sairia na segunda (9), segundo O Antagonista."
-  },
   {
    "d": "9 de novembro de 2026",
    "t": "O decreto é adiado. Segundo a Folhapress, Lula não teve tempo de revisar o texto antes de viajar para a COP31, na Turquia, e para a cúpula da Asean, nas Filipinas."
@@ -31,6 +27,10 @@
   {
    "d": "12 de dezembro de 2026",
    "t": "A AGU pede ao STF que rejeite a ação da CNI contra as regras da jornada 5x2; na véspera, a Procuradoria apoiou um possível adiamento, segundo a Agência Brasil e o Jornal GGN."
+  },
+  {
+   "d": "13 de dezembro de 2026",
+   "t": "O relator, Flávio Dino, antecipa o voto e propõe manter o início da jornada de 42 horas em 16 de dezembro; o julgamento no plenário virtual vai até 15 de dezembro, segundo o SpaceMoney e o Boca Notícias."
   },
   {
    "d": "16 de dezembro de 2026",
@@ -100,9 +100,9 @@
   }
  ],
  "observar": [
-  "O julgamento no STF, de 14 a 15 de dezembro.",
+  "O resultado do julgamento no STF, até 15 de dezembro.",
   "O início da jornada de 42 horas, em 16 de dezembro.",
-  "A jornada de 40 horas, prevista para dezembro de 2027."
+  "A jornada de 40 horas, em dezembro de 2027."
  ],
  "fontes": [
   {
@@ -168,6 +168,18 @@
   {
    "t": "SpaceMoney",
    "u": "https://www.spacemoney.com.br/politica/jornada-5x2-agu-pede-rejeicao-stf"
+  },
+  {
+   "t": "SpaceMoney",
+   "u": "https://www.spacemoney.com.br/economia/legislacao/stf-julgamento-jornada-5x2/"
+  },
+  {
+   "t": "Boca Notícias",
+   "u": "https://boca.com.br/justica/stf-inicia-julgamento-sobre-transicao-para-jornada-de-trabalho-5x2"
+  },
+  {
+   "t": "Revista Oeste",
+   "u": "https://revistaoeste.com/economia/stf-retoma-julgamento-sobre-escala-5x2-na-segunda-feira/"
   }
  ],
  "historia": [

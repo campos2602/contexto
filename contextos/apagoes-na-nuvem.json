@@ -1,6 +1,6 @@
 {
  "titulo": "Apagões na nuvem: quando um fornecedor para o mundo",
- "atualizado": "17 nov 2026",
+ "atualizado": "14 dez 2026",
  "selo": "Checado",
  "frase": "Empresas e governos concentraram e-mail, agenda e reuniões em poucos serviços na nuvem. Quando um deles falha, como a Microsoft em novembro de 2026, o efeito chega a bancos, hospitais e tribunais.",
  "historia": [
@@ -39,6 +39,10 @@
   {
    "d": "16 de novembro de 2026",
    "t": "Clientes de grandes bancos dos EUA relatam falhas nos serviços online; o Downdetector registra mais de 4.400 relatos sobre o Chase, segundo a NBC DFW."
+  },
+  {
+   "d": "13 de dezembro de 2026",
+   "t": "Uma falha no armazenamento do Azure derruba serviços da Microsoft em várias regiões; a IndiGo cancela mais de 230 voos, segundo o Neowin, o Cyber Daily e o Windows Report."
   }
  ],
  "termos": [
@@ -104,9 +108,9 @@
   }
  ],
  "observar": [
-  "A explicação dos bancos americanos para a falha de 16 de novembro.",
-  "Mudanças de contrato ou de fornecedor depois da pane da Microsoft.",
-  "Novas falhas em serviços concentrados."
+  "A análise da Microsoft sobre a causa da falha no Azure.",
+  "Se clientes vão pedir compensação.",
+  "Novas falhas em grandes provedores de nuvem."
  ],
  "fontes": [
   {
@@ -128,6 +132,18 @@
   {
    "t": "NBC DFW: relatos e declaração do Chase",
    "u": "https://www.nbcdfw.com/news/national-international/chase-bank-of-america-wells-fargo-bank-outages-reported/4106849/"
+  },
+  {
+   "t": "Neowin",
+   "u": "https://www.neowin.net/news/major-microsoft-azure-outage-takes-down-services-worldwide/"
+  },
+  {
+   "t": "Cyber Daily",
+   "u": "https://www.cyberdaily.au/tech/14578-oh-no-not-again-microsoft-tackling-major-global-azure-outage"
+  },
+  {
+   "t": "Windows Report",
+   "u": "https://windowsreport.com/microsoft-explains-the-cause-of-azure-outage-that-took-down-multiple-services-globally-businesses-and-flights-affected/"
   }
  ]
 }

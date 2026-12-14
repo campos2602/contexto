@@ -1,6 +1,6 @@
 {
  "titulo": "O naufrágio do Alalunga 5 no litoral gaúcho",
- "atualizado": "12 dez 2026",
+ "atualizado": "14 dez 2026",
  "selo": "Checado",
  "frase": "O Alalunga 5, barco de pesca de atum que saiu de Itajaí (SC), afundou no litoral norte do Rio Grande do Sul em dezembro de 2026. Dez das 25 pessoas a bordo foram resgatadas, e 15 estavam desaparecidas.",
  "historia": [
@@ -9,7 +9,8 @@
   "Dez tripulantes ficaram cerca de 36 horas à deriva, segundo a Reuters. Foram achados na tarde de quinta a cerca de 70 km da costa. A Folhapress diz que o pesqueiro Eduarda 2 passava pelo local e os encontrou; a Reuters diz que a Marinha os achou perto dos destroços. Um navio da Transpetro os levou até Imbé, e os feridos foram para hospitais e unidades de pronto atendimento de Tramandaí e Imbé.",
   "A Marinha e a FAB começaram a procurar os outros 15 tripulantes com um helicóptero e um avião de patrulha P-95 Bandeirante. A causa do naufrágio não tinha sido divulgada, e a Marinha abriu investigação, segundo a Reuters.",
   "Em Imbé, quatro ambulâncias da prefeitura e uma equipe do Samu esperavam os resgatados, segundo a Folhapress. A Marinha não divulgou os nomes dos tripulantes nem o estado de saúde dos feridos. Em nota, disse que \"permanece empenhada na busca e salvamento de todos os tripulantes da embarcação\". A busca usa um helicóptero do 1º Esquadrão de Helicópteros de Emprego Geral do Sul e o avião P-95 Bandeirante Patrulha, da FAB, segundo a Folhapress.",
-  "As reportagens divergem em alguns pontos. Além de quem encontrou os sobreviventes, elas descrevem a viagem de modos diferentes: a Folhapress diz apenas que o barco saiu para pescar atum, e a Reuters diz que ele voltava depois de um mês no mar. As distâncias citadas também se referem a pontos diferentes: a última posição registrada do barco e o local onde os sobreviventes foram achados. Nenhuma das reportagens fala das condições do tempo no mar."
+  "As reportagens divergem em alguns pontos. Além de quem encontrou os sobreviventes, elas descrevem a viagem de modos diferentes: a Folhapress diz apenas que o barco saiu para pescar atum, e a Reuters diz que ele voltava depois de um mês no mar. As distâncias citadas também se referem a pontos diferentes: a última posição registrada do barco e o local onde os sobreviventes foram achados.",
+  "Depois, a Agência Brasil informou que o barco afundou durante um ciclone extratropical. Um sobrevivente contou que três ondas atingiram o barco em sequência e que ele virou em cerca de um minuto, segundo o Portal Viu. Em 12 de dezembro, Ednilson Paulo da Silva, de 53 anos, um dos resgatados, morreu no hospital por complicações. A Polícia Federal também passou a investigar o caso."
  ],
  "linha": [
   {
@@ -23,6 +24,14 @@
   {
    "d": "11 de dezembro de 2026",
    "t": "A Marinha e a FAB seguem buscando 15 desaparecidos e investigam a causa, segundo a Reuters."
+  },
+  {
+   "d": "12 de dezembro de 2026",
+   "t": "Ednilson Paulo da Silva, de 53 anos, um dos resgatados, morre no hospital, segundo a Agência Brasil."
+  },
+  {
+   "d": "13 de dezembro de 2026",
+   "t": "As buscas pelos 15 desaparecidos cobrem cerca de 6 mil km² perto de Tramandaí, segundo a Agência Brasil e o Portal Viu."
   }
  ],
  "termos": [
@@ -81,18 +90,12 @@
   {
    "b": "A demora no aviso",
    "t": "o barco afundou na quarta, mas a Marinha só soube na quinta de manhã."
-  },
-  {
-   "b": "A viagem",
-   "t": "a Reuters diz que o barco voltava depois de um mês no mar; a Folhapress diz só que ele saiu para pescar atum."
   }
  ],
  "observar": [
   "O resultado da busca pelos 15 desaparecidos.",
-  "A conclusão da investigação sobre a causa.",
-  "Os nomes e o estado de saúde dos resgatados.",
-  "Se a investigação aponta falha no barco ou nas condições do mar.",
-  "Se a Marinha divulga por que o aviso só chegou na quinta-feira."
+  "As conclusões dos inquéritos da Marinha e da Polícia Federal.",
+  "Por que o bote salva-vidas estava preso ao barco."
  ],
  "fontes": [
   {
@@ -106,6 +109,14 @@
   {
    "t": "Reuters, via Forth",
    "u": "https://www.forth.news/articles/ChvohtxswAkTz1PXF28mR"
+  },
+  {
+   "t": "Agência Brasil",
+   "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/naufragio-no-rs-buscas-por-15-pescadores-continuam-neste-domingo"
+  },
+  {
+   "t": "Portal Viu",
+   "u": "https://www.portalviu.com.br/geral/naufragio-alalunga-v-buscas-15-desaparecidos-tramandai"
   }
  ]
 }

@@ -1,0 +1,124 @@
+{
+ "titulo": "Terremotos em Gansu, no noroeste da China",
+ "atualizado": "14 dez 2026",
+ "selo": "Checado",
+ "frase": "Gansu é uma província montanhosa e pobre no noroeste da China, sujeita a terremotos. Em dezembro de 2026, um tremor de magnitude 5,8 matou ao menos 39 pessoas, três anos depois de outro que matou ao menos 86.",
+ "historia": [
+  "Gansu fica no noroeste da China e faz fronteira com Qinghai e a Mongólia Interior. Grande parte da província está acima de mil metros de altitude, segundo a Al Jazeera, e muitas casas em áreas rurais ficam em encostas e vales, onde deslizamentos podem bloquear estradas.",
+  "Em dezembro de 2023, um terremoto atingiu a província pouco antes da meia-noite. O Serviço Geológico dos EUA registrou magnitude 5,9, e a agência estatal Xinhua, 6,2. Ao menos 86 pessoas morreram em Gansu e nove na vizinha Qinghai, segundo a AFP. O epicentro ficou a cerca de 100 km de Lanzhou, a capital da província.",
+  "Em 14 de dezembro de 2026, às 5h13 do horário local, outro terremoto atingiu o condado de Huining, na cidade de Baiyin. O Centro de Redes Sismológicas da China mediu magnitude 5,8; o Serviço Geológico dos EUA, 5,4. O tremor ocorreu a 10 km de profundidade, segundo a Reuters e a Al Jazeera.",
+  "Até as 10h, ao menos 39 pessoas tinham morrido, 37 em Gansu e duas no condado de Xiji, na região de Ningxia, segundo a Xinhua. Outras 88 ficaram feridas, e 41 estavam presas em casas que desabaram, segundo a Reuters. Imagens da TV estatal mostraram prédios inteiros no chão.",
+  "Os números mudaram ao longo da manhã. A ABC, da Austrália, chegou a informar 37 mortos e mais de 80 feridos antes de o balanço subir para 39. Equipes de saúde enviaram 42 ambulâncias com 126 profissionais, segundo a Xinhua. A avaliação de vítimas e de danos a construções ainda estava em andamento quando as primeiras reportagens foram publicadas, segundo a Reuters.",
+  "O governo mobilizou mais de 900 socorristas, 202 veículos e 26 cães, além de 42 equipes de ambulância. O presidente Xi Jinping, que estava em Miami para a cúpula do G20, ordenou um esforço total de resgate e pediu que os atingidos fossem mantidos aquecidos no frio, segundo a mídia estatal citada pela Reuters e pela ABC.",
+  "Algumas estradas rurais que levam aos vilarejos atingidos ficaram bloqueadas por desabamentos e deslizamentos, e equipes trabalhavam para reabri-las, segundo a Reuters e a ABC. Xi Jinping pediu que os desabrigados fossem protegidos do frio, segundo a ABC."
+ ],
+ "linha": [
+  {
+   "d": "Dezembro de 2023",
+   "t": "Terremoto em Gansu mata ao menos 86 pessoas na província e nove em Qinghai, segundo a AFP."
+  },
+  {
+   "d": "14 de dezembro de 2026, 5h13",
+   "t": "Tremor de magnitude 5,8 atinge o condado de Huining, segundo a Reuters e a Xinhua."
+  },
+  {
+   "d": "14 de dezembro de 2026, manhã",
+   "t": "Xi Jinping, em Miami, ordena esforço total de resgate; mais de 900 socorristas, 202 veículos e 26 cães seguem para a área, segundo a Al Jazeera."
+  },
+  {
+   "d": "14 de dezembro de 2026, 10h",
+   "t": "O balanço chega a 39 mortos e 88 feridos; 41 pessoas estão presas, segundo a Xinhua e a Reuters."
+  }
+ ],
+ "termos": [
+  {
+   "t": "Magnitude",
+   "d": "Medida da energia liberada por um terremoto. Agências diferentes podem chegar a números um pouco diferentes."
+  },
+  {
+   "t": "Profundidade",
+   "d": "Distância entre a superfície e o ponto onde o tremor começa. Tremores rasos, como os de 10 km, costumam causar mais danos."
+  },
+  {
+   "t": "Xinhua",
+   "d": "Agência de notícias estatal da China."
+  },
+  {
+   "t": "Deslizamento",
+   "d": "Queda de terra e pedras em encostas, comum depois de tremores em áreas montanhosas."
+  },
+  {
+   "t": "Ningxia",
+   "d": "Região autônoma vizinha de Gansu, onde duas pessoas morreram no condado de Xiji."
+  },
+  {
+   "t": "Condado",
+   "d": "Divisão administrativa chinesa abaixo da cidade e da província, parecida com um município."
+  }
+ ],
+ "quem": [
+  {
+   "b": "Xi Jinping",
+   "t": "presidente da China, que ordenou o resgate a partir de Miami."
+  },
+  {
+   "b": "Centro de Redes Sismológicas da China",
+   "t": "órgão oficial que mede os terremotos no país."
+  },
+  {
+   "b": "Corpo de bombeiros de Gansu",
+   "t": "mobilizou 900 socorristas."
+  },
+  {
+   "b": "Serviço Geológico dos EUA",
+   "t": "órgão americano que também mede terremotos no mundo todo."
+  },
+  {
+   "b": "Moradores de Huining",
+   "t": "área rural e montanhosa onde ficou o epicentro."
+  }
+ ],
+ "disputa": [
+  {
+   "b": "A magnitude",
+   "t": "5,8 pela medição chinesa e 5,4 pela americana."
+  },
+  {
+   "b": "O número de socorristas",
+   "t": "mais de 900 segundo a Xinhua e mais de mil segundo a Reuters."
+  },
+  {
+   "b": "O balanço de vítimas",
+   "t": "a ABC chegou a informar 37 mortos e mais de 80 feridos; a Xinhua e a Reuters, depois, 39 mortos e 88 feridos."
+  }
+ ],
+ "observar": [
+  "O balanço final de mortos e feridos.",
+  "O resgate das 41 pessoas presas.",
+  "A reconstrução das casas em áreas rurais.",
+  "Novos tremores na região.",
+  "Se o governo divulga quantas casas desabaram."
+ ],
+ "fontes": [
+  {
+   "t": "Reuters, via Forth",
+   "u": "https://www.forth.news/articles/ChzySLT3XTLsMjYiaomCY"
+  },
+  {
+   "t": "Al Jazeera (AP e Reuters)",
+   "u": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39"
+  },
+  {
+   "t": "Xinhua, via People's Daily",
+   "u": "http://en.people.cn/n3/2026/1214/c90000-20528995.html"
+  },
+  {
+   "t": "ABC News (Austrália)",
+   "u": "https://www.abc.net.au/news/2026-12-14/earthquake-in-china-kills-more-than-30-people/107497062"
+  },
+  {
+   "t": "AFP, via Inquirer",
+   "u": "https://newsinfo.inquirer.net/1877129/at-least-86-dead-as-5-9-magnitude-earthquake-hits-northwest-china"
+  }
+ ]
+}

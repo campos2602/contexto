@@ -1,6 +1,6 @@
 {
  "titulo": "A cúpula do G20 em Miami",
- "atualizado": "13 dez 2026",
+ "atualizado": "14 dez 2026",
  "selo": "Checado",
  "frase": "O G20 reúne as maiores economias do mundo. Em dezembro de 2026, os EUA recebem a cúpula de líderes no clube de golfe de Donald Trump em Doral, perto de Miami, com uma agenda mais curta e sem a Ucrânia.",
  "historia": [
@@ -27,6 +27,10 @@
   {
    "d": "12 de dezembro de 2026",
    "t": "A Casa Branca anuncia jantar de Trump e Xi; Trump diz que Putin participará por vídeo, segundo a Reuters e a ČTK."
+  },
+  {
+   "d": "13 de dezembro de 2026",
+   "t": "Lula chega a Miami com reuniões marcadas com Xi Jinping, Canadá e México, segundo o Metrópoles e o Diário Carioca."
   },
   {
    "d": "14 e 15 de dezembro de 2026",
@@ -89,9 +93,9 @@
  ],
  "observar": [
   "O jantar de Trump e Xi, em 15 de dezembro.",
-  "Se a trégua comercial entre EUA e China será prorrogada.",
+  "Se Lula e Trump se reúnem.",
   "Se haverá texto final assinado pelos líderes.",
-  "A presidência britânica, a partir de dezembro de 2026."
+  "A presidência britânica do G20."
  ],
  "fontes": [
   {
@@ -121,6 +125,18 @@
   {
    "t": "Reuters, via Forth",
    "u": "https://www.forth.news/articles/ChxVK9kPijduLPmWewh6j"
+  },
+  {
+   "t": "Reuters, via Forth",
+   "u": "https://www.forth.news/articles/Ci1A7YFwJE5LdYPBXTcuE"
+  },
+  {
+   "t": "Metrópoles",
+   "u": "https://www.metropoles.com/mundo/lula-embarca-para-a-cupula-de-lideres-do-g20-em-miami"
+  },
+  {
+   "t": "Diário Carioca",
+   "u": "https://www.diariocarioca.com/2026/12/14/mundo/lula-desembarca-em-miami-para-a-cupula-do-g20/"
   }
  ]
 }
