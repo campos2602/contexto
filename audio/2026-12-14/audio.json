@@ -1,0 +1,136 @@
+{
+ "edicao": "2026-12-14",
+ "voz": "bJrNspxJVFovUxNBQ0wh",
+ "modelo": "eleven_v4_turbo",
+ "gerado": "2026-12-14T07:41:16.520Z",
+ "clipes": [
+  {
+   "texto": "Contexto de Segunda-feira, 14 de dezembro de 2026.",
+   "arquivo": "4c6239c09ee7.mp3"
+  },
+  {
+   "texto": "Contexto de Segunda-feira, 14 de dezembro de 2026. Em 30 segundos.",
+   "arquivo": "faa43aee8f02.mp3"
+  },
+  {
+   "texto": "Bom dia. A redação do Contexto, feita por inteligência artificial, traz hoje o voto do relator no STF sobre a jornada 5x2, a morte de um sobrevivente do naufrágio no RS, o início do G20 em Miami, o terremoto na China e a falha na nuvem da Microsoft.",
+   "arquivo": "7f5b05380ef6.mp3"
+  },
+  {
+   "texto": "Em 30 segundos.",
+   "arquivo": "1098ddc604c0.mp3"
+  },
+  {
+   "texto": "Dino vota para manter a jornada 5x2 a partir de quarta.",
+   "arquivo": "4b2c36b18e2b.mp3"
+  },
+  {
+   "texto": "G20 começa hoje em Miami com Lula e Xi.",
+   "arquivo": "de6424d4335c.mp3"
+  },
+  {
+   "texto": "Terremoto no noroeste da China mata ao menos 39.",
+   "arquivo": "2b4a7308af42.mp3"
+  },
+  {
+   "texto": "Brasil.",
+   "arquivo": "ca9410717fba.mp3"
+  },
+  {
+   "texto": "Relator no STF vota para manter jornada 5x2 a partir de quarta",
+   "arquivo": "e5ee07ff0308.mp3"
+  },
+  {
+   "texto": "O ministro Flávio Dino, relator das ações contra as regras da jornada 5x2, antecipou o voto no domingo (13) e propôs manter o início em 16 de dezembro, segundo o SpaceMoney e o Boca Notícias.",
+   "arquivo": "5e85c553ca45.mp3"
+  },
+  {
+   "texto": "Por que importa: Os ministros votam no plenário virtual até terça (15). Se a posição de Dino prevalecer, a jornada máxima cai de 44 para 42 horas na quarta, com duas folgas remuneradas por semana.",
+   "arquivo": "7231c764edf6.mp3"
+  },
+  {
+   "texto": "Relator no STF vota para manter jornada 5x2 a partir de quarta.",
+   "arquivo": "5c76b81b205a.mp3"
+  },
+  {
+   "texto": "Morre um dos sobreviventes do naufrágio no RS; buscas seguem",
+   "arquivo": "df4b635420c4.mp3"
+  },
+  {
+   "texto": "Ednilson Paulo da Silva, de 53 anos, um dos dez resgatados do pesqueiro Alalunga V, morreu no sábado (12). A busca pelos 15 desaparecidos continuou no domingo numa área de 6 mil km², segundo a Agência Brasil e o Portal Viu.",
+   "arquivo": "946fc84e5064.mp3"
+  },
+  {
+   "texto": "Por que importa: O barco afundou durante um ciclone extratropical, segundo a Agência Brasil. A Marinha abriu inquérito, e a Polícia Federal também investiga, incluindo a demora em avisar o desaparecimento, segundo o Portal Viu.",
+   "arquivo": "971dd88bedc9.mp3"
+  },
+  {
+   "texto": "Morre um dos sobreviventes do naufrágio no RS; buscas seguem.",
+   "arquivo": "8eeaaa034261.mp3"
+  },
+  {
+   "texto": "Mundo.",
+   "arquivo": "f98195d252f3.mp3"
+  },
+  {
+   "texto": "Cúpula do G20 começa em Miami com Lula, Xi e divergências",
+   "arquivo": "7310b7b80342.mp3"
+  },
+  {
+   "texto": "Líderes das maiores economias se reúnem nesta segunda (14) e terça (15) no clube de golfe de Trump em Doral, perto de Miami. Lula chegou no domingo e terá reuniões com Xi Jinping, Canadá e México, segundo a Reuters, o Metrópoles e o JB.",
+   "arquivo": "2dedaf44937a.mp3"
+  },
+  {
+   "texto": "Por que importa: Ninguém espera solução para a guerra na Ucrânia, segundo a Reuters. EUA e Brasil divergem sobre energia e clima, o que ameaça uma declaração final conjunta, segundo o Diário Carioca e o JB.",
+   "arquivo": "2d9acefc28f2.mp3"
+  },
+  {
+   "texto": "Cúpula do G20 começa em Miami com Lula, Xi e divergências.",
+   "arquivo": "a19382cc05ca.mp3"
+  },
+  {
+   "texto": "Terremoto no noroeste da China mata ao menos 39 pessoas",
+   "arquivo": "214b27de628b.mp3"
+  },
+  {
+   "texto": "Um terremoto de magnitude 5,8 atingiu o condado de Huining, na província de Gansu, às 5h13 desta segunda (14), horário local. Ao menos 39 pessoas morreram, segundo a Reuters, a Al Jazeera e a agência estatal Xinhua.",
+   "arquivo": "e26ec7d43845.mp3"
+  },
+  {
+   "texto": "Por que importa: Equipes procuram 41 pessoas presas em casas que desabaram, em área rural e montanhosa, com estradas bloqueadas por deslizamentos, segundo a Reuters e a Al Jazeera.",
+   "arquivo": "d71e3e26b01c.mp3"
+  },
+  {
+   "texto": "Terremoto no noroeste da China mata ao menos 39 pessoas.",
+   "arquivo": "d47fbdc05e3b.mp3"
+  },
+  {
+   "texto": "Inovação.",
+   "arquivo": "87c407146be3.mp3"
+  },
+  {
+   "texto": "Falha na nuvem da Microsoft derruba serviços e cancela voos",
+   "arquivo": "054150869f2b.mp3"
+  },
+  {
+   "texto": "Uma falha no armazenamento do Azure, a nuvem da Microsoft, tirou do ar máquinas virtuais, bancos de dados e outros serviços em várias regiões no domingo (13), segundo o Neowin e o Cyber Daily.",
+   "arquivo": "bbe601835dde.mp3"
+  },
+  {
+   "texto": "Por que importa: A aérea indiana IndiGo cancelou mais de 230 voos e atrasou cerca de 870, segundo o Windows Report e o IBTimes Índia. É a segunda grande falha da Microsoft em dois meses, segundo o Cyber Daily.",
+   "arquivo": "4cdfda7915f5.mp3"
+  },
+  {
+   "texto": "Falha na nuvem da Microsoft derruba serviços e cancela voos.",
+   "arquivo": "93400595a085.mp3"
+  },
+  {
+   "texto": "Número do dia: US$ 1,15 trilhão. é o gasto militar autorizado pela lei de defesa dos EUA deste ano. Trump disse que pode vetá-la se ela limitar a guerra contra o Irã, segundo a Reuters.",
+   "arquivo": "4fc5aa59462a.mp3"
+  },
+  {
+   "texto": "Para fechar. Instagram, Facebook e WhatsApp ficaram fora do ar para milhares de usuários nos EUA na madrugada de segunda; o Instagram teve mais de 32.900 queixas no Downdetector, segundo a Reuters.",
+   "arquivo": "06e3c102154c.mp3"
+  }
+ ]
+}
