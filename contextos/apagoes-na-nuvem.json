@@ -1,6 +1,6 @@
 {
  "titulo": "Apagões na nuvem: quando um fornecedor para o mundo",
- "atualizado": "14 dez 2026",
+ "atualizado": "15 dez 2026",
  "selo": "Checado",
  "frase": "Empresas e governos concentraram e-mail, agenda e reuniões em poucos serviços na nuvem. Quando um deles falha, como a Microsoft em novembro de 2026, o efeito chega a bancos, hospitais e tribunais.",
  "historia": [
@@ -12,10 +12,6 @@
   "A sequência de falhas continuou. Em 16 de novembro, clientes do JPMorgan Chase, do Bank of America, do Wells Fargo e do U.S. Bank relataram dificuldade para acessar contas e fazer transações pela internet; o Chase falou em \"problema técnico\" e disse que os clientes mantinham acesso ao dinheiro. As reportagens da CBS e da NBC não ligam o caso à pane da Microsoft."
  ],
  "linha": [
-  {
-   "d": "Antes de novembro de 2026",
-   "t": "A Microsoft tem outra interrupção de serviços no ano, segundo a Agência Brasil."
-  },
   {
    "d": "12 de novembro de 2026, 11h17 (Nova York)",
    "t": "Começam os problemas no Exchange Online, segundo o Digital Trends."
@@ -43,6 +39,10 @@
   {
    "d": "13 de dezembro de 2026",
    "t": "Uma falha no armazenamento do Azure derruba serviços da Microsoft em várias regiões; a IndiGo cancela mais de 230 voos, segundo o Neowin, o Cyber Daily e o Windows Report."
+  },
+  {
+   "d": "14 de dezembro de 2026",
+   "t": "A Microsoft conclui às 4h30 UTC a recuperação do Azure e alerta clientes para o risco de perda de dados em transferências entre regiões, segundo o Neowin e o Cloud Computing News."
   }
  ],
  "termos": [
@@ -144,6 +144,10 @@
   {
    "t": "Windows Report",
    "u": "https://windowsreport.com/microsoft-explains-the-cause-of-azure-outage-that-took-down-multiple-services-globally-businesses-and-flights-affected/"
+  },
+  {
+   "t": "Cloud Computing News",
+   "u": "https://www.cloudcomputing-news.net/news/microsoft-azure-outage-cloud-services/"
   }
  ]
 }

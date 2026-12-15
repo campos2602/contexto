@@ -1,13 +1,9 @@
 {
  "titulo": "O fim da escala 6x1: o que muda na jornada de trabalho",
- "atualizado": "14 dez 2026",
+ "atualizado": "15 dez 2026",
  "selo": "Checado",
  "frase": "Uma emenda à Constituição reduz a jornada máxima de 44 para 42 horas semanais e torna obrigatórias duas folgas por semana a partir de 16 de dezembro de 2026. O governo prepara um decreto que define como as empresas podem organizar as escalas.",
  "linha": [
-  {
-   "d": "9 de novembro de 2026",
-   "t": "O decreto é adiado. Segundo a Folhapress, Lula não teve tempo de revisar o texto antes de viajar para a COP31, na Turquia, e para a cúpula da Asean, nas Filipinas."
-  },
   {
    "d": "12 e 13 de novembro de 2026",
    "t": "Flávio Dino, do STF, mantém o início em 16 de dezembro e permite até 8h24 por dia na transição. Quatro ministros votam para confirmar a liminar; a Câmara pede mudanças em quatro pontos."
@@ -31,6 +27,10 @@
   {
    "d": "13 de dezembro de 2026",
    "t": "O relator, Flávio Dino, antecipa o voto e propõe manter o início da jornada de 42 horas em 16 de dezembro; o julgamento no plenário virtual vai até 15 de dezembro, segundo o SpaceMoney e o Boca Notícias."
+  },
+  {
+   "d": "14 de dezembro de 2026",
+   "t": "Alexandre de Moraes acompanha o relator, Flávio Dino, e o STF tem 2 a 0 para manter o início da jornada de 42 horas em 16 de dezembro, segundo o Metrópoles e a TVT."
   },
   {
    "d": "16 de dezembro de 2026",
@@ -100,9 +100,9 @@
   }
  ],
  "observar": [
-  "O resultado do julgamento no STF, até 15 de dezembro.",
+  "O fim da votação no STF, às 23h59 de 15 de dezembro.",
   "O início da jornada de 42 horas, em 16 de dezembro.",
-  "A jornada de 40 horas, em dezembro de 2027."
+  "As negociações coletivas no prazo de 90 dias proposto por Dino."
  ],
  "fontes": [
   {
@@ -180,6 +180,18 @@
   {
    "t": "Revista Oeste",
    "u": "https://revistaoeste.com/economia/stf-retoma-julgamento-sobre-escala-5x2-na-segunda-feira/"
+  },
+  {
+   "t": "Metrópoles",
+   "u": "https://www.metropoles.com/colunas/manoela-alcantara/stf-vota-inicio-da-escala-5x2-em-16-de-dezembro"
+  },
+  {
+   "t": "ND Mais",
+   "u": "https://ndmais.com.br/justica/stf-placar-escala-5x2-moraes-dino/"
+  },
+  {
+   "t": "TVT News",
+   "u": "https://tvtnews.com.br/stf-julga-escala-5x2-dois-votos-contra-adiamento/"
   }
  ],
  "historia": [
