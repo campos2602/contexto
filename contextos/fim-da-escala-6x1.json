@@ -1,13 +1,9 @@
 {
  "titulo": "O fim da escala 6x1: o que muda na jornada de trabalho",
- "atualizado": "15 dez 2026",
+ "atualizado": "16 dez 2026",
  "selo": "Checado",
  "frase": "Uma emenda à Constituição reduz a jornada máxima de 44 para 42 horas semanais e torna obrigatórias duas folgas por semana a partir de 16 de dezembro de 2026. O governo prepara um decreto que define como as empresas podem organizar as escalas.",
  "linha": [
-  {
-   "d": "12 e 13 de novembro de 2026",
-   "t": "Flávio Dino, do STF, mantém o início em 16 de dezembro e permite até 8h24 por dia na transição. Quatro ministros votam para confirmar a liminar; a Câmara pede mudanças em quatro pontos."
-  },
   {
    "d": "14 de novembro de 2026",
    "t": "O ministro Luiz Fux pede destaque e leva o julgamento da liminar ao plenário físico, sem data. A liminar continua valendo, segundo O Povo."
@@ -33,8 +29,12 @@
    "t": "Alexandre de Moraes acompanha o relator, Flávio Dino, e o STF tem 2 a 0 para manter o início da jornada de 42 horas em 16 de dezembro, segundo o Metrópoles e a TVT."
   },
   {
+   "d": "15 de dezembro de 2026",
+   "t": "O STF forma maioria para manter o início da jornada de 42 horas; Fux diverge e Fachin discorda só da regra dos 24 minutos, segundo o Metrópoles e o ND Mais."
+  },
+  {
    "d": "16 de dezembro de 2026",
-   "t": "A emenda constitucional entra em vigor."
+   "t": "A jornada máxima cai de 44 para 42 horas semanais, com duas folgas remuneradas, segundo o Metrópoles."
   }
  ],
  "termos": [
@@ -100,9 +100,9 @@
   }
  ],
  "observar": [
-  "O fim da votação no STF, às 23h59 de 15 de dezembro.",
-  "O início da jornada de 42 horas, em 16 de dezembro.",
-  "As negociações coletivas no prazo de 90 dias proposto por Dino."
+  "A proclamação oficial do resultado no STF.",
+  "As negociações coletivas no prazo de 90 dias.",
+  "A etapa de 40 horas, em 16 de dezembro de 2027."
  ],
  "fontes": [
   {
@@ -192,6 +192,18 @@
   {
    "t": "TVT News",
    "u": "https://tvtnews.com.br/stf-julga-escala-5x2-dois-votos-contra-adiamento/"
+  },
+  {
+   "t": "Metrópoles",
+   "u": "https://metropoles.com/colunas/manoela-alcantara/stf-tem-placar-de-8-a-1-a-favor-do-inicio-da-escala-5x2-nesta-quarta-feira"
+  },
+  {
+   "t": "ND Mais",
+   "u": "https://ndmais.com.br/justica/escala-5x2-no-stf-o-que-acontece-se-julgamento-empatar/"
+  },
+  {
+   "t": "Estado de Minas",
+   "u": "https://www.em.com.br/politica/2026/12/7554484-stf-conclui-julgamento-sobre-escala-5x2-nesta-terca-placar-esta-em-4-a-0.html"
   }
  ],
  "historia": [

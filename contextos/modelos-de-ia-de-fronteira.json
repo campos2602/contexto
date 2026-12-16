@@ -1,13 +1,9 @@
 {
  "titulo": "Modelos de IA de fronteira: a disputa pelo sistema mais capaz",
- "atualizado": "12 dez 2026",
+ "atualizado": "16 dez 2026",
  "selo": "Checado",
  "frase": "Modelos de fronteira são os sistemas de inteligência artificial mais avançados de cada empresa. Google, Anthropic, OpenAI e outras lançam versões novas em intervalos cada vez menores, e cada lançamento traz promessas de desempenho e preocupações de segurança.",
  "linha": [
-  {
-   "d": "30 de novembro de 2026",
-   "t": "A Anthropic adia de novembro para janeiro o treino do próximo modelo, e Amodei pede leis com períodos de espera, segundo o TechCrunch."
-  },
   {
    "d": "1º de dezembro de 2026",
    "t": "A Amazon lança o Ergo, modelo de pesos abertos com 1,1 trilhão de parâmetros, segundo o TechCrunch e o The Decoder."
@@ -35,6 +31,10 @@
   {
    "d": "11 de dezembro de 2026",
    "t": "A OpenAI lança o GPT-6.3 Astra, que analisa áudio e vídeo e trabalha em tarefas por mais de um dia, segundo o SiliconANGLE e a Fortune."
+  },
+  {
+   "d": "14 de dezembro de 2026",
+   "t": "A OpenAI lança o Skydive, que controla o Mac por voz usando o GPT-6.1 Terra, segundo o TechCrunch e o VentureBeat."
   }
  ],
  "termos": [
@@ -245,6 +245,14 @@
   {
    "t": "Fortune",
    "u": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/"
+  },
+  {
+   "t": "TechCrunch",
+   "u": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+  },
+  {
+   "t": "VentureBeat",
+   "u": "https://venturebeat.com/orchestration/openai-unveils-skydive-a-persistent-audio-visual-agent-that-controls-your-entire-computer-by-voice-in-near-realtime"
   }
  ],
  "historia": [

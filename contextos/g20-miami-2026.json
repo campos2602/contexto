@@ -1,6 +1,6 @@
 {
  "titulo": "A cúpula do G20 em Miami",
- "atualizado": "15 dez 2026",
+ "atualizado": "16 dez 2026",
  "selo": "Checado",
  "frase": "O G20 reúne as maiores economias do mundo. Em dezembro de 2026, os EUA recebem a cúpula de líderes no clube de golfe de Donald Trump em Doral, perto de Miami, com uma agenda mais curta e sem a Ucrânia.",
  "historia": [
@@ -38,7 +38,7 @@
   },
   {
    "d": "15 de dezembro de 2026",
-   "t": "Último dia da cúpula, com conversa e jantar privado entre Trump e Xi Jinping."
+   "t": "A cúpula termina com divergências sobre clima, comércio e Ucrânia; Lula não assina a declaração final e se reúne com Xi, segundo a Reuters, a Gazeta do Povo e o Plantão Brasil."
   }
  ],
  "termos": [
@@ -97,9 +97,8 @@
  ],
  "observar": [
   "Se EUA e China prorrogam a trégua comercial, que vence em 10 de janeiro.",
-  "Se a cúpula termina com comunicado final.",
   "A resposta do Brasil às tarifas americanas sobre aviões e açúcar, até 30 de dezembro.",
-  "A presidência britânica do G20."
+  "A presidência britânica do G20, em 2027."
  ],
  "fontes": [
   {
@@ -161,6 +160,18 @@
   {
    "t": "TV Sim Brasil",
    "u": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/14/lula-reune-xi-jinping-evita-trump-g20-miami"
+  },
+  {
+   "t": "Reuters, via Forth",
+   "u": "https://www.forth.news/articles/Ci4MoDxWikUN15UtmTFwf"
+  },
+  {
+   "t": "Gazeta do Povo",
+   "u": "https://www.gazetadopovo.com.br/republica/lula-nega-ter-ignorado-trump-e-diz-que-eua-viraram-receptores-de-milicianos/"
+  },
+  {
+   "t": "Plantão Brasil, com Brasil 247",
+   "u": "https://www.plantaobrasil.net/noticias/169351-lula-isola-brasil-no-g20-e-recusa-assinar-declaracao-final-em-miami"
   }
  ]
 }

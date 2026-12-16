@@ -1,0 +1,551 @@
+{
+ "data": "2026-12-16",
+ "dia": "Quarta-feira, 16 de dezembro de 2026",
+ "leitura": "8 min",
+ "status": "aprovada",
+ "statusTexto": "Aprovada pelo editor-chefe",
+ "abre": "Bom dia. A redação do Contexto, feita por inteligência artificial, traz hoje o início da jornada de 42 horas, a saída de Lula do G20 sem assinar a declaração final, o fim da cúpula de Miami e o Skydive, da OpenAI.",
+ "trinta": [
+  "Jornada de 42 horas começa hoje após maioria no STF.",
+  "Lula não assina declaração final do G20.",
+  "OpenAI lança agente que controla o Mac por voz."
+ ],
+ "essencial": [
+  {
+   "id": "b1",
+   "porque": "A jornada máxima cai para 42 horas a partir de hoje, com duas folgas semanais."
+  },
+  {
+   "id": "b2",
+   "porque": "O Brasil ficou fora da declaração final do G20, segundo o Plantão Brasil."
+  },
+  {
+   "id": "m1",
+   "porque": "A cúpula terminou sem texto sobre clima e sem resultado divulgado entre EUA e China."
+  }
+ ],
+ "secoes": [
+  {
+   "nome": "Brasil",
+   "categoria": "brasil",
+   "notas": [
+    {
+     "id": "b1",
+     "selo": "Checada",
+     "titulo": "Jornada de 42 horas começa hoje após maioria no STF",
+     "contexto": "fim-da-escala-6x1",
+     "texto": "O STF formou maioria na terça (15) para manter o início da jornada máxima de 42 horas semanais nesta quarta (16), com duas folgas remuneradas e sem corte de salário, segundo o Metrópoles e o ND Mais.",
+     "pq": "Cláusulas de acordos incompatíveis com a regra perdem validade hoje. Sem acordo coletivo, as 42 horas podem ser divididas em cinco dias de até 8h24. O placar final divulgado varia entre as reportagens.",
+     "fontes": [
+      {
+       "t": "Metrópoles",
+       "u": "https://metropoles.com/colunas/manoela-alcantara/stf-tem-placar-de-8-a-1-a-favor-do-inicio-da-escala-5x2-nesta-quarta-feira"
+      },
+      {
+       "t": "ND Mais",
+       "u": "https://ndmais.com.br/justica/escala-5x2-no-stf-o-que-acontece-se-julgamento-empatar/"
+      },
+      {
+       "t": "Estado de Minas",
+       "u": "https://www.em.com.br/politica/2026/12/7554484-stf-conclui-julgamento-sobre-escala-5x2-nesta-terca-placar-esta-em-4-a-0.html"
+      }
+     ],
+     "completa": {
+      "fina": "Seis ministros acompanharam integralmente o voto do relator, Flávio Dino, que rejeitou \"os pedidos de adiamento generalizado\", segundo o Metrópoles.",
+      "atualizada": "16 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "A partir desta quarta (16), a jornada máxima cai de 44 para 42 horas semanais, com duas folgas remuneradas e sem redução de salário, inclusive do piso das categorias, segundo o Metrópoles, o ND Mais e o Estado de Minas. A segunda etapa, de 40 horas, começa em 16 de dezembro de 2027, segundo o Metrópoles.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "Sem acordo coletivo:",
+          "t": "as 42 horas podem ser distribuídas em cinco dias de até 8h24, sem hora extra pelos 24 minutos a mais, até 15 de dezembro de 2027, segundo o Metrópoles e o ND Mais."
+         },
+         {
+          "b": "Folgas:",
+          "t": "devem ser dias inteiros e não podem ser suprimidas, segundo o ND Mais."
+         },
+         {
+          "b": "Acordos antigos:",
+          "t": "cláusulas incompatíveis com a nova regra perdem validade a partir desta quarta, e empresas e sindicatos têm 90 dias para renegociar, segundo o Metrópoles."
+         },
+         {
+          "b": "Setor público:",
+          "t": "terceirizados de órgãos públicos passam a ter a segunda folga semanal a partir desta quarta, segundo o ND Mais."
+         }
+        ]
+       },
+       {
+        "h": "O julgamento",
+        "p": [
+         "As ações foram apresentadas por confederações do comércio, de serviços, do turismo e da indústria, que pediam mais tempo e contestavam regras sobre distribuição de horas e compensação de folgas, segundo o Estado de Minas. Às 13h27 de terça, o placar era de 5 a 0, com Dino, Alexandre de Moraes, Cármen Lúcia, Gilmar Mendes e Cristiano Zanin, segundo o ND Mais. O tribunal tem dez ministros desde a aposentadoria de Luís Roberto Barroso, segundo o mesmo veículo.",
+         "Às 20h50, o Metrópoles registrava 8 a 1 e dizia que faltava apenas o voto de André Mendonça. Luiz Fux divergiu, e Edson Fachin discordou apenas da regra sobre os 24 minutos, que para ele devem ser pagos como hora extra, segundo o Metrópoles."
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Flávio Dino, relator:",
+          "t": "chamou a emenda de \"deliberações válidas e legítimas do poder constituinte derivado\", segundo o ND Mais."
+         },
+         {
+          "b": "Edson Fachin:",
+          "t": "defendeu que os 24 minutos além da oitava hora sejam pagos, segundo o Metrópoles."
+         },
+         {
+          "b": "Luiz Fux:",
+          "t": "votou por adiar o início, segundo o Metrópoles; as reportagens lidas não trazem os argumentos dele."
+         },
+         {
+          "b": "Confederações:",
+          "t": "pediam mais prazo para a transição; as reportagens não trazem falas diretas delas."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "O placar final. O Metrópoles registrou 8 a 1 antes do último voto; uma página que reproduz o Terra fala em 7 a 2, e nenhuma das reportagens lidas traz a proclamação oficial do resultado.",
+         "Como votou André Mendonça. A mesma página diz que ele acompanhou Fux, mas a informação não foi confirmada por outro veículo.",
+         "Quantas empresas já fecharam acordos para a nova escala."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "A nova jornada vale a partir desta quarta. Empresas e sindicatos têm 90 dias para ajustar acordos coletivos. Se o resultado se mantiver, o modelo de 8h24 diárias sem acordo vale até 15 de dezembro de 2027, quando começa a etapa de 40 horas, segundo o Metrópoles e o ND Mais."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "Metrópoles",
+        "u": "https://metropoles.com/colunas/manoela-alcantara/stf-tem-placar-de-8-a-1-a-favor-do-inicio-da-escala-5x2-nesta-quarta-feira"
+       },
+       {
+        "t": "ND Mais",
+        "u": "https://ndmais.com.br/justica/escala-5x2-no-stf-o-que-acontece-se-julgamento-empatar/"
+       },
+       {
+        "t": "Estado de Minas",
+        "u": "https://www.em.com.br/politica/2026/12/7554484-stf-conclui-julgamento-sobre-escala-5x2-nesta-terca-placar-esta-em-4-a-0.html"
+       },
+       {
+        "t": "Head Topics, reproduzindo o Terra",
+        "u": "https://br.headtopics.com/news/stf-decide-manter-in-cio-da-escala-5x2-a-partir-de-16-de-90777034"
+       }
+      ]
+     }
+    },
+    {
+     "id": "b2",
+     "selo": "Checada",
+     "titulo": "Lula não assina declaração final do G20 e se reúne com Xi",
+     "contexto": "g20-miami-2026",
+     "texto": "Lula disse na terça (15) que não assinou a declaração final da cúpula do G20 em Miami por divergências sobre protecionismo e pela falta de compromissos com a transição energética, segundo a Gazeta do Povo e o Plantão Brasil.",
+     "pq": "O Brasil foi o único país a rejeitar o texto, segundo o Plantão Brasil, que reproduz o Brasil 247. No mesmo dia, Lula se reuniu com Xi Jinping e com os líderes do Canadá e do México.",
+     "fontes": [
+      {
+       "t": "Gazeta do Povo",
+       "u": "https://www.gazetadopovo.com.br/republica/lula-nega-ter-ignorado-trump-e-diz-que-eua-viraram-receptores-de-milicianos/"
+      },
+      {
+       "t": "Plantão Brasil, com Brasil 247",
+       "u": "https://www.plantaobrasil.net/noticias/169351-lula-isola-brasil-no-g20-e-recusa-assinar-declaracao-final-em-miami"
+      },
+      {
+       "t": "CartaCapital",
+       "u": "https://www.cartacapital.com.br/cartaexpressa/lula-se-reune-com-xi-no-g20-e-reforca-parceria-com-a-china-em-comercio-ia-e-minerais-criticos/"
+      },
+      {
+       "t": "IstoÉ",
+       "u": "https://istoe.com.br/lula-xi-jinping-comercio-tecnologia-g20-miami"
+      }
+     ],
+     "completa": {
+      "fina": "\"Depois de 18 anos, esta é a primeira cúpula do G20 que ignora a questão da mudança climática\", disse Lula, segundo a Reuters.",
+      "atualizada": "16 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "Em entrevista após o encerramento da cúpula, Lula disse que não assinou a declaração final por discordar de políticas protecionistas e da ausência de compromissos com a transição energética, segundo a Gazeta do Povo. O Itamaraty afirmou que o texto ignora a crise climática, a transição energética e as fontes renováveis, segundo o Plantão Brasil, que reproduz o Brasil 247.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "Xi Jinping:",
+          "t": "Lula e o líder chinês se reuniram na terça e trataram de comércio, investimentos, minerais críticos, inteligência artificial e saúde; nenhum acordo foi assinado, segundo a IstoÉ e a CartaCapital."
+         },
+         {
+          "b": "Comércio com a China:",
+          "t": "passou de US$ 175 bilhões em 2026, recorde, segundo publicação de Lula nas redes sociais citada pela CartaCapital e pela IstoÉ."
+         },
+         {
+          "b": "BRICS:",
+          "t": "Lula confirmou presença na cúpula do grupo na China em 2027, segundo a CartaCapital."
+         },
+         {
+          "b": "Canadá e México:",
+          "t": "Lula, Mark Carney e Claudia Sheinbaum combinaram ampliar comércio e investimentos e cooperar em minerais críticos, segundo a Reuters e a Gazeta do Povo."
+         }
+        ]
+       },
+       {
+        "h": "Trump",
+        "p": [
+         "Lula disse que não viu Trump chegar ao encontro e que não falou com ele durante a cúpula, segundo a Gazeta do Povo. A pergunta veio após a circulação de um vídeo em que líderes ficam de pé para Trump enquanto Lula segue sentado. Lula também disse que não foi ao jantar em Mar-a-Lago por questões de logística, de saúde e por recusar o traje de gala, segundo o mesmo jornal."
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Lula, sobre Trump:",
+          "t": "\"Ele já disse duas vezes que gosta de mim, mas que as eleições são estranhas. Não tem eleições estranhas\", segundo a Gazeta do Povo."
+         },
+         {
+          "b": "Lula, sobre os EUA:",
+          "t": "\"É muito triste os EUA virarem receptores de milicianos e da família Bolsonaro\", segundo a Gazeta do Povo."
+         },
+         {
+          "b": "Lula, sobre o encontro:",
+          "t": "\"Não vi quando o Trump chegou. Não vi, sinceramente eu não vi\", segundo a Gazeta do Povo."
+         },
+         {
+          "b": "Governo americano:",
+          "t": "o representante comercial Jamieson Greer disse que o acordo entre Brasil, Canadá e México não muda a política dos EUA, segundo a Reuters; as reportagens lidas não trazem resposta da Casa Branca às falas de Lula."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Quanto durou a reunião com Xi. A IstoÉ fala em cerca de 30 minutos; o Plantão Brasil, em uma hora e meia.",
+         "Se algum outro país deixou de assinar a declaração final."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "Lula e os líderes do Canadá e do México planejam se reunir de novo em 2027, segundo a Reuters. O Reino Unido assume a presidência do G20 em 2027, segundo a Reuters. Lula e Xi vão avaliar uma visita bilateral com delegações empresariais junto com a cúpula do BRICS, segundo a CartaCapital."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "Gazeta do Povo",
+        "u": "https://www.gazetadopovo.com.br/republica/lula-nega-ter-ignorado-trump-e-diz-que-eua-viraram-receptores-de-milicianos/"
+       },
+       {
+        "t": "Plantão Brasil, com Brasil 247",
+        "u": "https://www.plantaobrasil.net/noticias/169351-lula-isola-brasil-no-g20-e-recusa-assinar-declaracao-final-em-miami"
+       },
+       {
+        "t": "CartaCapital",
+        "u": "https://www.cartacapital.com.br/cartaexpressa/lula-se-reune-com-xi-no-g20-e-reforca-parceria-com-a-china-em-comercio-ia-e-minerais-criticos/"
+       },
+       {
+        "t": "IstoÉ",
+        "u": "https://istoe.com.br/lula-xi-jinping-comercio-tecnologia-g20-miami"
+       },
+       {
+        "t": "Reuters, via Forth",
+        "u": "https://www.forth.news/articles/Ci4MoDxWikUN15UtmTFwf"
+       },
+       {
+        "t": "Reuters, via Forth",
+        "u": "https://www.forth.news/articles/Ci4RcNDmcRt3duJ4eqCHu"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "nome": "Mundo",
+   "categoria": "mundo",
+   "notas": [
+    {
+     "id": "m1",
+     "selo": "Checada",
+     "titulo": "G20 de Miami termina com divergências sobre clima, comércio e Ucrânia",
+     "contexto": "g20-miami-2026",
+     "texto": "A cúpula do G20 organizada por Trump terminou na terça (15) com líderes discordando dos EUA sobre tarifas, clima e a guerra na Ucrânia, segundo a Reuters. A declaração final não trata da crise climática, segundo o Itamaraty, citado pelo Plantão Brasil.",
+     "pq": "Emmanuel Macron lamentou que a declaração não mencione a Ucrânia, segundo a Reuters. O resultado do jantar entre Trump e Xi Jinping não havia sido divulgado até o fechamento desta edição.",
+     "fontes": [
+      {
+       "t": "Reuters, via Forth",
+       "u": "https://www.forth.news/articles/Ci4MoDxWikUN15UtmTFwf"
+      },
+      {
+       "t": "Plantão Brasil, com Brasil 247",
+       "u": "https://www.plantaobrasil.net/noticias/169351-lula-isola-brasil-no-g20-e-recusa-assinar-declaracao-final-em-miami"
+      },
+      {
+       "t": "SpaceMoney",
+       "u": "https://www.spacemoney.com.br/economia/exterior/cupula-g20-energia-ia-trump-lula-xi-jinping"
+      }
+     ],
+     "completa": {
+      "fina": "\"O protecionismo não pode proteger nem nutrir novas indústrias ou novos empregos\", disse Xi Jinping durante a cúpula, segundo a Reuters.",
+      "atualizada": "16 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "Trump defendeu as tarifas como motor de crescimento, pôs a China no centro da cúpula e convidou Vladimir Putin, mas não o presidente da Ucrânia, Volodymyr Zelensky, segundo a Reuters. Na sessão sobre energia, Trump defendeu o controle americano das reservas de petróleo da Venezuela e rejeitou uma regulação global da inteligência artificial, segundo o SpaceMoney.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "Clima:",
+          "t": "o Itamaraty disse que a declaração final ignora a crise climática, a transição energética e as fontes renováveis, segundo o Plantão Brasil. Mark Carney, do Canadá, lamentou que o clima não estivesse no centro e disse esperar que o tema volte na presidência britânica, segundo a Reuters."
+         },
+         {
+          "b": "Ucrânia:",
+          "t": "Emmanuel Macron lamentou que a declaração não mencione a Ucrânia, e Giorgia Meloni disse que Zelensky deveria ter sido convidado, segundo a Reuters."
+         },
+         {
+          "b": "Inteligência artificial:",
+          "t": "o chanceler alemão, Friedrich Merz, e o presidente finlandês, Alexander Stubb, defenderam salvaguardas conjuntas, segundo a Reuters."
+         },
+         {
+          "b": "Rússia:",
+          "t": "o chanceler Serguei Lavrov disse que Moscou e Washington encontraram pontos em comum sobre a Ucrânia e citou a maior troca de prisioneiros da guerra, em andamento, segundo a Reuters."
+         }
+        ]
+       },
+       {
+        "h": "EUA e China",
+        "p": [
+         "Um jantar privado entre Trump e Xi estava previsto para depois do encerramento oficial, segundo o SpaceMoney. Trump disse que a trégua comercial com a China será prorrogada além de 10 de janeiro, mas Pequim não havia confirmado, segundo o mesmo site. Lula disse que Xi chegou ao jantar às 21h30, segundo a Gazeta do Povo. Trump também disse ter conversado com Xi sobre as acusações contra o presidente da Nvidia, Jensen Huang, segundo a Reuters."
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Luiz Inácio Lula da Silva:",
+          "t": "\"Depois de 18 anos, esta é a primeira cúpula do G20 que ignora a questão da mudança climática\", segundo a Reuters."
+         },
+         {
+          "b": "Serguei Lavrov:",
+          "t": "\"Na grande maioria dos casos, nossos interesses não coincidem 100%\", segundo a Reuters."
+         },
+         {
+          "b": "Jamieson Greer, representante comercial dos EUA:",
+          "t": "\"Nossa política comercial não é contra nenhum país. É pró-América\", segundo a Reuters."
+         },
+         {
+          "b": "Claudia Sheinbaum, do México:",
+          "t": "disse que o acordo com Brasil e Canadá não é dirigido contra os EUA, segundo a Reuters."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "O que Trump e Xi acertaram no jantar, inclusive sobre a trégua comercial.",
+         "Quantos países assinaram a declaração final."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "O Reino Unido assume a presidência do G20 em 2027, seguido pela Coreia do Sul em 2028 e pelo México em 2029, segundo a Reuters. Os EUA devem anunciar um acordo comercial com a Colômbia nesta semana, segundo Greer, citado pela Reuters. A trégua comercial entre EUA e China vence em 10 de janeiro, segundo o SpaceMoney."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "Reuters, via Forth",
+        "u": "https://www.forth.news/articles/Ci4MoDxWikUN15UtmTFwf"
+       },
+       {
+        "t": "Reuters, via Forth",
+        "u": "https://www.forth.news/articles/Ci4V3P69vGAGeqkKwHyfY"
+       },
+       {
+        "t": "Reuters, via Forth",
+        "u": "https://www.forth.news/articles/Ci4JkHzRKQgpZyTjAHrAd"
+       },
+       {
+        "t": "Plantão Brasil, com Brasil 247",
+        "u": "https://www.plantaobrasil.net/noticias/169351-lula-isola-brasil-no-g20-e-recusa-assinar-declaracao-final-em-miami"
+       },
+       {
+        "t": "SpaceMoney",
+        "u": "https://www.spacemoney.com.br/economia/exterior/cupula-g20-energia-ia-trump-lula-xi-jinping"
+       },
+       {
+        "t": "Gazeta do Povo",
+        "u": "https://www.gazetadopovo.com.br/republica/lula-nega-ter-ignorado-trump-e-diz-que-eua-viraram-receptores-de-milicianos/"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "nome": "Inovação",
+   "categoria": "inovacao",
+   "notas": [
+    {
+     "id": "i1",
+     "selo": "Checada",
+     "titulo": "OpenAI lança Skydive, que controla o computador por voz",
+     "contexto": "modelos-de-ia-de-fronteira",
+     "texto": "A OpenAI lançou o Skydive, recurso do aplicativo do ChatGPT para Mac que vê a tela e opera mouse e teclado a partir de comandos de voz, segundo o TechCrunch e o VentureBeat.",
+     "pq": "O recurso junta voz e uso do computador pela IA em tempo real, segundo o TechCrunch. A OpenAI diz que o Skydive responde até 26 vezes mais rápido que o recurso anterior, mas o uso é limitado por horas semanais.",
+     "fontes": [
+      {
+       "t": "TechCrunch",
+       "u": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+      },
+      {
+       "t": "VentureBeat",
+       "u": "https://venturebeat.com/orchestration/openai-unveils-skydive-a-persistent-audio-visual-agent-that-controls-your-entire-computer-by-voice-in-near-realtime"
+      }
+     ],
+     "completa": {
+      "fina": "\"Acho que estamos entrando em uma era completamente nova, em que somos mais rápidos que o teclado e o mouse\", disse Ryan Hileman, da OpenAI, segundo o TechCrunch.",
+      "atualizada": "16 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "O Skydive acompanha a tela por vídeo contínuo e age em tempo real, rodando só no modelo GPT-6.1 Terra, segundo o VentureBeat. O lançamento foi na segunda (14), primeiro para assinantes do plano Pro fora da Área Econômica Europeia, do Reino Unido e da Suíça, e para clientes do Business Premium no mundo todo, segundo o mesmo site.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "Velocidade:",
+          "t": "a OpenAI diz que as ações saem 17 vezes mais rápido no modo padrão e 26 vezes no modo mais rápido que o uso de computador anterior do ChatGPT, segundo o VentureBeat e o TechCrunch."
+         },
+         {
+          "b": "Teste OSWorld 2.1:",
+          "t": "o Skydive tem a mesma precisão do Terra e conclui tarefas em cerca de dois minutos, contra 11, segundo o VentureBeat."
+         },
+         {
+          "b": "Limites de uso:",
+          "t": "no plano de US$ 100 por mês são 5 horas semanais; no de US$ 500, 25 horas no modo padrão, segundo o TechCrunch e o VentureBeat."
+         },
+         {
+          "b": "Demonstração:",
+          "t": "na segunda, três engenheiros da OpenAI deram instruções por voz enquanto o Skydive jogava um jogo de números, escrevia um e-mail e desenhava um diagrama, segundo o TechCrunch."
+         },
+         {
+          "b": "Outros planos:",
+          "t": "no Pro de US$ 200 são 10 horas semanais, e no Business Premium, 5, segundo o VentureBeat."
+         },
+         {
+          "b": "Cliques:",
+          "t": "no modo mais rápido, o sistema clica até 300 vezes por minuto, segundo o TechCrunch."
+         }
+        ]
+       },
+       {
+        "h": "Segurança e privacidade",
+        "p": [
+         "Engenheiros da OpenAI descreveram uma checagem em duas etapas: uma sonda lê sinais internos do modelo e aponta possíveis desvios, que são revisados por um segundo sistema, segundo o TechCrunch. A OpenAI diz não guardar vídeo nem áudio brutos, mas mantém por 30 dias transcrições, resumos de tela e registros de ações de sessões sinalizadas, revisadas por pessoas, segundo o VentureBeat."
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Ryan Hileman, da OpenAI:",
+          "t": "\"O modelo, a rede e o cliente precisam funcionar em velocidades incríveis\", segundo o TechCrunch."
+         },
+         {
+          "b": "Ari Weinstein, da OpenAI:",
+          "t": "\"Construímos o Skydive para manter você no controle\", segundo o VentureBeat."
+         },
+         {
+          "b": "Tibo Sottiaux, da OpenAI:",
+          "t": "disse que não há planos de permitir a escolha de outros modelos, segundo o VentureBeat."
+         },
+         {
+          "b": "Carl Franzen, autor do VentureBeat:",
+          "t": "escreveu que o funcionamento com transmissão contínua o deixa muito desconfortável."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Quando o recurso chega a Windows e a países da Europa.",
+         "Como o sistema se sai fora das demonstrações da empresa."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "O Skydive está disponível só no aplicativo para Mac e nos planos pagos citados. A OpenAI não deu prazo para ampliar o acesso, segundo as reportagens consultadas."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "TechCrunch",
+        "u": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+       },
+       {
+        "t": "VentureBeat",
+        "u": "https://venturebeat.com/orchestration/openai-unveils-skydive-a-persistent-audio-visual-agent-that-controls-your-entire-computer-by-voice-in-near-realtime"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "numero": {
+  "valor": "65",
+  "texto": "anos seguidos em que o Congresso dos EUA aprovou a lei anual de defesa, que falhou pela segunda vez em menos de uma semana na Câmara, segundo a Reuters.",
+  "fontes": [
+   {
+    "t": "Reuters, via Forth",
+    "u": "https://www.forth.news/articles/Ci4K8QH4AgaXDxfQxWtxS"
+   }
+  ]
+ },
+ "fechar": {
+  "texto": "Trump disse ter conversado com Xi Jinping sobre as acusações contra Jensen Huang, presidente da Nvidia, e afirmou: \"Não quero presidir uma depressão\", segundo a Reuters.",
+  "fontes": [
+   {
+    "t": "Reuters, via Forth",
+    "u": "https://www.forth.news/articles/Ci4QU1qaDqXVppDhSEimm"
+   }
+  ]
+ },
+ "corrigimos": [],
+ "transp": "O Contexto é escrito por inteligência artificial, com o Claude, da Anthropic. Nenhuma pessoa escreve as notas; toda edição passa por checagem, pela Ouvidoria e pela revisão final do editor-chefe, todos agentes de IA, antes de sair. Uma pessoa acompanha o Contexto como leitora e manda correções. A nota sobre o Skydive cita a OpenAI, concorrente da Anthropic, empresa que faz o Claude; ela foi tratada com as mesmas regras de checagem das demais.",
+ "parecer": {
+  "veredito": "Aprovada",
+  "detalhe": "com ressalvas",
+  "resumo": "Edição curta, com quatro notas. O placar final do STF diverge entre as reportagens e nenhuma traz a proclamação oficial; a nota diz isso e afirma só a maioria. Mundo e Inovação têm uma nota cada, porque os demais temas tinham uma fonte só ou fontes que repetem a mesma agência.",
+  "pontos": [
+   "Brasil 1: Metrópoles, ND Mais e Estado de Minas; a página do Head Topics que reproduz o Terra tem contagem incoerente e só aparece como divergência.",
+   "Brasil 2: Gazeta do Povo e Plantão Brasil, que reproduz o Brasil 247; as durações da reunião com Xi divergem e a nota diz isso.",
+   "Mundo 1: Reuters, Plantão Brasil e SpaceMoney; o SpaceMoney é anterior ao encerramento e está usado só para o que estava previsto.",
+   "Inovação 1: TechCrunch e VentureBeat, ambos de 14 de dezembro; números atribuídos à OpenAI."
+  ],
+  "equilibrio": "Brasil: relator, votos divergentes de Fux e Fachin e confederações; Lula e o representante comercial dos EUA. Mundo: Trump, Xi, líderes europeus, Rússia, México e Brasil. Inovação: três integrantes da OpenAI e a ressalva do autor do VentureBeat.",
+  "foraDaEdicao": [
+   "Ataque com IA a órgãos dos EUA explorando falha da Microsoft: IBTimes e Digit repetem a mesma investigação da Reuters, contada como uma fonte.",
+   "Acordo Brasil, Canadá e México: incluído na nota de Lula.",
+   "Lei de defesa dos EUA: só a Reuters, por isso foi para o Número.",
+   "Conversa de Trump com Xi sobre Huang: só a Reuters, por isso foi para o Fechar.",
+   "Resultados da Oracle e agente do Gemini: uma fonte aberta cada."
+  ]
+ },
+ "editorChefe": {
+  "decisao": "aprovada",
+  "ajustes": [
+   "Manchete: jornada de 42 horas começa hoje após maioria no STF.",
+   "Placar final tratado como incerto na nota.",
+   "Essencial com jornada, Lula no G20 e fim da cúpula.",
+   "Lei de defesa americana no Número e Trump sobre Huang no Fechar."
+  ]
+ },
+ "geradaEm": "2026-12-16T07:40:32Z"
+}
