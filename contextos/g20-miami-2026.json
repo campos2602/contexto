@@ -1,6 +1,6 @@
 {
  "titulo": "A cúpula do G20 em Miami",
- "atualizado": "16 dez 2026",
+ "atualizado": "17 dez 2026",
  "selo": "Checado",
  "frase": "O G20 reúne as maiores economias do mundo. Em dezembro de 2026, os EUA recebem a cúpula de líderes no clube de golfe de Donald Trump em Doral, perto de Miami, com uma agenda mais curta e sem a Ucrânia.",
  "historia": [
@@ -39,6 +39,10 @@
   {
    "d": "15 de dezembro de 2026",
    "t": "A cúpula termina com divergências sobre clima, comércio e Ucrânia; Lula não assina a declaração final e se reúne com Xi, segundo a Reuters, a Gazeta do Povo e o Plantão Brasil."
+  },
+  {
+   "d": "16 de dezembro de 2026",
+   "t": "Trump diz que Taiwan foi pouco discutida no jantar com Xi; a trégua comercial não tem prorrogação anunciada, segundo a Reuters e o Latin Times."
   }
  ],
  "termos": [
@@ -97,7 +101,7 @@
  ],
  "observar": [
   "Se EUA e China prorrogam a trégua comercial, que vence em 10 de janeiro.",
-  "A resposta do Brasil às tarifas americanas sobre aviões e açúcar, até 30 de dezembro.",
+  "Se os EUA liberam mais exportações de chips para a China.",
   "A presidência britânica do G20, em 2027."
  ],
  "fontes": [
@@ -172,6 +176,18 @@
   {
    "t": "Plantão Brasil, com Brasil 247",
    "u": "https://www.plantaobrasil.net/noticias/169351-lula-isola-brasil-no-g20-e-recusa-assinar-declaracao-final-em-miami"
+  },
+  {
+   "t": "Reuters, via Forth",
+   "u": "https://www.forth.news/articles/Ci6TRfj9upUTZTzJ1arjx"
+  },
+  {
+   "t": "Latin Times",
+   "u": "https://www.latintimes.com/g20-summit-brazil-rejects-doral-declaration-trump-xi-truce-602874"
+  },
+  {
+   "t": "AP, via KTAR",
+   "u": "https://ktar.com/national-news/trump-gives-xi-the-vip-treatment-at-g20-but-little-substance-followed-their-meetings"
   }
  ]
 }

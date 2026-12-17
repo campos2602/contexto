@@ -1,0 +1,122 @@
+{
+ "titulo": "Os arquivos do caso Epstein e a disputa no Congresso dos EUA",
+ "atualizado": "17 dez 2026",
+ "selo": "Checado",
+ "frase": "Jeffrey Epstein, já morto, foi condenado por crimes sexuais nos EUA, segundo a CBS News. O Congresso dos EUA aprovou leis para obrigar o governo a divulgar documentos da investigação; em dezembro de 2026, Trump vetou a segunda delas.",
+ "historia": [
+  "Jeffrey Epstein, já morto, foi condenado por crimes sexuais nos EUA, segundo a CBS News. Documentos das investigações sobre ele ficaram com o Departamento de Justiça e o FBI, e parlamentares dos dois partidos passaram a pedir que fossem divulgados.",
+  "Em novembro de 2025, Trump assinou a Lei de Transparência dos Arquivos Epstein, aprovada pelos dois partidos, segundo a Reuters e a Fox News. Depois disso, o Departamento de Justiça divulgou um grande volume de documentos, segundo a Fox News. O departamento diz ter publicado mais de 3,5 milhões de páginas e ter retido só material protegido por sigilo legal ou que identificaria vítimas, segundo a Reuters.",
+  "Em dezembro de 2026, o Congresso aprovou um segundo projeto, chamado pela Fox News de Lei de Transparência dos Arquivos Epstein II. A Câmara aprovou o texto com ampla maioria, e o Senado, por unanimidade, segundo a Reuters. O projeto foi apresentado pelo deputado republicano Thomas Massie, do Kentucky, que perdeu a primária de maio para um candidato apoiado por Trump.",
+  "O texto permitiria que procuradores-gerais estaduais, vítimas e parlamentares contestassem na Justiça decisões de reter ou tarjar documentos, e daria às vítimas acesso sem tarjas a registros sobre elas mesmas, incluindo relatórios do FBI, segundo a Reuters e a Fox News. O Departamento de Justiça chamou o projeto de profundamente falho.",
+  "Em 16 de dezembro, minutos antes do prazo em que o projeto viraria lei sem assinatura, Trump o vetou e o chamou de inconstitucional em mensagem ao Congresso, segundo a CBS News e a Fox News.",
+  "O veto chega no fim da atual legislatura. Os republicanos têm 218 cadeiras na Câmara, contra 213 dos democratas, e em janeiro os democratas assumem maiorias amplas nas duas Casas, depois das eleições de novembro, segundo a Reuters. A Casa Branca não respondeu aos pedidos de comentário da agência."
+ ],
+ "linha": [
+  {
+   "d": "Novembro de 2025",
+   "t": "Trump assina a Lei de Transparência dos Arquivos Epstein, segundo a Reuters e a Fox News."
+  },
+  {
+   "d": "Dezembro de 2026",
+   "t": "Câmara e Senado aprovam um segundo projeto; o Senado vota por unanimidade, segundo a Reuters."
+  },
+  {
+   "d": "16 de dezembro de 2026",
+   "t": "Trump veta o projeto minutos antes do prazo, segundo a CBS News e a Reuters."
+  }
+ ],
+ "termos": [
+  {
+   "t": "Veto",
+   "d": "Recusa do presidente em assinar um projeto aprovado pelo Congresso. O Congresso pode derrubar o veto com dois terços dos votos em cada Casa."
+  },
+  {
+   "t": "Tarja",
+   "d": "Trecho de um documento ocultado antes da divulgação, por exemplo para proteger o nome de vítimas."
+  },
+  {
+   "t": "Primária",
+   "d": "Eleição interna em que os eleitores de um partido escolhem seus candidatos."
+  },
+  {
+   "t": "FBI",
+   "d": "Polícia federal dos EUA, subordinada ao Departamento de Justiça, que investigou Epstein."
+  },
+  {
+   "t": "Lei bipartidária",
+   "d": "Lei aprovada com votos de republicanos e de democratas."
+  },
+  {
+   "t": "Procurador-geral estadual",
+   "d": "Chefe do Ministério Público de cada estado americano, que pode processar em nome do estado."
+  },
+  {
+   "t": "Prazo para sanção",
+   "d": "Se o presidente não assina nem veta um projeto no prazo, ele vira lei sem a assinatura; por isso o veto saiu minutos antes da meia-noite."
+  }
+ ],
+ "quem": [
+  {
+   "b": "Donald Trump",
+   "t": "Presidente dos EUA. Assinou a primeira lei, em 2025, e vetou a segunda, que chamou de inconstitucional."
+  },
+  {
+   "b": "Thomas Massie",
+   "t": "Deputado republicano do Kentucky, autor do projeto vetado."
+  },
+  {
+   "b": "Departamento de Justiça",
+   "t": "Guarda os documentos e diz já ter divulgado mais de 3,5 milhões de páginas."
+  },
+  {
+   "b": "Vítimas de Epstein",
+   "t": "O projeto lhes daria acesso sem tarjas a registros sobre elas mesmas, incluindo relatórios do FBI."
+  },
+  {
+   "b": "Democratas",
+   "t": "Assumem maiorias amplas nas duas Casas em janeiro, segundo a Reuters."
+  },
+  {
+   "b": "Casa Branca",
+   "t": "Não respondeu aos pedidos de comentário da Reuters sobre o veto."
+  },
+  {
+   "b": "Procuradores-gerais estaduais",
+   "t": "Poderiam contestar na Justiça documentos retidos, se o projeto virasse lei."
+  }
+ ],
+ "disputa": [
+  {
+   "b": "A favor do projeto",
+   "t": "Parlamentares dos dois partidos querem que vítimas, estados e congressistas possam contestar na Justiça documentos retidos ou tarjados, segundo a Reuters e a Fox News."
+  },
+  {
+   "b": "Contra o projeto",
+   "t": "Trump o chamou de inconstitucional, e o Departamento de Justiça o classificou como profundamente falho, segundo a Fox News e a Reuters."
+  }
+ ],
+ "observar": [
+  "Se o Congresso vota a derrubada do veto, que exige dois terços em cada Casa.",
+  "A posição da nova maioria democrata, que assume em janeiro.",
+  "Se o Departamento de Justiça divulga mais documentos.",
+  "Se as vítimas conseguem acesso sem tarjas aos registros sobre elas."
+ ],
+ "fontes": [
+  {
+   "t": "Reuters, via Forth",
+   "u": "https://www.forth.news/articles/Ci6igGt8mguKqgM23thtt"
+  },
+  {
+   "t": "CBS News",
+   "u": "https://www.cbsnews.com/news/trump-vetoes-epstein-bill-ahead-of-midnight-deadline/"
+  },
+  {
+   "t": "Fox News",
+   "u": "https://www.foxnews.com/politics/trump-vetoes-epstein-files-bill-calls-legislation-unconstitutional"
+  },
+  {
+   "t": "Reuters, via Forth",
+   "u": "https://www.forth.news/articles/Ci6Eqty3nnLprRkJye61T"
+  }
+ ]
+}

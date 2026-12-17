@@ -1,13 +1,9 @@
 {
  "titulo": "Modelos de IA de fronteira: a disputa pelo sistema mais capaz",
- "atualizado": "16 dez 2026",
+ "atualizado": "17 dez 2026",
  "selo": "Checado",
  "frase": "Modelos de fronteira são os sistemas de inteligência artificial mais avançados de cada empresa. Google, Anthropic, OpenAI e outras lançam versões novas em intervalos cada vez menores, e cada lançamento traz promessas de desempenho e preocupações de segurança.",
  "linha": [
-  {
-   "d": "1º de dezembro de 2026",
-   "t": "A Amazon lança o Ergo, modelo de pesos abertos com 1,1 trilhão de parâmetros, segundo o TechCrunch e o The Decoder."
-  },
   {
    "d": "2 de dezembro de 2026",
    "t": "A NSA pede pressa na troca para criptografia pós-quântica depois de alertas de empresas de IA; diz que não há ameaça imediata, segundo o Nextgov e a CyberScoop."
@@ -35,6 +31,10 @@
   {
    "d": "14 de dezembro de 2026",
    "t": "A OpenAI lança o Skydive, que controla o Mac por voz usando o GPT-6.1 Terra, segundo o TechCrunch e o VentureBeat."
+  },
+  {
+   "d": "16 de dezembro de 2026",
+   "t": "Trump anuncia que Amazon e Microsoft vão aderir ao Acordo da Casa Branca sobre Superinteligência, pacto voluntário de segurança, segundo a Reuters e o Investing.com."
   }
  ],
  "termos": [
@@ -253,6 +253,14 @@
   {
    "t": "VentureBeat",
    "u": "https://venturebeat.com/orchestration/openai-unveils-skydive-a-persistent-audio-visual-agent-that-controls-your-entire-computer-by-voice-in-near-realtime"
+  },
+  {
+   "t": "Reuters, via Forth",
+   "u": "https://www.forth.news/articles/Ci6NUB1X2yRx1kFimk7Gk"
+  },
+  {
+   "t": "Investing.com",
+   "u": "https://www.investing.com/news/stock-market-news/trump-says-microsoft-amazon-to-join-white-house-ai-accord-5091393"
   }
  ],
  "historia": [

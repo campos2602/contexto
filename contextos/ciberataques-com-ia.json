@@ -1,6 +1,6 @@
 {
  "titulo": "Ciberataques com inteligência artificial",
- "atualizado": "13 dez 2026",
+ "atualizado": "17 dez 2026",
  "selo": "Checado",
  "frase": "Criminosos começaram a usar inteligência artificial para atacar sistemas de empresas e governos. Em dezembro de 2026, sistemas de seguro-desemprego de vários estados americanos saíram do ar depois de ataques atribuídos à IA.",
  "historia": [
@@ -35,6 +35,10 @@
   {
    "d": "12 de dezembro de 2026",
    "t": "A Previdência Social dos EUA corta conexões com os sistemas estaduais de seguro-desemprego; Trump ordena revisão da segurança cibernética federal, segundo a AP e a Time."
+  },
+  {
+   "d": "16 de dezembro de 2026",
+   "t": "O Google lança o Gemini Titanium, modelo de IA para cibersegurança restrito a parceiros, segundo o TechCrunch e o SiliconANGLE."
   }
  ],
  "termos": [
@@ -124,6 +128,14 @@
   {
    "t": "Time",
    "u": "https://time.com/article/2026/12/12/maryland-s-cyber-emergency-highlights-a-growing-threat-to-government-systems/"
+  },
+  {
+   "t": "TechCrunch",
+   "u": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
+  },
+  {
+   "t": "SiliconANGLE",
+   "u": "https://siliconangle.com/2026/12/16/google-launches-gemini-titanium-cybersecurity-model-and-two-new-gemini-live-voice-models/"
   }
  ]
 }

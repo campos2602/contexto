@@ -1,13 +1,9 @@
 {
  "titulo": "O fim da escala 6x1: o que muda na jornada de trabalho",
- "atualizado": "16 dez 2026",
+ "atualizado": "17 dez 2026",
  "selo": "Checado",
  "frase": "Uma emenda à Constituição reduz a jornada máxima de 44 para 42 horas semanais e torna obrigatórias duas folgas por semana a partir de 16 de dezembro de 2026. O governo prepara um decreto que define como as empresas podem organizar as escalas.",
  "linha": [
-  {
-   "d": "14 de novembro de 2026",
-   "t": "O ministro Luiz Fux pede destaque e leva o julgamento da liminar ao plenário físico, sem data. A liminar continua valendo, segundo O Povo."
-  },
   {
    "d": "17 de novembro de 2026",
    "t": "Marinho anuncia que Lula assina o decreto na quinta (19), às 9h. Dino manda as ações ao plenário presencial do STF, sem data; a liminar segue valendo, segundo A Crítica."
@@ -30,11 +26,11 @@
   },
   {
    "d": "15 de dezembro de 2026",
-   "t": "O STF forma maioria para manter o início da jornada de 42 horas; Fux diverge e Fachin discorda só da regra dos 24 minutos, segundo o Metrópoles e o ND Mais."
+   "t": "O STF conclui o julgamento e mantém a data; a Agência Brasil informa 8 a 2, e a TVT, 7 a 3. Fux e Mendonça queriam adiar."
   },
   {
    "d": "16 de dezembro de 2026",
-   "t": "A jornada máxima cai de 44 para 42 horas semanais, com duas folgas remuneradas, segundo o Metrópoles."
+   "t": "A jornada de 42 horas entra em vigor; o Ministério do Trabalho lança a plataforma Fim da 6x1, e a CUT prepara ações contra quem descumprir, segundo a TVT."
   }
  ],
  "termos": [
@@ -100,8 +96,8 @@
   }
  ],
  "observar": [
-  "A proclamação oficial do resultado no STF.",
   "As negociações coletivas no prazo de 90 dias.",
+  "Ações da CUT contra empresas que descumprirem a regra.",
   "A etapa de 40 horas, em 16 de dezembro de 2027."
  ],
  "fontes": [
@@ -204,6 +200,18 @@
   {
    "t": "Estado de Minas",
    "u": "https://www.em.com.br/politica/2026/12/7554484-stf-conclui-julgamento-sobre-escala-5x2-nesta-terca-placar-esta-em-4-a-0.html"
+  },
+  {
+   "t": "Agência Brasil, via Redação Amazônia",
+   "u": "https://redacaoamazonia.com.br/stf-conclui-julgamento-sobre-escala-5x2-com-flexibilizacao-de-regra/"
+  },
+  {
+   "t": "TVT News",
+   "u": "https://tvtnews.com.br/stf-plenario-maioria-manter-transicao-escala-5x2/"
+  },
+  {
+   "t": "TVT News",
+   "u": "https://tvtnews.com.br/cut-denunciara-empresas-descumprirem-fim-escala-6x1/"
   }
  ],
  "historia": [
