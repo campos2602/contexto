@@ -1,13 +1,9 @@
 {
  "titulo": "Nvidia, China e a disputa pelos chips de inteligência artificial",
- "atualizado": "11 dez 2026",
+ "atualizado": "18 dez 2026",
  "selo": "Com ressalva",
  "frase": "Os chips da Nvidia são a base do treinamento de inteligência artificial. Desde 2022, os EUA limitam a venda dos modelos mais avançados à China, e a China, por sua vez, passou a restringir a compra de alguns deles.",
  "linha": [
-  {
-   "d": "1º de dezembro de 2026",
-   "t": "Jensen Huang diz à Câmara dos EUA que não acreditava que Alice Huang fosse espiã e que a Nvidia cumpriu as leis de exportação, segundo o Decrypt e a Reuters."
-  },
   {
    "d": "3 de dezembro de 2026",
    "t": "Senadores dos dois partidos criticam Jensen Huang em audiência de mais de três horas; Warren quer levar o caso ao Departamento de Justiça, segundo a Reuters e o TechCrunch."
@@ -35,6 +31,10 @@
   {
    "d": "10 de dezembro de 2026",
    "t": "Em audiência fechada na Câmara, Jensen Huang promete que a Nvidia vai manter a posse dos sistemas vendidos e monitorar clientes de nuvem; a Reuters revela negócios entre a Megaspeed e Shuwei Shao."
+  },
+  {
+   "d": "17 de dezembro de 2026",
+   "t": "Howard Lutnick depõe no Senado, nega falhas no controle de exportações e atribui lapsos a Scott Bessent, segundo a CBS News e a Reuters."
   }
  ],
  "termos": [
@@ -297,6 +297,14 @@
   {
    "t": "Reuters, via Forth",
    "u": "https://www.forth.news/articles/Chu1EbcEaYPTzVpoh7bGi"
+  },
+  {
+   "t": "CBS News",
+   "u": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/"
+  },
+  {
+   "t": "Reuters, via Forth",
+   "u": "https://www.forth.news/articles/Ci86kFhsVexrLcC3CNHqK"
   }
  ],
  "historia": [

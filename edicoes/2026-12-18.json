@@ -1,0 +1,504 @@
+{
+ "data": "2026-12-18",
+ "dia": "Sexta-feira, 18 de dezembro de 2026",
+ "leitura": "8 min",
+ "status": "aprovada",
+ "statusTexto": "Aprovada pelo editor-chefe",
+ "abre": "Bom dia. A redação do Contexto, feita por inteligência artificial, traz hoje o Desenrola 3.0 a caminho da sanção, a derrubada do veto de Trump aos arquivos Epstein, a condenação de Sara Duterte nas Filipinas e o depoimento de Howard Lutnick sobre o caso Nvidia.",
+ "trinta": [
+  "Desenrola 3.0 vai à sanção e inclui MEIs.",
+  "Congresso dos EUA derruba veto de Trump sobre arquivos Epstein.",
+  "Senado filipino condena Sara Duterte."
+ ],
+ "essencial": [
+  {
+   "id": "b1",
+   "porque": "Quem tem dívidas atrasadas de até R$ 10 mil pode renegociar com desconto."
+  },
+  {
+   "id": "m1",
+   "porque": "É a primeira derrubada de veto do segundo mandato de Trump."
+  }
+ ],
+ "secoes": [
+  {
+   "nome": "Brasil",
+   "categoria": "brasil",
+   "notas": [
+    {
+     "id": "b1",
+     "selo": "Checada",
+     "titulo": "Desenrola 3.0 vai à sanção com MEIs na renegociação de dívidas",
+     "contexto": "desenrola-brasil",
+     "texto": "A Câmara aprovou na madrugada de quinta (17) a versão final da medida provisória do Desenrola Brasil 3.0, que permite à União comprar dívidas atrasadas com desconto mínimo de 90% e renegociá-las, segundo o BnT Online e A Crítica. O texto vai à sanção.",
+     "pq": "O programa inclui microempreendedores individuais e vale para dívidas de até R$ 10 mil. A União pode gastar até R$ 15 bilhões na compra das carteiras, segundo A Crítica e a Agência Câmara.",
+     "fontes": [
+      {
+       "t": "BnT Online",
+       "u": "https://bntonline.com.br/congresso-aprova-mp-do-desenrola-3-0-texto-vai-sancao/"
+      },
+      {
+       "t": "A Crítica",
+       "u": "https://acritica.net/economia/desenrola-3-0-camara-aprova-vai-a-sancao-mei-renegociacao-dividas/"
+      },
+      {
+       "t": "Agência Câmara",
+       "u": "https://www.camara.leg.br/noticias/1330061-camara-aprova-mp-do-desenrola-brasil-3-0-com-inclusao-de-meis-em-renegociacao-de-dividas"
+      }
+     ],
+     "completa": {
+      "fina": "A inclusão dos MEIs \"vai ampliar o alcance social e econômico do Desenrola Brasil 3.0\", disse o relator, Cid Gomes (PSB-CE), segundo a Agência Câmara.",
+      "atualizada": "18 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "Pela medida provisória 1.393/2026, a União compra de bancos, lojas e prestadores de serviço dívidas de pessoas físicas e MEIs com desconto mínimo de 90% e depois as renegocia com os devedores por meio de bancos federais, segundo a Agência Câmara e A Crítica. Os credores que oferecerem os maiores descontos vencem o leilão.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "Quais dívidas:",
+          "t": "como regra geral, as de valor original abaixo de R$ 10 mil, com atraso entre 720 e 1.645 dias contados a partir de 25 de setembro de 2026, segundo o BnT Online e A Crítica."
+         },
+         {
+          "b": "Prazo:",
+          "t": "o programa vai até 30 de junho de 2028, segundo A Crítica."
+         },
+         {
+          "b": "Leilão:",
+          "t": "previsto para janeiro de 2027, segundo a Agência Câmara."
+         },
+         {
+          "b": "Pagamento:",
+          "t": "à vista ou parcelado com juros, em condições definidas pelo Conselho Monetário Nacional, segundo A Crítica."
+         },
+         {
+          "b": "Protestos:",
+          "t": "o texto facilita cancelar protestos registrados até 5 de outubro de 2024, inclusive contas pequenas de serviços públicos de até R$ 200, segundo A Crítica."
+         }
+        ]
+       },
+       {
+        "h": "Senado e Câmara",
+        "p": [
+         "O Senado aprovou mudanças na quarta (16), e a Câmara as rejeitou, segundo o BnT Online e A Crítica. Entre os trechos retomados estão multas maiores para agentes do setor de combustíveis, de R$ 20 mil a R$ 500 milhões, e a responsabilidade solidária de sócios e administradores, segundo A Crítica. O texto também prorroga o Auxílio Gás do Povo até 19 de novembro de 2031, segundo o mesmo site."
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Cid Gomes (PSB-CE), relator:",
+          "t": "defendeu a inclusão dos MEIs, segundo a Agência Câmara."
+         },
+         {
+          "b": "Kim Kataguiri, da oposição:",
+          "t": "\"A gente está querendo fazer a terceira edição do fracasso\", disse na votação de 15 de dezembro, segundo a Agência Câmara."
+         },
+         {
+          "b": "Duarte Jr. (Avante-MA):",
+          "t": "\"É bom para o empresário porque ele recebe um crédito que não teria perspectivas de receber\", segundo a Agência Câmara."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Se Lula vai vetar algum trecho.",
+         "Quantas pessoas e MEIs devem ser atendidos.",
+         "Os juros que serão cobrados no parcelamento, ainda a definir pelo Conselho Monetário Nacional.",
+         "Em que data o leilão das dívidas será feito."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "O texto segue para sanção presidencial. O governo estimava gastar até R$ 15 bilhões para comprar dívidas que projetava em R$ 90 bilhões, segundo a Agência Câmara, e o leilão das carteiras está previsto para janeiro de 2027. O texto também muda regras do Minha Casa, Minha Vida, segundo a Agência Câmara."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "BnT Online",
+        "u": "https://bntonline.com.br/congresso-aprova-mp-do-desenrola-3-0-texto-vai-sancao/"
+       },
+       {
+        "t": "A Crítica",
+        "u": "https://acritica.net/economia/desenrola-3-0-camara-aprova-vai-a-sancao-mei-renegociacao-dividas/"
+       },
+       {
+        "t": "Agência Câmara",
+        "u": "https://www.camara.leg.br/noticias/1330061-camara-aprova-mp-do-desenrola-brasil-3-0-com-inclusao-de-meis-em-renegociacao-de-dividas"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "nome": "Mundo",
+   "categoria": "mundo",
+   "notas": [
+    {
+     "id": "m1",
+     "selo": "Checada",
+     "titulo": "Congresso derruba veto de Trump à lei dos arquivos Epstein",
+     "contexto": "arquivos-epstein",
+     "texto": "A Câmara dos EUA derrubou na quinta (17), por 415 votos a 5, o veto de Trump à lei que amplia a divulgação de documentos sobre Jeffrey Epstein, segundo a CBS News e a Reuters. O Senado fez o mesmo por 98 a 1, segundo a Reuters.",
+     "pq": "É a primeira derrubada de veto do segundo mandato de Trump, segundo a Reuters. A lei permite que vítimas, estados e parlamentares contestem na Justiça documentos retidos pelo governo.",
+     "fontes": [
+      {
+       "t": "CBS News",
+       "u": "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/"
+      },
+      {
+       "t": "Reuters, via Forth",
+       "u": "https://www.forth.news/articles/Ci86kFhsVexrLcC3CNHqK"
+      }
+     ],
+     "completa": {
+      "fina": "\"Nenhum partido tem o monopólio dos crimes que foram cometidos\", disse o deputado republicano Thomas Massie, autor do projeto, segundo a CBS News.",
+      "atualizada": "18 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "Trump vetou o projeto na noite de quarta (16), menos de uma hora antes de ele virar lei sem assinatura, e o chamou de \"desastre\" na mensagem de veto, segundo a CBS News. Depois, ameaçou vetar de novo se o texto for reapresentado, segundo a CBS News e a Reuters.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "Câmara:",
+          "t": "415 votos a 5; os cinco votos contrários foram de republicanos, segundo a CBS News."
+         },
+         {
+          "b": "Senado:",
+          "t": "98 a 1, segundo a Reuters. A reportagem da CBS lida foi publicada antes da votação no Senado."
+         },
+         {
+          "b": "Votação original:",
+          "t": "a Câmara aprovou o projeto por 419 a 4 em 1º de dezembro, e o Senado, por unanimidade, no dia seguinte, segundo a CBS News."
+         },
+         {
+          "b": "Lei de 2025:",
+          "t": "a nova lei reforça a Lei de Transparência dos Arquivos Epstein, de 2025, e permite processar o governo se ela for descumprida, segundo a CBS News."
+         },
+         {
+          "b": "Documentos:",
+          "t": "o Departamento de Justiça diz ter encontrado cerca de 6 milhões de páginas e retido cerca de 3 milhões por duplicidade, sigilo ou falta de relação com o caso, segundo a CBS News."
+         }
+        ]
+       },
+       {
+        "h": "A reação de Trump",
+        "p": [
+         "Trump pode recorrer a uma contestação constitucional e, possivelmente, à Suprema Corte, segundo a Reuters. A agência descreve o dia como de desafio republicano ao presidente, com a derrubada do veto e o depoimento do secretário de Comércio, Howard Lutnick, sobre o caso Nvidia. Os democratas assumem o controle do Congresso em janeiro."
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Thomas Massie, deputado republicano:",
+          "t": "\"Seu domínio de ferro sobre o Partido Republicano acabou\", segundo a Reuters."
+         },
+         {
+          "b": "Nancy Mace, deputada republicana:",
+          "t": "\"Não vamos assinar a sentença de morte do Partido Republicano\", segundo a Reuters."
+         },
+         {
+          "b": "Ro Khanna, deputado democrata:",
+          "t": "disse que o veto simboliza \"o quão quebrado\" está o sistema político do país, segundo a CBS News."
+         },
+         {
+          "b": "Donald Trump:",
+          "t": "\"E vou VETAR de novo e de novo se for reapresentado\", escreveu no Truth Social, segundo a CBS News."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Se o governo vai contestar a lei na Justiça.",
+         "Quais documentos serão divulgados e em que prazo.",
+         "Quantos processos vítimas e estados vão abrir."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "Com a derrubada nas duas Casas, o projeto vira lei, segundo a Reuters. O texto permite que parlamentares, procuradores-gerais estaduais e vítimas processem o Departamento de Justiça se ele descumprir a lei de 2025 sobre os arquivos, segundo a CBS News."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "CBS News",
+        "u": "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/"
+       },
+       {
+        "t": "Reuters, via Forth",
+        "u": "https://www.forth.news/articles/Ci86kFhsVexrLcC3CNHqK"
+       }
+      ]
+     }
+    },
+    {
+     "id": "m2",
+     "selo": "Checada",
+     "titulo": "Senado filipino condena Sara Duterte e a afasta do cargo",
+     "contexto": "julgamento-de-duterte",
+     "texto": "O Senado das Filipinas, como tribunal de impeachment, condenou na quinta (17) a vice-presidente Sara Duterte por 15 votos a 4, com uma abstenção, por riqueza sem explicação, segundo o Philstar, o Manila Bulletin e a Reuters.",
+     "pq": "A condenação a tira do cargo e a impede de exercer função pública. Ela era favorita para a eleição presidencial de 2028, segundo a Reuters. Sara é filha do ex-presidente Rodrigo Duterte, julgado em Haia.",
+     "fontes": [
+      {
+       "t": "Philstar",
+       "u": "https://www.philstar.com/headlines/2026/12/17/2577479/sara-duterte-convicted-barred-office-historic-impeachment-vote"
+      },
+      {
+       "t": "Manila Bulletin",
+       "u": "https://mb.com.ph/2026/12/17/guilty-sara-dutertes-political-future-collapses-in-historic-senate-impeachment-court-verdict"
+      },
+      {
+       "t": "Reuters, via Forth",
+       "u": "https://www.forth.news/articles/Ci8fY4d8mfE2pfNcVJzAP"
+      }
+     ],
+     "completa": {
+      "fina": "\"Eu aceitei. Não incentivei as pessoas a protestar ou a rejeitar\", disse Sara Duterte na sexta (18), segundo a Reuters.",
+      "atualizada": "18 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "A condenação foi pelo segundo artigo de impeachment, sobre riqueza sem explicação e irregularidades nas declarações de bens, segundo o Philstar. Eram necessários ao menos 14 votos entre os 20 senadores aptos a votar, segundo o mesmo jornal. O presidente do Senado, Sherwin Gatchalian, deu o 15º voto, segundo o Manila Bulletin.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "Votos contra a condenação:",
+          "t": "Bong Go, Imee Marcos, Robin Padilla e Camille Villar; Alan Peter Cayetano pediu a anulação do julgamento, segundo o Philstar e o Manila Bulletin."
+         },
+         {
+          "b": "Ausentes:",
+          "t": "quatro senadores, segundo o Philstar."
+         },
+         {
+          "b": "Precedente:",
+          "t": "é o segundo julgamento de impeachment do país a terminar em condenação, depois do de Renato Corona, presidente da Suprema Corte, em 2012, segundo o Philstar."
+         },
+         {
+          "b": "Mandato:",
+          "t": "terminaria em 30 de junho de 2028, segundo o Philstar."
+         }
+        ]
+       },
+       {
+        "h": "O julgamento",
+        "p": [
+         "O processo durou mais de cinco meses e tratou da riqueza da vice-presidente e de suas declarações de bens, segundo o Manila Bulletin. Ao fim, o presidente da sessão, Francis Escudero, declarou o tribunal encerrado. Sara Duterte havia anunciado que seria candidata à Presidência em 2028, segundo o mesmo jornal. Manifestantes comemoraram os votos pela condenação perto do Senado, em Pasay, segundo a Reuters."
+        ]
+       },
+       {
+        "h": "A família Duterte",
+        "p": [
+         "Sara Duterte é rival do presidente Ferdinand Marcos Jr., antigo aliado. O pai dela, o ex-presidente Rodrigo Duterte, é julgado no Tribunal Penal Internacional por milhares de mortes na campanha antidrogas, segundo a Reuters. Ela disse que o pai sabe da condenação. A condenação não estabelece culpa criminal, e ela ainda pode responder a outro processo, por ameaças graves, segundo o Philstar."
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Sara Duterte:",
+          "t": "\"Não houve negociação, não houve troca de favores para conseguir os votos deles\", segundo a Reuters."
+         },
+         {
+          "b": "Bam Aquino, senador:",
+          "t": "\"A vice-presidente não cumpriu seu juramento. Mas hoje eu preciso cumprir o meu\", segundo o Manila Bulletin."
+         },
+         {
+          "b": "Migz Zubiri, senador:",
+          "t": "disse que se recusou a deixar a ambição decidir seu voto, segundo o Manila Bulletin."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Quem Marcos vai indicar para a vice-presidência.",
+         "Se a defesa vai recorrer à Suprema Corte; as reportagens lidas não tratam disso."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "Marcos precisa indicar um substituto entre os atuais integrantes do Congresso, que deve ser aprovado pela maioria das duas Casas em votações separadas, segundo o Philstar. Sara Duterte disse que ainda não falou com seus advogados e que agora é uma cidadã comum, segundo a Reuters."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "Philstar",
+        "u": "https://www.philstar.com/headlines/2026/12/17/2577479/sara-duterte-convicted-barred-office-historic-impeachment-vote"
+       },
+       {
+        "t": "Manila Bulletin",
+        "u": "https://mb.com.ph/2026/12/17/guilty-sara-dutertes-political-future-collapses-in-historic-senate-impeachment-court-verdict"
+       },
+       {
+        "t": "Reuters, via Forth",
+        "u": "https://www.forth.news/articles/Ci8fY4d8mfE2pfNcVJzAP"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "nome": "Inovação",
+   "categoria": "inovacao",
+   "notas": [
+    {
+     "id": "i1",
+     "selo": "Checada",
+     "titulo": "Lutnick nega falhas no caso Nvidia e culpa Bessent no Senado",
+     "contexto": "nvidia-china-chips",
+     "texto": "O secretário de Comércio dos EUA, Howard Lutnick, defendeu na quinta (17), no Senado, o controle de exportações de chips da Nvidia para a China e atribuiu falhas ao secretário do Tesouro, Scott Bessent, segundo a CBS News e a Reuters.",
+     "pq": "O caso envolve chips avançados que teriam chegado à China por meio da empresa Megaspeed. Lutnick só depôs depois que republicanos ameaçaram intimá-lo, segundo a Reuters.",
+     "fontes": [
+      {
+       "t": "CBS News",
+       "u": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/"
+      },
+      {
+       "t": "Reuters, via Forth",
+       "u": "https://www.forth.news/articles/Ci86kFhsVexrLcC3CNHqK"
+      }
+     ],
+     "completa": {
+      "fina": "\"Espero que Alice Huang e seu associado Kang Wei sejam, em breve, indiciados\", disse Lutnick, segundo a CBS News.",
+      "atualizada": "18 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "Lutnick rejeitou a acusação de ser brando em segurança nacional e negou ter atrasado a inclusão da Megaspeed na lista de entidades restritas. Disse que a empresa já estava numa lista privada de alerta, segundo a CBS News. Ele se comprometeu a entregar à comissão todas as suas comunicações com Jensen Huang, presidente da Nvidia, segundo o mesmo veículo. Lutnick também citou um aumento de 20 vezes nas multas por violação de controles de exportação, segundo a CBS News.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "Mensagem de Huang:",
+          "t": "Lutnick disse que Huang lhe escreveu sobre \"US$ 40 bilhões em vendas perdidas\" por causa das licenças, segundo a CBS News."
+         },
+         {
+          "b": "Fiscalização:",
+          "t": "o Bureau de Indústria e Segurança analisa cerca de 35 mil pedidos de exportação por ano, segundo Lutnick, citado pela CBS News."
+         },
+         {
+          "b": "Números do governo:",
+          "t": "antes da audiência, Lutnick citou 162 indiciamentos em 2025, contra 112 antes, e aumento de 50% na equipe de fiscalização em dois anos, segundo a CBS News."
+         },
+         {
+          "b": "Contrabando:",
+          "t": "um telegrama do Departamento de Estado cita ao menos US$ 1,2 bilhão em chips contrabandeados para a China em 18 meses, segundo a CBS News."
+         }
+        ]
+       },
+       {
+        "h": "O pano de fundo",
+        "p": [
+         "O escândalo começou no mês passado, quando Huang reconheceu um caso com Alice Huang, ex-executiva da Megaspeed. Parte das autoridades de inteligência dos EUA acredita que ela tem ligação com a inteligência chinesa; a China nega, segundo a Reuters. A Nvidia pôs a Megaspeed em sua lista interna de clientes vetados em junho de 2025, segundo a CBS News."
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Elizabeth Warren, democrata:",
+          "t": "\"O secretário Lutnick autorizou a venda de bilhões de dólares em chips avançados para a China\", segundo a CBS News."
+         },
+         {
+          "b": "Tim Scott, republicano e presidente da comissão:",
+          "t": "\"Esta é sua oportunidade de nos contar o seu lado da história\", segundo a CBS News."
+         },
+         {
+          "b": "Scott Bessent:",
+          "t": "as reportagens lidas não trazem resposta do secretário do Tesouro."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Se Alice Huang e Kang Wei serão indiciados, como Lutnick prevê.",
+         "O que as mensagens entre Lutnick e Huang mostram.",
+         "Se Bessent vai responder às críticas.",
+         "Se o Congresso vai ampliar a investigação a partir de janeiro, com maioria democrata."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "Lutnick prometeu entregar suas mensagens com Huang à comissão, segundo a CBS News. A Comissão de Inteligência do Senado pediu quase sete anos de informações sobre desvio de tecnologia para a China, segundo o mesmo veículo. Os democratas assumem o Congresso em janeiro, segundo a Reuters."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "CBS News",
+        "u": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/"
+       },
+       {
+        "t": "Reuters, via Forth",
+        "u": "https://www.forth.news/articles/Ci86kFhsVexrLcC3CNHqK"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "numero": {
+  "valor": "2",
+  "texto": "aumentos de juros fez o Fed sob Kevin Warsh, que Trump disse estar \"decepcionado até agora\" com o presidente do banco central, segundo a Reuters.",
+  "fontes": [
+   {
+    "t": "Reuters, via Forth",
+    "u": "https://www.forth.news/articles/Ci7vqG9dxGQLQBecak1A2"
+   }
+  ]
+ },
+ "fechar": {
+  "texto": "O chanceler do Irã, Abbas Araqchi, disse que há troca de mensagens com os EUA, mas nenhum processo sério de negociação, segundo a Reuters.",
+  "fontes": [
+   {
+    "t": "Reuters, via Forth",
+    "u": "https://www.forth.news/articles/Ci7vTA9NMNeYbNNnGSZWH"
+   }
+  ]
+ },
+ "corrigimos": [],
+ "transp": "O Contexto é escrito por inteligência artificial, com o Claude, da Anthropic. Nenhuma pessoa escreve as notas; toda edição passa por checagem, pela Ouvidoria e pela revisão final do editor-chefe, todos agentes de IA, antes de sair. Uma pessoa acompanha o Contexto como leitora e manda correções.",
+ "parecer": {
+  "veredito": "Aprovada",
+  "detalhe": "com ressalvas",
+  "resumo": "Edição com quatro notas. Brasil tem uma só, porque o noticiário da quinta não trouxe outro tema com duas fontes abertas; as reportagens sobre a portaria da jornada 5x2 eram da semana anterior. O placar do Senado americano na derrubada do veto vem só da Reuters e está atribuído.",
+  "pontos": [
+   "Brasil 1: BnT Online, A Crítica e Agência Câmara; a página da Agência Câmara é da primeira votação, de 15 de dezembro, e está usada só para detalhes do programa.",
+   "Mundo 1: CBS News e Reuters; o placar do Senado é só da Reuters.",
+   "Mundo 2: Philstar, Manila Bulletin e Reuters.",
+   "Inovação 1: CBS News e Reuters; a página da CBS foi capturada durante a audiência."
+  ],
+  "equilibrio": "Brasil: relator, oposição e um deputado governista. Mundo: Trump, republicanos e democratas; Sara Duterte e senadores que votaram pela condenação. Inovação: Lutnick, Warren e Scott; a falta de resposta de Bessent está registrada.",
+  "foraDaEdicao": [
+   "Portaria do Ministério do Trabalho sobre folgas na escala 5x2: reportagens de 11 a 13 de dezembro.",
+   "Processo contra Musk e a SpaceX pelo Grok: só a Reuters.",
+   "Defesas de Cuba diante da vigilância americana: só a Reuters.",
+   "Trump e o Fed: só a Reuters, por isso foi para o Número.",
+   "Irã e EUA: só a Reuters, por isso foi para o Fechar."
+  ]
+ },
+ "editorChefe": {
+  "decisao": "aprovada",
+  "ajustes": [
+   "Manchete: Desenrola 3.0 vai à sanção com MEIs na renegociação de dívidas.",
+   "Brasil com uma nota, registrado pela Ouvidoria.",
+   "Essencial com Desenrola e veto derrubado.",
+   "Fed no Número e Irã no Fechar."
+  ]
+ },
+ "geradaEm": "2026-12-18T07:38:17Z"
+}

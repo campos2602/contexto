@@ -1,6 +1,6 @@
 {
  "titulo": "O julgamento de Rodrigo Duterte em Haia",
- "atualizado": "30 nov 2026",
+ "atualizado": "18 dez 2026",
  "selo": "Checado",
  "frase": "O ex-presidente das Filipinas Rodrigo Duterte é julgado no Tribunal Penal Internacional por crimes contra a humanidade ligados às mortes da sua campanha contra as drogas, entre 2013 e 2018.",
  "historia": [
@@ -34,6 +34,10 @@
   {
    "d": "30 de novembro de 2026",
    "t": "Começa o julgamento, com mais de 500 vítimas representadas, segundo a Reuters."
+  },
+  {
+   "d": "17 de dezembro de 2026",
+   "t": "O Senado filipino condena a vice-presidente Sara Duterte, filha de Rodrigo, por 15 a 4 e a afasta do cargo, segundo o Philstar e a Reuters."
   }
  ],
  "termos": [
@@ -112,6 +116,18 @@
   {
    "t": "The Independent, via AOL: audiência de fevereiro",
    "u": "https://www.aol.com/articles/duterte-says-too-old-tired-085718862.html"
+  },
+  {
+   "t": "Philstar",
+   "u": "https://www.philstar.com/headlines/2026/12/17/2577479/sara-duterte-convicted-barred-office-historic-impeachment-vote"
+  },
+  {
+   "t": "Manila Bulletin",
+   "u": "https://mb.com.ph/2026/12/17/guilty-sara-dutertes-political-future-collapses-in-historic-senate-impeachment-court-verdict"
+  },
+  {
+   "t": "Reuters, via Forth",
+   "u": "https://www.forth.news/articles/Ci8fY4d8mfE2pfNcVJzAP"
   }
  ]
 }

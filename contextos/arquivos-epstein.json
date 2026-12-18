@@ -1,6 +1,6 @@
 {
  "titulo": "Os arquivos do caso Epstein e a disputa no Congresso dos EUA",
- "atualizado": "17 dez 2026",
+ "atualizado": "18 dez 2026",
  "selo": "Checado",
  "frase": "Jeffrey Epstein, já morto, foi condenado por crimes sexuais nos EUA, segundo a CBS News. O Congresso dos EUA aprovou leis para obrigar o governo a divulgar documentos da investigação; em dezembro de 2026, Trump vetou a segunda delas.",
  "historia": [
@@ -23,6 +23,10 @@
   {
    "d": "16 de dezembro de 2026",
    "t": "Trump veta o projeto minutos antes do prazo, segundo a CBS News e a Reuters."
+  },
+  {
+   "d": "17 de dezembro de 2026",
+   "t": "A Câmara derruba o veto por 415 a 5, segundo a CBS News, e o Senado, por 98 a 1, segundo a Reuters. É a primeira derrubada de veto do segundo mandato de Trump."
   }
  ],
  "termos": [
@@ -96,10 +100,9 @@
   }
  ],
  "observar": [
-  "Se o Congresso vota a derrubada do veto, que exige dois terços em cada Casa.",
-  "A posição da nova maioria democrata, que assume em janeiro.",
-  "Se o Departamento de Justiça divulga mais documentos.",
-  "Se as vítimas conseguem acesso sem tarjas aos registros sobre elas."
+  "Se o governo contesta a lei na Justiça.",
+  "Quais documentos o Departamento de Justiça vai divulgar.",
+  "Processos de vítimas, estados e parlamentares contra o departamento."
  ],
  "fontes": [
   {
@@ -117,6 +120,14 @@
   {
    "t": "Reuters, via Forth",
    "u": "https://www.forth.news/articles/Ci6Eqty3nnLprRkJye61T"
+  },
+  {
+   "t": "CBS News",
+   "u": "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/"
+  },
+  {
+   "t": "Reuters, via Forth",
+   "u": "https://www.forth.news/articles/Ci86kFhsVexrLcC3CNHqK"
   }
  ]
 }
