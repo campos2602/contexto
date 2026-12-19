@@ -1,6 +1,6 @@
 {
  "titulo": "Os arquivos do caso Epstein e a disputa no Congresso dos EUA",
- "atualizado": "18 dez 2026",
+ "atualizado": "19 dez 2026",
  "selo": "Checado",
  "frase": "Jeffrey Epstein, já morto, foi condenado por crimes sexuais nos EUA, segundo a CBS News. O Congresso dos EUA aprovou leis para obrigar o governo a divulgar documentos da investigação; em dezembro de 2026, Trump vetou a segunda delas.",
  "historia": [
@@ -27,6 +27,10 @@
   {
    "d": "17 de dezembro de 2026",
    "t": "A Câmara derruba o veto por 415 a 5, segundo a CBS News, e o Senado, por 98 a 1, segundo a Reuters. É a primeira derrubada de veto do segundo mandato de Trump."
+  },
+  {
+   "d": "18 de dezembro de 2026",
+   "t": "Oklahoma e vítimas abrem as primeiras ações com base na nova lei; o governo diz que vai contestá-la, segundo a CBS News e a Reuters."
   }
  ],
  "termos": [
@@ -100,9 +104,9 @@
   }
  ],
  "observar": [
-  "Se o governo contesta a lei na Justiça.",
-  "Quais documentos o Departamento de Justiça vai divulgar.",
-  "Processos de vítimas, estados e parlamentares contra o departamento."
+  "As decisões da Justiça nas primeiras ações.",
+  "Se o governo obtém a suspensão da lei.",
+  "Quais documentos o Departamento de Justiça vai divulgar."
  ],
  "fontes": [
   {
@@ -128,6 +132,18 @@
   {
    "t": "Reuters, via Forth",
    "u": "https://www.forth.news/articles/Ci86kFhsVexrLcC3CNHqK"
+  },
+  {
+   "t": "CBS News",
+   "u": "https://www.cbsnews.com/news/epstein-files-law-trump-veto-lawsuits/"
+  },
+  {
+   "t": "Reuters, via Forth",
+   "u": "https://www.forth.news/articles/CiA1KNX8kspiEsiQyCpdL"
+  },
+  {
+   "t": "KOSU",
+   "u": "https://www.kosu.org/local-news/2026-12-18/drummond-sues-doj-for-unreleased-records-after-new-epstein-files-transparency-act"
   }
  ]
 }

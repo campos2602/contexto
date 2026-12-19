@@ -1,13 +1,9 @@
 {
  "titulo": "Ajuste fiscal de 2027: o pacote para equilibrar as contas",
- "atualizado": "12 dez 2026",
+ "atualizado": "19 dez 2026",
  "selo": "Checado",
  "frase": "Depois da reeleição, com o dólar em alta e a dívida pública em crescimento, o governo Lula enviou ao Congresso em 11 de novembro de 2026 um projeto com cortes de gastos e de benefícios fiscais de R$ 50 bilhões a R$ 60 bilhões para cumprir a meta de 2027.",
  "linha": [
-  {
-   "d": "1º de dezembro de 2026",
-   "t": "Em primeiro discurso como futuro ministro da Fazenda, Trabuco promete cumprir as metas fiscais, conter os gastos e estabilizar a dívida, segundo O Tempo e a Rede 98."
-  },
   {
    "d": "3 de dezembro de 2026",
    "t": "O Planalto diz que Lula nunca cogitou pôr os gastos com saúde e educação sob o teto e nega recuo; a segunda etapa do ajuste deve chegar ao Congresso até o dia 7, segundo a Reuters e o TMC."
@@ -35,6 +31,10 @@
   {
    "d": "2030",
    "t": "Ano em que a dívida bruta deve começar a cair, para 87,5% do PIB, pelas projeções do governo citadas pelo NeoFeed."
+  },
+  {
+   "d": "17 de dezembro de 2026",
+   "t": "O Congresso aprova o Orçamento de 2027 com R$ 68,7 bilhões em emendas; Lula chama o valor de \"quase um assalto\", segundo o Diário do Grande ABC e o SpaceMoney."
   }
  ],
  "termos": [
@@ -280,6 +280,18 @@
   {
    "t": "WSCOM",
    "u": "https://wscom.com.br/economia/2026/12/11/camara-aprova-pec-do-ajuste-fiscal-em-2o-turno-por-362-votos-a-121-promulgacao-ocorre-as-17h-no-senado/"
+  },
+  {
+   "t": "Diário do Grande ABC",
+   "u": "https://www.dgabc.com.br/Noticia/4375358/lula-associa-com-assalto-aumento-das-emendas-parlamentares"
+  },
+  {
+   "t": "SpaceMoney",
+   "u": "https://www.spacemoney.com.br/politica/lula-emendas-orcamento-2027-quase-assalto"
+  },
+  {
+   "t": "Metrópoles",
+   "u": "https://metropoles.com/brasil/orcamento-2027-comissao-aprova-687-bilhoes-em-emendas"
   }
  ],
  "historia": [

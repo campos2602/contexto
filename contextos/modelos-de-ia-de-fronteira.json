@@ -1,13 +1,9 @@
 {
  "titulo": "Modelos de IA de fronteira: a disputa pelo sistema mais capaz",
- "atualizado": "17 dez 2026",
+ "atualizado": "19 dez 2026",
  "selo": "Checado",
  "frase": "Modelos de fronteira são os sistemas de inteligência artificial mais avançados de cada empresa. Google, Anthropic, OpenAI e outras lançam versões novas em intervalos cada vez menores, e cada lançamento traz promessas de desempenho e preocupações de segurança.",
  "linha": [
-  {
-   "d": "2 de dezembro de 2026",
-   "t": "A NSA pede pressa na troca para criptografia pós-quântica depois de alertas de empresas de IA; diz que não há ameaça imediata, segundo o Nextgov e a CyberScoop."
-  },
   {
    "d": "2 de dezembro de 2026",
    "t": "O Google lança o Gemini 4 Live, modelo de voz que, segundo a empresa, responde três vezes mais rápido, segundo o VentureBeat e o The Next Web."
@@ -35,6 +31,10 @@
   {
    "d": "16 de dezembro de 2026",
    "t": "Trump anuncia que Amazon e Microsoft vão aderir ao Acordo da Casa Branca sobre Superinteligência, pacto voluntário de segurança, segundo a Reuters e o Investing.com."
+  },
+  {
+   "d": "18 de dezembro de 2026",
+   "t": "O Google lança o Gemini Helium, e a OpenAI, o GPT-Live-1.2, que conversa por voz vendo a câmera e a tela, segundo o 9to5Google e o TechCrunch."
   }
  ],
  "termos": [
@@ -261,6 +261,22 @@
   {
    "t": "Investing.com",
    "u": "https://www.investing.com/news/stock-market-news/trump-says-microsoft-amazon-to-join-white-house-ai-accord-5091393"
+  },
+  {
+   "t": "9to5Google",
+   "u": "https://9to5google.com/2026/12/18/gemini-helium/"
+  },
+  {
+   "t": "VentureBeat",
+   "u": "https://venturebeat.com/technology/google-launches-new-faster-more-capable-low-end-ai-model-gemini-helium-at-1-50-7-50-and-251-tokens-per-second"
+  },
+  {
+   "t": "TechCrunch",
+   "u": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+  },
+  {
+   "t": "9to5Mac",
+   "u": "https://9to5mac.com/2026/12/18/chatgpt-voice-iphone-gpt-live-video-screen-sharing/"
   }
  ],
  "historia": [
