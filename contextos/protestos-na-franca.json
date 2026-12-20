@@ -1,0 +1,108 @@
+{
+ "titulo": "Protestos na França: de estudantes ao custo de vida",
+ "atualizado": "20 dez 2026",
+ "selo": "Checado",
+ "frase": "Desde setembro de 2026, a França tem protestos que começaram com estudantes e cresceram com sindicatos e ativistas contra o custo de vida. O governo reforçou a polícia depois dos saques de outubro.",
+ "historia": [
+  "Os protestos começaram em setembro de 2026 com estudantes, contra a falta de professores, as condições dos prédios escolares e reformas no ensino, segundo a Reuters e a Al Jazeera. Nas semanas seguintes, sindicatos, ativistas e o movimento dos coletes amarelos se juntaram, e a pauta passou a ser o custo de vida.",
+  "Em 17 de outubro, os atos tiveram saques e violência. Quase 2.500 lojas e empresas foram danificadas, segundo as câmaras de comércio, citadas pela AFP. O presidente Emmanuel Macron reconheceu falhas de inteligência e de preparo.",
+  "Desde então, o número de manifestantes caiu, segundo a Reuters. A inspetoria-geral da polícia abriu 457 investigações judiciais envolvendo policiais desde meados de setembro, 39 por ferimentos com incapacidade permanente, segundo o diretor do órgão, citado pela AFP.",
+  "Em 19 de dezembro, no fim de semana de compras de Natal, o governo pôs 70 mil policiais nas ruas. Cerca de 73 mil pessoas protestaram, e 662 foram presas, segundo o ministro do Interior, Laurent Nuñez, citado pela Reuters. Passeatas foram proibidas em áreas centrais de Paris, Marselha, Bordeaux e Lyon, e lojas instalaram tapumes e contrataram segurança privada.",
+  "O movimento diz que quer continuar depois das festas. As autoridades querem evitar novos tumultos antes da eleição presidencial de 2027, segundo a AFP.",
+  "No dia 19, a polícia usou gás lacrimogêneo em Bordeaux, Marselha e Lyon e cassetetes em Nantes, segundo a AFP. Em Paris, houve tumulto em Montmartre e barricadas perto da praça da República e do canal Saint-Martin, mas nenhum incidente grave de violência ou saque, segundo a Reuters. Antes do balanço da noite, o ministério havia informado 370 detidos, segundo a AFP. \"Missão cumprida\", disse Nuñez, segundo a Reuters.",
+  "O comércio se preparou por conta própria. \"Como não podíamos contar com o Estado, cada loja se equipou com segurança privada\", disse Thierry Cotillard, do grupo Intermarché, à TF1, segundo a AFP. Do lado dos manifestantes, a estudante Lenna Guerrier disse: \"Recebemos algumas migalhas; queremos o bolo inteiro\". O manifestante Fabien Delangle chamou a proibição das passeatas de \"vergonhosa\", segundo a Reuters, e os coletes amarelos a chamaram de \"declaração de guerra\", segundo a AFP.",
+  "Na véspera, Macron convocou uma reunião de segurança de emergência. O ministro Nuñez convidou a população a visitar o comércio e disse que os centros das cidades \"serão protegidos\". Em Paris, a Justiça autorizou só um ato parado em Vincennes, no leste, vigiado por policiais e um helicóptero, segundo a AFP e a Reuters."
+ ],
+ "linha": [
+  {
+   "d": "Setembro de 2026",
+   "t": "Estudantes começam protestos por professores e escolas, segundo a Reuters e a Al Jazeera."
+  },
+  {
+   "d": "17 de outubro de 2026",
+   "t": "Atos têm saques; quase 2.500 lojas e empresas são danificadas, segundo a AFP."
+  },
+  {
+   "d": "Dezembro de 2026",
+   "t": "Antes do ato de 19 de dezembro, a Justiça proíbe passeata em Paris, e a CGT cancela a sua, segundo a Reuters."
+  },
+  {
+   "d": "19 de dezembro de 2026",
+   "t": "Cerca de 73 mil protestam com 70 mil policiais nas ruas; 662 são presos, segundo a Reuters e a AFP."
+  }
+ ],
+ "termos": [
+  {
+   "t": "Coletes amarelos",
+   "d": "Movimento de protesto francês contra o custo de vida, que voltou a convocar atos em 2026."
+  },
+  {
+   "t": "IGPN",
+   "d": "Inspetoria-geral da Polícia Nacional, órgão que investiga a conduta de policiais."
+  },
+  {
+   "t": "CGT",
+   "d": "Uma das maiores centrais sindicais da França."
+  },
+  {
+   "t": "Custo de vida",
+   "d": "Quanto uma família gasta para manter o consumo básico, com comida, moradia, energia e transporte."
+  }
+ ],
+ "quem": [
+  {
+   "b": "Laurent Nuñez",
+   "t": "Ministro do Interior, responsável pela polícia."
+  },
+  {
+   "b": "Emmanuel Macron",
+   "t": "Presidente da França."
+  },
+  {
+   "b": "Lenna Guerrier",
+   "t": "Militante de um sindicato estudantil."
+  },
+  {
+   "b": "Thierry Cotillard",
+   "t": "Dirigente do grupo Mousquetaires, dono do Intermarché."
+  },
+  {
+   "b": "Stéphane Hardouin",
+   "t": "Diretor da IGPN, a inspetoria da polícia."
+  }
+ ],
+ "disputa": [
+  {
+   "b": "Comércio",
+   "t": "Lojistas dizem que tiveram de contratar segurança privada por não poder contar com o Estado, segundo a AFP."
+  },
+  {
+   "b": "Governo",
+   "t": "Diz que protegeu o comércio e os centros das cidades e considera a operação de 19 de dezembro um sucesso, segundo a Reuters e a AFP."
+  },
+  {
+   "b": "Manifestantes",
+   "t": "Dizem que a proibição das passeatas serve para calar as pessoas e que o governo responde às demandas com repressão, segundo a Reuters e a AFP."
+  }
+ ],
+ "observar": [
+  "Se os protestos continuam depois das festas.",
+  "As investigações sobre a conduta da polícia.",
+  "O efeito dos atos na eleição presidencial de 2027.",
+  "Novas proibições de passeatas e a resposta da Justiça."
+ ],
+ "fontes": [
+  {
+   "t": "Spokesman-Review, com Reuters",
+   "u": "https://www.spokesman.com/stories/2026/dec/19/police-arrest-hundreds-as-anti-government-protests/"
+  },
+  {
+   "t": "TheJournal.ie, com AFP",
+   "u": "https://www.thejournal.ie/france-cost-of-living-protests-7264506-Dec2026/"
+  },
+  {
+   "t": "Al Jazeera, com Reuters",
+   "u": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests"
+  }
+ ]
+}

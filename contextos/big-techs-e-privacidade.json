@@ -1,6 +1,6 @@
 {
  "titulo": "Big techs e privacidade: as multas na Europa",
- "atualizado": "23 nov 2026",
+ "atualizado": "20 dez 2026",
  "selo": "Checado",
  "frase": "Na União Europeia, reguladores nacionais podem multar empresas que usam dados pessoais sem consentimento. Em novembro de 2026, a Itália multou a Meta em 805 milhões de euros por acesso a fotos do celular.",
  "historia": [
@@ -30,6 +30,10 @@
   {
    "d": "20 de novembro de 2026",
    "t": "O Signal anuncia bloqueio de capturas de tela no celular contra assistentes de IA dos sistemas, segundo o TechCrunch."
+  },
+  {
+   "d": "18 de dezembro de 2026",
+   "t": "A Meta anuncia o Interests, que envia ao Facebook e ao Instagram um resumo dos interesses revelados em conversas com a IA Muse, segundo a Meta e o MacRumors."
   },
   {
    "d": "Janeiro de 2027",
@@ -116,6 +120,14 @@
   {
    "t": "BleepingComputer: Siri e Gemini",
    "u": "https://www.bleepingcomputer.com/news/security/signal-to-block-siri-gemini-ai-from-capturing-chats-on-ios-android/"
+  },
+  {
+   "t": "Meta, no blog do Muse",
+   "u": "https://muse.ai/blog/muse-interests-connector"
+  },
+  {
+   "t": "MacRumors",
+   "u": "https://www.macrumors.com/2026/12/18/meta-muse-chats-ad-targeting/"
   }
  ]
 }

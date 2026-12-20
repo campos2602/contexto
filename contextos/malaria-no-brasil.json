@@ -1,0 +1,109 @@
+{
+ "titulo": "Malária no Brasil: a meta de eliminar a doença",
+ "atualizado": "20 dez 2026",
+ "selo": "Checado",
+ "frase": "A malária é transmitida por mosquitos e, no Brasil, se concentra na Amazônia. Em 2025, o país teve cerca de 118 mil casos, o menor número em 47 anos, e quer eliminar a doença até 2035.",
+ "historia": [
+  "A malária é causada por parasitas transmitidos pela picada de mosquitos. No Brasil, os casos se concentram na Amazônia, sobretudo no Amazonas, no Pará, no Acre, em Rondônia e em Roraima, segundo o Metrópoles, com dados do Ministério da Saúde. O tipo mais grave é causado pelo parasita Plasmodium falciparum, que o governo trata como prioridade.",
+  "Em 2025, o país registrou cerca de 118 mil casos contraídos no território, 15% menos que em 2024, segundo o ministério, citado pela Agência Gov e pelo portal Afya. As mortes caíram 28%, segundo o Metrópoles, ou 30%, segundo o Afya. Os casos do tipo grave caíram cerca de 30%.",
+  "Parte da queda é atribuída à tafenoquina, remédio de dose única, oferecido no SUS para adultos e depois em versão para crianças a partir de 2 anos, segundo o Afya. Até junho de 2026, cerca de 33,7 mil pessoas tinham sido tratadas com ele. O ministério também ampliou os testes rápidos, a busca ativa de doentes e o treinamento de profissionais, segundo a Agência Gov.",
+  "Os povos indígenas e as áreas de garimpo concentram parte dos casos. No território Yanomami e no Alto Rio Negro, o ministério e a secretaria de saúde indígena levaram remédios e diagnóstico, segundo a Agência Gov e o SBT News. Entre 2023 e 2026, os casos em indígenas caíram 34%.",
+  "Na Reunião Nacional de Malária, em dezembro de 2026, o ministério disse que o país deve fechar o ano abaixo de 100 mil casos. A meta de eliminação é 2035, segundo a Agência Gov.",
+  "A tafenoquina é indicada para quem tem 16 anos ou mais e pesa ao menos 35 quilos; a versão infantil vale a partir de 2 anos e 10 quilos, segundo o portal Afya. Até junho de 2026, 1.446 crianças e adolescentes tinham recebido o remédio, e foram feitos 3.920 tratamentos nos distritos sanitários indígenas. \"Ao saber onde há mais casos de malária, conseguimos direcionar melhor os investimentos\", disse em maio a secretária de Vigilância em Saúde e Ambiente, Mariângela Simão, ao Metrópoles. Em dezembro, o coordenador Alexander Vargas disse que o balanço é positivo, mas que há \"pontos que ainda precisam melhorar\", segundo o SBT News. As fontes divergem sobre o ponto de partida da série: o SBT News e a Agência Gov falam em 47 anos, o Metrópoles cita 1979, e o Afya, 1978."
+ ],
+ "linha": [
+  {
+   "d": "2025",
+   "t": "O Brasil registra cerca de 118 mil casos de malária, o menor número em 47 anos, segundo o Ministério da Saúde."
+  },
+  {
+   "d": "Maio de 2026",
+   "t": "O ministério divulga a queda de 2025, com redução de mortes, segundo o Metrópoles."
+  },
+  {
+   "d": "Junho de 2026",
+   "t": "Cerca de 33,7 mil pessoas já foram tratadas com tafenoquina, segundo o portal Afya."
+  },
+  {
+   "d": "17 e 18 de dezembro de 2026",
+   "t": "A Reunião Nacional de Malária faz o balanço de 2023 a 2026: cerca de 95,6 mil casos até 8 de dezembro, segundo a Agência Gov e o SBT News."
+  }
+ ],
+ "termos": [
+  {
+   "t": "Plasmodium falciparum",
+   "d": "Parasita que causa a forma mais grave da malária e é prioridade no plano de eliminação."
+  },
+  {
+   "t": "Tafenoquina",
+   "d": "Remédio de dose única usado no SUS contra a recaída da malária causada pelo Plasmodium vivax."
+  },
+  {
+   "t": "Eliminação",
+   "d": "Quando um país deixa de ter transmissão local da doença por um período definido pela OMS."
+  },
+  {
+   "t": "DSEI",
+   "d": "Distrito Sanitário Especial Indígena, unidade do SUS que atende povos indígenas em um território."
+  },
+  {
+   "t": "Busca ativa",
+   "d": "Quando equipes de saúde procuram doentes nas comunidades em vez de esperar que eles cheguem aos postos."
+  }
+ ],
+ "quem": [
+  {
+   "b": "Ministério da Saúde",
+   "t": "Coordena o programa nacional de prevenção, controle e eliminação da malária, com estados e municípios."
+  },
+  {
+   "b": "Alexander Vargas",
+   "t": "Coordenador-geral de eliminação da malária do ministério."
+  },
+  {
+   "b": "Francisco Edilson",
+   "t": "Diretor do Departamento de Doenças Transmissíveis do ministério."
+  },
+  {
+   "b": "Mariângela Simão",
+   "t": "Secretária de Vigilância em Saúde e Ambiente do ministério."
+  },
+  {
+   "b": "Opas",
+   "t": "Organização Pan-Americana da Saúde, que apoia as ações nas fronteiras."
+  }
+ ],
+ "disputa": [
+  {
+   "b": "Avanços",
+   "t": "O ministério diz que o balanço é positivo e que o país se aproxima da eliminação, segundo o SBT News."
+  },
+  {
+   "b": "Desafios",
+   "t": "O próprio ministério diz que há pontos a melhorar e que não se pode \"baixar a guarda\"; as áreas de garimpo e os territórios indígenas seguem concentrando casos, segundo o SBT News e a Agência Gov."
+  }
+ ],
+ "observar": [
+  "O número fechado de casos e mortes de 2026.",
+  "A atualização do Plano Nacional de Eliminação da Malária.",
+  "A situação no território Yanomami e nas áreas de garimpo."
+ ],
+ "fontes": [
+  {
+   "t": "Agência Gov, com Ministério da Saúde",
+   "u": "https://agenciagov.ebc.com.br/noticias/202612/brasil-se-aproxima-da-meta-de-eliminacao-da-malaria-com-acoes-de-prevencao-diagnostico-e-controle"
+  },
+  {
+   "t": "SBT News",
+   "u": "https://sbtnews.sbt.com.br/noticia/saude/brasil-pode-ter-menor-numero-de-casos-de-malaria-em-48-anos"
+  },
+  {
+   "t": "Metrópoles",
+   "u": "https://www.metropoles.com/saude/queda-malaria-o-que-mudou-combate-brasil"
+  },
+  {
+   "t": "Portal Afya",
+   "u": "https://portal.afya.com.br/saude/brasil-registra-menor-numero-de-casos-de-malaria-em-48-anos"
+  }
+ ]
+}

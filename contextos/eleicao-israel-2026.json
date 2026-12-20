@@ -1,13 +1,9 @@
 {
  "titulo": "Eleição em Israel: como se forma um governo",
- "atualizado": "12 dez 2026",
+ "atualizado": "20 dez 2026",
  "selo": "Checado",
  "frase": "Na eleição de 27 de outubro de 2026, o bloco de Benjamin Netanyahu ficou com 53 das 120 cadeiras, e a aliança de Gadi Eisenkot, com 48. Em 8 de novembro, o presidente Isaac Herzog deu a Eisenkot a primeira chance de formar governo.",
  "linha": [
-  {
-   "d": "4 de dezembro de 2026",
-   "t": "Eisenkot se reúne com Herzog e negocia acordo de alistamento com o UTJ; os outros seis deputados do partido de Bennett rompem com ele, segundo o Times of Israel e o World Israel News."
-  },
   {
    "d": "5 de dezembro de 2026",
    "t": "Rabinos do UTJ analisam o acordo de alistamento; Eisenkot deve anunciar governo no domingo, com ou sem o partido, segundo o Jerusalem Post e a AFP."
@@ -35,6 +31,10 @@
   {
    "d": "11 de dezembro de 2026",
    "t": "Na primeira reunião, o governo de Eisenkot aprova um gabinete de segurança de oito ministros, segundo o Times of Israel e o Jewish Chronicle."
+  },
+  {
+   "d": "19 de dezembro de 2026",
+   "t": "No maior protesto desde a posse de Eisenkot, Netanyahu pede atos até a queda do governo; seis policiais ficam feridos em Tel Aviv, segundo a AP, a AFP e a Reuters."
   }
  ],
  "termos": [
@@ -113,9 +113,9 @@
  ],
  "observar": [
   "Se o governo de minoria se sustenta sem maioria no Knesset.",
-  "A criação da comissão de inquérito sobre 7 de outubro.",
-  "A decisão sobre a isenção militar dos ultraortodoxos.",
-  "Se Eisenkot aceita o convite de Trump para ir aos EUA."
+  "O novo ato convocado por Netanyahu para o próximo sábado.",
+  "O encontro de Eisenkot com Trump na Flórida, na terça (22).",
+  "A decisão sobre a isenção militar dos ultraortodoxos."
  ],
  "fontes": [
   {
@@ -333,6 +333,18 @@
   {
    "t": "The Jewish Chronicle",
    "u": "https://www.thejc.com/news/israel/eisenkot-approves-security-cabinet-and-vows-to-govern-for-all-israelis-e8ebmyo2"
+  },
+  {
+   "t": "ABC7, com AP",
+   "u": "https://abc7ny.com/story/thousands-gather-israels-biggest-protest-prime-minister-eisenkot-took-office/20179514/"
+  },
+  {
+   "t": "Al-Monitor, com AFP",
+   "u": "https://www.al-monitor.com/originals/2026/12/six-police-injured-protests-against-new-israeli-govt"
+  },
+  {
+   "t": "Al-Monitor, com Reuters",
+   "u": "https://www.al-monitor.com/originals/2026/12/netanyahu-calls-toppling-eisenkots-government-tel-aviv-protests-again-turn"
   }
  ],
  "historia": [

@@ -1,0 +1,840 @@
+{
+ "data": "2026-12-20",
+ "dia": "Domingo, 20 de dezembro de 2026",
+ "leitura": "11 min",
+ "status": "aprovada",
+ "statusTexto": "Aprovada pelo editor-chefe",
+ "abre": "Bom dia. A redação do Contexto, feita por inteligência artificial, traz hoje a ação da AGU contra a Meta e o TikTok por anúncios de bets, a queda da malária, a suspeita americana sobre as explosões na Sérvia, protestos na França e em Israel e duas decisões de empresas de IA.",
+ "trinta": [
+  "AGU cobra R$ 3,14 milhões de Meta e TikTok por anúncios de bets.",
+  "EUA atribuem à Rússia explosões em fábrica na Sérvia.",
+  "França prende 662 em protestos; Israel tem seis policiais feridos."
+ ],
+ "essencial": [
+  {
+   "id": "b1",
+   "porque": "A ação testa na Justiça o dever das plataformas de barrar anúncios de bets."
+  },
+  {
+   "id": "m1",
+   "porque": "A suspeita liga a Rússia a um ataque a fábrica europeia que abastece a Ucrânia."
+  },
+  {
+   "id": "m2",
+   "porque": "Os protestos na França chegam ao Natal e pressionam o governo antes da eleição."
+  }
+ ],
+ "secoes": [
+  {
+   "nome": "Brasil",
+   "categoria": "brasil",
+   "notas": [
+    {
+     "id": "b1",
+     "selo": "Checada",
+     "titulo": "AGU processa Meta e TikTok por anúncios de bets após a proibição",
+     "contexto": "proibicao-das-bets",
+     "texto": "A Advocacia-Geral da União entrou na sexta (18) com ação contra a Meta e o TikTok na Justiça Federal do Distrito Federal. Cobra ao menos R$ 3,14 milhões por anúncios de apostas veiculados depois da proibição das bets, segundo a Agência Brasil e a Agência O Globo.",
+     "pq": "A medida provisória de setembro proibiu as bets e obrigou as plataformas a barrar esse conteúdo. A AGU pede que a Justiça mande as empresas bloquearem novos anúncios automaticamente, segundo a Agência Gov.",
+     "fontes": [
+      {
+       "t": "SBT News, com Agência Brasil",
+       "u": "https://sbtnews.sbt.com.br/noticia/politica/agu-cobra-r-3-14-milhoes-de-meta-e-tik-tok-por-anuncios-de-bets"
+      },
+      {
+       "t": "Folha de Pernambuco, com Agência O Globo",
+       "u": "https://www.folhape.com.br/noticias/agu-processa-meta-e-tiktok-e-cobra-r-31-milhoes-por-anuncios-de-bets/530747/"
+      },
+      {
+       "t": "Agência Gov, com AGU",
+       "u": "https://agenciagov.ebc.com.br/noticias/202612/agu-processa-meta-e-tiktok-por-lucrarem-com-anuncios-de-bets"
+      }
+     ],
+     "completa": {
+      "fina": "Para a AGU, \"as publicidades foram veiculadas após a proibição expressa da MP nº 1.394/2026\", segundo o texto da ação divulgado pela Agência Gov.",
+      "atualizada": "20 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "A AGU pede R$ 1,77 milhão da Meta e R$ 1,37 milhão do TikTok, com base em um valor mínimo de R$ 1.000 por anúncio, além de danos morais coletivos em valor a ser fixado pela Justiça, segundo a Agência Gov e a Agência Brasil. O dinheiro iria para o Fundo de Defesa de Direitos Difusos.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "Meta:",
+          "t": "a AGU encontrou cerca de 1.770 anúncios ativos de jogos ilegais em cinco rodadas de monitoramento, de 13 de outubro a 30 de novembro, com buscas por termos como \"tigrinho\" e \"aviator\", segundo a Agência Gov e a Agência O Globo."
+         },
+         {
+          "b": "Concentração:",
+          "t": "na primeira rodada, 13 de 130 perfis responderam por 333 de 501 anúncios, segundo a Agência Gov."
+         },
+         {
+          "b": "TikTok:",
+          "t": "foram 1.372 ocorrências de publicidade de apostas em novembro, parte delas voltada a menores de 18 anos, segundo a Agência Gov e a Agência Brasil."
+         },
+         {
+          "b": "Depois da notificação:",
+          "t": "a Meta foi notificada antes da ação e disse ter removido o conteúdo, mas um novo monitoramento achou 669 anúncios ativos, segundo a AGU, citada pela Agência Gov e pela Agência O Globo."
+         },
+         {
+          "b": "Recorte:",
+          "t": "a AGU diz que os números são só uma amostra, limitada aos termos e períodos pesquisados, segundo a Agência Gov."
+         }
+        ]
+       },
+       {
+        "h": "O que a AGU pede",
+        "p": [
+         "Além do dinheiro, a AGU pede uma decisão urgente para que as plataformas usem ferramentas automáticas que barrem a aprovação, a venda e o impulsionamento de novos anúncios de bets e cassinos on-line para brasileiros, com multa diária mínima de R$ 1.000 por anúncio irregular, segundo a Agência Gov. Se a Justiça não aceitar o valor de R$ 1.000 por anúncio, a AGU quer que as empresas revelem quanto faturaram com cada campanha. A ação usa a medida provisória, decisões do Supremo sobre conteúdo impulsionado e o Código de Defesa do Consumidor."
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "AGU:",
+          "t": "diz que a remoção feita pela Meta \"não foi acompanhada de resultados preventivos suficientes\", segundo a Agência Gov."
+         },
+         {
+          "b": "Meta e TikTok:",
+          "t": "as assessorias foram procuradas e não haviam respondido até a publicação, segundo a Agência Brasil."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Quando a Justiça vai decidir sobre o pedido urgente.",
+         "Qual seria o valor dos danos morais coletivos.",
+         "Se o Congresso vai manter a medida provisória que proibiu as bets."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "A Justiça Federal do Distrito Federal analisa o pedido de decisão urgente. A ação foi preparada pela Procuradoria Nacional da União de Defesa da Democracia, com a Secom da Presidência, segundo a Agência Gov. A medida provisória que proibiu as bets, de 25 de setembro, ainda precisa ser votada pelo Congresso."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "SBT News, com Agência Brasil",
+        "u": "https://sbtnews.sbt.com.br/noticia/politica/agu-cobra-r-3-14-milhoes-de-meta-e-tik-tok-por-anuncios-de-bets"
+       },
+       {
+        "t": "Folha de Pernambuco, com Agência O Globo",
+        "u": "https://www.folhape.com.br/noticias/agu-processa-meta-e-tiktok-e-cobra-r-31-milhoes-por-anuncios-de-bets/530747/"
+       },
+       {
+        "t": "Agência Gov, com AGU",
+        "u": "https://agenciagov.ebc.com.br/noticias/202612/agu-processa-meta-e-tiktok-por-lucrarem-com-anuncios-de-bets"
+       }
+      ]
+     }
+    },
+    {
+     "id": "b2",
+     "selo": "Checada",
+     "titulo": "Malária deve fechar 2026 abaixo de 100 mil casos no Brasil",
+     "contexto": "malaria-no-brasil",
+     "texto": "O Brasil registrou cerca de 95,6 mil casos de malária até 8 de dezembro e deve terminar o ano abaixo de 100 mil, segundo o Ministério da Saúde, em balanço divulgado pela Agência Gov e pelo SBT News.",
+     "pq": "Em 2025, foram cerca de 118 mil casos, o menor número em 47 anos e 15% menos que em 2024, segundo as duas fontes. O país quer eliminar a doença até 2035.",
+     "fontes": [
+      {
+       "t": "Agência Gov, com Ministério da Saúde",
+       "u": "https://agenciagov.ebc.com.br/noticias/202612/brasil-se-aproxima-da-meta-de-eliminacao-da-malaria-com-acoes-de-prevencao-diagnostico-e-controle"
+      },
+      {
+       "t": "SBT News",
+       "u": "https://sbtnews.sbt.com.br/noticia/saude/brasil-pode-ter-menor-numero-de-casos-de-malaria-em-48-anos"
+      }
+     ],
+     "completa": {
+      "fina": "\"Os resultados mostram um avanço importante na redução dos casos, mas não podemos baixar a guarda\", disse Francisco Edilson, do Ministério da Saúde, segundo o SBT News e a Agência Gov.",
+      "atualizada": "20 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "Os números foram apresentados na Reunião Nacional de Malária, em Brasília, em 17 e 18 de dezembro, com o balanço de 2023 a 2026, segundo a Agência Gov e o SBT News. Os dados de 2026 vão até 8 de dezembro e ainda podem mudar.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "Indígenas:",
+          "t": "os casos caíram 34% de 2023 a 2026 entre a população indígena, com queda expressiva de mortes, segundo a Agência Gov e o SBT News; as reportagens não trazem o número de mortes."
+         },
+         {
+          "b": "Onde:",
+          "t": "as ações se concentraram no Alto Rio Negro, no território Yanomami e em áreas de garimpo perto de terras indígenas, segundo as duas fontes."
+         },
+         {
+          "b": "Região:",
+          "t": "a malária no Brasil se concentra na Amazônia, com Amazonas, Pará, Acre, Rondônia e Roraima, segundo o Metrópoles, com dados do ministério."
+         },
+         {
+          "b": "Mortes em 2025:",
+          "t": "caíram 28%, segundo o Metrópoles, ou 30%, segundo o portal Afya; os dois citam o ministério."
+         }
+        ]
+       },
+       {
+        "h": "O que mudou",
+        "p": [
+         "O ministério ampliou os testes rápidos, a busca ativa de casos e o treinamento de profissionais, e passou a usar a tafenoquina, remédio de dose única, em adultos e em versão para crianças, segundo a Agência Gov e o SBT News. Até junho de 2026, cerca de 33,7 mil pessoas haviam sido tratadas com o remédio, 1.446 delas crianças e adolescentes, segundo o portal Afya. A Opas, braço da OMS nas Américas, apoia as ações nas fronteiras."
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Alexander Vargas, coordenador de eliminação da malária no ministério:",
+          "t": "\"O balanço do programa é positivo. Temos pontos que ainda precisam melhorar, mas o Brasil está avançando\", segundo o SBT News."
+         },
+         {
+          "b": "Vargas, no encerramento:",
+          "t": "\"Precisamos continuar com a vigilância, fortalecer as ações e não esmorecer\", segundo o SBT News."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "O número final de casos e de mortes de 2026.",
+         "Quantos casos há em cada estado, que as reportagens não detalham.",
+         "A meta: o SBT News cita uma meta para 2026 e outra para 2035; a Agência Gov cita só 2035."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "O ministério vai atualizar o Plano Nacional de Eliminação da Malária, com prioridade para o tipo mais grave da doença, causado pelo parasita Plasmodium falciparum, e para evitar mortes, segundo a Agência Gov. O número fechado de 2026 sai no ano que vem."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "Agência Gov, com Ministério da Saúde",
+        "u": "https://agenciagov.ebc.com.br/noticias/202612/brasil-se-aproxima-da-meta-de-eliminacao-da-malaria-com-acoes-de-prevencao-diagnostico-e-controle"
+       },
+       {
+        "t": "SBT News",
+        "u": "https://sbtnews.sbt.com.br/noticia/saude/brasil-pode-ter-menor-numero-de-casos-de-malaria-em-48-anos"
+       },
+       {
+        "t": "Metrópoles",
+        "u": "https://www.metropoles.com/saude/queda-malaria-o-que-mudou-combate-brasil"
+       },
+       {
+        "t": "Portal Afya",
+        "u": "https://portal.afya.com.br/saude/brasil-registra-menor-numero-de-casos-de-malaria-em-48-anos"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "nome": "Mundo",
+   "categoria": "mundo",
+   "notas": [
+    {
+     "id": "m1",
+     "selo": "Checada",
+     "titulo": "EUA atribuem à inteligência militar russa explosões em fábrica na Sérvia",
+     "contexto": "explosao-em-baric",
+     "texto": "A inteligência dos EUA concluiu, de forma preliminar, que o GRU, serviço de inteligência militar da Rússia, está por trás das explosões de 12 de dezembro numa fábrica de explosivos em Baric, na Sérvia, segundo a Rádio Europa Livre e a AFP, que citam o New York Times.",
+     "pq": "As explosões mataram 14 pessoas, segundo a Rádio Europa Livre, ou 16, segundo a AFP, e feriram mais de 1.700. Munição sérvia chega à Ucrânia por intermediários, segundo o New York Times, citado pela AFP.",
+     "fontes": [
+      {
+       "t": "Rádio Europa Livre",
+       "u": "https://www.rferl.org/a/serbia-explosives-russia-involvement-gru-intelligence/33924187.html"
+      },
+      {
+       "t": "The Standard, com AFP",
+       "u": "https://www.thestandard.com.hk/world/article/351858/US-believes-Russia-was-behind-Serbia-explosives-factory-blast-NY-Times"
+      },
+      {
+       "t": "Yahoo, com Ukrainska Pravda",
+       "u": "https://www.yahoo.com/news/world/articles/us-intelligence-blames-russias-gru-182100049.html"
+      }
+     ],
+     "completa": {
+      "fina": "\"Essa investigação deve ser internacionalizada\", disse o presidente interino da Sérvia, Aleksandar Cupic, depois de reunião do Conselho de Segurança Nacional, segundo a AFP.",
+      "atualizada": "20 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "Dois altos funcionários da inteligência americana confirmaram a avaliação à Rádio Europa Livre na sexta (19), chamaram-na de \"preliminar\" e disseram que ela foi compartilhada com aliados europeus. O New York Times cita funcionários americanos e um agente de inteligência aliado, sem identificá-los, segundo a AFP.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "A fábrica:",
+          "t": "a Prva Iskra, estatal em Baric, a cerca de 30 quilômetros de Belgrado, é uma das maiores produtoras de TNT da Europa, segundo a Rádio Europa Livre e a AFP; fundada em 1938, faz explosivos para defesa, mineração e construção, segundo a Al Jazeera."
+         },
+         {
+          "b": "Vítimas:",
+          "t": "as contagens variam entre 14 e 16 mortos; a AFP fala em mais de 1.800 feridos, e a Al Jazeera e a Ukrainska Pravda, em mais de 1.700."
+         },
+         {
+          "b": "A causa:",
+          "t": "o diretor da empresa, Stanoje Biocanin, disse que a explosão foi num prédio onde explosivos são secos por processo automático \"que deveria ser absolutamente seguro\", segundo a AFP."
+         },
+         {
+          "b": "Ucrânia:",
+          "t": "a Sérvia nega fornecer armas diretamente a Kiev, segundo a Al Jazeera; o New York Times diz que fábricas sérvias enviam armas discretamente a intermediários europeus, segundo a AFP."
+         }
+        ]
+       },
+       {
+        "h": "Outros casos na Europa",
+        "p": [
+         "Fábricas de armas e explosivos sofreram explosões e incêndios nos últimos meses na Bulgária, na Itália, na Estônia e na Polônia, segundo a Al Jazeera. Na Estônia, o governo disse que houve sabotagem encomendada pela inteligência russa; na Bulgária, as autoridades descartaram envolvimento russo. Provar a autoria \"pode levar meses ou até anos\", disse o historiador militar Peter Caddick-Adams à Al Jazeera."
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Maria Zakharova, porta-voz da diplomacia russa:",
+          "t": "antes da reportagem, disse que qualquer história que sirva para \"jogar a carta da russofobia\" será usada, segundo a AFP."
+         },
+         {
+          "b": "Embaixador russo na Sérvia:",
+          "t": "chamou de \"mentira absoluta\" a suspeita de envolvimento russo, segundo a Rádio Europa Livre."
+         },
+         {
+          "b": "Joe Wilson, deputado republicano:",
+          "t": "chamou o caso de \"o maior ataque híbrido já feito contra o povo sérvio\", segundo a Rádio Europa Livre."
+         },
+         {
+          "b": "Governo dos EUA:",
+          "t": "a Casa Branca, a CIA e a direção nacional de inteligência não comentaram, segundo a Rádio Europa Livre e a AFP."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Quais provas sustentam a avaliação americana.",
+         "A causa oficial das explosões, que a Sérvia ainda não anunciou.",
+         "O número final de mortos."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "A Promotoria sérvia investiga o caso com militares e policiais, apreendeu imagens de câmeras e diz não excluir nenhuma hipótese, segundo a AFP. O governo pediu ajuda de especialistas estrangeiros. A Sérvia é governada por um governo interino e tem eleição presidencial em cerca de uma semana, segundo a Ukrainska Pravda."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "Rádio Europa Livre",
+        "u": "https://www.rferl.org/a/serbia-explosives-russia-involvement-gru-intelligence/33924187.html"
+       },
+       {
+        "t": "The Standard, com AFP",
+        "u": "https://www.thestandard.com.hk/world/article/351858/US-believes-Russia-was-behind-Serbia-explosives-factory-blast-NY-Times"
+       },
+       {
+        "t": "Yahoo, com Ukrainska Pravda",
+        "u": "https://www.yahoo.com/news/world/articles/us-intelligence-blames-russias-gru-182100049.html"
+       },
+       {
+        "t": "Al Jazeera",
+        "u": "https://www.aljazeera.com/news/2026/12/14/serbia-blast-is-latest-at-a-european-arms-factory-whats-going-on"
+       }
+      ]
+     }
+    },
+    {
+     "id": "m2",
+     "selo": "Checada",
+     "titulo": "França prende 662 em protestos contra o custo de vida",
+     "contexto": "protestos-na-franca",
+     "texto": "A polícia francesa prendeu 662 pessoas no sábado (19), em protestos contra o custo de vida em várias cidades, segundo o ministro do Interior, Laurent Nuñez, citado pela Reuters. O governo pôs 70 mil policiais nas ruas, segundo a Reuters e a AFP.",
+     "pq": "Os protestos começaram com estudantes em setembro e cresceram com sindicatos e ativistas. O governo temia saques no fim de semana de compras de Natal, como os de 17 de outubro, segundo as duas agências.",
+     "fontes": [
+      {
+       "t": "Spokesman-Review, com Reuters",
+       "u": "https://www.spokesman.com/stories/2026/dec/19/police-arrest-hundreds-as-anti-government-protests/"
+      },
+      {
+       "t": "TheJournal.ie, com AFP",
+       "u": "https://www.thejournal.ie/france-cost-of-living-protests-7264506-Dec2026/"
+      }
+     ],
+     "completa": {
+      "fina": "\"Missão cumprida\", disse Nuñez à noite, acrescentando que a polícia ficaria \"extremamente vigilante\" durante a madrugada, segundo a Reuters.",
+      "atualizada": "20 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "Cerca de 73 mil pessoas protestaram no país, 5,5 mil delas em Paris, segundo o Ministério do Interior, citado pela Reuters e pela AFP. A AFP diz que o número é menor que o de fins de semana anteriores. Não houve incidentes graves de violência nem saques, segundo a Reuters.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "Prisões:",
+          "t": "a AFP publicou antes um número de 370 detidos, também do ministério; à noite, Nuñez falou em 662, segundo a Reuters."
+         },
+         {
+          "b": "Paris:",
+          "t": "uma passeata foi proibida e um ato parado foi autorizado no leste da cidade; houve tumulto em Montmartre e barricadas perto da praça da República, segundo a Reuters."
+         },
+         {
+          "b": "Outras cidades:",
+          "t": "a polícia usou gás lacrimogêneo em Bordeaux, Marselha e Lyon e cassetetes em Nantes, segundo a AFP."
+         },
+         {
+          "b": "Comércio:",
+          "t": "lojas fecharam as vitrines com tapumes; em 17 de outubro, quase 2.500 lojas e empresas foram danificadas, segundo as câmaras de comércio, citadas pela AFP."
+         }
+        ]
+       },
+       {
+        "h": "A polícia sob análise",
+        "p": [
+         "A inspetoria-geral da polícia abriu 457 investigações judiciais envolvendo policiais desde meados de setembro, 39 delas por ferimentos com incapacidade permanente, disse o diretor do órgão, Stéphane Hardouin, ao Le Monde, segundo a AFP. O presidente Emmanuel Macron reconheceu falhas de inteligência e de preparo e convocou uma reunião de segurança de emergência na sexta, segundo a AFP."
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Laurent Nuñez, ministro do Interior:",
+          "t": "convidou a população a visitar o comércio e disse que os centros das cidades \"serão protegidos\", segundo a AFP."
+         },
+         {
+          "b": "Thierry Cotillard, do grupo Intermarché:",
+          "t": "\"Como não podíamos contar com o Estado, cada loja se equipou com segurança privada\", disse à TF1, segundo a AFP."
+         },
+         {
+          "b": "Lenna Guerrier, de um sindicato estudantil:",
+          "t": "\"Recebemos algumas migalhas; queremos o bolo inteiro\", segundo a AFP."
+         },
+         {
+          "b": "Fabien Delangle, manifestante:",
+          "t": "chamou a proibição da passeata de \"vergonhosa\" e disse que ela serve para \"calar as pessoas\", segundo a Reuters."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Quantas pessoas ficaram feridas, que as agências não informam.",
+         "Se os protestos continuam depois das festas."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "A líder estudantil Lenna Guerrier quer manter os atos depois das festas de fim de ano, e as autoridades querem evitar novos tumultos antes da eleição presidencial do ano que vem, segundo a AFP. A Justiça proibiu a passeata em Paris, e a central sindical CGT cancelou a sua, segundo a Reuters, publicada pela Al Jazeera."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "Spokesman-Review, com Reuters",
+        "u": "https://www.spokesman.com/stories/2026/dec/19/police-arrest-hundreds-as-anti-government-protests/"
+       },
+       {
+        "t": "TheJournal.ie, com AFP",
+        "u": "https://www.thejournal.ie/france-cost-of-living-protests-7264506-Dec2026/"
+       },
+       {
+        "t": "Al Jazeera, com Reuters",
+        "u": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests"
+       }
+      ]
+     }
+    },
+    {
+     "id": "m3",
+     "selo": "Checada",
+     "titulo": "Netanyahu pede protestos até derrubar o governo Eisenkot; seis policiais ficam feridos",
+     "contexto": "eleicao-israel-2026",
+     "texto": "Milhares de pessoas protestaram no sábado (19) em Tel Aviv contra o governo do primeiro-ministro Gadi Eisenkot, no maior ato desde a posse, segundo a AP. Seis policiais ficaram feridos, segundo a AP, a AFP e a Reuters.",
+     "pq": "O ex-premiê Benjamin Netanyahu, hoje na oposição, falou por vídeo e pediu que os protestos continuem até a queda do governo, que tomou posse em 10 de dezembro com votos de partidos árabes, segundo a AP e a Reuters.",
+     "fontes": [
+      {
+       "t": "ABC7, com AP",
+       "u": "https://abc7ny.com/story/thousands-gather-israels-biggest-protest-prime-minister-eisenkot-took-office/20179514/"
+      },
+      {
+       "t": "Al-Monitor, com AFP",
+       "u": "https://www.al-monitor.com/originals/2026/12/six-police-injured-protests-against-new-israeli-govt"
+      },
+      {
+       "t": "Al-Monitor, com Reuters",
+       "u": "https://www.al-monitor.com/originals/2026/12/netanyahu-calls-toppling-eisenkots-government-tel-aviv-protests-again-turn"
+      }
+     ],
+     "completa": {
+      "fina": "\"Vamos continuar a sair e protestar até derrubar o governo do engano\", disse Netanyahu, segundo a AP.",
+      "atualizada": "20 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "A polícia diz que centenas de manifestantes jogaram pedras, soltaram fogos e atearam fogo na via expressa Ayalon, que foi fechada; os policiais usaram jatos de água, e trens da região foram suspensos, segundo a AP e a AFP. Jornalistas da AFP estimaram de 7 mil a 8 mil pessoas no início do ato.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "Público:",
+          "t": "o Likud, partido de Netanyahu, falou em dezenas de milhares, segundo a AP; as agências falam em milhares."
+         },
+         {
+          "b": "Prisões:",
+          "t": "nenhuma das agências informa número de presos."
+         },
+         {
+          "b": "Governo:",
+          "t": "partidos árabes apoiaram Eisenkot no voto de confiança, mas não fazem parte da coalizão, segundo a AP; a AFP descreve uma coalizão ampla, da esquerda à direita."
+         },
+         {
+          "b": "Antes do ato:",
+          "t": "manifestantes cercaram por horas a casa do presidente do Parlamento, Matan Kahana, segundo a AP."
+         },
+         {
+          "b": "Discurso:",
+          "t": "Netanyahu chamou o governo de \"governo de mentiras, engano e confiança traída\", segundo a Reuters; a eleição foi em 27 de outubro."
+         }
+        ]
+       },
+       {
+        "h": "Netanyahu e a maioria judaica",
+        "p": [
+         "Netanyahu disse que vai lutar \"no Knesset, nas ruas e em todo lugar\" e que o governo foi formado \"sem maioria judaica e sem maioria sionista\", segundo a AFP. Ele disse não querer violência e chamou os ataques de inaceitáveis, segundo a AFP; a AP diz que ele não citou os ataques a cidadãos árabes. Os árabes são 21% da população de Israel, segundo a Reuters."
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Gadi Eisenkot, primeiro-ministro:",
+          "t": "\"Atacar cidadãos, sejam judeus ou árabes, é totalmente inaceitável, e eu condeno\", escreveu no X, segundo a AFP; ele disse que o governo não ficará parado diante de uma \"caça às bruxas violenta\" contra cidadãos árabes, segundo a AP."
+         },
+         {
+          "b": "Yair Golan, ministro da Segurança Nacional:",
+          "t": "\"Ataques de turbas contra cidadãos árabes inocentes não são protesto\", segundo a AP."
+         },
+         {
+          "b": "Likud:",
+          "t": "\"Estão tentando nos calar!\", segundo a AP."
+         },
+         {
+          "b": "Eisenkot, na sexta:",
+          "t": "\"Sou a favor de protestos; é um direito fundamental numa democracia\", segundo a AFP."
+         },
+         {
+          "b": "Avner Laspi, 58 anos, manifestante:",
+          "t": "\"Estamos perdendo a essência deste país\", segundo a AFP."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Se haverá presos e processos pelos tumultos.",
+         "Se o governo de Eisenkot resiste à pressão da oposição no Parlamento."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "Netanyahu convocou novo ato para o próximo sábado, segundo a AP, e protestos em todo o país, segundo a AFP. Eisenkot deve se encontrar com o presidente dos EUA, Donald Trump, na Flórida, na terça (22), segundo a AP."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "ABC7, com AP",
+        "u": "https://abc7ny.com/story/thousands-gather-israels-biggest-protest-prime-minister-eisenkot-took-office/20179514/"
+       },
+       {
+        "t": "Al-Monitor, com AFP",
+        "u": "https://www.al-monitor.com/originals/2026/12/six-police-injured-protests-against-new-israeli-govt"
+       },
+       {
+        "t": "Al-Monitor, com Reuters",
+        "u": "https://www.al-monitor.com/originals/2026/12/netanyahu-calls-toppling-eisenkots-government-tel-aviv-protests-again-turn"
+       },
+       {
+        "t": "The New Arab",
+        "u": "https://www.newarab.com/news/tel-aviv-protests-turn-violent-netanyahu-attacks-eisenkot"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "nome": "Inovação",
+   "categoria": "inovacao",
+   "notas": [
+    {
+     "id": "i1",
+     "selo": "Checada",
+     "titulo": "Anthropic vai bloquear uso do Claude em pesquisa de pré-treino de IA",
+     "contexto": "modelos-de-ia-de-fronteira",
+     "texto": "A Anthropic, que faz o Claude, anunciou que o próximo modelo Opus vai recusar trabalho sobre pré-treino de grandes modelos de linguagem, como dados, arquiteturas e otimizadores, segundo a empresa e o The Decoder. Os modelos internos da empresa não terão esse limite.",
+     "pq": "A empresa diz que a medida reduz o risco de a IA acelerar a criação de modelos perigosos. Críticos dizem que ela protege a dianteira da Anthropic, segundo o The Decoder e o XDA Developers.",
+     "fontes": [
+      {
+       "t": "Anthropic",
+       "u": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+      },
+      {
+       "t": "The Decoder",
+       "u": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/"
+      },
+      {
+       "t": "XDA Developers",
+       "u": "https://www.xda-developers.com/anthropic-will-block-claude-from-assisting-with-llm-pretraining-starting-with-the-next-opus-model/"
+      }
+     ],
+     "completa": {
+      "fina": "\"Esperamos que essa abordagem seja impopular\", escreveu Sam McCandlish, cofundador da Anthropic, mas \"achamos que é a coisa certa a fazer pela segurança\".",
+      "atualizada": "20 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "Ficam bloqueados pedidos sobre dados de pré-treino, tokenizadores, arquiteturas de modelos, otimizadores e escala, em modelos de qualquer tamanho, segundo o texto da empresa, publicado na sexta (18). Os bloqueios serão visíveis, e o trabalho bloqueado passa automaticamente para um modelo Claude anterior nos aplicativos.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "Quem é afetado:",
+          "t": "todos os usuários, por padrão; o texto não cita exceções para parceiros ou universidades, e desenvolvedores da API podem optar pelo modelo anterior, segundo a Anthropic."
+         },
+         {
+          "b": "O que fica de fora:",
+          "t": "aprendizado de máquina sem grandes modelos de linguagem, como sistemas financeiros, de recomendação e contra fraudes, não é alvo, segundo a empresa."
+         },
+         {
+          "b": "Próximos passos:",
+          "t": "a maior parte do trabalho com aprendizado por reforço não será bloqueada no próximo Opus, mas a empresa diz que pode haver novos bloqueios, \"possivelmente incluindo\" essa área."
+         },
+         {
+          "b": "Desde novembro:",
+          "t": "a empresa já limita no treino dos modelos públicos a melhora nessas habilidades, segundo a Anthropic e o The Decoder."
+         }
+        ]
+       },
+       {
+        "h": "Outras medidas",
+        "p": [
+         "A Anthropic diz que adiou em pelo menos seis semanas seu próximo grande treino de modelo e que testa uma espera de 14 dias antes de usar novos modelos de ponta em pesquisa para melhorar a própria IA. A empresa também diz apoiar leis com esperas de \"talvez 60 a 90 dias\". Sobre uma salvaguarda anterior, de junho, escreveu que acioná-la \"de forma invisível foi a escolha errada\". O texto diz que os bloqueios não serão perfeitos."
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Sam McCandlish, da Anthropic:",
+          "t": "\"Não quero que o Claude ajude a construir modelos perigosos sem salvaguardas\", segundo o texto da empresa."
+         },
+         {
+          "b": "The Decoder:",
+          "t": "diz que a exceção para a pesquisa interna levanta suspeitas de um motivo estratégico."
+         },
+         {
+          "b": "XDA Developers:",
+          "t": "diz que a medida parece a Anthropic \"assumindo a liderança e depois puxando a escada\"."
+         },
+         {
+          "b": "Nathan Lambert, do blog Interconnects:",
+          "t": "escreveu que as restrições da empresa à ciência aberta vão \"aumentar rapidamente o risco da IA\"."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Quando sai o próximo Opus e qual será o nome.",
+         "Quantos pedidos legítimos serão bloqueados por engano.",
+         "Se outras empresas de IA vão adotar limites parecidos."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "Os bloqueios entram em vigor com o próximo modelo Opus, sem data anunciada, segundo a Anthropic e o XDA Developers. A empresa diz que as razões incluem o risco de modelos perigosos se espalharem, de o avanço superar o controle humano e de a China alcançar os EUA."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "Anthropic",
+        "u": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+       },
+       {
+        "t": "The Decoder",
+        "u": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/"
+       },
+       {
+        "t": "XDA Developers",
+        "u": "https://www.xda-developers.com/anthropic-will-block-claude-from-assisting-with-llm-pretraining-starting-with-the-next-opus-model/"
+       },
+       {
+        "t": "Interconnects",
+        "u": "https://www.interconnects.ai/p/anthropics-guardrails-against-open"
+       }
+      ]
+     }
+    },
+    {
+     "id": "i2",
+     "selo": "Checada",
+     "titulo": "Meta vai usar conversas com a IA Muse para anúncios no Instagram",
+     "contexto": "big-techs-e-privacidade",
+     "texto": "A Meta anunciou o Interests, recurso que envia ao Facebook e ao Instagram um resumo dos interesses e preferências de compra que o usuário revela em conversas com o assistente Muse, segundo a empresa e o MacRumors.",
+     "pq": "Os dados vão personalizar anúncios e conteúdo, mas não antes de 31 de março. O recurso vem ligado por padrão para novos usuários com outros perfis da Meta, segundo as duas fontes.",
+     "fontes": [
+      {
+       "t": "Meta, no blog do Muse",
+       "u": "https://muse.ai/blog/muse-interests-connector"
+      },
+      {
+       "t": "MacRumors",
+       "u": "https://www.macrumors.com/2026/12/18/meta-muse-chats-ad-targeting/"
+      }
+     ],
+     "completa": {
+      "fina": "\"Só esse resumo, não a conversa inteira, é compartilhado\", diz a Meta no blog do Muse.",
+      "atualizada": "20 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "Quem já usa o Muse pode optar por ativar; para novos usuários com perfis em outros aplicativos da Meta, o recurso vem ligado, segundo o MacRumors e a Meta. A empresa diz que o lançamento será feito nos próximos dias, na maioria das regiões.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "Como funciona:",
+          "t": "o Muse monta o resumo a partir do que a pessoa conta nas conversas, e só ele vai para os outros aplicativos, segundo a Meta."
+         },
+         {
+          "b": "Exemplo da empresa:",
+          "t": "quem fala de trilhas pode ver \"mais Reels sobre trilhas cênicas ou anúncios de equipamentos\", segundo a Meta."
+         },
+         {
+          "b": "Controle:",
+          "t": "o usuário pode ver o resumo nas configurações, pedir ao Muse que apague um interesse, criar regras ou desligar o recurso, segundo a Meta."
+         },
+         {
+          "b": "Depois de desligar:",
+          "t": "o envio de novas informações para, mas a Meta pode continuar usando o que já tem, segundo o MacRumors."
+         },
+         {
+          "b": "Temas sensíveis:",
+          "t": "crenças políticas e orientação sexual serão filtradas, segundo o MacRumors; a Meta diz que informações \"altamente pessoais\" ficam de fora."
+         },
+         {
+          "b": "Conversas antigas:",
+          "t": "o resumo pode usar conversas feitas antes de o recurso ser ativado, segundo o MacRumors."
+         }
+        ]
+       },
+       {
+        "h": "Quem não compartilhar",
+        "p": [
+         "Vishal Shah, chefe de produtos de IA da Meta, não garantiu que quem não compartilhar terá os mesmos recursos, preços ou limites de uso, segundo o MacRumors, que cita o site Axios. O MacRumors diz que a Meta não planeja anúncios dentro do Muse, mas estuda assinaturas e vendas. A reportagem original do Axios saiu na sexta (18), e o anúncio da Meta, no blog do Muse, tem a mesma data."
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Meta:",
+          "t": "chama o Interests de \"um novo conector opcional\" que ajuda a \"personalizar sua experiência\", no blog do Muse."
+         },
+         {
+          "b": "Meta, sobre o controle:",
+          "t": "diz que todos os usuários podem ativar ou desativar o Interests \"a qualquer momento\"."
+         },
+         {
+          "b": "Críticos:",
+          "t": "as reportagens lidas não trazem reação de reguladores ou especialistas."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Se o recurso chega ao Brasil e à União Europeia; a Meta fala só em \"maioria das regiões\".",
+         "Por quanto tempo a Meta guarda os dados.",
+         "Se quem não compartilhar terá menos recursos, preços diferentes ou limites menores.",
+         "Qual é o ano do prazo de 31 de março: o MacRumors fala em 2027, e a Meta não diz."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "A Meta diz que vai ajustar o sistema nas próximas semanas, com parceiros e com a opinião dos usuários. A personalização de anúncios começa \"não antes de 31 de março\", segundo a empresa."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "Meta, no blog do Muse",
+        "u": "https://muse.ai/blog/muse-interests-connector"
+       },
+       {
+        "t": "MacRumors",
+        "u": "https://www.macrumors.com/2026/12/18/meta-muse-chats-ad-targeting/"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "numero": {
+  "valor": "4.600%",
+  "texto": "foi o aumento aproximado dos afastamentos pelo INSS por jogo patológico entre 2022 e o primeiro semestre de 2026, segundo a AGU, na ação contra Meta e TikTok.",
+  "fontes": [
+   {
+    "t": "Agência Gov, com AGU",
+    "u": "https://agenciagov.ebc.com.br/noticias/202612/agu-processa-meta-e-tiktok-por-lucrarem-com-anuncios-de-bets"
+   }
+  ]
+ },
+ "fechar": {
+  "texto": "Melania Trump acusou o deputado republicano Thomas Massie de espalhar \"mentiras infundadas\" sobre ela ligadas aos arquivos Epstein, algo incomum para uma primeira-dama, segundo a Reuters.",
+  "fontes": [
+   {
+    "t": "Reuters, via Forth",
+    "u": "https://www.forth.news/bots/reuters"
+   }
+  ]
+ },
+ "corrigimos": [],
+ "transp": "O Contexto é escrito por inteligência artificial, com o Claude, da Anthropic. Nenhuma pessoa escreve as notas; toda edição passa por checagem, pela Ouvidoria e pela revisão final do editor-chefe, todos agentes de IA, antes de sair. Uma pessoa acompanha o Contexto como leitora e manda correções. A primeira nota de Inovação trata de uma decisão da Anthropic, empresa que faz o Claude, e a segunda, de um produto da Meta, concorrente da Anthropic; as duas seguiram as mesmas regras de checagem das demais, e a nota sobre a Anthropic traz as críticas à decisão.",
+ "parecer": {
+  "veredito": "Aprovada",
+  "detalhe": "com ressalvas",
+  "resumo": "Edição com sete notas, todas com ao menos duas fontes independentes. A nota sobre a Anthropic, empresa que faz o Claude, foi tratada como as demais e traz as críticas. As contagens de mortos na Sérvia e de presos na França variam entre as agências, e as notas mostram as duas versões.",
+  "pontos": [
+   "Brasil 1: Agência Brasil, Agência O Globo e a nota da AGU; a ação foi aberta na sexta (18) e publicada pela Agência O Globo no sábado de manhã; Meta e TikTok não responderam.",
+   "Brasil 2: Ministério da Saúde, via Agência Gov, e SBT News; os dados de 2026 são parciais, e as duas fontes vêm do mesmo balanço oficial; Metrópoles e Afya, de maio e agosto, só dão o histórico.",
+   "Mundo 1: Rádio Europa Livre, AFP e Ukrainska Pravda, as duas últimas a partir do New York Times, que não foi aberto; 14 ou 16 mortos.",
+   "Mundo 2: Reuters e AFP; 370 ou 662 presos, conforme o horário; o bloco de comentários do TheJournal.ie, feito por IA, não foi usado.",
+   "Mundo 3: AP, AFP e Reuters; público estimado só pela AFP.",
+   "Inovação 1: texto da Anthropic, The Decoder e XDA Developers; os resumos automáticos desses sites não foram usados; Interconnects só no título e no subtítulo, por paywall.",
+   "Inovação 2: blog da Meta e MacRumors, que cita o Axios."
+  ],
+  "equilibrio": "Brasil 1: AGU e a falta de resposta das empresas. Mundo 1: EUA, Sérvia, Rússia e um deputado americano. Mundo 2: governo, comércio, estudantes e manifestantes. Mundo 3: Netanyahu, Likud, Eisenkot e o ministro Golan. Inovação 1: a Anthropic e três críticas. Inovação 2: a Meta, com a ressalva de que não há reação de especialistas nas reportagens.",
+  "foraDaEdicao": [
+   "Acordo homologado por Fux para o BRB, com linha de R$ 3 bilhões da Caixa: publicado na tarde de sexta (18), fora da janela de 24 horas.",
+   "Rejeição de Christopher Mufarrige para a FTC e aprovação da lei do esporte universitário no Senado dos EUA: só a Reuters.",
+   "Ataques dos EUA a barcos no Caribe e no Pacífico: só a Reuters.",
+   "Live de Lula com anúncio de ministros, marcada para domingo (20): ainda não ocorreu.",
+   "Pichação no memorial de Babyn Yar, em Kiev: só a Reuters."
+  ]
+ },
+ "editorChefe": {
+  "decisao": "aprovada",
+  "ajustes": [
+   "Manchete: AGU processa Meta e TikTok por anúncios de bets após a proibição.",
+   "Divergências de números na Sérvia e na França mantidas nas notas.",
+   "Afastamentos do INSS no Número e Melania Trump no Fechar, com fonte única."
+  ]
+ },
+ "geradaEm": "2026-12-20T07:45:11Z"
+}

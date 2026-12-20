@@ -1,13 +1,9 @@
 {
  "titulo": "A proibição das bets: da regulação à medida provisória",
- "atualizado": "25 nov 2026",
+ "atualizado": "20 dez 2026",
  "selo": "Checado",
  "frase": "O Brasil liberou as apostas esportivas de quota fixa em 2018 e regulamentou o setor em 2023. Em setembro de 2026, o governo proibiu essas apostas por medida provisória, e agora o Supremo e o Congresso decidem se a proibição fica.",
  "linha": [
-  {
-   "d": "2023",
-   "t": "A Lei 14.790 regulamenta as bets, com regras para empresas e licenças."
-  },
   {
    "d": "2024",
    "t": "Chegam ao STF as ações 7721, 7723 e 7749 sobre a lei das apostas. Em novembro, o ministro Luiz Fux conduz a primeira audiência pública, com mais de 50 especialistas, autoridades e representantes da sociedade civil em dois dias."
@@ -35,6 +31,10 @@
   {
    "d": "24 de novembro de 2026",
    "t": "A PF faz três operações contra lavagem, com criptomoedas, de R$ 4,3 bilhões ligados a fraudes com apostas e falsas vagas de emprego, segundo o Mix Vale."
+  },
+  {
+   "d": "18 de dezembro de 2026",
+   "t": "A AGU processa a Meta e o TikTok e cobra ao menos R$ 3,14 milhões por anúncios de bets veiculados depois da proibição, segundo a Agência Brasil e a Agência Gov."
   }
  ],
  "termos": [
@@ -104,10 +104,9 @@
   }
  ],
  "observar": [
-  "Quando e como Fux decide sobre as ações.",
-  "Se o Congresso vota, muda ou deixa a medida perder a validade.",
-  "O que acontece com os contratos de patrocínio dos clubes.",
-  "O avanço das investigações da PF sobre fraudes com apostas."
+  "A decisão da Justiça Federal sobre o pedido urgente da AGU contra a Meta e o TikTok.",
+  "A votação da medida provisória no Congresso.",
+  "O julgamento das ações sobre as apostas no STF."
  ],
  "fontes": [
   {
@@ -125,6 +124,14 @@
   {
    "t": "Mix Vale: três operações da PF",
    "u": "https://www.mixvale.com.br/2026/11/24/pf-deflagra-tres-operacoes-contra-lavagem-de-dinheiro-em-cinco-estados-e-no-df/"
+  },
+  {
+   "t": "SBT News, com Agência Brasil",
+   "u": "https://sbtnews.sbt.com.br/noticia/politica/agu-cobra-r-3-14-milhoes-de-meta-e-tik-tok-por-anuncios-de-bets"
+  },
+  {
+   "t": "Agência Gov, com AGU",
+   "u": "https://agenciagov.ebc.com.br/noticias/202612/agu-processa-meta-e-tiktok-por-lucrarem-com-anuncios-de-bets"
   }
  ],
  "historia": [

@@ -1,0 +1,110 @@
+{
+ "titulo": "Explosões em Baric: a fábrica sérvia e a suspeita sobre a Rússia",
+ "atualizado": "20 dez 2026",
+ "selo": "Checado",
+ "frase": "Em 12 de dezembro de 2026, explosões destruíram a fábrica estatal de explosivos Prva Iskra, em Baric, perto de Belgrado. A inteligência dos EUA atribui o caso, de forma preliminar, à inteligência militar russa.",
+ "historia": [
+  "A Prva Iskra, em Baric, a cerca de 30 quilômetros de Belgrado, foi fundada em 1938 e faz explosivos para a defesa e para mineração e construção, segundo a Al Jazeera. É uma das maiores produtoras de TNT da Europa, segundo a Rádio Europa Livre. A fábrica já teve acidentes fatais em 1996 e 2006.",
+  "As explosões de 12 de dezembro mataram 14 pessoas, segundo a Rádio Europa Livre e a Al Jazeera, ou 16, segundo a AFP, e feriram mais de 1.700, destruindo casas ao redor. O presidente interino, Aleksandar Cupic, reuniu o Conselho de Segurança Nacional, e o país decretou três dias de luto, segundo a Al Jazeera. O ministro da Defesa disse que a sabotagem não estava descartada.",
+  "A Sérvia nega fornecer armas diretamente à Ucrânia, mas munição sérvia chega ao país por terceiros, segundo a Al Jazeera. Em 2025, o serviço de inteligência externa da Rússia acusou fabricantes sérvios de abastecer a Ucrânia por meio da Bulgária e da República Tcheca.",
+  "Em 19 de dezembro, o New York Times publicou que a inteligência dos EUA atribui as explosões ao GRU, a inteligência militar russa. Dois altos funcionários americanos confirmaram à Rádio Europa Livre que a avaliação é preliminar. A Rússia nega envolvimento.",
+  "O caso se soma a explosões e incêndios em fábricas de armas na Bulgária, na Itália, na Estônia e na Polônia nos últimos meses, segundo a Al Jazeera. A Sérvia vive transição política, com governo interino e eleição presidencial prevista para o fim de dezembro, segundo a Ukrainska Pravda.",
+  "Depois da reportagem, Cupic disse que \"essa investigação deve ser internacionalizada\", e a Promotoria de crime organizado disse não excluir nenhuma hipótese, segundo a AFP. O diretor da fábrica, Stanoje Biocanin, disse que a explosão foi num prédio onde explosivos são secos por um processo automático que deveria ser \"absolutamente seguro\". Antes da reportagem, a porta-voz da diplomacia russa, Maria Zakharova, disse que qualquer história que sirva para \"jogar a carta da russofobia\" será usada. O deputado republicano Joe Wilson chamou o caso de \"o maior ataque híbrido já feito contra o povo sérvio\", segundo a Rádio Europa Livre. Para o historiador militar Peter Caddick-Adams, provar o envolvimento russo \"pode levar meses ou até anos\", e um acidente industrial continua possível, segundo a Al Jazeera."
+ ],
+ "linha": [
+  {
+   "d": "12 de dezembro de 2026",
+   "t": "Explosões destroem a fábrica Prva Iskra, em Baric, e matam ao menos 14 pessoas, segundo a Al Jazeera e a Rádio Europa Livre."
+  },
+  {
+   "d": "13 de dezembro de 2026",
+   "t": "O presidente interino, Aleksandar Cupic, convoca o Conselho de Segurança Nacional, segundo a Rádio Europa Livre."
+  },
+  {
+   "d": "14 de dezembro de 2026",
+   "t": "O ministro da Defesa diz que a sabotagem não está descartada, segundo a Al Jazeera."
+  },
+  {
+   "d": "19 de dezembro de 2026",
+   "t": "O New York Times diz que a inteligência dos EUA atribui as explosões ao GRU; a Sérvia pede investigação internacional, segundo a AFP e a Rádio Europa Livre."
+  }
+ ],
+ "termos": [
+  {
+   "t": "Prva Iskra",
+   "d": "Fábrica estatal de explosivos em Baric, fundada em 1938, uma das maiores produtoras de TNT da Europa, segundo a Rádio Europa Livre."
+  },
+  {
+   "t": "GRU",
+   "d": "Serviço de inteligência militar da Rússia."
+  },
+  {
+   "t": "Sabotagem",
+   "d": "Destruição intencional de instalações para prejudicar um adversário."
+  },
+  {
+   "t": "Ataque híbrido",
+   "d": "Ação hostil que mistura meios militares e não militares, como sabotagem e desinformação, sem guerra declarada."
+  }
+ ],
+ "quem": [
+  {
+   "b": "Aleksandar Cupic",
+   "t": "Presidente interino da Sérvia, que pediu que a investigação seja internacionalizada."
+  },
+  {
+   "b": "Stanoje Biocanin",
+   "t": "Diretor da Prva Iskra."
+  },
+  {
+   "b": "Maria Zakharova",
+   "t": "Porta-voz do Ministério das Relações Exteriores da Rússia."
+  },
+  {
+   "b": "Joe Wilson",
+   "t": "Deputado republicano dos EUA, copresidente da Comissão de Helsinque."
+  },
+  {
+   "b": "Peter Caddick-Adams",
+   "t": "Historiador militar ouvido pela Al Jazeera."
+  }
+ ],
+ "disputa": [
+  {
+   "b": "Suspeita sobre a Rússia",
+   "t": "Funcionários dos EUA dizem que o GRU está por trás das explosões; o deputado americano Joe Wilson fala em ataque híbrido, segundo a Rádio Europa Livre."
+  },
+  {
+   "b": "Cautela",
+   "t": "Especialistas dizem que um acidente industrial continua possível e que provar a autoria pode levar meses ou anos, segundo a Al Jazeera."
+  },
+  {
+   "b": "Negativa russa",
+   "t": "A Rússia chama a suspeita de \"mentira absoluta\" e diz que o caso é usado para alimentar a russofobia, segundo a Rádio Europa Livre e a AFP."
+  }
+ ],
+ "observar": [
+  "A causa oficial das explosões.",
+  "As provas da avaliação americana.",
+  "A investigação internacional pedida pela Sérvia.",
+  "A eleição presidencial sérvia e a reação do novo governo."
+ ],
+ "fontes": [
+  {
+   "t": "Rádio Europa Livre",
+   "u": "https://www.rferl.org/a/serbia-explosives-russia-involvement-gru-intelligence/33924187.html"
+  },
+  {
+   "t": "The Standard, com AFP",
+   "u": "https://www.thestandard.com.hk/world/article/351858/US-believes-Russia-was-behind-Serbia-explosives-factory-blast-NY-Times"
+  },
+  {
+   "t": "Yahoo, com Ukrainska Pravda",
+   "u": "https://www.yahoo.com/news/world/articles/us-intelligence-blames-russias-gru-182100049.html"
+  },
+  {
+   "t": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/14/serbia-blast-is-latest-at-a-european-arms-factory-whats-going-on"
+  }
+ ]
+}

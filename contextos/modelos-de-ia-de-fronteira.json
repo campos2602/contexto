@@ -1,13 +1,9 @@
 {
  "titulo": "Modelos de IA de fronteira: a disputa pelo sistema mais capaz",
- "atualizado": "19 dez 2026",
+ "atualizado": "20 dez 2026",
  "selo": "Checado",
  "frase": "Modelos de fronteira são os sistemas de inteligência artificial mais avançados de cada empresa. Google, Anthropic, OpenAI e outras lançam versões novas em intervalos cada vez menores, e cada lançamento traz promessas de desempenho e preocupações de segurança.",
  "linha": [
-  {
-   "d": "2 de dezembro de 2026",
-   "t": "O Google lança o Gemini 4 Live, modelo de voz que, segundo a empresa, responde três vezes mais rápido, segundo o VentureBeat e o The Next Web."
-  },
   {
    "d": "3 de dezembro de 2026",
    "t": "O bitcoin cai quase 14% depois de nove empresas de tecnologia, entre elas Anthropic, Google e OpenAI, pedirem pressa na criptografia pós-quântica, segundo a Reuters."
@@ -35,6 +31,10 @@
   {
    "d": "18 de dezembro de 2026",
    "t": "O Google lança o Gemini Helium, e a OpenAI, o GPT-Live-1.2, que conversa por voz vendo a câmera e a tela, segundo o 9to5Google e o TechCrunch."
+  },
+  {
+   "d": "18 de dezembro de 2026",
+   "t": "A Anthropic anuncia que o próximo Opus vai bloquear pedidos de pesquisa de pré-treino de grandes modelos, sem limite para os modelos internos, segundo a empresa e o The Decoder."
   }
  ],
  "termos": [
@@ -277,6 +277,14 @@
   {
    "t": "9to5Mac",
    "u": "https://9to5mac.com/2026/12/18/chatgpt-voice-iphone-gpt-live-video-screen-sharing/"
+  },
+  {
+   "t": "Anthropic",
+   "u": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+  },
+  {
+   "t": "The Decoder",
+   "u": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/"
   }
  ],
  "historia": [
