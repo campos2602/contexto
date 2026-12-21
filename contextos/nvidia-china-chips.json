@@ -1,13 +1,9 @@
 {
  "titulo": "Nvidia, China e a disputa pelos chips de inteligência artificial",
- "atualizado": "18 dez 2026",
+ "atualizado": "21 dez 2026",
  "selo": "Com ressalva",
  "frase": "Os chips da Nvidia são a base do treinamento de inteligência artificial. Desde 2022, os EUA limitam a venda dos modelos mais avançados à China, e a China, por sua vez, passou a restringir a compra de alguns deles.",
  "linha": [
-  {
-   "d": "3 de dezembro de 2026",
-   "t": "Senadores dos dois partidos criticam Jensen Huang em audiência de mais de três horas; Warren quer levar o caso ao Departamento de Justiça, segundo a Reuters e o TechCrunch."
-  },
   {
    "d": "4 de dezembro de 2026",
    "t": "A Nvidia adia o relatório trimestral e aponta falhas de controle ligadas a relacionamentos não comunicados pela direção; as ações caem cerca de 8%, segundo a Reuters e o HNGN."
@@ -35,6 +31,10 @@
   {
    "d": "17 de dezembro de 2026",
    "t": "Howard Lutnick depõe no Senado, nega falhas no controle de exportações e atribui lapsos a Scott Bessent, segundo a CBS News e a Reuters."
+  },
+  {
+   "d": "20 de dezembro de 2026",
+   "t": "O Senado aprova por consentimento unânime pacote que restringe a venda de chips de IA e de máquinas de fabricação a adversários; a Câmara pode votar na segunda (21), segundo o Yahoo Finance e a Fox Business."
   }
  ],
  "termos": [
@@ -305,6 +305,18 @@
   {
    "t": "Reuters, via Forth",
    "u": "https://www.forth.news/articles/Ci86kFhsVexrLcC3CNHqK"
+  },
+  {
+   "t": "TechCrunch",
+   "u": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
+  },
+  {
+   "t": "Fox Business",
+   "u": "https://www.foxbusiness.com/politics/senate-passes-bipartisan-ai-chip-export-controls-targeting-china-sends-package-house"
+  },
+  {
+   "t": "Yahoo Finance",
+   "u": "https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-sends-package-to-house-162220496.html"
   }
  ],
  "historia": [

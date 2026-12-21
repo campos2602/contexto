@@ -1,13 +1,9 @@
 {
  "titulo": "Eleições de 2026 no Brasil: quem foi eleito e o que vem agora",
- "atualizado": "13 dez 2026",
+ "atualizado": "21 dez 2026",
  "selo": "Checado",
  "frase": "Em 2026, os brasileiros escolheram presidente, governadores, senadores e deputados em dois turnos, em 4 e 25 de outubro. Os eleitos tomam posse em datas novas em 2027, por causa de uma emenda constitucional de 2021.",
  "linha": [
-  {
-   "d": "2 de dezembro de 2026",
-   "t": "Lula indica que quer anunciar os ministros até a próxima semana, antes da viagem ao G20 em 13 de dezembro, segundo o Valor, citado pelo ParaibaOnline."
-  },
   {
    "d": "3 de dezembro de 2026",
    "t": "O Congresso promulga a PEC da Segurança, e Lula cria por medida provisória o ministério de Alckmin; ele diz que \"vai demorar\" para indicar novos ministros, segundo a Agência Senado e o Estadão Conteúdo."
@@ -27,6 +23,10 @@
   {
    "d": "12 de dezembro de 2026",
    "t": "O governo anuncia mais 31 atrações para o \"Festival do Brasil\" na posse, entre elas Zeca Pagodinho e Tom Morello, segundo a Agência Brasil e a Reuters."
+  },
+  {
+   "d": "20 de dezembro de 2026",
+   "t": "Em live, Lula anuncia Audo Faleiro para o Itamaraty, no lugar de Mauro Vieira, e mantém Esther Dweck, Luiz Marinho e Margareth Menezes, segundo a Agência Brasil."
   },
   {
    "d": "5 e 6 de janeiro de 2027",
@@ -316,6 +316,14 @@
   {
    "t": "Reuters, via Forth",
    "u": "https://www.forth.news/articles/Chx9VCKd4hcp3pKsbm7Mi"
+  },
+  {
+   "t": "Agência Brasil",
+   "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-audo-faleiro-no-mre-e-permanencia-de-mais-tres-ministros"
+  },
+  {
+   "t": "GP1",
+   "u": "https://www.gp1.com.br/politica/noticia/2026/12/20/lula-confirma-mais-quatro-ministros-para-o-proximo-mandato-638830.html"
   }
  ],
  "historia": [

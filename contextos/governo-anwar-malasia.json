@@ -1,0 +1,109 @@
+{
+ "titulo": "O governo de Anwar Ibrahim e a coalizão que o sustenta",
+ "atualizado": "21 dez 2026",
+ "selo": "Checado",
+ "frase": "Anwar Ibrahim governa a Malásia desde 2022 com um governo de unidade formado pela sua aliança, a Pakatan Harapan, e pela Barisan Nasional. Em 21 de dezembro de 2026, a Barisan Nasional anunciou a saída.",
+ "historia": [
+  "O governo de unidade da Malásia nasceu de um acordo entre a Pakatan Harapan, de Anwar Ibrahim, e a Barisan Nasional, coalizão liderada pelo partido Umno, assinado em 21 de novembro de 2022, segundo o The Vibes. O acordo exige, nos artigos 5 e 9, que as cúpulas dos partidos aprovem as nomeações para o gabinete.",
+  "O presidente da Barisan Nasional e da Umno, Ahmad Zahid Hamidi, era vice-primeiro-ministro. Em 21 de dezembro de 2026, ele anunciou que a coalizão deixava o governo e retirava todos os seus ministros e vice-ministros, segundo a Reuters, o South China Morning Post e o The Vibes. Zahid disse ter ouvido que seria substituído como vice-premiê já no dia seguinte e acusou Anwar de negociar a vaga com outro dirigente da Umno sem aval do partido; o The Vibes diz que essa versão não foi confirmada de forma independente.",
+  "A relação já vinha desgastada por acusações de corrupção e pelo recuo em reformas democráticas, segundo a Reuters. Na semana anterior, Anwar havia dito que as tentativas de derrubar o governo estavam suspensas, e a Umno negou na sexta que pretendia sair.",
+  "Sem a Barisan Nasional, Anwar fica com maioria apertada e perde os dois terços necessários para emendas constitucionais, como a que limitaria o primeiro-ministro a dois mandatos, segundo a Reuters. Ele ainda conta com 13 deputados de oposição e independentes que assinaram neste ano um acordo de apoio até o fim do mandato. A Umno defende a dissolução imediata do Parlamento, e a próxima eleição geral precisa ocorrer até fevereiro de 2028. Depois do anúncio, o ringgit caiu a 4,194 por dólar, o menor valor em mais de um ano, segundo a Reuters.",
+  "Zahid disse que a Umno tem mandato forte depois das eleições estaduais em Johor, Negeri Sembilan e Malaca e chamou de \"narrativa maliciosa\" a acusação de que o partido tenta formar um governo pela porta dos fundos, segundo o The Vibes. A saída foi anunciada três dias depois de a Umno negar que deixaria o governo, segundo o South China Morning Post. O gabinete de Anwar não respondeu de imediato, segundo a Reuters. O premiê já havia dito que uma eleição antecipada é possível se houver problemas na aliança que o sustenta, e a decisão de dissolver o Parlamento depende de pedido dele ao rei."
+ ],
+ "linha": [
+  {
+   "d": "21 de novembro de 2022",
+   "t": "Pakatan Harapan e Barisan Nasional assinam o acordo do governo de unidade, segundo o The Vibes."
+  },
+  {
+   "d": "2026",
+   "t": "13 deputados de oposição e independentes assinam acordo para apoiar Anwar até o fim do mandato, segundo a Reuters."
+  },
+  {
+   "d": "18 de dezembro de 2026",
+   "t": "A Umno diz que não planeja deixar o governo, segundo a Reuters."
+  },
+  {
+   "d": "21 de dezembro de 2026",
+   "t": "A Barisan Nasional anuncia a saída do governo e a renúncia de seus ministros, segundo a Reuters e o South China Morning Post."
+  },
+  {
+   "d": "Fevereiro de 2028",
+   "t": "Prazo final para a próxima eleição geral, segundo a Reuters."
+  }
+ ],
+ "termos": [
+  {
+   "t": "Governo de unidade",
+   "d": "Coalizão formada por blocos rivais para garantir maioria no Parlamento."
+  },
+  {
+   "t": "Barisan Nasional",
+   "d": "Coalizão liderada pela Umno, partido que governou a Malásia por décadas."
+  },
+  {
+   "t": "Pakatan Harapan",
+   "d": "Aliança de Anwar Ibrahim, base do atual governo."
+  },
+  {
+   "t": "Maioria de dois terços",
+   "d": "Apoio necessário no Parlamento para aprovar emendas à Constituição da Malásia."
+  },
+  {
+   "t": "Ringgit",
+   "d": "A moeda da Malásia."
+  },
+  {
+   "t": "Dissolução do Parlamento",
+   "d": "Fim antecipado da legislatura, que leva a uma nova eleição geral."
+  }
+ ],
+ "quem": [
+  {
+   "b": "Anwar Ibrahim",
+   "t": "Primeiro-ministro da Malásia desde 2022."
+  },
+  {
+   "b": "Ahmad Zahid Hamidi",
+   "t": "Presidente da Barisan Nasional e da Umno e vice-primeiro-ministro até a saída da coalizão."
+  },
+  {
+   "b": "Umno",
+   "t": "Partido que lidera a Barisan Nasional, presidido por Zahid."
+  },
+  {
+   "b": "O rei",
+   "t": "Nomeia o vice-primeiro-ministro por indicação do premiê e pode dissolver o Parlamento a pedido dele."
+  }
+ ],
+ "disputa": [
+  {
+   "b": "Barisan Nasional",
+   "t": "Diz que Anwar violou o acordo ao negociar o cargo de vice sem aval do partido e defende novas eleições, segundo o The Vibes e a Reuters."
+  },
+  {
+   "b": "Governo",
+   "t": "O gabinete de Anwar não respondeu de imediato, segundo a Reuters; o premiê já disse que uma eleição antecipada é possível se a aliança tiver problemas."
+  }
+ ],
+ "observar": [
+  "Se Anwar pede a dissolução do Parlamento.",
+  "Quem assume os ministérios da Barisan Nasional.",
+  "Se o apoio dos 13 deputados se mantém.",
+  "A reação do mercado e do ringgit nos próximos dias."
+ ],
+ "fontes": [
+  {
+   "t": "Spokesman-Review, com Reuters",
+   "u": "https://www.spokesman.com/stories/2026/dec/20/malaysias-barisan-nasional-coalition-withdraws-sup/"
+  },
+  {
+   "t": "South China Morning Post",
+   "u": "https://www.scmp.com/week-asia/politics/article/3378790/malaysias-barisan-nasional-quits-pm-anwars-government"
+  },
+  {
+   "t": "The Vibes",
+   "u": "https://www.thevibes.com/articles/news/131005/bn-pulls-out-of-unity-government-zahid-says-all-party-ministers-to-resign"
+  }
+ ]
+}

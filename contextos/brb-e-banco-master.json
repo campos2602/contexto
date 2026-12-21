@@ -1,6 +1,6 @@
 {
  "titulo": "O BRB e o caso Banco Master",
- "atualizado": "29 nov 2026",
+ "atualizado": "21 dez 2026",
  "selo": "Checado",
  "frase": "O BRB, banco controlado pelo governo do Distrito Federal, injetou R$ 16,7 bilhões no Banco Master, de Daniel Vorcaro, segundo a Polícia Federal. O caso levou à prisão do ex-presidente do BRB, a um pedido de socorro ao STF e à suspensão do registro do banco na CVM.",
  "historia": [
@@ -10,10 +10,6 @@
   "Enquanto isso, o banco deixou de publicar balanços. O último foi o do primeiro semestre de 2025, divulgado em agosto daquele ano; o de 2025 inteiro, previsto para março de 2026, não saiu. Em 23 de novembro de 2026, a CVM suspendeu o registro de companhia aberta do BRB, e as ações deixaram de ser negociadas até a regularização. Na sexta anterior, os papéis valiam R$ 1,89 e R$ 1,95, com queda de quase 75% em um ano, segundo a Agência Brasil. Em 28 de novembro, a PF voltou a prender Augusto Lima, ex-sócio de Vorcaro, na 11ª fase da Operação Compliance Zero, por ordem do presidente do STF, Edson Fachin. A PF suspeita que ele continuou operando o cartão Credcesta, mesmo proibido pela Justiça, segundo a Gazeta do Povo."
  ],
  "linha": [
-  {
-   "d": "Março de 2025",
-   "t": "O BRB anuncia a intenção de comprar 49% das ações ordinárias e 100% das preferenciais do Banco Master, segundo a Agência Brasil."
-  },
   {
    "d": "Agosto de 2025",
    "t": "O BRB publica o balanço do primeiro semestre de 2025, o último divulgado até novembro de 2026."
@@ -37,6 +33,14 @@
   {
    "d": "28 de novembro de 2026",
    "t": "A PF volta a prender Augusto Lima, ex-sócio de Vorcaro, por ordem de Fachin, por descumprir medidas judiciais, segundo a Gazeta do Povo e o ND Mais."
+  },
+  {
+   "d": "18 de dezembro de 2026",
+   "t": "Luiz Fux homologa no STF acordo entre União e Distrito Federal, com linha de R$ 3 bilhões da Caixa e nova estatal para assumir obrigações do BRB, segundo a Band e o Jornal do Brasil."
+  },
+  {
+   "d": "20 de dezembro de 2026",
+   "t": "O governo edita a medida provisória 1.408, que põe o acordo em prática, segundo a Agência Brasil e o SBT News."
   }
  ],
  "termos": [
@@ -102,9 +106,9 @@
   }
  ],
  "observar": [
-  "Quando o BRB publica o balanço de 2025 e pede a volta do registro.",
-  "Se o STF autoriza o empréstimo de R$ 6,6 bilhões do FGC.",
-  "As próximas fases da Operação Compliance Zero e a situação de Augusto Lima."
+  "A adesão dos tribunais de Justiça ao acordo.",
+  "A votação da medida provisória 1.408 no Congresso.",
+  "As investigações da PF sobre os negócios do BRB com o Master."
  ],
  "fontes": [
   {
@@ -130,6 +134,22 @@
   {
    "t": "Reuters, via Forth: prisão de ex-presidente do Master",
    "u": "https://www.forth.news/articles/ChWKpGHquhqJjsXSo6RdW"
+  },
+  {
+   "t": "Agência Brasil",
+   "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-federal-edita-medida-provisoria-para-proteger-depositos-no-brb"
+  },
+  {
+   "t": "SBT News",
+   "u": "https://sbtnews.sbt.com.br/colunas/coluna-da-basilia/lula-assina-mp-apos-acordo-para-salvar-brb"
+  },
+  {
+   "t": "Band",
+   "u": "https://www.band.com.br/politica/r-3-bi-com-a-caixa-e-blindagem-da-uniao-entenda-acordo-para-salvar-brb"
+  },
+  {
+   "t": "Jornal do Brasil, com Agência Estado",
+   "u": "https://www.jb.com.br/economia/2026/12/1061901-fux-homologa-acordo-para-reestruturar-o-brb-apos-rombo-bilionario.html"
   }
  ]
 }

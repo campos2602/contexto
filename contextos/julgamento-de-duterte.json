@@ -1,6 +1,6 @@
 {
  "titulo": "O julgamento de Rodrigo Duterte em Haia",
- "atualizado": "18 dez 2026",
+ "atualizado": "21 dez 2026",
  "selo": "Checado",
  "frase": "O ex-presidente das Filipinas Rodrigo Duterte é julgado no Tribunal Penal Internacional por crimes contra a humanidade ligados às mortes da sua campanha contra as drogas, entre 2013 e 2018.",
  "historia": [
@@ -38,6 +38,10 @@
   {
    "d": "17 de dezembro de 2026",
    "t": "O Senado filipino condena a vice-presidente Sara Duterte, filha de Rodrigo, por 15 a 4 e a afasta do cargo, segundo o Philstar e a Reuters."
+  },
+  {
+   "d": "21 de dezembro de 2026",
+   "t": "Marcos indica o senador Vicente \"Tito\" Sotto III para a vice-presidência deixada por Sara Duterte; Câmara e Senado precisam confirmar, segundo a PNA e a GMA."
   }
  ],
  "termos": [
@@ -128,6 +132,18 @@
   {
    "t": "Reuters, via Forth",
    "u": "https://www.forth.news/articles/Ci8fY4d8mfE2pfNcVJzAP"
+  },
+  {
+   "t": "PNA",
+   "u": "https://www.pna.gov.ph/article/marcos-nominates-sotto-as-next-vice-president"
+  },
+  {
+   "t": "GMA News",
+   "u": "https://www.gmanetwork.com/news/topstories/nation/1013259/tito-sotto-nominated-by-marcos-as-ph-s-next-vice-president/story/"
+  },
+  {
+   "t": "Arab News, com AP",
+   "u": "https://www.arabnews.com/world/philippine-president-names-senator-ally-to-replace-ousted-vice-president-3017228"
   }
  ]
 }

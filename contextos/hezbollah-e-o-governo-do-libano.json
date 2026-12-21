@@ -1,0 +1,105 @@
+{
+ "titulo": "Hezbollah e o governo do Líbano: a disputa pelas armas",
+ "atualizado": "21 dez 2026",
+ "selo": "Checado",
+ "frase": "Em março de 2026, o governo do Líbano tornou crime as atividades militares do Hezbollah e mandou o grupo entregar as armas. O Hezbollah recusou e, em dezembro, passou a fazer grandes protestos contra o governo.",
+ "historia": [
+  "O Hezbollah é um grupo político e armado xiita do Líbano. Em março de 2026, o governo do primeiro-ministro Nawaf Salam tornou crime as atividades militares do grupo e ordenou a entrega das armas, o que o Hezbollah recusou, segundo o The National. Um acordo mediado pelos EUA prevê o desarmamento do grupo e a retirada de tropas de Israel do país, mas as negociações estão quase paradas.",
+  "No fim de novembro, o governo mandou ao Conselho Judicial, a mais alta corte para crimes contra a segurança do Estado, um caso de contrabando de explosivos que, segundo a ABC, seriam usados contra tropas israelenses. O Hezbollah pediu a devolução do material e a libertação dos suspeitos e começou uma série de protestos, segundo a Al Jazeera. Manifestantes bloquearam estradas, entre elas a do aeroporto, e mais de 150 militares e agentes de segurança foram feridos.",
+  "Em 20 de dezembro, o grupo fez o maior ato até então, perto da sede do governo em Beirute. Uma fonte de segurança estimou 200 mil pessoas. Depois do ato, tiros no bairro de Cola mataram uma ou duas pessoas, conforme o veículo, e feriram outras; o Exército disse ter prendido o atirador.",
+  "O líder do Hezbollah, Naim Qassem, disse que não há limites para a campanha e pediu a expulsão do embaixador dos EUA. O presidente Joseph Aoun respondeu que só o Estado decide sobre guerra e paz, e Salam disse que não vai rever as decisões, segundo a Al Jazeera.",
+  "Depois dos tiros, Salam pediu \"a punição mais dura\" aos responsáveis, \"porque ninguém está acima da lei\", e mandou o procurador-geral acelerar a investigação, segundo o The National e a Al Jazeera. O Ministério da Defesa pediu calma e disse que o Exército vai agir contra quem ameaçar a paz civil. Os números variam: o The National fala em dois mortos e 11 feridos, citando a TV LBC; a Al Jazeera, em um morto e 23 feridos, citando a Cruz Vermelha; a ABC, com AP e Reuters, em dois mortos. Qassem disse que os protestos vão continuar pacíficos, mas que \"algumas ações serão anunciadas, outras virão como surpresa\", segundo o The National. Ele também acusou Aoun de violar a Constituição, segundo o mesmo jornal."
+ ],
+ "linha": [
+  {
+   "d": "Março de 2026",
+   "t": "O governo proíbe as atividades militares do Hezbollah e manda o grupo entregar as armas, segundo o The National."
+  },
+  {
+   "d": "Fim de novembro de 2026",
+   "t": "O caso de contrabando de explosivos vai ao Conselho Judicial, e o Hezbollah começa protestos, segundo o The National e a ABC."
+  },
+  {
+   "d": "Dezembro de 2026",
+   "t": "Protestos bloqueiam estradas, entre elas a do aeroporto, e deixam mais de 150 militares e agentes de segurança feridos, segundo a Al Jazeera."
+  },
+  {
+   "d": "20 de dezembro de 2026",
+   "t": "Maior ato do Hezbollah contra o governo em Beirute; tiros depois do protesto deixam mortos e feridos, segundo o The National, a Al Jazeera e a ABC."
+  }
+ ],
+ "termos": [
+  {
+   "t": "Hezbollah",
+   "d": "Partido e milícia xiita libanesa, aliada do Irã."
+  },
+  {
+   "t": "Conselho Judicial",
+   "d": "Tribunal libanês que julga crimes graves contra a segurança do Estado."
+  },
+  {
+   "t": "Desarmamento",
+   "d": "Entrega das armas de grupos que não fazem parte das forças oficiais do Estado."
+  },
+  {
+   "t": "Referendo",
+   "d": "Consulta direta à população sobre uma questão; Salam desafiou o Hezbollah a pedir um sobre a proibição de março."
+  }
+ ],
+ "quem": [
+  {
+   "b": "Joseph Aoun",
+   "t": "Presidente do Líbano."
+  },
+  {
+   "b": "Nawaf Salam",
+   "t": "Primeiro-ministro do Líbano."
+  },
+  {
+   "b": "Naim Qassem",
+   "t": "Secretário-geral do Hezbollah."
+  },
+  {
+   "b": "Cruz Vermelha Libanesa",
+   "t": "Fonte dos números de feridos citados pela Al Jazeera."
+  },
+  {
+   "b": "Michel Issa",
+   "t": "Embaixador dos EUA no Líbano, cuja expulsão o Hezbollah pede."
+  }
+ ],
+ "disputa": [
+  {
+   "b": "Governo",
+   "t": "Diz que o Estado deve ter o monopólio das armas e que não vai recuar da proibição, e desafia o Hezbollah a pedir um referendo, segundo a Al Jazeera e a ABC."
+  },
+  {
+   "b": "Exército",
+   "t": "Diz que vai agir contra quem ameaçar a paz civil, segundo o Ministério da Defesa, citado pela Al Jazeera."
+  },
+  {
+   "b": "Hezbollah",
+   "t": "Acusa o presidente de violar a Constituição e de ceder a pressões dos EUA e de Israel, e promete novas ações, segundo o The National."
+  }
+ ],
+ "observar": [
+  "A investigação sobre os tiros de 20 de dezembro e a identidade do atirador.",
+  "Se o Exército age para conter os bloqueios de estradas.",
+  "As novas ações prometidas pelo Hezbollah.",
+  "As negociações sobre desarmamento e a retirada de Israel."
+ ],
+ "fontes": [
+  {
+   "t": "The National",
+   "u": "https://www.thenationalnews.com/news/mena/2026/12/20/two-killed-as-gunmen-open-fire-on-hezbollah-supporters-after-mass-beirut-rally/"
+  },
+  {
+   "t": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies"
+  },
+  {
+   "t": "ABC, com AP e Reuters",
+   "u": "https://www.abc.net.au/news/2026-12-20/anti-government-hezbollah-rallies-erupt-beirut-lebanon/107522090"
+  }
+ ]
+}

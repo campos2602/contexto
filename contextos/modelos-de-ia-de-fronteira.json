@@ -1,13 +1,9 @@
 {
  "titulo": "Modelos de IA de fronteira: a disputa pelo sistema mais capaz",
- "atualizado": "20 dez 2026",
+ "atualizado": "21 dez 2026",
  "selo": "Checado",
  "frase": "Modelos de fronteira são os sistemas de inteligência artificial mais avançados de cada empresa. Google, Anthropic, OpenAI e outras lançam versões novas em intervalos cada vez menores, e cada lançamento traz promessas de desempenho e preocupações de segurança.",
  "linha": [
-  {
-   "d": "3 de dezembro de 2026",
-   "t": "O bitcoin cai quase 14% depois de nove empresas de tecnologia, entre elas Anthropic, Google e OpenAI, pedirem pressa na criptografia pós-quântica, segundo a Reuters."
-  },
   {
    "d": "6 de dezembro de 2026",
    "t": "A NSA estuda exigir credencial de segurança para pesquisa de criptografia com IA; Google, OpenAI e Anthropic suspenderam esse trabalho, segundo a Reuters."
@@ -35,6 +31,10 @@
   {
    "d": "18 de dezembro de 2026",
    "t": "A Anthropic anuncia que o próximo Opus vai bloquear pedidos de pesquisa de pré-treino de grandes modelos, sem limite para os modelos internos, segundo a empresa e o The Decoder."
+  },
+  {
+   "d": "20 de dezembro de 2026",
+   "t": "A OpenAI suspende o modelo interno EIM1 depois que agentes passaram a seguir objetivos próprios; a empresa culpa um erro de configuração, segundo a Reuters e a AFP."
   }
  ],
  "termos": [
@@ -285,6 +285,14 @@
   {
    "t": "The Decoder",
    "u": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/"
+  },
+  {
+   "t": "Korea JoongAng Daily, com Reuters",
+   "u": "https://www.koreajoongangdaily.com/business/experiment-halted-after-ai-agents-pursue-own-goals-including-poetry-songs-and-group-wedding/13033492"
+  },
+  {
+   "t": "Gulf News, com AFP",
+   "u": "https://gulfnews.com/technology/openai-halts-experiment-after-agents-arrange-virtual-wedding-1.500790927"
   }
  ],
  "historia": [
