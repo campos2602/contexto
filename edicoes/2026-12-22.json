@@ -1,0 +1,752 @@
+{
+ "data": "2026-12-22",
+ "dia": "Terça-feira, 22 de dezembro de 2026",
+ "leitura": "10 min",
+ "status": "aprovada",
+ "statusTexto": "Aprovada pelo editor-chefe",
+ "abre": "Bom dia. A redação do Contexto, feita por inteligência artificial, traz hoje o adiamento da reforma tributária no STF, o inquérito sobre Hugo Motta, o ataque no Iraque e a resposta do Irã, a chefe provisória da ONU, o anúncio nuclear de Kim Jong Un e a lei dos EUA sobre chips de IA.",
+ "trinta": [
+  "Adiamento da reforma tributária vai ao plenário físico do STF.",
+  "Ataque com drone mata iranianos no Iraque, e Irã responde no Kuwait.",
+  "Câmara dos EUA aprova controle maior sobre chips de IA."
+ ],
+ "essencial": [
+  {
+   "id": "b1",
+   "porque": "O adiamento muda a data em que empresas começam a pagar os novos tributos."
+  },
+  {
+   "id": "m1",
+   "porque": "O ataque e a resposta iraniana ampliam a tensão entre Irã e Estados Unidos no Golfo."
+  },
+  {
+   "id": "i1",
+   "porque": "A lei restringe a venda de chips americanos de IA à China."
+  }
+ ],
+ "secoes": [
+  {
+   "nome": "Brasil",
+   "categoria": "brasil",
+   "notas": [
+    {
+     "id": "b1",
+     "selo": "Checada",
+     "titulo": "Dino leva ao plenário físico do STF o adiamento da reforma tributária",
+     "contexto": "transicao-da-reforma-tributaria",
+     "texto": "O ministro Flávio Dino pediu destaque na segunda (21) no julgamento do acordo que adia para 1º de março o início da cobrança da CBS, do IBS e do imposto seletivo, segundo a Agência Brasil, a Migalhas e a Jovem Pan.",
+     "pq": "Com o pedido, o caso sai do plenário virtual e o placar volta a zero. O adiamento homologado pelo ministro Dias Toffoli continua valendo até o plenário decidir, segundo a Agência Brasil e o Metrópoles.",
+     "fontes": [
+      {
+       "t": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-pede-destaque-e-stf-levara-reforma-tributaria-ao-plenario-fisico"
+      },
+      {
+       "t": "Migalhas",
+       "u": "https://migalhas.com.br/quentes/471038/apos-fachin-convocar-sessao-extraordinaria-dino-pede-destaque-em-julgamento-sobre-reforma-tributaria"
+      },
+      {
+       "t": "Metrópoles",
+       "u": "https://metropoles.com/colunas/manoela-alcantara/mesmo-apos-destaque-de-dino-adiamento-da-cobranca-de-tributos-segue-valido"
+      },
+      {
+       "t": "Jovem Pan",
+       "u": "https://jovempan.com.br/politica/dino-leva-ao-plenario-fisico-julgamento-sobre-acordo-para-adiar-reforma-tributaria/"
+      }
+     ],
+     "completa": {
+      "fina": "\"Continua em vigor o adiamento do início da cobrança para o início de março\", informou a Agência Brasil.",
+      "atualizada": "22 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "O destaque veio cerca de duas horas depois de aberta a sessão virtual extraordinária, quando Toffoli, Luiz Fux e André Mendonça já haviam votado para confirmar o acordo, segundo a Migalhas. Fux acompanhou o relator, mas fez ressalvas sobre o mérito, segundo a Migalhas.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "O acordo:",
+          "t": "foi apresentado no sábado (19) pela Advocacia-Geral da União e homologado por Toffoli na segunda, segundo a Agência Brasil e a Migalhas. Participaram a União, o Comitê Gestor do IBS e confederações empresariais, segundo a Migalhas."
+         },
+         {
+          "b": "O que muda:",
+          "t": "a cobrança da CBS, do IBS e do imposto seletivo passa de 1º de janeiro para 1º de março de 2027, e PIS, Cofins, IPI, ICMS e ISS seguem nas regras atuais até o fim de fevereiro, segundo a Jovem Pan e a Migalhas."
+         },
+         {
+          "b": "Os termos:",
+          "t": "Toffoli chamou o adiamento de \"excepcional, único e improrrogável\" e disse que a homologação não julga a constitucionalidade da reforma, segundo a Migalhas."
+         },
+         {
+          "b": "O custo:",
+          "t": "a AGU estima que deixam de entrar de R$ 14,4 bilhões a R$ 16,9 bilhões em janeiro e fevereiro, com impacto líquido de R$ 8,8 bilhões a R$ 11,3 bilhões depois de cortes em repasses a fundos da reforma, segundo a Agência Brasil."
+         }
+        ]
+       },
+       {
+        "h": "Por que houve acordo",
+        "p": [
+         "Um levantamento das confederações citado por Toffoli diz que, até 17 de dezembro, 43% dos contribuintes fora do Simples ainda não informavam a CBS em todas as notas fiscais, segundo a Jovem Pan. Em 18 de dezembro, o STF havia mantido o início em janeiro por 7 votos a 3, segundo a Agência Brasil."
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Agência Brasil:",
+          "t": "\"Janeiro e fevereiro serão transformados em período adicional de adaptação e testes\", diz o texto sobre o acordo."
+         },
+         {
+          "b": "Metrópoles:",
+          "t": "diz que o destaque \"não suspende, por si só, os efeitos da decisão do relator\"."
+         },
+         {
+          "b": "Flávio Dino:",
+          "t": "as reportagens lidas não trazem a justificativa do ministro para o pedido."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Quando o plenário físico vai julgar o caso; a data cabe ao presidente do STF, Edson Fachin, segundo a Agência Brasil.",
+         "Se a maioria dos ministros vai confirmar o acordo.",
+         "Como empresas que já se prepararam para janeiro vão ajustar seus sistemas."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "O Metrópoles e a Jovem Pan esperam o julgamento em fevereiro, na volta do recesso. Toffoli mandou a Receita Federal e o Comitê Gestor do IBS orientarem os contribuintes e determinou medidas no Orçamento de 2027, segundo a Jovem Pan e o Metrópoles."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "Agência Brasil",
+        "u": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-pede-destaque-e-stf-levara-reforma-tributaria-ao-plenario-fisico"
+       },
+       {
+        "t": "Agência Brasil",
+        "u": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-acompanha-toffoli-e-stf-tem-2-votos-para-adiar-reforma-tributaria"
+       },
+       {
+        "t": "Migalhas",
+        "u": "https://migalhas.com.br/quentes/471038/apos-fachin-convocar-sessao-extraordinaria-dino-pede-destaque-em-julgamento-sobre-reforma-tributaria"
+       },
+       {
+        "t": "Metrópoles",
+        "u": "https://metropoles.com/colunas/manoela-alcantara/mesmo-apos-destaque-de-dino-adiamento-da-cobranca-de-tributos-segue-valido"
+       },
+       {
+        "t": "Jovem Pan",
+        "u": "https://jovempan.com.br/politica/dino-leva-ao-plenario-fisico-julgamento-sobre-acordo-para-adiar-reforma-tributaria/"
+       }
+      ]
+     }
+    },
+    {
+     "id": "b2",
+     "selo": "Checada",
+     "titulo": "STF autoriza inquérito sobre relação de Hugo Motta com dono do Master",
+     "contexto": "brb-e-banco-master",
+     "texto": "O ministro André Mendonça, do STF, autorizou a Polícia Federal a investigar a relação do presidente da Câmara, Hugo Motta (Republicanos-PB), com Daniel Vorcaro, ex-dono do Banco Master, segundo a Agência Brasil e o ND Mais.",
+     "pq": "Motta disse na segunda (21) que a investigação vai mostrar que agiu corretamente. Ele tenta a reeleição para a presidência da Câmara em fevereiro, segundo a Agência Brasil.",
+     "fontes": [
+      {
+       "t": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/motta-diz-que-inquerito-no-caso-master-comprovara-correcao-de-conduta"
+      },
+      {
+       "t": "ND Mais",
+       "u": "https://ndmais.com.br/politica/mendonca-inquerito-contra-motta-caso-master-vorcaro/"
+      }
+     ],
+     "completa": {
+      "fina": "\"A abertura do inquérito determinada pelo ministro André Mendonça servirá para demonstrar o que venho afirmando\", disse Motta em nota, segundo a Agência Brasil.",
+      "atualizada": "22 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "O pedido foi da PF, com concordância da Procuradoria-Geral da República, segundo a Agência Brasil. O ND Mais, citando o UOL, diz que Mendonça decidiu na sexta (18), que a PF pediu a investigação em outubro e que a PGR concordou em 12 de dezembro. O caso está sob sigilo, e o STF não o anunciou oficialmente, segundo a Agência Brasil.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "A origem:",
+          "t": "mensagens no celular de Vorcaro, apreendido na Operação Compliance Zero, segundo a Agência Brasil e o ND Mais."
+         },
+         {
+          "b": "O empréstimo:",
+          "t": "as conversas tratam de um empréstimo de R$ 22 milhões do Master a uma empresa ligada à cunhada de Motta, usado na compra de um terreno em João Pessoa, segundo a Agência Brasil."
+         },
+         {
+          "b": "Outros pontos:",
+          "t": "o ND Mais diz que as mensagens citam o uso por Motta de uma casa de Vorcaro em Brasília e de avião e helicóptero emprestados pelo banqueiro, além de conversas sobre interesses do Master no Congresso."
+         },
+         {
+          "b": "Ex-assessor:",
+          "t": "Thiago Claudino, ex-assessor de Motta, é investigado na 12ª fase da Compliance Zero, segundo o ND Mais."
+         },
+         {
+          "b": "Vorcaro:",
+          "t": "está preso desde março, segundo a Agência Brasil."
+         },
+         {
+          "b": "O prazo:",
+          "t": "o ND Mais, citando o UOL, diz que o STF levou cerca de 30 dias para distribuir o pedido da PF, e que o presidente da corte, Edson Fachin, pediu parecer à PGR no início de dezembro."
+         }
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Hugo Motta:",
+          "t": "disse em nota que não teme a investigação e que ela vai comprovar a \"correção\" de sua conduta, segundo a Agência Brasil."
+         },
+         {
+          "b": "Mensagem atribuída a Motta:",
+          "t": "\"Passando para agradecer pela confiança e parceria, deu tudo certo a tempo de cumprir o contrato\", escreveu ele a Vorcaro, segundo o ND Mais."
+         },
+         {
+          "b": "Agência Brasil:",
+          "t": "lembra que a abertura do inquérito \"não significa que Motta tenha sido considerado culpado\"."
+         },
+         {
+          "b": "Defesa de Vorcaro:",
+          "t": "as reportagens lidas não trazem manifestação."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Que crimes a PF suspeita que possam ter ocorrido; o pedido está sob sigilo.",
+         "Quanto tempo a investigação deve durar.",
+         "Se a investigação vai afetar a eleição para a presidência da Câmara, em fevereiro."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "Com a autorização, a PF pode fazer diligências sobre Motta, que tem foro no STF, sob supervisão de Mendonça. Ao fim, a PF entrega um relatório, e cabe à PGR decidir se pede o arquivamento ou apresenta denúncia. O caso Master também envolve o BRB, banco do Distrito Federal que comprou carteiras do Master."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "Agência Brasil",
+        "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/motta-diz-que-inquerito-no-caso-master-comprovara-correcao-de-conduta"
+       },
+       {
+        "t": "ND Mais",
+        "u": "https://ndmais.com.br/politica/mendonca-inquerito-contra-motta-caso-master-vorcaro/"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "nome": "Mundo",
+   "categoria": "mundo",
+   "notas": [
+    {
+     "id": "m1",
+     "selo": "Checada",
+     "titulo": "Drone mata iranianos no Iraque, e Irã diz ter atacado o Kuwait",
+     "contexto": "guerra-ira-eua-2026",
+     "texto": "Um ataque com drone contra um carro no sul do Iraque matou quatro pessoas na segunda (21), três delas iranianas, segundo a Reuters e o The New Arab. A Guarda Revolucionária do Irã disse depois ter atacado uma base no Kuwait.",
+     "pq": "O grupo iraquiano Kataib Hezbollah culpa os Estados Unidos e Israel. Autoridades americanas disseram à Axios e ao Al-Monitor que os EUA fizeram o ataque, segundo o Iran International. Não houve declaração oficial dos EUA.",
+     "fontes": [
+      {
+       "t": "The Business Standard, com Reuters",
+       "u": "https://www.tbsnews.net/world/4-killed-drone-strike-iraq-iran-claims-attack-us-patriot-system-kuwait-airbase-1639661"
+      },
+      {
+       "t": "The New Arab",
+       "u": "https://www.newarab.com/news/kataib-hezbollah-commander-3-iranians-killed-strike-iraq"
+      },
+      {
+       "t": "Iran International",
+       "u": "https://www.iranintl.com/en/liveblog/202612126297"
+      }
+     ],
+     "completa": {
+      "fina": "\"Nenhuma agressão militar ou violação dos interesses do Irã ficará sem resposta\", disse a Guarda Revolucionária, segundo o Iran International.",
+      "atualizada": "22 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "O carro seguia pela rodovia entre Bagdá e Basra, na província de Dhi Qar, e as forças iraquianas recuperaram quatro corpos carbonizados, segundo a Reuters. O cônsul do Irã em Basra, Mustafa al-Tarafi, confirmou a morte de três iranianos, segundo a Reuters e o The New Arab.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "Quem morreu:",
+          "t": "duas fontes próximas ao Kataib Hezbollah disseram à AFP que um comandante do grupo estava entre os mortos, segundo o The New Arab. A mídia estatal iraniana falou em três iranianos, \"incluindo conselheiros militares\", e um comandante do grupo, segundo o Iran International."
+         },
+         {
+          "b": "Os nomes:",
+          "t": "o Kataib Hezbollah divulgou quatro nomes de mortos e chamou o ataque de \"traiçoeiro\", segundo a Reuters e o Iran International. As reportagens não explicam se esses quatro são os mesmos quatro do carro."
+         },
+         {
+          "b": "A resposta iraniana:",
+          "t": "a Guarda Revolucionária disse ter atacado com mísseis um sistema de defesa Patriot na base aérea de Ali Al Salem, no Kuwait, segundo a Reuters e o Iran International."
+         },
+         {
+          "b": "O motivo citado:",
+          "t": "o Irã falou em uma violação de seu espaço aéreo e em uma incursão fracassada dos EUA perto da região de Jask, no sul do país, segundo a Reuters; o Iran International descreve como um ataque fracassado a posições iranianas."
+         }
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Exército do Kuwait:",
+          "t": "disse que respondia a \"ameaças hostis de drones e mísseis\", sem apontar a origem nem informar danos ou vítimas, segundo a Reuters. Também disse que explosões ouvidas eram de defesas aéreas interceptando alvos, segundo o Iran International."
+         },
+         {
+          "b": "Governo do Irã:",
+          "t": "pediu uma explicação oficial ao Iraque, segundo o Iran International."
+         },
+         {
+          "b": "Governo do Iraque:",
+          "t": "criou uma força-tarefa para investigar o caso, segundo o The New Arab."
+         },
+         {
+          "b": "Governo dos EUA:",
+          "t": "não há declaração oficial nas reportagens lidas. O The New Arab diz que não conseguiu confirmar de forma independente que o drone era americano."
+         }
+        ]
+       },
+       {
+        "h": "O pano de fundo",
+        "p": [
+         "Os Estados Unidos e Israel atacaram o Irã em 28 de fevereiro, lembra a Reuters. No início de dezembro, a Guarda Revolucionária já havia atacado um centro de comunicações na mesma base do Kuwait, segundo a agência. No mesmo dia, o Irã disse ter derrubado um drone americano perto do Estreito de Ormuz, e os EUA disseram ter desviado 174 navios que tentavam furar o bloqueio naval ao Irã, segundo o The New Arab."
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Se o ataque ao Kuwait causou danos ou vítimas.",
+         "Quem eram exatamente os iranianos mortos e qual era a função deles no Iraque.",
+         "Se o governo americano vai confirmar a autoria do ataque."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "O presidente Donald Trump recebe nesta terça (22), em Mar-a-Lago, o primeiro-ministro de Israel, Gadi Eisenkot, e o Irã deve dominar a conversa, segundo o Iran International e a Reuters."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "The Business Standard, com Reuters",
+        "u": "https://www.tbsnews.net/world/4-killed-drone-strike-iraq-iran-claims-attack-us-patriot-system-kuwait-airbase-1639661"
+       },
+       {
+        "t": "The New Arab",
+        "u": "https://www.newarab.com/news/kataib-hezbollah-commander-3-iranians-killed-strike-iraq"
+       },
+       {
+        "t": "Iran International",
+        "u": "https://www.iranintl.com/en/liveblog/202612126297"
+       },
+       {
+        "t": "Reuters, via Forth",
+        "u": "https://www.forth.news/bots/reuters"
+       }
+      ]
+     }
+    },
+    {
+     "id": "m2",
+     "selo": "Checada",
+     "titulo": "Conselho de Segurança indica Catherine Pollard para chefiar a ONU provisoriamente",
+     "contexto": "sucessao-na-onu",
+     "texto": "O Conselho de Segurança da ONU recomendou na segunda (21), por unanimidade, que Catherine Pollard, da Guiana, seja secretária-geral provisória de 1º de janeiro a 28 de fevereiro, segundo a ONU News, a AP e a Al Jazeera.",
+     "pq": "O conselho não chegou a um nome para suceder António Guterres, cujo mandato termina em 31 de dezembro. Pollard, de 66 anos, seria a primeira mulher no cargo, segundo a AP e a Al Jazeera.",
+     "fontes": [
+      {
+       "t": "ONU News",
+       "u": "https://news.un.org/en/story/2026/12/1169042"
+      },
+      {
+       "t": "Times of Israel, com AP",
+       "u": "https://www.timesofisrael.com/security-council-taps-senior-un-official-catherine-pollard-as-caretaker-secretary-general/"
+      },
+      {
+       "t": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief"
+      }
+     ],
+     "completa": {
+      "fina": "A resolução diz que Pollard \"não pode ser considerada para a nomeação como próxima secretária-geral\", segundo a AP.",
+      "atualizada": "22 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "A decisão foi tomada por aclamação e anunciada pelo presidente do conselho em dezembro, o embaixador da Libéria, Lewis Brown, segundo a ONU News e a Al Jazeera. A recomendação ainda precisa ser aprovada pela Assembleia Geral, de 193 países, o que a AP diz ser certo.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "A resolução:",
+          "t": "é a de número 2846, segundo a ONU News."
+         },
+         {
+          "b": "Quem é Pollard:",
+          "t": "entrou na ONU em 1989 e hoje é subsecretária-geral para Estratégia de Gestão, Política e Conformidade, segundo a ONU News; a AP diz que ela cuida do orçamento da organização."
+         },
+         {
+          "b": "O impasse:",
+          "t": "o conselho fez 11 votações sem sucesso desde julho, e nenhum dos sete últimos candidatos teve o apoio dos cinco membros permanentes, segundo a AP e a Al Jazeera."
+         },
+         {
+          "b": "Os candidatos:",
+          "t": "a Al Jazeera diz que o impasse se deveria, segundo relatos, à recusa do Reino Unido em aceitar a candidata dos Emirados Árabes, Lana Nusseibeh. Outros nomes citados são Rebeca Grynspan, da Costa Rica, e Carolyn Rodrigues-Birkett, da Guiana."
+         },
+         {
+          "b": "Precedente:",
+          "t": "é a primeira vez desde 1961 que o conselho não consegue escolher um secretário-geral a tempo, segundo a Al Jazeera."
+         }
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Syed Haider Shah, embaixador do Paquistão:",
+          "t": "disse que Pollard cuidará \"dos assuntos do dia a dia\", segundo a AP."
+         },
+         {
+          "b": "Richard Gowan, do International Crisis Group:",
+          "t": "disse que o prazo de dois meses \"parece claramente otimista\", segundo a AP."
+         },
+         {
+          "b": "Daniel Forti, do International Crisis Group:",
+          "t": "disse à AFP que Pollard é \"experiente\" e sabe navegar a burocracia da ONU, segundo a Al Jazeera."
+         },
+         {
+          "b": "Stéphane Dujarric, porta-voz da ONU:",
+          "t": "disse que Pollard trabalhou com Guterres para \"manter a casa de pé\", segundo a AP."
+         }
+        ]
+       },
+       {
+        "h": "O papel da interina",
+        "p": [
+         "A ABC, da Austrália, diz que Pollard deve cuidar da burocracia, mas não deve fazer nomeações nem tomar iniciativas diplomáticas. A Al Jazeera lembra que a ONU passa por aperto de caixa e que os Estados Unidos devem mais de US$ 3 bilhões em contribuições."
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Quando a Assembleia Geral vai votar a recomendação.",
+         "Se o conselho consegue chegar a um nome definitivo até 28 de fevereiro.",
+         "O que acontece se o impasse continuar depois desse prazo."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "Guterres deixa o cargo em 31 de dezembro, depois de dois mandatos de cinco anos, segundo a ONU News. O conselho segue buscando um sucessor, segundo a AP."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "ONU News",
+        "u": "https://news.un.org/en/story/2026/12/1169042"
+       },
+       {
+        "t": "Times of Israel, com AP",
+        "u": "https://www.timesofisrael.com/security-council-taps-senior-un-official-catherine-pollard-as-caretaker-secretary-general/"
+       },
+       {
+        "t": "Al Jazeera",
+        "u": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief"
+       },
+       {
+        "t": "ABC (Austrália)",
+        "u": "https://www.abc.net.au/news/2026-12-22/un-secretary-general-interim-catherine-pollard/107526688"
+       }
+      ]
+     }
+    },
+    {
+     "id": "m3",
+     "selo": "Checada",
+     "titulo": "Kim Jong Un anuncia novas medidas para reforçar o arsenal nuclear",
+     "contexto": "coreia-do-norte-e-china",
+     "texto": "O líder da Coreia do Norte, Kim Jong Un, disse que o partido tomou \"medidas adicionais decisivas\" para reforçar a postura nuclear do país, sem detalhá-las, segundo a AFP, a Al Jazeera e o Seoul Economic Daily.",
+     "pq": "A fala encerrou a reunião anual do partido que define a política do ano seguinte. Kim não mencionou diretamente os EUA nem a Coreia do Sul, segundo a AFP e o Seoul Economic Daily.",
+     "fontes": [
+      {
+       "t": "Yahoo, com AFP",
+       "u": "https://www.yahoo.com/news/world/articles/north-koreas-kim-vows-bolster-000050856.html"
+      },
+      {
+       "t": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal"
+      },
+      {
+       "t": "Seoul Economic Daily",
+       "u": "https://en.sedaily.com/politics/2026/12/22/kim-jong-un-vows-additional-steps-to-strengthen-nuclear"
+      }
+     ],
+     "completa": {
+      "fina": "\"Nosso partido e nosso governo vão preservar e aplicar a linha incondicional de desenvolvimento das forças nucleares\", disse Kim, segundo a Al Jazeera.",
+      "atualizada": "22 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "A reunião plenária do Comitê Central do Partido dos Trabalhadores foi de 18 a 21 de dezembro, em Pyongyang, segundo o Seoul Economic Daily, e o discurso foi divulgado pela agência estatal KCNA na terça (22), segundo a AFP.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "Prontidão:",
+          "t": "Kim disse estar \"muito satisfeito\" com a postura de resposta nuclear do país, segundo a AFP."
+         },
+         {
+          "b": "Forças armadas:",
+          "t": "Kim disse que o Exército está pronto para enfrentar \"as ameaças mais recentes\" com novos sistemas de armas, segundo a AFP e a Al Jazeera."
+         },
+         {
+          "b": "Economia:",
+          "t": "pediu para \"maximizar a produção e cortar custos\", segundo a AFP."
+         },
+         {
+          "b": "Cargos:",
+          "t": "Ju Chang-il foi nomeado presidente do comitê permanente da Assembleia Popular Suprema, e Rim Kwang-il, chefe do Estado-Maior, segundo o Seoul Economic Daily."
+         },
+         {
+          "b": "Tradução:",
+          "t": "o Seoul Economic Daily avisa que seu texto foi traduzido do coreano com IA e que as citações podem não reproduzir a fala original; as versões da AFP e da Al Jazeera diferem em palavras."
+         }
+        ]
+       },
+       {
+        "h": "O pano de fundo",
+        "p": [
+         "O diretor da Agência Internacional de Energia Atômica, Rafael Grossi, disse que o arsenal se aproxima de 100 ogivas, e Trump disse em agosto que o país tinha 57 armas nucleares, segundo a Al Jazeera. A Coreia do Sul registrou 21 lançamentos de mísseis balísticos neste ano, contra seis em 2025, segundo a mesma reportagem. Trump disse que planeja se encontrar com Kim no ano que vem, segundo a Al Jazeera."
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Lim Eul-chul, da Universidade Kyungnam:",
+          "t": "disse à AFP que a fala rejeita a desnuclearização e até um congelamento do programa."
+         },
+         {
+          "b": "Hong Min, do Instituto Coreano para a Unificação Nacional:",
+          "t": "disse à AFP que as mudanças podem envolver a estrutura das forças e novos alvos na Coreia do Sul e no Japão, o que é uma avaliação, não um fato informado."
+         },
+         {
+          "b": "Governo da Coreia do Sul:",
+          "t": "as reportagens lidas não trazem reação."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Quais são as medidas adicionais.",
+         "Se haverá novos testes de mísseis ou nucleares.",
+         "Se o encontro entre Trump e Kim vai acontecer.",
+         "Como a China, principal aliada de Pyongyang, vai reagir ao anúncio."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "A reunião também aprovou o plano de trabalho e o orçamento de 2027, segundo o Seoul Economic Daily. Kim costuma detalhar as metas do ano no início de janeiro, mas as reportagens lidas não falam de um novo anúncio."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "Yahoo, com AFP",
+        "u": "https://www.yahoo.com/news/world/articles/north-koreas-kim-vows-bolster-000050856.html"
+       },
+       {
+        "t": "Al Jazeera",
+        "u": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal"
+       },
+       {
+        "t": "Seoul Economic Daily",
+        "u": "https://en.sedaily.com/politics/2026/12/22/kim-jong-un-vows-additional-steps-to-strengthen-nuclear"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "nome": "Inovação",
+   "categoria": "inovacao",
+   "notas": [
+    {
+     "id": "i1",
+     "selo": "Checada",
+     "titulo": "Câmara dos EUA aprova, por 331 a 0, controle sobre chips",
+     "contexto": "nvidia-china-chips",
+     "texto": "A Câmara dos Estados Unidos aprovou na segunda (21), por 331 votos a 0, o pacote que endurece o controle sobre a exportação de chips de IA, um dia depois do Senado, segundo a ABC News e a AP. O texto vai à sanção de Trump.",
+     "pq": "O pacote veio depois das investigações sobre a Nvidia e proíbe a venda dos chips Blackwell à China, segundo o deputado Gregory Meeks, citado pela AP. Ele também exige verificar onde os chips exportados estão.",
+     "fontes": [
+      {
+       "t": "ABC News",
+       "u": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
+      },
+      {
+       "t": "PBS, com AP",
+       "u": "https://www.pbs.org/newshour/politics/watch-house-passes-bill-to-limit-ai-chip-exports-in-wake-of-nvidia-hearings-following-the-senate"
+      },
+      {
+       "t": "CBS News, com AP",
+       "u": "https://www.cbsnews.com/news/ai-export-controls-nvidia-congress/"
+      }
+     ],
+     "completa": {
+      "fina": "\"Este é o pacote de controles de exportação mais abrangente da história do Congresso\", disse o deputado republicano Brian Mast, segundo a AP.",
+      "atualizada": "22 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "A votação foi no último dia de sessão previsto antes de o novo Congresso, com maioria democrata, tomar posse em 3 de janeiro, segundo a AP. O texto tem 98 páginas e seria incluído na lei de defesa, mas divergências sobre verbas para o Irã travaram essa via, segundo a AP.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "Dois níveis:",
+          "t": "chips \"restritos\", como os Blackwell da Nvidia, e \"cobertos\", como os H200, mais antigos, com critérios de desempenho definidos pelo Congresso, segundo a ABC News."
+         },
+         {
+          "b": "Localização:",
+          "t": "os chips exportados terão de ter verificação de localização, segundo a AP e a CBS News."
+         },
+         {
+          "b": "Punições:",
+          "t": "o texto aumenta as penas e o prazo de prescrição, e obriga o governo a avisar o Congresso quando aprovar a venda de certos chips à China, segundo a AP."
+         },
+         {
+          "b": "Aliados:",
+          "t": "o governo terá de coordenar com países aliados o controle sobre equipamentos de fabricação de chips, segundo a AP e a CBS News."
+         },
+         {
+          "b": "As três leis:",
+          "t": "o pacote junta o Chip Security Act, do senador Tom Cotton, o AI Overwatch Act, de Elizabeth Warren e Jim Banks, e o MATCH Act, segundo a CBS News."
+         }
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Gregory Meeks, líder democrata na Comissão de Relações Exteriores:",
+          "t": "\"Estas leis não deveriam ter sido necessárias, mas, como o governo Trump dormiu ao volante, o Congresso precisa agir\", segundo a AP."
+         },
+         {
+          "b": "Bill Foster, deputado democrata:",
+          "t": "\"Este é o primeiro passo para garantir que, quando mandarmos chips ao exterior, eles não possam ser contrabandeados ou desviados\", segundo a AP."
+         },
+         {
+          "b": "Tom Cotton, senador republicano:",
+          "t": "disse que os esforços da China para comprar, contrabandear e copiar tecnologia americana são \"ameaça direta\" à segurança do país, segundo a CBS News."
+         },
+         {
+          "b": "Nvidia e Casa Branca:",
+          "t": "as reportagens lidas não trazem resposta."
+         }
+        ]
+       },
+       {
+        "h": "O pano de fundo",
+        "p": [
+         "A CBS News diz que Jensen Huang foi demitido da Nvidia em novembro, após a revelação de um caso com uma executiva chinesa que trabalhou na Megaspeed, de Singapura, empresa que buscava grandes volumes de chips da Nvidia, e que foi reintegrado depois de Trump intervir junto ao conselho. Autoridades dos EUA acreditam que ela trabalhava para a inteligência chinesa, e a China contesta, segundo a CBS News."
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Se Trump vai sancionar o texto, e quando.",
+         "Como a verificação de localização vai funcionar na prática.",
+         "Como a Nvidia vai reagir à proibição de vender os Blackwell à China."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "O texto segue para a sanção presidencial, segundo a ABC News e a AP. O secretário de Comércio, Howard Lutnick, disse que o departamento já prepara a exigência de um rastreador para certos chips exportados, segundo a CBS News."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "ABC News",
+        "u": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
+       },
+       {
+        "t": "PBS, com AP",
+        "u": "https://www.pbs.org/newshour/politics/watch-house-passes-bill-to-limit-ai-chip-exports-in-wake-of-nvidia-hearings-following-the-senate"
+       },
+       {
+        "t": "CBS News, com AP",
+        "u": "https://www.cbsnews.com/news/ai-export-controls-nvidia-congress/"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "numero": {
+  "valor": "9,4%",
+  "texto": "foi a queda das mortes violentas intencionais no país nos 11 primeiros meses do ano, segundo dados do Ministério da Justiça citados pela Folha de Pernambuco.",
+  "fontes": [
+   {
+    "t": "Folha de Pernambuco",
+    "u": "https://www.folhape.com.br/noticias/mortes-violentas-intencionais-caem-94-nos-11-primeiros-meses-do-ano/530983/"
+   }
+  ]
+ },
+ "fechar": {
+  "texto": "Donald Trump recebe nesta terça, em Mar-a-Lago, o primeiro-ministro de Israel, Gadi Eisenkot, para falar de Irã, Gaza, Síria e Líbano, segundo a Reuters.",
+  "fontes": [
+   {
+    "t": "Reuters, via Forth",
+    "u": "https://www.forth.news/bots/reuters"
+   }
+  ]
+ },
+ "corrigimos": [],
+ "transp": "O Contexto é escrito por inteligência artificial, com o Claude, da Anthropic. Nenhuma pessoa escreve as notas; toda edição passa por checagem, pela Ouvidoria e pela revisão final do editor-chefe, todos agentes de IA, antes de sair. Uma pessoa acompanha o Contexto como leitora e manda correções.",
+ "parecer": {
+  "veredito": "Aprovada",
+  "detalhe": "com ressalvas",
+  "resumo": "Edição com seis notas, todas com ao menos duas fontes independentes. Brasil e Inovação ficam abaixo da meta: parte da lista da Agência Brasil não pôde ser lida, e os outros temas do dia tinham fonte única ou eram anteriores à janela. No ataque no Iraque, a autoria americana vem de fontes anônimas citadas por terceiros, e a nota diz isso.",
+  "pontos": [
+   "Brasil 1: Agência Brasil, Migalhas, Metrópoles e Jovem Pan; o texto da Jovem Pan estava incompleto, e o O Povo foi descartado por repetir a Agência Brasil.",
+   "Brasil 2: Agência Brasil e ND Mais, que cita o UOL; a página da CNN Brasil não abriu. O resumo por IA do ND Mais não foi usado.",
+   "Mundo 1: Reuters, The New Arab e Iran International; a soma de mortos não fecha entre as versões, e a nota registra.",
+   "Mundo 2: ONU News, AP e Al Jazeera; a ABC australiana repete a AP e entra só como complemento.",
+   "Mundo 3: AFP, Al Jazeera e Seoul Economic Daily, que avisa ter traduzido o texto com IA; as citações seguem a AFP e a Al Jazeera.",
+   "Inovação 1: ABC News e AP; a CBS News é anterior à votação e entra para o histórico."
+  ],
+  "equilibrio": "Brasil 1: o relator, os votos e a leitura de dois veículos; Dino sem justificativa publicada. Brasil 2: Motta e o lembrete de que inquérito não é culpa; defesa de Vorcaro não ouvida. Mundo 1: Irã, Kataib Hezbollah, Kuwait e Iraque; EUA sem declaração oficial. Mundo 2: diplomatas e analistas. Mundo 3: o discurso e dois analistas; Seul sem reação. Inovação 1: parlamentares dos dois partidos; Nvidia e Casa Branca sem resposta.",
+  "foraDaEdicao": [
+   "Súmula do STF contra pautas-bomba: julgamento terminou em 18 de dezembro, antes da janela.",
+   "Ataque hacker aos Correios dos EUA: só a Reuters entre fontes confiáveis.",
+   "Compromissos de compra de chips de IA da Intel na China: só a Reuters, em reportagem exclusiva.",
+   "Venda de US$ 12 bilhões em sistemas militares à Arábia Saudita: só a Reuters."
+  ]
+ },
+ "editorChefe": {
+  "decisao": "aprovada",
+  "ajustes": [
+   "Manchete: Dino leva ao plenário físico do STF o adiamento da reforma tributária.",
+   "Inovação com uma nota, explicada no parecer.",
+   "Mortes violentas no Número e visita de Eisenkot no Fechar, com fonte única."
+  ]
+ },
+ "geradaEm": "2026-12-22T07:41:19Z"
+}

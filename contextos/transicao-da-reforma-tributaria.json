@@ -1,0 +1,127 @@
+{
+ "titulo": "A transição da reforma tributária e o adiamento no STF",
+ "atualizado": "22 dez 2026",
+ "selo": "Checado",
+ "frase": "A reforma tributária troca cinco tributos sobre o consumo por dois novos, a CBS e o IBS, e cria o imposto seletivo. A cobrança começaria em janeiro de 2027, mas um acordo homologado no STF a adiou para março.",
+ "historia": [
+  "A reforma tributária do consumo foi aprovada pelo Congresso em 2023, na Emenda Constitucional 132. Ela substitui PIS, Cofins e IPI, que são federais, o ICMS, dos estados, e o ISS, dos municípios, por dois tributos sobre valor agregado: a Contribuição sobre Bens e Serviços, a CBS, federal, e o Imposto sobre Bens e Serviços, o IBS, de estados e municípios. A emenda também criou o imposto seletivo, sobre produtos considerados prejudiciais à saúde ou ao meio ambiente, como cigarros e bebidas.",
+  "A troca é gradual. Pelo calendário que valia até dezembro de 2026, a CBS e o IBS passariam a ser cobrados em 1º de janeiro de 2027, e o imposto seletivo também começaria em 2027. Os tributos antigos seriam reduzidos aos poucos ao longo da transição. Para isso, empresas precisam adaptar seus sistemas e informar os novos tributos nas notas fiscais, e estados e municípios dependem do Comitê Gestor do IBS, que centraliza a arrecadação do novo imposto.",
+  "Confederações empresariais da agricultura, do comércio, do transporte e dos serviços foram ao STF pedir mais prazo, segundo a Agência Brasil. Em 18 de dezembro de 2026, o tribunal manteve o início em janeiro por 7 votos a 3, segundo a Agência Brasil. No dia seguinte, a Advocacia-Geral da União apresentou um acordo com o Comitê Gestor do IBS e as entidades empresariais para adiar a cobrança para 1º de março, e o ministro Dias Toffoli o homologou em 21 de dezembro, segundo a Migalhas.",
+  "Toffoli chamou o adiamento de \"excepcional, único e improrrogável\", segundo a Migalhas, e citou levantamento das confederações segundo o qual 43% dos contribuintes fora do Simples ainda não informavam a CBS em todas as notas, segundo a Jovem Pan. A AGU estima impacto líquido de R$ 8,8 bilhões a R$ 11,3 bilhões nas contas de 2027, segundo a Agência Brasil. Na mesma noite, o ministro Flávio Dino pediu destaque, e o caso foi para o plenário físico, mas o adiamento continua valendo até o julgamento, segundo a Agência Brasil e o Metrópoles."
+ ],
+ "linha": [
+  {
+   "d": "2023",
+   "t": "O Congresso aprova a Emenda Constitucional 132, que cria a CBS, o IBS e o imposto seletivo."
+  },
+  {
+   "d": "18 de dezembro de 2026",
+   "t": "O STF mantém o início da cobrança em 1º de janeiro de 2027 por 7 votos a 3, segundo a Agência Brasil."
+  },
+  {
+   "d": "19 de dezembro de 2026",
+   "t": "A AGU apresenta ao STF acordo para adiar a cobrança para março, segundo a Agência Brasil e a Migalhas."
+  },
+  {
+   "d": "21 de dezembro de 2026",
+   "t": "Toffoli homologa o acordo; Fux e Mendonça o acompanham, e Dino pede destaque, levando o caso ao plenário físico, segundo a Migalhas e a Agência Brasil."
+  },
+  {
+   "d": "1º de março de 2027",
+   "t": "Nova data para o início da cobrança da CBS, do IBS e do imposto seletivo, pelo acordo."
+  }
+ ],
+ "termos": [
+  {
+   "t": "CBS",
+   "d": "Contribuição sobre Bens e Serviços, tributo federal que substitui PIS e Cofins."
+  },
+  {
+   "t": "IBS",
+   "d": "Imposto sobre Bens e Serviços, de estados e municípios, que substitui ICMS e ISS."
+  },
+  {
+   "t": "Imposto seletivo",
+   "d": "Tributo federal sobre produtos considerados prejudiciais à saúde ou ao meio ambiente."
+  },
+  {
+   "t": "Comitê Gestor do IBS",
+   "d": "Órgão de estados e municípios que administra e distribui o IBS."
+  },
+  {
+   "t": "Homologação",
+   "d": "Ato em que o juiz valida um acordo entre as partes, sem julgar o mérito da causa."
+  },
+  {
+   "t": "Destaque",
+   "d": "Pedido de um ministro do STF que tira um caso do plenário virtual e o leva ao plenário físico, com o placar zerado."
+  },
+  {
+   "t": "Plenário virtual",
+   "d": "Sistema em que os ministros do STF votam por escrito, sem sessão presencial, dentro de um prazo."
+  }
+ ],
+ "quem": [
+  {
+   "b": "Dias Toffoli",
+   "t": "Ministro do STF e relator das ações, homologou o acordo."
+  },
+  {
+   "b": "Flávio Dino",
+   "t": "Ministro do STF, pediu o destaque que levou o caso ao plenário físico."
+  },
+  {
+   "b": "Edson Fachin",
+   "t": "Presidente do STF, convocou a sessão virtual extraordinária e define a data do julgamento presencial."
+  },
+  {
+   "b": "Advocacia-Geral da União",
+   "t": "Representa a União e apresentou o acordo ao STF."
+  },
+  {
+   "b": "Confederações empresariais",
+   "t": "Entidades da agricultura, do comércio, do transporte e dos serviços que pediram o adiamento."
+  }
+ ],
+ "disputa": [
+  {
+   "b": "A favor do adiamento",
+   "t": "As confederações dizem que muitas empresas ainda não estão prontas para os novos tributos, segundo a Jovem Pan."
+  },
+  {
+   "b": "Contra o adiamento",
+   "t": "Em 18 de dezembro, a maioria do STF manteve o calendário original, e o acordo tem custo para as contas públicas, segundo a Agência Brasil."
+  },
+  {
+   "b": "Em aberto",
+   "t": "O pedido de Dino leva o tema ao plenário físico, e as reportagens lidas não trazem a justificativa do ministro."
+  }
+ ],
+ "observar": [
+  "A data do julgamento no plenário físico do STF.",
+  "Se a maioria dos ministros confirma o acordo.",
+  "As orientações da Receita e do Comitê Gestor do IBS aos contribuintes."
+ ],
+ "fontes": [
+  {
+   "t": "Agência Brasil",
+   "u": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-pede-destaque-e-stf-levara-reforma-tributaria-ao-plenario-fisico"
+  },
+  {
+   "t": "Agência Brasil",
+   "u": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-acompanha-toffoli-e-stf-tem-2-votos-para-adiar-reforma-tributaria"
+  },
+  {
+   "t": "Migalhas",
+   "u": "https://migalhas.com.br/quentes/471038/apos-fachin-convocar-sessao-extraordinaria-dino-pede-destaque-em-julgamento-sobre-reforma-tributaria"
+  },
+  {
+   "t": "Metrópoles",
+   "u": "https://metropoles.com/colunas/manoela-alcantara/mesmo-apos-destaque-de-dino-adiamento-da-cobranca-de-tributos-segue-valido"
+  },
+  {
+   "t": "Jovem Pan",
+   "u": "https://jovempan.com.br/politica/dino-leva-ao-plenario-fisico-julgamento-sobre-acordo-para-adiar-reforma-tributaria/"
+  }
+ ]
+}

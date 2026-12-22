@@ -1,13 +1,9 @@
 {
  "titulo": "A guerra entre Estados Unidos e Irã em 2026",
- "atualizado": "6 dez 2026",
+ "atualizado": "22 dez 2026",
  "selo": "Checado",
  "frase": "Estados Unidos e Israel entraram em guerra com o Irã no fim de fevereiro de 2026. Desde então houve cessar-fogo, um acordo provisório que venceu sem renovação, bloqueio naval e ataques no Estreito de Ormuz, enquanto mediadores tentam um acordo.",
  "linha": [
-  {
-   "d": "12 de novembro de 2026",
-   "t": "Trump escreve que os EUA não precisam de acordo com o Irã e tira JD Vance das negociações. Petroleiros são atingidos em Ormuz, e o Irã diz ter destruído um radar americano no Bahrein, sem confirmação independente."
-  },
   {
    "d": "13 e 15 de novembro de 2026",
    "t": "O Irã lança drones contra o Bahrein duas vezes em três dias; no domingo, seis drones contra um radar na base de Riffa. O Bahrein diz ter interceptado os ataques."
@@ -35,6 +31,10 @@
   {
    "d": "5 de dezembro de 2026",
    "t": "O Irã diz que cinco petroleiros pegaram fogo no Estreito de Ormuz durante transferência de petróleo; a UKMTO registra quatro ataques a navios perto dos Emirados, segundo a Al Jazeera e a Anadolu."
+  },
+  {
+   "d": "21 de dezembro de 2026",
+   "t": "Ataque com drone no sul do Iraque mata quatro pessoas, três delas iranianas; a Guarda Revolucionária diz ter atacado uma base no Kuwait em resposta, segundo a Reuters e o Iran International."
   }
  ],
  "termos": [
@@ -100,9 +100,9 @@
   }
  ],
  "observar": [
-  "A resposta dos EUA às sete condições do Irã, enviadas via Catar.",
-  "A situação no Estreito de Ormuz e o preço do petróleo.",
-  "Uma decisão de Trump, prometida para depois do começo do ano."
+  "Se os EUA confirmam a autoria do ataque no Iraque.",
+  "A situação no Estreito de Ormuz e o bloqueio naval ao Irã.",
+  "O encontro de Trump com o premiê de Israel, Gadi Eisenkot, em 22 de dezembro."
  ],
  "fontes": [
   {
@@ -228,6 +228,18 @@
   {
    "t": "Anadolu, via Anews: petroleiros em Ormuz",
    "u": "https://www.anews.com.tr/world/2026/12/05/explosions-fires-reported-aboard-5-oil-tankers-in-strait-of-hormuz-iran"
+  },
+  {
+   "t": "The Business Standard, com Reuters",
+   "u": "https://www.tbsnews.net/world/4-killed-drone-strike-iraq-iran-claims-attack-us-patriot-system-kuwait-airbase-1639661"
+  },
+  {
+   "t": "The New Arab",
+   "u": "https://www.newarab.com/news/kataib-hezbollah-commander-3-iranians-killed-strike-iraq"
+  },
+  {
+   "t": "Iran International",
+   "u": "https://www.iranintl.com/en/liveblog/202612126297"
   }
  ],
  "historia": [

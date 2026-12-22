@@ -1,6 +1,6 @@
 {
  "titulo": "A Coreia do Norte e a China",
- "atualizado": "2 dez 2026",
+ "atualizado": "22 dez 2026",
  "selo": "Checado",
  "frase": "A China é o principal parceiro da Coreia do Norte. Em dezembro de 2026, Kim Jong Un fez a primeira visita de Estado de um líder norte-coreano a Pequim desde 1982.",
  "historia": [
@@ -38,6 +38,10 @@
   {
    "d": "3 de dezembro de 2026",
    "t": "Volta prevista de Kim a Pyongyang, segundo a inteligência sul-coreana."
+  },
+  {
+   "d": "21 e 22 de dezembro de 2026",
+   "t": "Na reunião de fim de ano do partido, Kim Jong Un anuncia \"medidas adicionais decisivas\" para reforçar a postura nuclear, sem detalhá-las, segundo a AFP e a Al Jazeera."
   }
  ],
  "termos": [
@@ -115,9 +119,9 @@
   }
  ],
  "observar": [
-  "O conteúdo dos acordos citados por Xi.",
-  "A cúpula entre Xi e Trump em Miami.",
-  "Se Kim aceita retomar conversas com Washington."
+  "Quais são as medidas nucleares anunciadas por Kim.",
+  "Se Kim aceita retomar conversas com Washington.",
+  "A reação da China ao anúncio."
  ],
  "fontes": [
   {
@@ -135,6 +139,18 @@
   {
    "t": "TRT World, com AFP: tarefa estratégica",
    "u": "https://www.trtworld.com/article/867d923f04df"
+  },
+  {
+   "t": "Yahoo, com AFP",
+   "u": "https://www.yahoo.com/news/world/articles/north-koreas-kim-vows-bolster-000050856.html"
+  },
+  {
+   "t": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal"
+  },
+  {
+   "t": "Seoul Economic Daily",
+   "u": "https://en.sedaily.com/politics/2026/12/22/kim-jong-un-vows-additional-steps-to-strengthen-nuclear"
   }
  ]
 }

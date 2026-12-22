@@ -1,13 +1,9 @@
 {
  "titulo": "Nvidia, China e a disputa pelos chips de inteligência artificial",
- "atualizado": "21 dez 2026",
+ "atualizado": "22 dez 2026",
  "selo": "Com ressalva",
  "frase": "Os chips da Nvidia são a base do treinamento de inteligência artificial. Desde 2022, os EUA limitam a venda dos modelos mais avançados à China, e a China, por sua vez, passou a restringir a compra de alguns deles.",
  "linha": [
-  {
-   "d": "4 de dezembro de 2026",
-   "t": "A Nvidia adia o relatório trimestral e aponta falhas de controle ligadas a relacionamentos não comunicados pela direção; as ações caem cerca de 8%, segundo a Reuters e o HNGN."
-  },
   {
    "d": "6 de dezembro de 2026",
    "t": "Senadores dos dois partidos pressionam o secretário do Comércio, Howard Lutnick; John Kennedy sugere tirar dele o controle de exportações, segundo a Reuters."
@@ -35,6 +31,10 @@
   {
    "d": "20 de dezembro de 2026",
    "t": "O Senado aprova por consentimento unânime pacote que restringe a venda de chips de IA e de máquinas de fabricação a adversários; a Câmara pode votar na segunda (21), segundo o Yahoo Finance e a Fox Business."
+  },
+  {
+   "d": "21 de dezembro de 2026",
+   "t": "A Câmara aprova o pacote por 331 votos a 0, e o texto vai à sanção de Trump, segundo a ABC News e a AP."
   }
  ],
  "termos": [
@@ -317,6 +317,14 @@
   {
    "t": "Yahoo Finance",
    "u": "https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-sends-package-to-house-162220496.html"
+  },
+  {
+   "t": "ABC News",
+   "u": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
+  },
+  {
+   "t": "PBS, com AP",
+   "u": "https://www.pbs.org/newshour/politics/watch-house-passes-bill-to-limit-ai-chip-exports-in-wake-of-nvidia-hearings-following-the-senate"
   }
  ],
  "historia": [
