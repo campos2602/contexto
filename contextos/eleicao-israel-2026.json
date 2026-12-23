@@ -1,13 +1,9 @@
 {
  "titulo": "Eleição em Israel: como se forma um governo",
- "atualizado": "20 dez 2026",
+ "atualizado": "23 dez 2026",
  "selo": "Checado",
  "frase": "Na eleição de 27 de outubro de 2026, o bloco de Benjamin Netanyahu ficou com 53 das 120 cadeiras, e a aliança de Gadi Eisenkot, com 48. Em 8 de novembro, o presidente Isaac Herzog deu a Eisenkot a primeira chance de formar governo.",
  "linha": [
-  {
-   "d": "5 de dezembro de 2026",
-   "t": "Rabinos do UTJ analisam o acordo de alistamento; Eisenkot deve anunciar governo no domingo, com ou sem o partido, segundo o Jerusalem Post e a AFP."
-  },
   {
    "d": "6 de dezembro de 2026",
    "t": "Eisenkot avisa Herzog que formou um governo de minoria, com 47 deputados e apoio de partidos árabes, sem o UTJ, segundo o Times of Israel e o ProtoThema."
@@ -35,6 +31,10 @@
   {
    "d": "19 de dezembro de 2026",
    "t": "No maior protesto desde a posse de Eisenkot, Netanyahu pede atos até a queda do governo; seis policiais ficam feridos em Tel Aviv, segundo a AP, a AFP e a Reuters."
+  },
+  {
+   "d": "22 de dezembro de 2026",
+   "t": "Eisenkot encontra Trump em Mar-a-Lago; Trump diz não ter plano imediato de atacar o Irã, e Eisenkot diz que os dois criaram uma equipe conjunta sobre o Irã, segundo a Axios e o Israel Hayom."
   }
  ],
  "termos": [
@@ -113,8 +113,8 @@
  ],
  "observar": [
   "Se o governo de minoria se sustenta sem maioria no Knesset.",
-  "O novo ato convocado por Netanyahu para o próximo sábado.",
-  "O encontro de Eisenkot com Trump na Flórida, na terça (22).",
+  "A investigação pedida por Eisenkot sobre o suposto plano de ataque de Netanyahu.",
+  "A decisão de Trump sobre o Irã em janeiro.",
   "A decisão sobre a isenção militar dos ultraortodoxos."
  ],
  "fontes": [
@@ -345,6 +345,18 @@
   {
    "t": "Al-Monitor, com Reuters",
    "u": "https://www.al-monitor.com/originals/2026/12/netanyahu-calls-toppling-eisenkots-government-tel-aviv-protests-again-turn"
+  },
+  {
+   "t": "Axios",
+   "u": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes"
+  },
+  {
+   "t": "Israel Hayom",
+   "u": "https://www.israelhayom.com/2026/12/23/eisenkot-trump-joint-strategic-team-iran-chemical-weapons"
+  },
+  {
+   "t": "IBTimes",
+   "u": "https://www.ibtimes.co.uk/trump-eisenkot-meeting-no-immediate-action-iran-1840470"
   }
  ],
  "historia": [

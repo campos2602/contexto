@@ -1,0 +1,100 @@
+{
+ "titulo": "Os incidentes com dados de chaves Pix",
+ "atualizado": "23 dez 2026",
+ "selo": "Checado",
+ "frase": "Desde 2020, o Banco Central já comunicou 27 incidentes em que dados cadastrais ligados a chaves Pix ficaram expostos. Em nenhum deles houve exposição de senhas ou saldos, segundo o BC.",
+ "historia": [
+  "O Pix, sistema de pagamentos instantâneos do Banco Central, começou a funcionar em novembro de 2020. Para receber um Pix, o cliente cadastra uma chave, como CPF, telefone, e-mail ou um código aleatório, ligada à sua conta. Quando alguém digita a chave, o sistema mostra dados como nome e banco do recebedor, para conferência antes do pagamento.",
+  "Esses dados cadastrais ficam em uma base central e são consultados pelas instituições participantes. Quando uma instituição tem falha em seus sistemas, ou quando há consultas fora do padrão, os dados podem ficar expostos. O BC passou a divulgar esses casos, mesmo quando a comunicação não é obrigatória, por \"compromisso com a transparência\", segundo a Agência Brasil.",
+  "Em 22 de dezembro de 2026, o BC informou que dados ligados a 471.843 chaves Pix de clientes da Neon ficaram expostos entre 1º de agosto e 27 de novembro, segundo a Agência Brasil e o Metrópoles. Foi o sétimo incidente do ano e o 27º desde o lançamento, segundo a Agência Brasil. Ficaram expostos nome, CPF, banco, agência, número e tipo da conta e estatísticas de fraude, mas não saldos, senhas ou extratos, segundo o BC. A Neon diz ter visto consultas incomuns, mas afirma não ter identificado vazamento.",
+  "O principal risco apontado pelo BC é o uso dos dados em fraudes por telefone ou mensagem, já que criminosos podem se passar pela instituição. Por isso, o BC orienta os clientes a ignorar contatos fora do aplicativo e do internet banking, segundo a Agência Brasil. A instituição responsável pode ser punida com multa, suspensão ou exclusão do Pix, segundo o BC.",
+  "Todos os 27 incidentes comunicados desde 2020 envolveram dados cadastrais, e nunca senhas ou saldos, segundo a Agência Brasil. Ainda assim, cada caso expõe informações que, somadas a outras bases, ajudam criminosos a montar abordagens convincentes. No caso da Neon, os dados ficaram expostos por quase quatro meses antes de o problema ser identificado, segundo as datas informadas pelo BC. A comunicação aos clientes é feita só pelos canais oficiais da instituição, e o BC não liga nem manda mensagens para clientes sobre esses casos, o que serve de alerta contra contatos falsos que usem o nome do banco central ou da instituição."
+ ],
+ "linha": [
+  {
+   "d": "Novembro de 2020",
+   "t": "O Pix começa a funcionar."
+  },
+  {
+   "d": "1º de agosto a 27 de novembro de 2026",
+   "t": "Período em que dados de chaves Pix da Neon ficaram expostos, segundo o BC, citado pela Agência Brasil."
+  },
+  {
+   "d": "22 de dezembro de 2026",
+   "t": "O BC comunica o caso, o sétimo de 2026 e o 27º desde o lançamento, segundo a Agência Brasil."
+  }
+ ],
+ "termos": [
+  {
+   "t": "Chave Pix",
+   "d": "Identificador, como CPF, telefone, e-mail ou código aleatório, ligado a uma conta para receber pagamentos."
+  },
+  {
+   "t": "Dados cadastrais",
+   "d": "Informações de identificação, como nome, CPF, banco e número da conta, que não permitem movimentar dinheiro."
+  },
+  {
+   "t": "Sigilo bancário",
+   "d": "Proteção legal de dados como saldos, extratos e movimentações."
+  },
+  {
+   "t": "Instituição de pagamento",
+   "d": "Empresa autorizada pelo BC a oferecer contas e pagamentos, sem ser um banco tradicional."
+  },
+  {
+   "t": "Engenharia social",
+   "d": "Fraude em que o criminoso usa dados reais da vítima para parecer confiável e obter senhas ou transferências."
+  },
+  {
+   "t": "Incidente de segurança",
+   "d": "Caso em que dados ficam acessíveis a quem não deveria vê-los, por falha técnica ou consulta indevida, mesmo que não se prove o uso."
+  }
+ ],
+ "quem": [
+  {
+   "b": "Banco Central",
+   "t": "Gestor do Pix, comunica os incidentes e pode punir as instituições."
+  },
+  {
+   "b": "Neon",
+   "t": "Instituição de pagamento com cerca de 27 milhões de clientes, segundo a Agência Brasil."
+  },
+  {
+   "b": "Clientes atingidos",
+   "t": "Donos das 471.843 chaves, que serão avisados pelo aplicativo da Neon."
+  },
+  {
+   "b": "Instituições participantes",
+   "t": "Bancos e instituições de pagamento que consultam a base de chaves e respondem por falhas em seus sistemas."
+  }
+ ],
+ "disputa": [
+  {
+   "b": "Banco Central",
+   "t": "Diz que houve exposição de dados por falhas pontuais nos sistemas da instituição, segundo a Agência Brasil."
+  },
+  {
+   "b": "O que vale para o cliente",
+   "t": "O BC orienta a desconfiar de ligações, SMS e e-mails sobre o caso e a seguir só os avisos do aplicativo, segundo a Agência Brasil."
+  },
+  {
+   "b": "Neon",
+   "t": "Diz que não identificou \"vazamento de dados ou exposição de dados sensíveis\", segundo a Agência Brasil."
+  }
+ ],
+ "observar": [
+  "A apuração do BC e uma eventual punição à Neon.",
+  "Relatos de fraudes com os dados expostos.",
+  "Novos incidentes comunicados pelo BC."
+ ],
+ "fontes": [
+  {
+   "t": "Agência Brasil",
+   "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-comunica-exposicao-de-dados-de-471-mil-chaves-pix"
+  },
+  {
+   "t": "Metrópoles",
+   "u": "https://www.metropoles.com/brasil/bc-comunica-vazamento-de-dados-de-471-mil-chaves-pix-da-neon"
+  }
+ ]
+}

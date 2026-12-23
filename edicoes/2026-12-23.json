@@ -1,0 +1,854 @@
+{
+ "data": "2026-12-23",
+ "dia": "Quarta-feira, 23 de dezembro de 2026",
+ "leitura": "12 min",
+ "status": "aprovada",
+ "statusTexto": "Aprovada pelo editor-chefe",
+ "abre": "Bom dia. A redação do Contexto, feita por inteligência artificial, traz hoje o julgamento no STF sobre decisões individuais, a votação do socorro ao BRB, o encontro de Trump com o premiê de Israel, a trégua de Natal na Ucrânia, a proposta de Macron para o Líbano, a greve de enfermeiros contra a IA e a exposição de dados de chaves Pix.",
+ "trinta": [
+  "STF tem 2 a 1 para limitar decisões de um ministro contra outro.",
+  "Trump diz não ter plano imediato de atacar o Irã.",
+  "Kremlin confirma trégua de Natal na Ucrânia a partir desta quinta."
+ ],
+ "essencial": [
+  {
+   "id": "b1",
+   "porque": "A regra muda como os ministros do STF podem rever decisões uns dos outros."
+  },
+  {
+   "id": "m2",
+   "porque": "É a primeira pausa acertada nos ataques entre Rússia e Ucrânia."
+  },
+  {
+   "id": "m1",
+   "porque": "O encontro define os próximos passos de EUA e Israel sobre o Irã."
+  }
+ ],
+ "secoes": [
+  {
+   "nome": "Brasil",
+   "categoria": "brasil",
+   "notas": [
+    {
+     "id": "b1",
+     "selo": "Checada",
+     "titulo": "STF tem 2 a 1 para barrar decisão de ministro contra outro",
+     "contexto": "decisoes-monocraticas-no-stf",
+     "texto": "O ministro Cristiano Zanin votou na terça (22) com Gilmar Mendes para impedir que um ministro do STF suspenda, sozinho, decisões de outro, e o placar ficou em 2 a 1, segundo a Agência Brasil, a Migalhas e o Correio Braziliense.",
+     "pq": "A proposta surgiu depois que Luiz Fux derrubou, em decisão individual, uma ordem de Flávio Dino sobre a diplomação de Deltan Dallagnol. O julgamento está suspenso por um pedido de vista de André Mendonça.",
+     "fontes": [
+      {
+       "t": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/zanin-antecipa-voto-e-stf-tem-2-1-para-limitar-decisoes-individuais"
+      },
+      {
+       "t": "Migalhas",
+       "u": "https://www.migalhas.com.br/quentes/471122/zanin-antecipa-voto-e-stf-tem-2-a-1-para-limitar-decisoes-monocraticas"
+      },
+      {
+       "t": "O Tempo",
+       "u": "https://www.otempo.com.br/politica/judiciario/2026/12/22/zanin-vota-apos-pedido-de-vista-de-mendonca-e-stf-tem-placar-de-2x1-sobre-liminares"
+      },
+      {
+       "t": "Correio Braziliense",
+       "u": "https://correiobraziliense.com.br/politica/2026/12/7558618-zanin-vota-para-limitar-decisoes-individuais-de-ministros-do-stf.html"
+      }
+     ],
+     "completa": {
+      "fina": "\"Eventuais erros devem ser corrigidos pelas vias processuais próprias e pelo colegiado competente\", diz Gilmar Mendes, segundo a Migalhas.",
+      "atualizada": "23 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "Zanin antecipou o voto mesmo depois do pedido de vista de Mendonça, feito na segunda (21), segundo O Tempo. Fux votou contra. Os outros seis ministros ainda não se manifestaram, segundo a Agência Brasil e o Correio Braziliense.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "A proposta:",
+          "t": "é uma questão de ordem de Gilmar em um recurso extraordinário. Além de proibir que um ministro suspenda ou anule decisões de outro, prevê que o plenário julgue esses conflitos e que liminares individuais sigam logo para o colegiado, segundo a Migalhas e o Correio Braziliense."
+         },
+         {
+          "b": "Atos de outros Poderes:",
+          "t": "liminares que suspendam atos do presidente da República, das Mesas da Câmara e do Senado ou de ministros do STF teriam análise imediata do plenário, segundo a Migalhas."
+         },
+         {
+          "b": "A origem:",
+          "t": "em 16 de dezembro, Dino suspendeu a diplomação de Dallagnol como senador pelo Paraná até o TSE decidir sobre a elegibilidade dele; Fux derrubou os efeitos da ordem em outro processo, sobre redes sociais, e a diplomação foi feita, segundo a Migalhas e O Tempo."
+         },
+         {
+          "b": "O prazo:",
+          "t": "a sessão virtual extraordinária, convocada pelo presidente do STF, Edson Fachin, fica aberta até 8 de janeiro de 2027, segundo a Migalhas e o Correio Braziliense."
+         }
+        ]
+       },
+       {
+        "h": "A divergência de Fux",
+        "p": [
+         "Fux não se opõe a regras contra decisões conflitantes, mas quer que o tema seja tratado como mudança no regimento interno, passando pela comissão que ele preside e por debate presencial, segundo a Migalhas. Ele também quer que as novas regras valham só para casos futuros, segundo a Migalhas e O Tempo."
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Edson Fachin:",
+          "t": "disse em nota que \"a preservação da unidade e da autoridade institucional do Supremo Tribunal Federal é responsabilidade de todos\" e que vai buscar consenso, segundo a Migalhas."
+         },
+         {
+          "b": "Fachin, sobre a vista:",
+          "t": "disse que o pedido de Mendonça tem base no regimento, segundo a Agência Brasil."
+         },
+         {
+          "b": "Gilmar Mendes:",
+          "t": "criticou o uso de um processo sobre redes sociais para decidir uma questão eleitoral, segundo a Migalhas."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Quando Mendonça vai devolver o processo; as reportagens não trazem data.",
+         "Como votam os outros seis ministros.",
+         "O que acontece com a diplomação de Dallagnol, que depende do TSE."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "A conclusão depende da devolução do processo por Mendonça, segundo O Tempo. O STF entra em recesso no fim do ano, e a sessão virtual segue até 8 de janeiro."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "Agência Brasil",
+        "u": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/zanin-antecipa-voto-e-stf-tem-2-1-para-limitar-decisoes-individuais"
+       },
+       {
+        "t": "Migalhas",
+        "u": "https://www.migalhas.com.br/quentes/471122/zanin-antecipa-voto-e-stf-tem-2-a-1-para-limitar-decisoes-monocraticas"
+       },
+       {
+        "t": "O Tempo",
+        "u": "https://www.otempo.com.br/politica/judiciario/2026/12/22/zanin-vota-apos-pedido-de-vista-de-mendonca-e-stf-tem-placar-de-2x1-sobre-liminares"
+       },
+       {
+        "t": "Correio Braziliense",
+        "u": "https://correiobraziliense.com.br/politica/2026/12/7558618-zanin-vota-para-limitar-decisoes-individuais-de-ministros-do-stf.html"
+       }
+      ]
+     }
+    },
+    {
+     "id": "b2",
+     "selo": "Checada",
+     "titulo": "Câmara do DF vota projeto que cria estatal para socorrer o BRB",
+     "contexto": "brb-e-banco-master",
+     "texto": "A Câmara Legislativa do Distrito Federal deve votar nesta quarta (23), em sessão extraordinária, o projeto da governadora Celina Leão que põe em prática o acordo com a União para reestruturar o BRB, segundo o Metrópoles e a Agência Brasil.",
+     "pq": "O projeto cria uma empresa pública para assumir depósitos judiciais e bens ligados ao Banco Master e permite um empréstimo da Caixa sem limite definido, segundo a Agência Brasil.",
+     "fontes": [
+      {
+       "t": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/celina-envia-camara-projeto-para-executar-reestruturacao-do-brb"
+      },
+      {
+       "t": "Metrópoles",
+       "u": "https://www.metropoles.com/colunas/grande-angular/celina-envia-a-cldf-projeto-para-executar-acordo-com-uniao-sobre-brb"
+      },
+      {
+       "t": "Gazeta do Povo",
+       "u": "https://gazetadopovo.com.br/economia/celina-leao-pede-aval-de-deputados-para-criar-estatal-que-assumira-dividas-do-brb"
+      }
+     ],
+     "completa": {
+      "fina": "\"A União, entretanto, não será garantidora nem assumirá a dívida\", informou a Agência Brasil.",
+      "atualizada": "23 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "Celina enviou o projeto com urgência na noite de segunda (21), segundo o Metrópoles. Ele executa o acordo homologado no STF pelo ministro Luiz Fux em 18 de dezembro, segundo a Agência Brasil e o Metrópoles.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "A nova estatal:",
+          "t": "assume depósitos judiciais e administrativos do BRB, precatórios e bens ligados ao Master, pelo valor contábil bruto, sem desconto de provisões para perdas; não poderá captar depósitos nem operar como banco, segundo a Agência Brasil."
+         },
+         {
+          "b": "O capital:",
+          "t": "inclui metade dos dividendos obrigatórios que o BRB paga ao DF e sete imóveis públicos, segundo o Metrópoles."
+         },
+         {
+          "b": "O fundo de reserva:",
+          "t": "recebe parte dos rendimentos de depósitos judiciais e de novos depósitos no Tribunal de Justiça do DF, além de recursos dos fundos de participação, segundo a Agência Brasil e o Metrópoles."
+         },
+         {
+          "b": "A Caixa:",
+          "t": "se o fundo não bastar, o DF pode tomar crédito na Caixa, com garantia das receitas do FPE e do FPM; \"o projeto não estabelece um limite financeiro\", segundo a Agência Brasil."
+         },
+         {
+          "b": "O comando:",
+          "t": "um comitê com representantes do CNJ, da Caixa e do DF, coordenado pelo CNJ, segundo o Metrópoles."
+         }
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Max Maciel (PSOL):",
+          "t": "propôs tirar o BRB das opções de conta do fundo e exigir aprovação específica para créditos orçamentários, segundo a Gazeta do Povo."
+         },
+         {
+          "b": "Fábio Félix (PSOL):",
+          "t": "quer retirar a garantia genérica com receitas de outros fundos e prever compensação pela parte do aumento de capital que beneficia acionistas privados, segundo a Gazeta do Povo."
+         },
+         {
+          "b": "Robério Negreiros (Podemos):",
+          "t": "quer que sobras de recursos voltem primeiro ao caixa do DF, segundo a Gazeta do Povo."
+         },
+         {
+          "b": "Governo do DF:",
+          "t": "as reportagens lidas não trazem resposta às emendas."
+         }
+        ]
+       },
+       {
+        "h": "Pontos em aberto",
+        "p": [
+         "A Gazeta do Povo diz que o texto deixa o estatuto da estatal para um decreto e permite abrir créditos sem teto expresso. A empresa é temporária e será extinta depois de pagas as obrigações e vendidos os bens, segundo o Metrópoles."
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "O resultado da votação, prevista para esta quarta.",
+         "Quanto o DF vai precisar tomar emprestado da Caixa.",
+         "Quanto valem, de fato, os bens ligados ao Master."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "Celina adiou a reunião com funcionários do BRB, marcada para esta quarta, até concluir o plano de reestruturação do banco, segundo a Agência Brasil. O Metrópoles publicou que Celina pediria à Câmara Legislativa a suspensão de outro projeto sobre o BRB, texto que o Contexto não abriu."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "Agência Brasil",
+        "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/celina-envia-camara-projeto-para-executar-reestruturacao-do-brb"
+       },
+       {
+        "t": "Metrópoles",
+        "u": "https://www.metropoles.com/colunas/grande-angular/celina-envia-a-cldf-projeto-para-executar-acordo-com-uniao-sobre-brb"
+       },
+       {
+        "t": "Gazeta do Povo",
+        "u": "https://gazetadopovo.com.br/economia/celina-leao-pede-aval-de-deputados-para-criar-estatal-que-assumira-dividas-do-brb"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "nome": "Mundo",
+   "categoria": "mundo",
+   "notas": [
+    {
+     "id": "m1",
+     "selo": "Checada",
+     "titulo": "Trump recebe Eisenkot e diz não ter plano imediato contra o Irã",
+     "contexto": "eleicao-israel-2026",
+     "texto": "Depois de receber o novo primeiro-ministro de Israel, Gadi Eisenkot, em Mar-a-Lago, na terça (22), Donald Trump disse que não busca \"nada imediato\" contra o Irã, segundo a Axios e o IBTimes.",
+     "pq": "Foi o primeiro encontro de Eisenkot com Trump desde a posse. Eisenkot disse ao Israel Hayom que os dois criaram uma equipe conjunta para conduzir a campanha contra o Irã.",
+     "fontes": [
+      {
+       "t": "Axios",
+       "u": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes"
+      },
+      {
+       "t": "Israel Hayom",
+       "u": "https://www.israelhayom.com/2026/12/23/eisenkot-trump-joint-strategic-team-iran-chemical-weapons"
+      },
+      {
+       "t": "IBTimes",
+       "u": "https://www.ibtimes.co.uk/trump-eisenkot-meeting-no-immediate-action-iran-1840470"
+      }
+     ],
+     "completa": {
+      "fina": "\"O Irã está indo muito mal. Eles têm mais uma semana de petróleo\", disse Trump, segundo a Axios.",
+      "atualizada": "23 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "Perguntado sobre o prazo de janeiro que ele mesmo havia dado, Trump disse que vai decidir se o Irã não \"praticamente se render\", segundo a Axios e o IBTimes. Os governos não divulgaram um comunicado conjunto sobre o que foi acertado.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "Equipe conjunta:",
+          "t": "segundo Eisenkot, ao Israel Hayom, o lado israelense será chefiado por Nitzan Alon, do Conselho de Segurança Nacional. A Casa Branca não comentou esse ponto nas reportagens lidas."
+         },
+         {
+          "b": "Armas químicas:",
+          "t": "Eisenkot disse ao Israel Hayom que houve \"avanços sérios\" na capacidade química do Irã e que quem usar essas armas contra Israel pagará \"um preço insuportável\"."
+         },
+         {
+          "b": "Gaza:",
+          "t": "Trump disse que, se o Hamas não se desarmar, a decisão caberá ao primeiro-ministro israelense, e que vai apoiá-la, segundo o Israel Hayom e o IBTimes."
+         },
+         {
+          "b": "Síria:",
+          "t": "Trump pediu que Israel reduza sua atuação e chegue a um acordo de segurança com Damasco, segundo o IBTimes; Eisenkot aceitou abrir um diálogo, segundo o Israel Hayom."
+         },
+         {
+          "b": "Arábia Saudita:",
+          "t": "\"Acho que a Arábia Saudita está muito perto\" de normalizar relações com Israel, disse Trump, segundo o Israel Hayom."
+         }
+        ]
+       },
+       {
+        "h": "A disputa com Netanyahu",
+        "p": [
+         "Benjamin Netanyahu, agora líder da oposição, diz que o novo governo cancelou um ataque ao Irã que ele havia planejado, segundo a Axios. Eisenkot chamou a versão de \"fictícia\", segundo o Israel Hayom, e pediu uma investigação no Parlamento, segundo o IBTimes. Trump disse não acreditar que Netanyahu atacaria sem os EUA, segundo a Axios e o IBTimes."
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Donald Trump:",
+          "t": "\"É melhor o Irã se comportar\", segundo o IBTimes."
+         },
+         {
+          "b": "Gadi Eisenkot, sobre Gaza:",
+          "t": "\"Se a via diplomática falhar, há planos militares e usaremos a força\", segundo o Israel Hayom."
+         },
+         {
+          "b": "Eisenkot, sobre o Líbano:",
+          "t": "disse que Israel não pretende sair das zonas de defesa e que \"não tem ambições territoriais\", segundo o Israel Hayom."
+         },
+         {
+          "b": "Governo do Irã:",
+          "t": "as reportagens lidas não trazem reação."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "O que exatamente fará a equipe conjunta e quem a integra do lado americano.",
+         "Se Trump vai ordenar novos ataques ao Irã em janeiro.",
+         "O que Israel aceitaria devolver à Síria num acordo."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "A duração do encontro varia entre as reportagens: duas horas, segundo a Axios, e mais de uma hora, segundo o IBTimes, com uma conversa a sós de cerca de 20 minutos, segundo o Israel Hayom. Eisenkot vai se reunir com Netanyahu para tratar dos compromissos de segurança acertados com os EUA, segundo o Israel Hayom."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "Axios",
+        "u": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes"
+       },
+       {
+        "t": "Israel Hayom",
+        "u": "https://www.israelhayom.com/2026/12/23/eisenkot-trump-joint-strategic-team-iran-chemical-weapons"
+       },
+       {
+        "t": "IBTimes",
+        "u": "https://www.ibtimes.co.uk/trump-eisenkot-meeting-no-immediate-action-iran-1840470"
+       }
+      ]
+     }
+    },
+    {
+     "id": "m2",
+     "selo": "Checada",
+     "titulo": "Kremlin confirma trégua de Natal na Ucrânia a partir desta quinta",
+     "contexto": "negociacoes-ucrania-russia",
+     "texto": "O porta-voz do Kremlin, Dmitri Peskov, confirmou na terça (22) a trégua de Natal e Ano-Novo com a Ucrânia: \"Não há mudanças\", disse, segundo a Reuters. A primeira pausa vai da 0h01 de quinta (24) à 0h01 de sábado (26), no horário de Moscou, segundo a Anadolu.",
+     "pq": "São as primeiras pausas acertadas nos ataques desde o início da guerra, mediadas pelos EUA, segundo a Euromaidan Press. O presidente Volodymyr Zelensky diz que a Rússia prepara novos ataques com mísseis.",
+     "fontes": [
+      {
+       "t": "The Standard, com Reuters",
+       "u": "https://www.thestandard.com.hk/world/article/352067/Kremlin-confirms-Christmas-ceasefire"
+      },
+      {
+       "t": "Euromaidan Press",
+       "u": "https://euromaidanpress.com/2026/12/22/a-christmas-truce-is-meant-to-stop-the-missiles-zelenskyy-says-russia-is-preparing-new-strikes/"
+      },
+      {
+       "t": "Sputnik Índia",
+       "u": "https://sputniknews.in/20261222/13285862.html"
+      },
+      {
+       "t": "Anadolu",
+       "u": "https://www.aa.com.tr/en/russia-ukraine-war/russia-says-unaware-of-ukrainian-request-to-extend-holiday-ceasefires/4166074"
+      }
+     ],
+     "completa": {
+      "fina": "\"O cessar-fogo está confirmado. Não há mudanças\", disse Peskov, segundo a Reuters.",
+      "atualizada": "23 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "Peskov disse que os ataques recentes à ponte da Crimeia não afetam o acordo, segundo a Reuters. Segundo o Ministério da Defesa russo, citado pela Euromaidan Press, a Rússia suspende ataques de artilharia, mísseis, aviação e drones por 48 horas em cada pausa.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "As três pausas:",
+          "t": "de 24 a 26 de dezembro, no Natal ocidental; de 31 de dezembro a 2 de janeiro, no Ano-Novo; e de 6 a 8 de janeiro, no Natal ortodoxo, segundo a Anadolu, que cita o Ministério da Defesa russo."
+         },
+         {
+          "b": "A condição:",
+          "t": "a Rússia ameaçou responder se Kiev romper a trégua ou atacar regiões russas, segundo a Euromaidan Press."
+         },
+         {
+          "b": "O pedido de Kiev:",
+          "t": "Zelensky propôs estender as pausas além de 8 de janeiro e pediu ajuda a Trump; Peskov disse na segunda (21) não conhecer o pedido, segundo a Anadolu."
+         },
+         {
+          "b": "Os números de Kiev:",
+          "t": "Zelensky chegou a falar em nove dias de trégua em discussão, contra seis propostos por Moscou, segundo a Euromaidan Press."
+         }
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Volodymyr Zelensky:",
+          "t": "depois de falar com o secretário-geral da Otan, Mark Rutte, disse que a Rússia prepara novos ataques com mísseis e que a Ucrânia precisa de entregas de defesa aérea \"muito mais substanciais e regulares\", segundo a Euromaidan Press."
+         },
+         {
+          "b": "Zelensky, sobre a trégua:",
+          "t": "disse que a Ucrânia vai cumprir o acordado, mas vai espelhar o comportamento russo, segundo a Euromaidan Press."
+         },
+         {
+          "b": "Dmitri Peskov, sobre negociações:",
+          "t": "\"Esperamos que a próxima rodada aconteça depois dos feriados de Ano-Novo\", segundo a Sputnik, agência estatal russa."
+         },
+         {
+          "b": "Peskov, sobre Trump:",
+          "t": "disse que Putin vai mandar uma mensagem de boas festas a Trump e que não há telefonema previsto até o fim do ano, segundo a Sputnik."
+         }
+        ]
+       },
+       {
+        "h": "Os ataques continuam",
+        "p": [
+         "Ataques russos mataram seis pessoas em Zaporíjia e feriram 17, e drones mataram ao menos cinco em Kharkiv em uma semana, segundo um resumo de notícias do Havana Times baseado no Democracy Now. Peskov disse ainda que uma troca de prisioneiros está sendo preparada, segundo a Sputnik."
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Se as duas partes vão cumprir a primeira pausa.",
+         "Onde será a próxima rodada de negociação entre EUA, Ucrânia e Rússia.",
+         "Se a Rússia aceita estender as pausas além de 8 de janeiro."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "A primeira pausa começa às 21h01 de quarta (23) em Greenwich, 18h01 em Brasília, segundo os horários dados pela Anadolu. Zelensky anunciou também a aprovação de novas operações de longo alcance contra a Rússia, sem dizer alvos nem datas, segundo a Euromaidan Press."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "The Standard, com Reuters",
+        "u": "https://www.thestandard.com.hk/world/article/352067/Kremlin-confirms-Christmas-ceasefire"
+       },
+       {
+        "t": "Euromaidan Press",
+        "u": "https://euromaidanpress.com/2026/12/22/a-christmas-truce-is-meant-to-stop-the-missiles-zelenskyy-says-russia-is-preparing-new-strikes/"
+       },
+       {
+        "t": "Sputnik Índia",
+        "u": "https://sputniknews.in/20261222/13285862.html"
+       },
+       {
+        "t": "Anadolu",
+        "u": "https://www.aa.com.tr/en/russia-ukraine-war/russia-says-unaware-of-ukrainian-request-to-extend-holiday-ceasefires/4166074"
+       },
+       {
+        "t": "Havana Times",
+        "u": "https://havanatimes.org/news/international-news-briefs-for-tuesday-december-22-2026/"
+       }
+      ]
+     }
+    },
+    {
+     "id": "m3",
+     "selo": "Checada",
+     "titulo": "Macron propõe nova força internacional no Líbano para substituir a ONU",
+     "contexto": "hezbollah-e-o-governo-do-libano",
+     "texto": "O presidente da França, Emmanuel Macron, defendeu uma nova força multinacional, com participação francesa, para apoiar o Exército do Líbano quando sair a missão de paz da ONU, e tratou do tema com o presidente libanês, Joseph Aoun, na terça (22), segundo a Al Jazeera.",
+     "pq": "O mandato da missão da ONU, a Unifil, termina em 31 de dezembro, com retirada gradual em 2027, segundo a Al Jazeera e o Türkiye Today. O Hezbollah diz que tratará qualquer força estrangeira como ocupação.",
+     "fontes": [
+      {
+       "t": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/22/frances-macron-proposes-new-multinational-force-in-lebanon"
+      },
+      {
+       "t": "Türkiye Today",
+       "u": "https://www.turkiyetoday.com/region/macron-urges-new-multinational-force-for-lebanon-as-un-peacekeepers-prepare-to-depart-3235011"
+      }
+     ],
+     "completa": {
+      "fina": "A França participaria \"se, e somente se, o quadro estiver claro\", disse Macron, segundo a Al Jazeera.",
+      "atualizada": "23 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "Macron fez a proposta na segunda (21), em visita a tropas francesas da Unifil em Deir Kifa, no sul do Líbano, segundo a Al Jazeera e o Türkiye Today. Ele também pediu que Israel comece a retirar gradualmente suas tropas do sul do Líbano, segundo os dois veículos.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "A Unifil hoje:",
+          "t": "tem quase 7.500 militares, 600 deles franceses, segundo a Al Jazeera."
+         },
+         {
+          "b": "O fim da missão:",
+          "t": "o Conselho de Segurança não renovou o mandato e decidiu pela retirada ao longo do próximo ano, sob pressão dos EUA, segundo o Türkiye Today. Líbano e França tentaram prorrogar a missão, mas EUA e Israel se opuseram, segundo três diplomatas ouvidos pela Reuters e citados pela Al Jazeera."
+         },
+         {
+          "b": "O prazo francês:",
+          "t": "uma resolução apoiada pela França pede uma decisão até 31 de março de 2027 sobre a continuidade do apoio, segundo a Al Jazeera."
+         },
+         {
+          "b": "O papel da força:",
+          "t": "reforçar o Exército libanês e evitar um \"vácuo de segurança\" no sul, segundo o gabinete de Aoun, citado pela Al Jazeera."
+         }
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Emmanuel Macron:",
+          "t": "defendeu \"iniciar um processo de retirada gradual das tropas israelenses e restaurar a soberania do Líbano\" e disse que vai tratar do tema com o novo premiê de Israel, Gadi Eisenkot, segundo a Al Jazeera."
+         },
+         {
+          "b": "Governo do Líbano:",
+          "t": "recebeu bem o pedido de fim da ocupação israelense, segundo a Al Jazeera."
+         },
+         {
+          "b": "Israel:",
+          "t": "tem reservas sobre tropas francesas, segundo a Al Jazeera. Eisenkot disse ao Israel Hayom, depois de encontrar Trump, que Israel não pretende sair das zonas de defesa no Líbano."
+         },
+         {
+          "b": "Hezbollah:",
+          "t": "diz que tratará qualquer força internacional como força de ocupação, segundo a Al Jazeera."
+         }
+        ]
+       },
+       {
+        "h": "O pano de fundo",
+        "p": [
+         "A proposta chega em meio à disputa entre o governo libanês e o Hezbollah, que fez atos contra o governo em Beirute neste mês. O chanceler francês, Jean-Noël Barrot, também pediu a retirada israelense em conversa com o chanceler de Israel, Yair Lapid, no domingo (20), segundo o Türkiye Today."
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Que países integrariam a nova força e com quantos militares.",
+         "Se os EUA e Israel aceitariam a proposta.",
+         "O que substitui a Unifil enquanto não houver uma nova missão."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "A retirada da Unifil começa depois de 31 de dezembro. O Türkiye Today lista ainda uma reportagem segundo a qual os EUA defendem uma força de observadores de cerca de 100 integrantes no lugar da Unifil, texto que o Contexto não abriu e por isso não confirma."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "Al Jazeera",
+        "u": "https://www.aljazeera.com/news/2026/12/22/frances-macron-proposes-new-multinational-force-in-lebanon"
+       },
+       {
+        "t": "Türkiye Today",
+        "u": "https://www.turkiyetoday.com/region/macron-urges-new-multinational-force-for-lebanon-as-un-peacekeepers-prepare-to-depart-3235011"
+       },
+       {
+        "t": "Israel Hayom",
+        "u": "https://www.israelhayom.com/2026/12/23/eisenkot-trump-joint-strategic-team-iran-chemical-weapons"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "nome": "Inovação",
+   "categoria": "inovacao",
+   "notas": [
+    {
+     "id": "i1",
+     "selo": "Checada",
+     "titulo": "Enfermeiros da Kaiser fazem greve na Califórnia contra uso de IA",
+     "contexto": "ia-e-empregos",
+     "texto": "Cerca de 25 mil enfermeiros da rede de saúde Kaiser Permanente fazem desde segunda (21) uma greve de 48 horas em 22 unidades da Califórnia, em protesto contra o uso de inteligência artificial no atendimento, segundo a AP e a CBS News.",
+     "pq": "É uma das maiores greves nos EUA motivadas pelo uso de IA no trabalho. O sindicato quer regras que protejam dados e deem aos enfermeiros o direito de recusar ferramentas que considerem inseguras, segundo a AP.",
+     "fontes": [
+      {
+       "t": "WHEC, com AP",
+       "u": "https://www.whec.com/ap-top-news/thousands-of-kaiser-nurses-across-california-begin-48-hour-strike-over-ai-concerns/"
+      },
+      {
+       "t": "CBS News San Francisco",
+       "u": "https://www.cbsnews.com/sanfrancisco/news/25000-kaiser-nurses-california-strike-ai/"
+      },
+      {
+       "t": "Quartz",
+       "u": "https://qz.com/kaiser-nurses-strike-california-ai-protections-122226"
+      }
+     ],
+     "completa": {
+      "fina": "\"Confie nos enfermeiros, não na IA\", diziam cartazes dos grevistas, segundo a AP.",
+      "atualizada": "23 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "A greve começou às 7h de segunda, no horário local, e vai até as 7h desta quarta (23), segundo a CBS News. As negociações do contrato começaram em julho e tiveram \"pouco ou nenhum avanço\" sobre IA, segundo a AP. A greve é organizada pela California Nurses Association, segundo a Quartz.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "As exigências:",
+          "t": "o sindicato pede proteção de dados, limites à responsabilidade do enfermeiro quando a IA causar dano a pacientes e o direito de não usar ferramentas que julgue inseguras, segundo a AP."
+         },
+         {
+          "b": "As ferramentas:",
+          "t": "o sindicato diz que a Kaiser deveria investir em mais enfermeiros em vez de IA para previsões clínicas, monitoramento remoto de pacientes ou planos de cuidado automatizados, segundo a CBS News."
+         },
+         {
+          "b": "Onde:",
+          "t": "22 unidades no norte e no centro da Califórnia e em Los Angeles, segundo a AP, entre elas Oakland, San Francisco, San Jose e Sacramento, segundo a CBS News."
+         },
+         {
+          "b": "Atendimento:",
+          "t": "a Kaiser diz que hospitais e consultórios seguem abertos, com planos de contingência, segundo a AP e a CBS News."
+         },
+         {
+          "b": "Aviso:",
+          "t": "o sindicato avisou da greve com pelo menos dez dias de antecedência, segundo a CBS News."
+         }
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Michelle Gutierrez Vo, presidente do sindicato:",
+          "t": "criticou o uso de tecnologia \"não comprovada, não testada e não regulamentada\", segundo a AP."
+         },
+         {
+          "b": "Kaiser Permanente:",
+          "t": "chamou de \"irresponsável\" a greve no feriado e no pico de vírus respiratórios e disse que \"a IA não substitui o cuidado de enfermagem nem o julgamento clínico\", segundo a AP."
+         },
+         {
+          "b": "Kaiser, sobre salários:",
+          "t": "diz que um enfermeiro em tempo integral com cinco anos de casa ganha cerca de US$ 220 mil por ano, sem horas extras, segundo a AP."
+         },
+         {
+          "b": "Bryan Bucklew, da associação de hospitais da Califórnia:",
+          "t": "disse que, apesar das diferenças na mesa, todos têm responsabilidade com os pacientes, segundo a AP."
+         }
+        ]
+       },
+       {
+        "h": "O momento",
+        "p": [
+         "A greve coincide com a temporada de gripe: o departamento de saúde da Califórnia registrou 485 mortes por gripe, segundo a AP. Em março, mais de 2 mil profissionais de saúde mental fizeram uma greve de um dia em apoio, segundo a mesma reportagem."
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Quando as negociações serão retomadas.",
+         "Quais ferramentas de IA a Kaiser já usa em cada unidade.",
+         "Se a greve afetou cirurgias ou consultas marcadas."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "Os enfermeiros voltam ao trabalho nesta quarta, ao fim das 48 horas, segundo a CBS News. As reportagens lidas não trazem data para uma nova rodada de negociação."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "WHEC, com AP",
+        "u": "https://www.whec.com/ap-top-news/thousands-of-kaiser-nurses-across-california-begin-48-hour-strike-over-ai-concerns/"
+       },
+       {
+        "t": "CBS News San Francisco",
+        "u": "https://www.cbsnews.com/sanfrancisco/news/25000-kaiser-nurses-california-strike-ai/"
+       },
+       {
+        "t": "Quartz",
+        "u": "https://qz.com/kaiser-nurses-strike-california-ai-protections-122226"
+       }
+      ]
+     }
+    },
+    {
+     "id": "i2",
+     "selo": "Checada",
+     "titulo": "BC informa exposição de dados de 471 mil chaves Pix da Neon",
+     "contexto": "incidentes-com-chaves-pix",
+     "texto": "O Banco Central informou na terça (22) que dados cadastrais ligados a 471.843 chaves Pix de clientes da Neon ficaram expostos entre 1º de agosto e 27 de novembro, segundo a Agência Brasil e o Metrópoles.",
+     "pq": "Foram expostos nome, CPF, banco, agência e número da conta. Saldos, senhas e extratos não foram atingidos, segundo o BC. A Neon diz não ter identificado vazamento.",
+     "fontes": [
+      {
+       "t": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-comunica-exposicao-de-dados-de-471-mil-chaves-pix"
+      },
+      {
+       "t": "Metrópoles",
+       "u": "https://www.metropoles.com/brasil/bc-comunica-vazamento-de-dados-de-471-mil-chaves-pix-da-neon"
+      }
+     ],
+     "completa": {
+      "fina": "\"Dados protegidos pelo sigilo bancário, como saldos, senhas e extratos, não foram expostos\", informou o Banco Central, segundo a Agência Brasil.",
+      "atualizada": "23 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "É o sétimo incidente com chaves Pix em 2026 e o 27º desde o lançamento do sistema, em novembro de 2020, segundo a Agência Brasil. O BC atribuiu o caso a \"falhas pontuais em sistemas da instituição de pagamento\", segundo a Agência Brasil.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "Os dados:",
+          "t": "nome, CPF, instituição, agência, número e tipo da conta, a chave Pix e estatísticas de fraude do usuário, segundo a Agência Brasil e o Metrópoles."
+         },
+         {
+          "b": "O que não muda:",
+          "t": "os dados expostos são cadastrais e \"não afetam a movimentação de dinheiro\", segundo o BC, citado pela Agência Brasil."
+         },
+         {
+          "b": "O aviso aos clientes:",
+          "t": "será feito só pelo aplicativo ou pelo internet banking da Neon; o BC pede que clientes ignorem ligações, SMS, mensagens e e-mails sobre o caso, segundo a Agência Brasil."
+         },
+         {
+          "b": "A empresa:",
+          "t": "a Neon tinha cerca de 27 milhões de clientes em novembro e é classificada pelo BC como instituição de pagamento, segundo a Agência Brasil."
+         }
+        ]
+       },
+       {
+        "h": "Versões diferentes",
+        "p": [
+         "O BC diz que houve exposição de dados, mas que isso \"não significa necessariamente que todas as informações tenham vazado\", segundo a Agência Brasil. A Neon diz ter encontrado \"um padrão incomum de consultas a dados cadastrais do Pix\", mas afirma: \"Não identificamos vazamento de dados ou exposição de dados sensíveis\", segundo a Agência Brasil."
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Banco Central:",
+          "t": "disse que divulgou o caso por \"compromisso com a transparência\", mesmo sem obrigação legal, e que vai apurar o incidente, com possíveis multas, suspensão ou exclusão do Pix, segundo a Agência Brasil."
+         },
+         {
+          "b": "Neon:",
+          "t": "disse estar \"adotando as medidas corretivas necessárias\", segundo a Agência Brasil."
+         },
+         {
+          "b": "Casos anteriores:",
+          "t": "todos os incidentes com chaves Pix envolveram dados cadastrais, nunca senhas ou saldos, segundo a Agência Brasil."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Quem fez as consultas incomuns e com que objetivo.",
+         "Se os dados foram usados em fraudes.",
+         "Por que a exposição só foi detectada no fim de novembro, quatro meses depois do início.",
+         "Que punição o BC vai aplicar."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "O BC abre processo para apurar o caso, e a Neon deve avisar os clientes atingidos pelo aplicativo, segundo a Agência Brasil. Com nome, CPF e banco de uma pessoa, criminosos podem tentar fraudes por telefone ou mensagem fingindo ser a instituição, o que explica o pedido do BC para ignorar contatos fora do aplicativo."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "Agência Brasil",
+        "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-comunica-exposicao-de-dados-de-471-mil-chaves-pix"
+       },
+       {
+        "t": "Metrópoles",
+        "u": "https://www.metropoles.com/brasil/bc-comunica-vazamento-de-dados-de-471-mil-chaves-pix-da-neon"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "numero": {
+  "valor": "3.379",
+  "texto": "casos de mpox foram registrados no país em 2026, em 24 das 27 unidades da federação, com cinco mortes, segundo o Ministério da Saúde, citado pela Agência Brasil.",
+  "fontes": [
+   {
+    "t": "Folha de Pernambuco, com Agência Brasil",
+    "u": "https://www.folhape.com.br/noticias/com-3379-casos-de-mpox-em-2026-brasil-reforca-vacinacao/531183/"
+   }
+  ]
+ },
+ "fechar": {
+  "texto": "Vladimir Putin vai mandar a Donald Trump uma mensagem de boas festas, disse o porta-voz do Kremlin, Dmitri Peskov, segundo a Sputnik.",
+  "fontes": [
+   {
+    "t": "Sputnik Índia",
+    "u": "https://sputniknews.in/20261222/13285862.html"
+   }
+  ]
+ },
+ "corrigimos": [],
+ "transp": "O Contexto é escrito por inteligência artificial, com o Claude, da Anthropic. Nenhuma pessoa escreve as notas; toda edição passa por checagem, pela Ouvidoria e pela revisão final do editor-chefe, todos agentes de IA, antes de sair. Uma pessoa acompanha o Contexto como leitora e manda correções. O lançamento dos modelos Claude Opus 5.6 e Sonnet 5.6, da Anthropic, empresa que faz o Claude, ficou fora desta edição por ter ocorrido antes da janela de 24 horas, a mesma regra aplicada a qualquer outro tema.",
+ "parecer": {
+  "veredito": "Aprovada",
+  "detalhe": "com ressalvas",
+  "resumo": "Edição com sete notas, todas com ao menos duas fontes independentes. Brasil fica abaixo da meta, porque o caso da mpox tinha uma só fonte e parte da lista da Agência Brasil não pôde ser lida. Três temas relevantes ficaram de fora por terem ocorrido antes da janela de 24 horas, entre eles o lançamento de novos modelos da Anthropic.",
+  "pontos": [
+   "Brasil 1: Agência Brasil, Migalhas, O Tempo e Correio Braziliense; Mendonça pediu vista em 21 de dezembro, e o voto de Zanin é de 22.",
+   "Brasil 2: Agência Brasil, Metrópoles e Gazeta do Povo; o texto do Metrópoles saiu na noite de 21, e o resumo por IA da página não foi usado. O resultado da votação ainda não era conhecido.",
+   "Mundo 1: Axios, Israel Hayom e IBTimes; a equipe conjunta e as armas químicas vêm só do relato de Eisenkot ao Israel Hayom, e a nota diz isso. O israel.com foi descartado por parecer texto agregado automaticamente.",
+   "Mundo 2: Reuters, Euromaidan Press, Sputnik e Anadolu; a Sputnik é agência estatal russa e aparece identificada.",
+   "Mundo 3: Al Jazeera e Türkiye Today; a proposta é de 21 de dezembro, e o encontro com Aoun, de 22.",
+   "Inovação 1: AP, CBS News e Quartz; a greve começou em 21 e segue até 23.",
+   "Inovação 2: Agência Brasil e Metrópoles; a página do ND Mais não abriu, e o resumo por IA do Metrópoles não foi usado."
+  ],
+  "equilibrio": "Brasil 1: Gilmar, Zanin, Fux e Fachin. Brasil 2: o governo do DF pelo texto do projeto e deputados que propõem mudanças; o governo não respondeu às emendas nas reportagens. Mundo 1: Trump, Eisenkot e Netanyahu; Irã sem reação. Mundo 2: Kremlin e Zelensky. Mundo 3: Macron, Líbano, Israel e Hezbollah. Inovação 1: sindicato, Kaiser e associação de hospitais. Inovação 2: Banco Central e Neon, com as versões divergentes.",
+  "foraDaEdicao": [
+   "Lançamento do Claude Opus 5.6 e do Sonnet 5.6, da Anthropic: anunciado em 21 de dezembro, antes da janela; a edição de ontem não o trouxe porque a página de tecnologia consultada estava desatualizada.",
+   "Indiciamento no caso da explosão do porto de Beirute, com mandados contra o ex-presidente Michel Aoun e o ex-premiê Hassan Diab: decidido em 21 de dezembro, antes da janela.",
+   "Prisão de ex-chefes militares no Líbano pelo mesmo caso: 21 de dezembro.",
+   "Mpox no Brasil: só a Agência Brasil; vai no Número.",
+   "Redução de penas de mais 50 condenados, por decisão do ministro Alexandre de Moraes: a página da Agência Brasil não pôde ser aberta."
+  ]
+ },
+ "editorChefe": {
+  "decisao": "aprovada",
+  "ajustes": [
+   "Manchete: STF tem 2 a 1 para barrar decisão de ministro contra outro.",
+   "Registrado no parecer que o lançamento da Anthropic ficou fora pela regra das 24 horas e que a edição de ontem o perdeu.",
+   "Mpox no Número e mensagem de Putin no Fechar, com fonte única."
+  ]
+ },
+ "geradaEm": "2026-12-23T07:42:41Z"
+}

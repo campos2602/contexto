@@ -1,0 +1,120 @@
+{
+ "titulo": "As decisões individuais de ministros do STF",
+ "atualizado": "23 dez 2026",
+ "selo": "Checado",
+ "frase": "Ministros do STF podem tomar decisões sozinhos, as chamadas decisões monocráticas. Em dezembro de 2026, um ministro derrubou a ordem de outro, e o tribunal passou a julgar regras para impedir esse tipo de conflito.",
+ "historia": [
+  "O Supremo Tribunal Federal tem 11 ministros. Muitas decisões, sobretudo liminares, são tomadas por um ministro sozinho, o relator do processo, e depois podem ser levadas à turma ou ao plenário. Esse tipo de decisão é chamado de monocrática. Uma regra do tribunal já prevê que liminares individuais sejam submetidas aos colegas, mas a revisão nem sempre é imediata.",
+  "Em 16 de dezembro de 2026, o ministro Flávio Dino suspendeu a diplomação de Deltan Dallagnol como senador pelo Paraná até o TSE decidir sobre a elegibilidade dele, segundo a Migalhas. Em seguida, o ministro Luiz Fux, num recurso sobre a responsabilidade civil das plataformas digitais, suspendeu os efeitos da ordem de Dino, e a diplomação aconteceu, segundo a Migalhas e O Tempo. Na prática, um ministro neutralizou sozinho a decisão de outro.",
+  "Gilmar Mendes reagiu com uma questão de ordem para proibir que um ministro suspenda ou anule, por decisão individual, determinações de colegas em outros processos, segundo a Migalhas. A proposta também manda que liminares individuais sigam logo para o colegiado e que o plenário analise de imediato liminares que suspendam atos do presidente da República, das Mesas da Câmara e do Senado ou de ministros do STF, segundo a Migalhas e o Correio Braziliense.",
+  "O presidente do STF, Edson Fachin, convocou uma sessão virtual extraordinária, aberta em 21 de dezembro e prevista até 8 de janeiro de 2027, segundo a Migalhas. Fux votou contra o procedimento, André Mendonça pediu vista, e Cristiano Zanin antecipou o voto a favor de Gilmar, deixando o placar em 2 a 1, segundo a Agência Brasil. Fachin disse em nota que o pedido de vista tem base no regimento e não impede que os demais ministros votem até o fim da sessão, e que vai buscar consenso, segundo a Migalhas. Para Fux, o tema deveria ser tratado como mudança no regimento interno, passando pela comissão que ele preside e por debate presencial, com regras válidas só para casos futuros, segundo a Migalhas e O Tempo."
+ ],
+ "linha": [
+  {
+   "d": "16 de dezembro de 2026",
+   "t": "Dino suspende a diplomação de Deltan Dallagnol; Fux derruba os efeitos da ordem em outro processo, segundo a Migalhas."
+  },
+  {
+   "d": "21 de dezembro de 2026",
+   "t": "Fachin abre sessão virtual extraordinária para julgar a proposta de Gilmar; Fux diverge e Mendonça pede vista, segundo a Migalhas e O Tempo."
+  },
+  {
+   "d": "22 de dezembro de 2026",
+   "t": "Zanin antecipa o voto e acompanha Gilmar; o placar fica em 2 a 1, segundo a Agência Brasil."
+  },
+  {
+   "d": "8 de janeiro de 2027",
+   "t": "Data prevista para o fim da sessão virtual, segundo a Migalhas e o Correio Braziliense."
+  }
+ ],
+ "termos": [
+  {
+   "t": "Decisão monocrática",
+   "d": "Decisão tomada por um único ministro, sem os colegas."
+  },
+  {
+   "t": "Liminar",
+   "d": "Decisão provisória e urgente, tomada antes do julgamento final."
+  },
+  {
+   "t": "Questão de ordem",
+   "d": "Pedido para que o tribunal decida um ponto de procedimento ou de organização dos julgamentos."
+  },
+  {
+   "t": "Pedido de vista",
+   "d": "Pedido de um ministro por mais tempo para analisar o caso, o que suspende a conclusão do julgamento."
+  },
+  {
+   "t": "Plenário virtual",
+   "d": "Sistema em que os ministros votam por escrito, dentro de um prazo, sem sessão presencial."
+  },
+  {
+   "t": "Diplomação",
+   "d": "Ato da Justiça Eleitoral que confirma o eleito e o habilita a tomar posse."
+  }
+ ],
+ "quem": [
+  {
+   "b": "Gilmar Mendes",
+   "t": "Ministro do STF e autor da proposta."
+  },
+  {
+   "b": "Cristiano Zanin",
+   "t": "Ministro do STF, segundo voto a favor."
+  },
+  {
+   "b": "Luiz Fux",
+   "t": "Ministro do STF que derrubou a ordem de Dino e votou contra o procedimento."
+  },
+  {
+   "b": "Flávio Dino",
+   "t": "Ministro do STF que suspendeu a diplomação de Dallagnol."
+  },
+  {
+   "b": "André Mendonça",
+   "t": "Ministro do STF que pediu vista."
+  },
+  {
+   "b": "Edson Fachin",
+   "t": "Presidente do STF, convocou a sessão e diz buscar consenso."
+  }
+ ],
+ "disputa": [
+  {
+   "b": "A favor da proposta",
+   "t": "Gilmar diz que \"eventuais erros devem ser corrigidos pelas vias processuais próprias e pelo colegiado competente\", segundo a Migalhas."
+  },
+  {
+   "b": "Contra o caminho escolhido",
+   "t": "Fux defende tratar o tema como mudança no regimento interno, com debate presencial, e aplicar as regras só a casos futuros, segundo a Migalhas e O Tempo."
+  },
+  {
+   "b": "Em aberto",
+   "t": "A situação de Dallagnol depende do TSE, que ainda vai decidir sobre a elegibilidade dele, segundo a Migalhas."
+  }
+ ],
+ "observar": [
+  "Quando Mendonça devolve o processo.",
+  "Os votos dos outros seis ministros até 8 de janeiro.",
+  "Se o tema vai a uma sessão presencial, como pede Fux.",
+  "A decisão do TSE sobre a elegibilidade de Dallagnol."
+ ],
+ "fontes": [
+  {
+   "t": "Agência Brasil",
+   "u": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/zanin-antecipa-voto-e-stf-tem-2-1-para-limitar-decisoes-individuais"
+  },
+  {
+   "t": "Migalhas",
+   "u": "https://www.migalhas.com.br/quentes/471122/zanin-antecipa-voto-e-stf-tem-2-a-1-para-limitar-decisoes-monocraticas"
+  },
+  {
+   "t": "O Tempo",
+   "u": "https://www.otempo.com.br/politica/judiciario/2026/12/22/zanin-vota-apos-pedido-de-vista-de-mendonca-e-stf-tem-placar-de-2x1-sobre-liminares"
+  },
+  {
+   "t": "Correio Braziliense",
+   "u": "https://correiobraziliense.com.br/politica/2026/12/7558618-zanin-vota-para-limitar-decisoes-individuais-de-ministros-do-stf.html"
+  }
+ ]
+}

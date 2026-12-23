@@ -1,13 +1,9 @@
 {
  "titulo": "Guerra na Ucrânia: onde estão as negociações",
- "atualizado": "13 dez 2026",
+ "atualizado": "23 dez 2026",
  "selo": "Checado",
  "frase": "A Rússia invadiu a Ucrânia em fevereiro de 2022. Desde então, houve rodadas de conversa sem acordo de paz; uma nova rodada, com os EUA, está prevista para novembro de 2026.",
  "linha": [
-  {
-   "d": "19 de novembro de 2026",
-   "t": "Em Berlim, Kushner e Witkoff encontram Zelensky e europeus. Kushner diz que a Europa entra na próxima rodada, segundo a Fox News."
-  },
   {
    "d": "21 de novembro de 2026",
    "t": "Drones atingem o cargueiro russo Sparta II no Golfo da Finlândia; a Finlândia restringe voos e navegação, segundo o Kyiv Independent."
@@ -35,6 +31,10 @@
   {
    "d": "11 de dezembro de 2026",
    "t": "Ataques russos a dois ônibus em Zaporíjia matam 27 pessoas; Trump pede a Zelenski um acordo com Putin até o início de janeiro, segundo a Reuters e a ČTK."
+  },
+  {
+   "d": "22 de dezembro de 2026",
+   "t": "O Kremlin confirma as três pausas de fim de ano, a primeira de 24 a 26 de dezembro, e diz esperar nova rodada de negociação depois do Ano-Novo, segundo a Reuters e a Sputnik."
   }
  ],
  "termos": [
@@ -108,9 +108,9 @@
   }
  ],
  "observar": [
-  "Se os cessar-fogos de fim de ano anunciados por Trump vão valer.",
-  "A participação de Putin, por vídeo, na cúpula do G20.",
-  "A entrega de mísseis Patriot à Ucrânia."
+  "Se as pausas de 24 a 26 de dezembro e de 31 de dezembro a 2 de janeiro serão cumpridas.",
+  "O pedido de Zelensky para estender as tréguas além de 8 de janeiro.",
+  "A data e o local da próxima rodada entre EUA, Ucrânia e Rússia."
  ],
  "fontes": [
   {
@@ -260,6 +260,18 @@
   {
    "t": "ČTK",
    "u": "https://www.ceskenoviny.cz/zpravy/ft-trump-vyzval-zelenskeho-aby-odjel-do-moskvy-jednat-s-putinem/2914705"
+  },
+  {
+   "t": "The Standard, com Reuters",
+   "u": "https://www.thestandard.com.hk/world/article/352067/Kremlin-confirms-Christmas-ceasefire"
+  },
+  {
+   "t": "Sputnik Índia",
+   "u": "https://sputniknews.in/20261222/13285862.html"
+  },
+  {
+   "t": "Anadolu",
+   "u": "https://www.aa.com.tr/en/russia-ukraine-war/russia-says-unaware-of-ukrainian-request-to-extend-holiday-ceasefires/4166074"
   }
  ],
  "historia": [

@@ -1,6 +1,6 @@
 {
  "titulo": "Hezbollah e o governo do Líbano: a disputa pelas armas",
- "atualizado": "21 dez 2026",
+ "atualizado": "23 dez 2026",
  "selo": "Checado",
  "frase": "Em março de 2026, o governo do Líbano tornou crime as atividades militares do Hezbollah e mandou o grupo entregar as armas. O Hezbollah recusou e, em dezembro, passou a fazer grandes protestos contra o governo.",
  "historia": [
@@ -26,6 +26,10 @@
   {
    "d": "20 de dezembro de 2026",
    "t": "Maior ato do Hezbollah contra o governo em Beirute; tiros depois do protesto deixam mortos e feridos, segundo o The National, a Al Jazeera e a ABC."
+  },
+  {
+   "d": "21 e 22 de dezembro de 2026",
+   "t": "Macron propõe uma nova força multinacional para apoiar o Exército libanês após o fim da Unifil, em 31 de dezembro; o Hezbollah diz que tratará qualquer força estrangeira como ocupação, segundo a Al Jazeera."
   }
  ],
  "termos": [
@@ -84,8 +88,8 @@
  ],
  "observar": [
   "A investigação sobre os tiros de 20 de dezembro e a identidade do atirador.",
-  "Se o Exército age para conter os bloqueios de estradas.",
-  "As novas ações prometidas pelo Hezbollah.",
+  "A proposta francesa de uma nova força internacional.",
+  "A retirada da Unifil a partir de janeiro.",
   "As negociações sobre desarmamento e a retirada de Israel."
  ],
  "fontes": [
@@ -100,6 +104,14 @@
   {
    "t": "ABC, com AP e Reuters",
    "u": "https://www.abc.net.au/news/2026-12-20/anti-government-hezbollah-rallies-erupt-beirut-lebanon/107522090"
+  },
+  {
+   "t": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/22/frances-macron-proposes-new-multinational-force-in-lebanon"
+  },
+  {
+   "t": "Türkiye Today",
+   "u": "https://www.turkiyetoday.com/region/macron-urges-new-multinational-force-for-lebanon-as-un-peacekeepers-prepare-to-depart-3235011"
   }
  ]
 }

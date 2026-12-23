@@ -1,6 +1,6 @@
 {
  "titulo": "A inteligência artificial e os cortes de emprego",
- "atualizado": "27 nov 2026",
+ "atualizado": "23 dez 2026",
  "selo": "Checado",
  "frase": "Empresas de tecnologia estão cortando vagas enquanto reorganizam produtos e equipes em torno da inteligência artificial. Em novembro de 2026, a alemã SAP, maior empresa de tecnologia da Europa, passou a estudar o corte de pelo menos 10 mil empregos.",
  "historia": [
@@ -33,6 +33,10 @@
   {
    "d": "26 de novembro de 2026",
    "t": "A SAP estuda cortar pelo menos 10 mil vagas, segundo a Bloomberg, citada pelo CTech e pelo Gulf News."
+  },
+  {
+   "d": "21 a 23 de dezembro de 2026",
+   "t": "Cerca de 25 mil enfermeiros da Kaiser Permanente fazem greve de 48 horas na Califórnia contra o uso de IA no atendimento, segundo a AP e a CBS News."
   }
  ],
  "termos": [
@@ -102,10 +106,9 @@
   }
  ],
  "observar": [
-  "Se a SAP confirma o plano e o número final de cortes.",
-  "As negociações com os representantes dos trabalhadores na Alemanha.",
+  "As negociações entre a Kaiser e o sindicato de enfermeiros sobre regras para IA.",
   "Outros anúncios de cortes ligados à IA.",
-  "Se a SAP repete os programas de saída voluntária de 2024."
+  "Se a SAP confirma o plano e o número final de cortes."
  ],
  "fontes": [
   {
@@ -115,6 +118,14 @@
   {
    "t": "Gulf News",
    "u": "https://gulfnews.com/technology/sap-layoffs-10000-jobs-at-risk-as-software-giant-accelerates-ai-push-1.500762799"
+  },
+  {
+   "t": "WHEC, com AP",
+   "u": "https://www.whec.com/ap-top-news/thousands-of-kaiser-nurses-across-california-begin-48-hour-strike-over-ai-concerns/"
+  },
+  {
+   "t": "CBS News San Francisco",
+   "u": "https://www.cbsnews.com/sanfrancisco/news/25000-kaiser-nurses-california-strike-ai/"
   }
  ]
 }

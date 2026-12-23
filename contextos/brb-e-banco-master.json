@@ -1,6 +1,6 @@
 {
  "titulo": "O BRB e o caso Banco Master",
- "atualizado": "22 dez 2026",
+ "atualizado": "23 dez 2026",
  "selo": "Checado",
  "frase": "O BRB, banco controlado pelo governo do Distrito Federal, injetou R$ 16,7 bilhões no Banco Master, de Daniel Vorcaro, segundo a Polícia Federal. O caso levou à prisão do ex-presidente do BRB, a um pedido de socorro ao STF e à suspensão do registro do banco na CVM.",
  "historia": [
@@ -10,10 +10,6 @@
   "Enquanto isso, o banco deixou de publicar balanços. O último foi o do primeiro semestre de 2025, divulgado em agosto daquele ano; o de 2025 inteiro, previsto para março de 2026, não saiu. Em 23 de novembro de 2026, a CVM suspendeu o registro de companhia aberta do BRB, e as ações deixaram de ser negociadas até a regularização. Na sexta anterior, os papéis valiam R$ 1,89 e R$ 1,95, com queda de quase 75% em um ano, segundo a Agência Brasil. Em 28 de novembro, a PF voltou a prender Augusto Lima, ex-sócio de Vorcaro, na 11ª fase da Operação Compliance Zero, por ordem do presidente do STF, Edson Fachin. A PF suspeita que ele continuou operando o cartão Credcesta, mesmo proibido pela Justiça, segundo a Gazeta do Povo."
  ],
  "linha": [
-  {
-   "d": "Março de 2026",
-   "t": "Vence o prazo do balanço de 2025, que não é publicado, segundo a Agência Brasil."
-  },
   {
    "d": "Abril de 2026",
    "t": "O ex-presidente do BRB Paulo Henrique Costa é preso na investigação da Polícia Federal, segundo o Brado Jornal."
@@ -41,6 +37,10 @@
   {
    "d": "21 de dezembro de 2026",
    "t": "Vem a público que André Mendonça, do STF, autorizou a PF a investigar a relação de Hugo Motta com Daniel Vorcaro; Motta diz que o inquérito vai comprovar sua conduta, segundo a Agência Brasil e o ND Mais."
+  },
+  {
+   "d": "21 e 22 de dezembro de 2026",
+   "t": "Celina Leão envia à Câmara Legislativa, com urgência, o projeto que cria uma estatal para assumir depósitos judiciais e bens ligados ao Master; a votação é marcada para 23 de dezembro, segundo a Agência Brasil e o Metrópoles."
   }
  ],
  "termos": [
@@ -106,9 +106,9 @@
   }
  ],
  "observar": [
+  "A votação do projeto do BRB na Câmara Legislativa do DF.",
   "O andamento do inquérito sobre Hugo Motta.",
-  "A votação da medida provisória 1.408 no Congresso.",
-  "As investigações da PF sobre os negócios do BRB com o Master."
+  "A votação da medida provisória 1.408 no Congresso."
  ],
  "fontes": [
   {
@@ -158,6 +158,18 @@
   {
    "t": "ND Mais",
    "u": "https://ndmais.com.br/politica/mendonca-inquerito-contra-motta-caso-master-vorcaro/"
+  },
+  {
+   "t": "Agência Brasil",
+   "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/celina-envia-camara-projeto-para-executar-reestruturacao-do-brb"
+  },
+  {
+   "t": "Metrópoles",
+   "u": "https://www.metropoles.com/colunas/grande-angular/celina-envia-a-cldf-projeto-para-executar-acordo-com-uniao-sobre-brb"
+  },
+  {
+   "t": "Gazeta do Povo",
+   "u": "https://gazetadopovo.com.br/economia/celina-leao-pede-aval-de-deputados-para-criar-estatal-que-assumira-dividas-do-brb"
   }
  ]
 }
