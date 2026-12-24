@@ -1,13 +1,9 @@
 {
  "titulo": "Guerra na Ucrânia: onde estão as negociações",
- "atualizado": "23 dez 2026",
+ "atualizado": "24 dez 2026",
  "selo": "Checado",
  "frase": "A Rússia invadiu a Ucrânia em fevereiro de 2022. Desde então, houve rodadas de conversa sem acordo de paz; uma nova rodada, com os EUA, está prevista para novembro de 2026.",
  "linha": [
-  {
-   "d": "21 de novembro de 2026",
-   "t": "Drones atingem o cargueiro russo Sparta II no Golfo da Finlândia; a Finlândia restringe voos e navegação, segundo o Kyiv Independent."
-  },
   {
    "d": "22 de novembro de 2026",
    "t": "A corveta russa Merkury é atingida em Benghazi, na Líbia; Zelensky diz que um drone marítimo ucraniano afundou o navio, segundo o Democracy Now."
@@ -35,6 +31,10 @@
   {
    "d": "22 de dezembro de 2026",
    "t": "O Kremlin confirma as três pausas de fim de ano, a primeira de 24 a 26 de dezembro, e diz esperar nova rodada de negociação depois do Ano-Novo, segundo a Reuters e a Sputnik."
+  },
+  {
+   "d": "23 de dezembro de 2026",
+   "t": "Ataques russos matam ao menos 20 pessoas na Ucrânia, e a trégua de Natal começa às 21h01 em Greenwich, segundo a Al Jazeera e o The Independent."
   }
  ],
  "termos": [
@@ -108,9 +108,9 @@
   }
  ],
  "observar": [
-  "Se as pausas de 24 a 26 de dezembro e de 31 de dezembro a 2 de janeiro serão cumpridas.",
-  "O pedido de Zelensky para estender as tréguas além de 8 de janeiro.",
-  "A data e o local da próxima rodada entre EUA, Ucrânia e Rússia."
+  "Se a trégua de 24 e 25 de dezembro é cumprida.",
+  "As pausas de Ano-Novo e do Natal ortodoxo.",
+  "A data da próxima rodada entre EUA, Ucrânia e Rússia."
  ],
  "fontes": [
   {
@@ -272,6 +272,18 @@
   {
    "t": "Anadolu",
    "u": "https://www.aa.com.tr/en/russia-ukraine-war/russia-says-unaware-of-ukrainian-request-to-extend-holiday-ceasefires/4166074"
+  },
+  {
+   "t": "Al Jazeera, com AFP",
+   "u": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
+  },
+  {
+   "t": "ITV News",
+   "u": "https://www.itv.com/news/2026-12-24/two-day-ukraine-russia-ceasefire-begins-after-heavy-bombardment"
+  },
+  {
+   "t": "Yahoo, com The Independent",
+   "u": "https://uk.news.yahoo.com/ukraine-russia-war-latest-christmas-043210869.html"
   }
  ],
  "historia": [

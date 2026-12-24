@@ -1,6 +1,6 @@
 {
  "titulo": "O BRB e o caso Banco Master",
- "atualizado": "23 dez 2026",
+ "atualizado": "24 dez 2026",
  "selo": "Checado",
  "frase": "O BRB, banco controlado pelo governo do Distrito Federal, injetou R$ 16,7 bilhões no Banco Master, de Daniel Vorcaro, segundo a Polícia Federal. O caso levou à prisão do ex-presidente do BRB, a um pedido de socorro ao STF e à suspensão do registro do banco na CVM.",
  "historia": [
@@ -10,10 +10,6 @@
   "Enquanto isso, o banco deixou de publicar balanços. O último foi o do primeiro semestre de 2025, divulgado em agosto daquele ano; o de 2025 inteiro, previsto para março de 2026, não saiu. Em 23 de novembro de 2026, a CVM suspendeu o registro de companhia aberta do BRB, e as ações deixaram de ser negociadas até a regularização. Na sexta anterior, os papéis valiam R$ 1,89 e R$ 1,95, com queda de quase 75% em um ano, segundo a Agência Brasil. Em 28 de novembro, a PF voltou a prender Augusto Lima, ex-sócio de Vorcaro, na 11ª fase da Operação Compliance Zero, por ordem do presidente do STF, Edson Fachin. A PF suspeita que ele continuou operando o cartão Credcesta, mesmo proibido pela Justiça, segundo a Gazeta do Povo."
  ],
  "linha": [
-  {
-   "d": "Abril de 2026",
-   "t": "O ex-presidente do BRB Paulo Henrique Costa é preso na investigação da Polícia Federal, segundo o Brado Jornal."
-  },
   {
    "d": "Maio de 2026",
    "t": "O governo do Distrito Federal pede ao STF aval para um empréstimo de R$ 6,6 bilhões do FGC, com garantia da União."
@@ -41,6 +37,10 @@
   {
    "d": "21 e 22 de dezembro de 2026",
    "t": "Celina Leão envia à Câmara Legislativa, com urgência, o projeto que cria uma estatal para assumir depósitos judiciais e bens ligados ao Master; a votação é marcada para 23 de dezembro, segundo a Agência Brasil e o Metrópoles."
+  },
+  {
+   "d": "23 de dezembro de 2026",
+   "t": "A Câmara Legislativa aprova em primeiro turno, por 17 a 7, a estatal que assume depósitos judiciais e bens ligados ao Master; faltam destaques e o segundo turno, segundo O Tempo e a Agência Brasil."
   }
  ],
  "termos": [
@@ -106,7 +106,8 @@
   }
  ],
  "observar": [
-  "A votação do projeto do BRB na Câmara Legislativa do DF.",
+  "O segundo turno do projeto na Câmara Legislativa.",
+  "Possíveis contestações na Justiça sobre a votação semipresencial.",
   "O andamento do inquérito sobre Hugo Motta.",
   "A votação da medida provisória 1.408 no Congresso."
  ],
@@ -170,6 +171,18 @@
   {
    "t": "Gazeta do Povo",
    "u": "https://gazetadopovo.com.br/economia/celina-leao-pede-aval-de-deputados-para-criar-estatal-que-assumira-dividas-do-brb"
+  },
+  {
+   "t": "O Tempo",
+   "u": "https://www.otempo.com.br/politica/congresso/2026/12/23/crise-no-brb-cldf-aprova-em-primeiro-turno-criacao-de-estatal-para-aliviar-contas-do-banco"
+  },
+  {
+   "t": "TMC, com Agência Brasil",
+   "u": "https://tmc.com.br/politica/camara-do-df-aprova-em-1o-turno-a-criacao-de-uma-estatal-para-socorrer-brb/"
+  },
+  {
+   "t": "BNews",
+   "u": "https://www.bnews.com.br/noticias/politica/camara-do-df-aprova-criacao-de-estatal-para-socorrer-brb.html"
   }
  ]
 }

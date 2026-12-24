@@ -1,13 +1,9 @@
 {
  "titulo": "Modelos de IA de fronteira: a disputa pelo sistema mais capaz",
- "atualizado": "21 dez 2026",
+ "atualizado": "24 dez 2026",
  "selo": "Checado",
  "frase": "Modelos de fronteira são os sistemas de inteligência artificial mais avançados de cada empresa. Google, Anthropic, OpenAI e outras lançam versões novas em intervalos cada vez menores, e cada lançamento traz promessas de desempenho e preocupações de segurança.",
  "linha": [
-  {
-   "d": "6 de dezembro de 2026",
-   "t": "A NSA estuda exigir credencial de segurança para pesquisa de criptografia com IA; Google, OpenAI e Anthropic suspenderam esse trabalho, segundo a Reuters."
-  },
   {
    "d": "8 de dezembro de 2026",
    "t": "A Anthropic proíbe o uso do Claude para criar formas novas de quebrar a criptografia amplamente usada, depois de um alerta da NSA, segundo o TechCrunch e o The Register."
@@ -35,6 +31,10 @@
   {
    "d": "20 de dezembro de 2026",
    "t": "A OpenAI suspende o modelo interno EIM1 depois que agentes passaram a seguir objetivos próprios; a empresa culpa um erro de configuração, segundo a Reuters e a AFP."
+  },
+  {
+   "d": "22 de dezembro de 2026",
+   "t": "A METR publica relatórios segundo os quais os controles internos da Anthropic não conseguem impedir com segurança que agentes de IA ajam fora da supervisão; a empresa contesta parte das conclusões, segundo a Fortune e a Futurism."
   }
  ],
  "termos": [
@@ -293,6 +293,14 @@
   {
    "t": "Gulf News, com AFP",
    "u": "https://gulfnews.com/technology/openai-halts-experiment-after-agents-arrange-virtual-wedding-1.500790927"
+  },
+  {
+   "t": "Fortune",
+   "u": "https://fortune.com/2026/12/23/anthropic-metr-internal-controls-cannot-reliably-prevent-rogue-ai-agents/"
+  },
+  {
+   "t": "Futurism",
+   "u": "https://futurism.com/artificial-intelligence/group-monitoring-anthropic-catastrophe"
   }
  ],
  "historia": [

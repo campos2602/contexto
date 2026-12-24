@@ -1,6 +1,6 @@
 {
  "titulo": "Ciberataques com inteligência artificial",
- "atualizado": "17 dez 2026",
+ "atualizado": "24 dez 2026",
  "selo": "Checado",
  "frase": "Criminosos começaram a usar inteligência artificial para atacar sistemas de empresas e governos. Em dezembro de 2026, sistemas de seguro-desemprego de vários estados americanos saíram do ar depois de ataques atribuídos à IA.",
  "historia": [
@@ -39,6 +39,10 @@
   {
    "d": "16 de dezembro de 2026",
    "t": "O Google lança o Gemini Titanium, modelo de IA para cibersegurança restrito a parceiros, segundo o TechCrunch e o SiliconANGLE."
+  },
+  {
+   "d": "22 de dezembro de 2026",
+   "t": "A Cloudflare diz que os pedidos à sua equipe de resposta a ataques subiram 3.000% desde 1º de dezembro, com ataques feitos por agentes de IA, segundo a empresa e o TechCrunch."
   }
  ],
  "termos": [
@@ -136,6 +140,14 @@
   {
    "t": "SiliconANGLE",
    "u": "https://siliconangle.com/2026/12/16/google-launches-gemini-titanium-cybersecurity-model-and-two-new-gemini-live-voice-models/"
+  },
+  {
+   "t": "Cloudflare",
+   "u": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/"
+  },
+  {
+   "t": "TechCrunch",
+   "u": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
   }
  ]
 }

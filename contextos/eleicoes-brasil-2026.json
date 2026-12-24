@@ -1,13 +1,9 @@
 {
  "titulo": "Eleições de 2026 no Brasil: quem foi eleito e o que vem agora",
- "atualizado": "21 dez 2026",
+ "atualizado": "24 dez 2026",
  "selo": "Checado",
  "frase": "Em 2026, os brasileiros escolheram presidente, governadores, senadores e deputados em dois turnos, em 4 e 25 de outubro. Os eleitos tomam posse em datas novas em 2027, por causa de uma emenda constitucional de 2021.",
  "linha": [
-  {
-   "d": "3 de dezembro de 2026",
-   "t": "O Congresso promulga a PEC da Segurança, e Lula cria por medida provisória o ministério de Alckmin; ele diz que \"vai demorar\" para indicar novos ministros, segundo a Agência Senado e o Estadão Conteúdo."
-  },
   {
    "d": "6 de dezembro de 2026",
    "t": "Um dia depois de duas cirurgias em São Paulo, Lula diz que começa nesta semana a definir os ministros; só Trabuco e Alckmin estão confirmados, segundo a TV Sim Brasil e a IstoÉ."
@@ -27,6 +23,10 @@
   {
    "d": "20 de dezembro de 2026",
    "t": "Em live, Lula anuncia Audo Faleiro para o Itamaraty, no lugar de Mauro Vieira, e mantém Esther Dweck, Luiz Marinho e Margareth Menezes, segundo a Agência Brasil."
+  },
+  {
+   "d": "23 de dezembro de 2026",
+   "t": "A Polícia Civil do DF faz buscas contra 15 suspeitos de planejar ataques em Brasília, segundo a Agência Brasil e o Metrópoles; no mesmo dia, Lula anuncia Rui Costa para Minas e Energia, segundo a Exame e a Folhapress."
   },
   {
    "d": "5 e 6 de janeiro de 2027",
@@ -128,9 +128,10 @@
   }
  ],
  "observar": [
-  "Os próximos ministros, como a Casa Civil.",
-  "A viagem de Lula à cúpula do G20, em Miami.",
-  "A posse, em 5 de janeiro de 2027."
+  "Os próximos ministros anunciados antes da posse.",
+  "O destino de Alexandre Silveira.",
+  "A investigação sobre os suspeitos de planejar ataques em Brasília.",
+  "A segurança da posse, em 5 de janeiro."
  ],
  "fontes": [
   {
@@ -324,6 +325,22 @@
   {
    "t": "GP1",
    "u": "https://www.gp1.com.br/politica/noticia/2026/12/20/lula-confirma-mais-quatro-ministros-para-o-proximo-mandato-638830.html"
+  },
+  {
+   "t": "Agência Brasil",
+   "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/operacao-busca-15-suspeitos-de-planejar-ataques-em-brasilia"
+  },
+  {
+   "t": "Metrópoles",
+   "u": "https://www.metropoles.com/sao-paulo/pcdf-mira-suspeitos-de-planejar-ataques-as-vesperas-da-posse-de-lula"
+  },
+  {
+   "t": "Exame",
+   "u": "https://exame.com/brasil/lula-anuncia-rui-costa-como-ministro-de-minas-e-energia/"
+  },
+  {
+   "t": "A Gazeta, com Folhapress",
+   "u": "https://www.agazeta.com.br/brasil/lula-anuncia-rui-costa-como-novo-ministro-de-minas-e-energia-1226"
   }
  ],
  "historia": [
