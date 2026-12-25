@@ -1,13 +1,9 @@
 {
  "titulo": "Nvidia, China e a disputa pelos chips de inteligência artificial",
- "atualizado": "22 dez 2026",
+ "atualizado": "25 dez 2026",
  "selo": "Com ressalva",
  "frase": "Os chips da Nvidia são a base do treinamento de inteligência artificial. Desde 2022, os EUA limitam a venda dos modelos mais avançados à China, e a China, por sua vez, passou a restringir a compra de alguns deles.",
  "linha": [
-  {
-   "d": "6 de dezembro de 2026",
-   "t": "Senadores dos dois partidos pressionam o secretário do Comércio, Howard Lutnick; John Kennedy sugere tirar dele o controle de exportações, segundo a Reuters."
-  },
   {
    "d": "7 de dezembro de 2026",
    "t": "A Câmara divulga o depoimento de Tim Teter, diretor jurídico da Nvidia, que diverge de Huang sobre o controle de exportações; Vance diz que Huang não está sob investigação, segundo a CBS News e a Reuters."
@@ -35,6 +31,10 @@
   {
    "d": "21 de dezembro de 2026",
    "t": "A Câmara aprova o pacote por 331 votos a 0, e o texto vai à sanção de Trump, segundo a ABC News e a AP."
+  },
+  {
+   "d": "24 de dezembro de 2026",
+   "t": "Trump diz à NBC que vai sancionar a lei que restringe chips para a China; Pequim confirma a prorrogação da trégua comercial até 10 de julho de 2027 e ameaça reagir à lei, segundo a AP e a Al Jazeera."
   }
  ],
  "termos": [
@@ -325,6 +325,14 @@
   {
    "t": "PBS, com AP",
    "u": "https://www.pbs.org/newshour/politics/watch-house-passes-bill-to-limit-ai-chip-exports-in-wake-of-nvidia-hearings-following-the-senate"
+  },
+  {
+   "t": "6abc, com AP",
+   "u": "https://6abc.com/story/us-china-extend-trade-truce-6-months-trump-plans-new-chip-export-restrictions/20193938/"
+  },
+  {
+   "t": "Al Jazeera",
+   "u": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
   }
  ],
  "historia": [

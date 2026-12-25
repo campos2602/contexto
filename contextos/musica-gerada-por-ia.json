@@ -1,6 +1,6 @@
 {
  "titulo": "Música gerada por IA nas plataformas de streaming",
- "atualizado": "6 dez 2026",
+ "atualizado": "25 dez 2026",
  "selo": "Checado",
  "frase": "Ferramentas como o Suno criam músicas inteiras a partir de comandos de texto, e as faixas chegam aos serviços de streaming aos milhares por dia. As plataformas passaram a marcar, esconder, deixar de pagar e, no caso do Tidal, apagar essas músicas.",
  "historia": [
@@ -10,10 +10,6 @@
   "Em 24 de novembro, o Tidal foi além e anunciou que vai remover essas faixas do catálogo a partir de 9 de dezembro. Segundo os números da empresa, 6% do catálogo, cerca de 27 milhões de faixas, tem o selo de IA, 94% delas atribuídas ao Suno, e 96% não tiveram reproduções em 90 dias, segundo o Digital Trends."
  ],
  "linha": [
-  {
-   "d": "Setembro de 2025",
-   "t": "O Spotify muda as regras para identificar faixas de IA e filtrar spam, segundo o TechCrunch."
-  },
   {
    "d": "Março de 2026",
    "t": "O Apple Music adota etiquetas de transparência para faixas de IA."
@@ -41,6 +37,10 @@
   {
    "d": "9 de dezembro de 2026",
    "t": "Começa a remoção das faixas no Tidal."
+  },
+  {
+   "d": "24 de dezembro de 2026",
+   "t": "A OpenAI libera no ChatGPT e no Codex a criação de efeitos sonoros e trilhas instrumentais a partir de texto, sem canto nem clonagem de voz, segundo o The Next Web e o ProPakistani."
   }
  ],
  "termos": [
@@ -138,6 +138,14 @@
   {
    "t": "Android Police: o YouTube e a música de IA",
    "u": "https://www.androidpolice.com/youtube-clamps-down-on-ai-artists/"
+  },
+  {
+   "t": "The Next Web",
+   "u": "https://thenextweb.com/news/openai-chatgpt-codex-sound-generation-effects"
+  },
+  {
+   "t": "ProPakistani",
+   "u": "https://propakistani.pk/2026/12/24/chatgpt-can-now-create-sound-for-your-videos-but-theres-a-catch/"
   }
  ]
 }

@@ -1,13 +1,9 @@
 {
  "titulo": "Eleições de 2026 no Brasil: quem foi eleito e o que vem agora",
- "atualizado": "24 dez 2026",
+ "atualizado": "25 dez 2026",
  "selo": "Checado",
  "frase": "Em 2026, os brasileiros escolheram presidente, governadores, senadores e deputados em dois turnos, em 4 e 25 de outubro. Os eleitos tomam posse em datas novas em 2027, por causa de uma emenda constitucional de 2021.",
  "linha": [
-  {
-   "d": "6 de dezembro de 2026",
-   "t": "Um dia depois de duas cirurgias em São Paulo, Lula diz que começa nesta semana a definir os ministros; só Trabuco e Alckmin estão confirmados, segundo a TV Sim Brasil e a IstoÉ."
-  },
   {
    "d": "7 de dezembro de 2026",
    "t": "Lula volta ao trabalho e negocia ministérios com União Brasil e MDB; a TV Sim Brasil diz que ele escolheu dois nomes do União Brasil, sem anúncio oficial."
@@ -27,6 +23,10 @@
   {
    "d": "23 de dezembro de 2026",
    "t": "A Polícia Civil do DF faz buscas contra 15 suspeitos de planejar ataques em Brasília, segundo a Agência Brasil e o Metrópoles; no mesmo dia, Lula anuncia Rui Costa para Minas e Energia, segundo a Exame e a Folhapress."
+  },
+  {
+   "d": "24 de dezembro de 2026",
+   "t": "Em mensagem de Natal, Lula celebra o fim da escala 6x1 e das bets e promete tarifa zero nos fins de semana em 2027; o governo deve chegar a 41 ministérios, segundo a Jovem Pan e a Rádio Nacional."
   },
   {
    "d": "5 e 6 de janeiro de 2027",
@@ -128,8 +128,8 @@
   }
  ],
  "observar": [
-  "Os próximos ministros anunciados antes da posse.",
-  "O destino de Alexandre Silveira.",
+  "Os ministros que faltam ser anunciados antes da posse.",
+  "Como será financiada a tarifa zero nos fins de semana.",
   "A investigação sobre os suspeitos de planejar ataques em Brasília.",
   "A segurança da posse, em 5 de janeiro."
  ],
@@ -341,6 +341,14 @@
   {
    "t": "A Gazeta, com Folhapress",
    "u": "https://www.agazeta.com.br/brasil/lula-anuncia-rui-costa-como-novo-ministro-de-minas-e-energia-1226"
+  },
+  {
+   "t": "Jovem Pan",
+   "u": "https://jovempan.com.br/politica/em-pronunciamento-de-natal-lula-promete-tarifa-zero-e-celebra-fim-da-6x1-mas-admite-custo-de-vida-alto/"
+  },
+  {
+   "t": "Rádio Nacional",
+   "u": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/politica/audio/2026-12/lula-4-pode-chegar-41-ministerios-e-tem-18-nomes-confirmados"
   }
  ],
  "historia": [

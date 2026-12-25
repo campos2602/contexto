@@ -1,6 +1,6 @@
 {
  "titulo": "Big techs e privacidade: as multas na Europa",
- "atualizado": "20 dez 2026",
+ "atualizado": "25 dez 2026",
  "selo": "Checado",
  "frase": "Na União Europeia, reguladores nacionais podem multar empresas que usam dados pessoais sem consentimento. Em novembro de 2026, a Itália multou a Meta em 805 milhões de euros por acesso a fotos do celular.",
  "historia": [
@@ -34,6 +34,10 @@
   {
    "d": "18 de dezembro de 2026",
    "t": "A Meta anuncia o Interests, que envia ao Facebook e ao Instagram um resumo dos interesses revelados em conversas com a IA Muse, segundo a Meta e o MacRumors."
+  },
+  {
+   "d": "24 de dezembro de 2026",
+   "t": "Tribunal de Amsterdã manda a Meta parar de vender óculos com câmera na Holanda e proíbe o uso de gravações para treinar IA; a Meta vai recorrer, segundo a AP e o Engadget."
   },
   {
    "d": "Janeiro de 2027",
@@ -128,6 +132,14 @@
   {
    "t": "MacRumors",
    "u": "https://www.macrumors.com/2026/12/18/meta-muse-chats-ad-targeting/"
+  },
+  {
+   "t": "Al Jazeera, com AP e Reuters",
+   "u": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears"
+  },
+  {
+   "t": "Engadget",
+   "u": "https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/"
   }
  ]
 }

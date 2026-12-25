@@ -1,13 +1,9 @@
 {
  "titulo": "A guerra entre Estados Unidos e Irã em 2026",
- "atualizado": "22 dez 2026",
+ "atualizado": "25 dez 2026",
  "selo": "Checado",
  "frase": "Estados Unidos e Israel entraram em guerra com o Irã no fim de fevereiro de 2026. Desde então houve cessar-fogo, um acordo provisório que venceu sem renovação, bloqueio naval e ataques no Estreito de Ormuz, enquanto mediadores tentam um acordo.",
  "linha": [
-  {
-   "d": "13 e 15 de novembro de 2026",
-   "t": "O Irã lança drones contra o Bahrein duas vezes em três dias; no domingo, seis drones contra um radar na base de Riffa. O Bahrein diz ter interceptado os ataques."
-  },
   {
    "d": "16 de novembro de 2026",
    "t": "O USS Theodore Roosevelt chega ao Oriente Médio, o terceiro porta-aviões americano na região. A Guarda Revolucionária diz que minas danificaram seis petroleiros em Ormuz desde domingo; o tráfego segue abaixo de um terço do normal, segundo a Lloyd's List."
@@ -35,6 +31,10 @@
   {
    "d": "21 de dezembro de 2026",
    "t": "Ataque com drone no sul do Iraque mata quatro pessoas, três delas iranianas; a Guarda Revolucionária diz ter atacado uma base no Kuwait em resposta, segundo a Reuters e o Iran International."
+  },
+  {
+   "d": "23 e 24 de dezembro de 2026",
+   "t": "O Irã diz que 14 navios bateram em minas em Ormuz e arredores em dois dias; os EUA dizem que a Guarda Revolucionária está mentindo, segundo a Al Jazeera e a Saudi Gazette."
   }
  ],
  "termos": [
@@ -240,6 +240,18 @@
   {
    "t": "Iran International",
    "u": "https://www.iranintl.com/en/liveblog/202612126297"
+  },
+  {
+   "t": "Al Jazeera, com agências",
+   "u": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz"
+  },
+  {
+   "t": "The National",
+   "u": "https://www.thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close/"
+  },
+  {
+   "t": "Saudi Gazette, com agências",
+   "u": "https://saudigazette.com.sa/article/667194/world/iran-says-four-more-oil-tankers-catch-fire-in-strait-of-hormuz-after-hitting-sea-mines"
   }
  ],
  "historia": [
