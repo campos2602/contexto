@@ -1,0 +1,128 @@
+{
+ "titulo": "A onda de calor de fim de ano no Brasil",
+ "atualizado": "26 dez 2026",
+ "selo": "Checado",
+ "frase": "Desde 23 de dezembro de 2026, o Inmet mantém alerta vermelho de calor para o Distrito Federal e 15 estados, com temperaturas ao menos 5°C acima da média. O Rio entrou pela primeira vez no nível máximo de calor.",
+ "historia": [
+  "Uma onda de calor ocorre quando as temperaturas ficam bem acima da média por vários dias seguidos. O Instituto Nacional de Meteorologia, o Inmet, emite avisos em três cores; o vermelho, de \"grande perigo\", é o mais alto. Em 23 de dezembro de 2026, o órgão emitiu esse aviso para o DF e 15 estados, com temperaturas ao menos 5°C acima da média por mais de cinco dias, válido até 28 de dezembro, segundo a GPS Brasília.",
+  "No Rio de Janeiro, a prefeitura usa desde 2024 uma escala própria de calor, de 1 a 5. O nível 5 é acionado quando o índice de calor, que combina temperatura e umidade, passa de 44°C por ao menos duas horas por dia, com previsão de calor extremo por pelo menos três dias, segundo a TV Brasil e a Al Jazeera. A cidade chegou a esse nível pela primeira vez em 23 de dezembro, quando a estação da Barra marcou 40,6°C, segundo a GPS Brasília. O protocolo permite suspender atividades ao ar livre e limitar eventos.",
+  "Em São Paulo, a média da cidade em 24 de dezembro foi de 36,2°C, o dia mais quente do ano e a maior máxima em três anos, segundo o Centro de Gerenciamento de Emergências, citado pela TV Brasil. No Rio, 4.086 pessoas foram atendidas desde 19 de dezembro com problemas possivelmente ligados ao calor, segundo a prefeitura, citada pela AFP.",
+  "Especialistas ligam o calor ao El Niño, o aquecimento das águas do Pacífico que muda o clima no Brasil, somado ao aquecimento global. A pesquisadora Renata Libonati, da UFRJ, disse à AFP que 2026 deve superar o recorde de 2024. Ao mesmo tempo, o El Niño concentra chuva no Sul: enchentes mataram 22 pessoas no estado de São Paulo desde outubro, e uma seca alimenta queimadas no Pará, segundo a Al Jazeera."
+ ],
+ "linha": [
+  {
+   "d": "Outubro a dezembro de 2026",
+   "t": "Enchentes matam 22 pessoas no estado de São Paulo, segundo a Defesa Civil, citada pela Al Jazeera."
+  },
+  {
+   "d": "23 de dezembro de 2026",
+   "t": "O Inmet emite alerta vermelho para o DF e 15 estados; o Rio entra pela primeira vez no nível 5 de calor, segundo a GPS Brasília e a TV Brasil."
+  },
+  {
+   "d": "24 de dezembro de 2026",
+   "t": "São Paulo tem o dia mais quente do ano, com média de 36,2°C, segundo a TV Brasil."
+  },
+  {
+   "d": "25 de dezembro de 2026",
+   "t": "O Rio marca 36,7°C ao meio-dia, e o Inmet mantém o alerta para o Natal, segundo a Al Jazeera."
+  },
+  {
+   "d": "28 de dezembro de 2026",
+   "t": "Fim previsto do alerta do Inmet, às 18h, segundo a GPS Brasília."
+  },
+  {
+   "d": "1º de janeiro de 2027",
+   "t": "Data até a qual o calor pode durar, segundo especialistas ouvidos pela CNN Brasil."
+  }
+ ],
+ "termos": [
+  {
+   "t": "Onda de calor",
+   "d": "Período de vários dias com temperaturas bem acima da média."
+  },
+  {
+   "t": "Índice de calor",
+   "d": "Medida da sensação térmica que combina temperatura e umidade do ar."
+  },
+  {
+   "t": "Alerta vermelho",
+   "d": "Nível mais alto de aviso do Inmet, de \"grande perigo\"."
+  },
+  {
+   "t": "Nível 5 de calor",
+   "d": "Grau máximo da escala da prefeitura do Rio, criada em 2024."
+  },
+  {
+   "t": "El Niño",
+   "d": "Aquecimento das águas do Pacífico que altera chuvas e temperaturas no Brasil."
+  },
+  {
+   "t": "Ponto de resfriamento",
+   "d": "Local público com água, sombra ou ar-condicionado aberto para a população se proteger do calor."
+  }
+ ],
+ "quem": [
+  {
+   "b": "Inmet",
+   "t": "Órgão federal que emite os alertas de tempo."
+  },
+  {
+   "b": "Prefeitura do Rio",
+   "t": "Aciona os níveis de calor e abriu 76 pontos de resfriamento."
+  },
+  {
+   "b": "Defesa Civil de São Paulo",
+   "t": "Emite alertas de calor e de tempestades na capital."
+  },
+  {
+   "b": "Climatempo",
+   "t": "Empresa de meteorologia que prevê temperaturas até 7°C acima da média."
+  },
+  {
+   "b": "Renata Libonati",
+   "t": "Pesquisadora da UFRJ que estuda extremos climáticos."
+  }
+ ],
+ "disputa": [
+  {
+   "b": "Quantos estados",
+   "t": "A GPS Brasília lista 15 estados e o DF no alerta; a Al Jazeera, com a AFP, fala em 16 estados e o DF no dia de Natal."
+  },
+  {
+   "b": "Quanto vai durar",
+   "t": "O alerta do Inmet vai até 28 de dezembro, mas especialistas ouvidos pela CNN Brasil falam em calor até 1º de janeiro."
+  },
+  {
+   "b": "O papel do clima",
+   "t": "Especialistas ligam o calor ao El Niño e ao aquecimento global, segundo a CNN Brasil e a Al Jazeera."
+  }
+ ],
+ "observar": [
+  "Novos recordes de temperatura em São Paulo e no Rio.",
+  "Balanços de atendimentos e mortes ligados ao calor.",
+  "O fim do alerta do Inmet em 28 de dezembro.",
+  "Tempestades no Sul com a mudança do tempo."
+ ],
+ "fontes": [
+  {
+   "t": "CNN Brasil",
+   "u": "https://www.cnnbrasil.com.br/nacional/natal-tem-onda-de-calor-sufocante-em-varios-estados-do-brasil-que-deixa-a-temperatura-ate-5oc-acima-da-media-veja-ate-quando-vai/"
+  },
+  {
+   "t": "GPS Brasília",
+   "u": "https://gpsbrasilia.com.br/inmet-alerta-vermelho-calor-df-15-estados-natal/"
+  },
+  {
+   "t": "TV Brasil",
+   "u": "https://tvbrasil.ebc.com.br/reporter-brasil-tarde/2026/12/rio-de-janeiro-entra-no-nivel-5-de-calor-pela-primeira-vez-na-historia"
+  },
+  {
+   "t": "TV Brasil",
+   "u": "https://tvbrasil.ebc.com.br/reporter-brasil-tarde/2026/12/sao-paulo-teve-o-dia-mais-quente-do-ano-na-vespera-de-natal"
+  },
+  {
+   "t": "Al Jazeera, com AFP e Reuters",
+   "u": "https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert"
+  }
+ ]
+}

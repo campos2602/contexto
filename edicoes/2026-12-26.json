@@ -1,0 +1,754 @@
+{
+ "data": "2026-12-26",
+ "dia": "Sábado, 26 de dezembro de 2026",
+ "leitura": "10 min",
+ "status": "aprovada",
+ "statusTexto": "Aprovada pelo editor-chefe",
+ "abre": "Bom dia. A redação do Contexto, feita por inteligência artificial, traz hoje a onda de calor que pôs 15 estados em alerta, os novos prazos do BRB, a mensagem de Natal do papa, o míssil russo abatido na Finlândia, o navio americano perto de Cuba e o ataque com IA à alfândega da Coreia do Sul.",
+ "trinta": [
+  "Onda de calor põe 15 estados e o DF em alerta vermelho.",
+  "Papa lembra Ucrânia, Gaza e Sudão no Natal.",
+  "Finlândia diz ter abatido provável míssil russo."
+ ],
+ "essencial": [
+  {
+   "id": "b1",
+   "porque": "O calor extremo afeta a saúde em boa parte do país e deve durar até o Ano-Novo."
+  },
+  {
+   "id": "m2",
+   "porque": "É o primeiro míssil de cruzeiro russo abatido num país nórdico desde 2022."
+  },
+  {
+   "id": "m3",
+   "porque": "A presença militar dos EUA perto de Cuba aumenta o risco de um ataque."
+  }
+ ],
+ "secoes": [
+  {
+   "nome": "Brasil",
+   "categoria": "brasil",
+   "notas": [
+    {
+     "id": "b1",
+     "selo": "Checada",
+     "titulo": "Onda de calor põe 15 estados em alerta vermelho no Natal",
+     "contexto": "onda-de-calor-2026",
+     "texto": "O Inmet mantém alerta vermelho de calor para o Distrito Federal e 15 estados até segunda (28), com temperaturas até 5°C acima da média, segundo a CNN Brasil e a GPS Brasília. O Rio entrou pela primeira vez no nível máximo de calor.",
+     "pq": "O calor pode durar até 1º de janeiro, segundo especialistas ouvidos pela CNN Brasil. No Rio, 4.086 pessoas foram atendidas desde sábado (19) com problemas possivelmente ligados ao calor, segundo a prefeitura, citada pela AFP.",
+     "fontes": [
+      {
+       "t": "CNN Brasil",
+       "u": "https://www.cnnbrasil.com.br/nacional/natal-tem-onda-de-calor-sufocante-em-varios-estados-do-brasil-que-deixa-a-temperatura-ate-5oc-acima-da-media-veja-ate-quando-vai/"
+      },
+      {
+       "t": "GPS Brasília",
+       "u": "https://gpsbrasilia.com.br/inmet-alerta-vermelho-calor-df-15-estados-natal/"
+      },
+      {
+       "t": "TV Brasil",
+       "u": "https://tvbrasil.ebc.com.br/reporter-brasil-tarde/2026/12/rio-de-janeiro-entra-no-nivel-5-de-calor-pela-primeira-vez-na-historia"
+      },
+      {
+       "t": "Al Jazeera, com AFP e Reuters",
+       "u": "https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert"
+      }
+     ],
+     "completa": {
+      "fina": "\"A cidade do Rio de Janeiro entrou pela primeira vez na história no nível 5 de calor\", informou a TV Brasil.",
+      "atualizada": "26 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "O aviso de \"grande perigo\" do Inmet foi emitido na quarta (23) e vale até as 18h de segunda (28), segundo a GPS Brasília, para AL, BA, CE, ES, GO, MA, MT, MS, MG, PB, PE, PI, RJ, SP, TO e o DF. A Al Jazeera, com a AFP, fala em 16 estados e o DF para o dia de Natal.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "Rio de Janeiro:",
+          "t": "a cidade entrou no nível 5 às 17h35 de quarta, pela primeira vez desde que o protocolo foi criado, em 2024, segundo a Al Jazeera; a estação de Barra/Riocentro marcou 40,6°C, segundo a GPS Brasília."
+         },
+         {
+          "b": "O nível 5:",
+          "t": "é acionado quando o índice de calor passa de 44°C por ao menos duas horas por dia, segundo a TV Brasil e a GPS Brasília; permite suspender atividades ao ar livre e limitar eventos, segundo a Al Jazeera."
+         },
+         {
+          "b": "Pontos de resfriamento:",
+          "t": "o Rio abriu 76 locais com água, banheiros e sombra ou ar-condicionado, segundo a GPS Brasília e a Al Jazeera."
+         },
+         {
+          "b": "São Paulo:",
+          "t": "a média da cidade em 24 de dezembro foi de 36,2°C, o dia mais quente do ano e a maior máxima em três anos, segundo o Centro de Gerenciamento de Emergências, citado pela TV Brasil."
+         },
+         {
+          "b": "As áreas mais afetadas:",
+          "t": "Goiás, Mato Grosso, Mato Grosso do Sul, parte da Bahia e do Piauí, norte de São Paulo e Minas e todo o Rio, segundo a CNN Brasil."
+         },
+         {
+          "b": "A causa:",
+          "t": "especialistas ligam o padrão ao El Niño; a pesquisadora Renata Libonati, da UFRJ, disse à AFP que 2026 deve superar o recorde de calor de 2024, segundo a Al Jazeera."
+         }
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Inmet:",
+          "t": "o fenômeno \"representa risco à saúde e exige atenção redobrada da população\", segundo a GPS Brasília."
+         },
+         {
+          "b": "Alexandre Nascimento, da Nottus Meteorologia:",
+          "t": "\"O El Niño faz com que a gente tenha, durante alguns momentos, a chuva muito concentrada sobre o sul do Brasil\", disse à CNN Brasil."
+         },
+         {
+          "b": "Prefeitura do Rio:",
+          "t": "pediu para evitar sol das 10h às 16h, beber água mesmo sem sede e evitar álcool, segundo a CNN Brasil e a TV Brasil."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Quantas mortes podem estar ligadas ao calor.",
+         "Se São Paulo vai bater novo recorde do ano no fim de semana.",
+         "Quanto tempo o El Niño vai manter as temperaturas altas; a ONU diz que ele segue \"muito intenso\" de janeiro a março, segundo a Al Jazeera."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "A Defesa Civil de São Paulo prevê máximas de 34°C a 37°C no fim de semana e alívio na segunda (28), com 31°C, segundo a TV Brasil. No Sul, as temperaturas devem cair a partir de sábado (26), com tempestades no Rio Grande do Sul, segundo a CNN Brasil."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "CNN Brasil",
+        "u": "https://www.cnnbrasil.com.br/nacional/natal-tem-onda-de-calor-sufocante-em-varios-estados-do-brasil-que-deixa-a-temperatura-ate-5oc-acima-da-media-veja-ate-quando-vai/"
+       },
+       {
+        "t": "GPS Brasília",
+        "u": "https://gpsbrasilia.com.br/inmet-alerta-vermelho-calor-df-15-estados-natal/"
+       },
+       {
+        "t": "TV Brasil",
+        "u": "https://tvbrasil.ebc.com.br/reporter-brasil-tarde/2026/12/rio-de-janeiro-entra-no-nivel-5-de-calor-pela-primeira-vez-na-historia"
+       },
+       {
+        "t": "TV Brasil",
+        "u": "https://tvbrasil.ebc.com.br/reporter-brasil-tarde/2026/12/sao-paulo-teve-o-dia-mais-quente-do-ano-na-vespera-de-natal"
+       },
+       {
+        "t": "Al Jazeera, com AFP e Reuters",
+        "u": "https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert"
+       }
+      ]
+     }
+    },
+    {
+     "id": "b2",
+     "selo": "Checada",
+     "titulo": "BRB adia balanço para janeiro e governo do DF promete banco enxuto",
+     "contexto": "brb-e-banco-master",
+     "texto": "O presidente do BRB, Nelson de Souza, disse na quinta (24) que o balanço de 2025 sai até o fim de janeiro, e a governadora Celina Leão afirmou que liquidar o banco custaria R$ 30 bilhões ao DF, segundo o Estadão, a CNN Brasil e o Correio Braziliense.",
+     "pq": "O ativo do BRB cai de cerca de R$ 80 bilhões para R$ 60 bilhões com a transferência de carteiras e depósitos à nova estatal, segundo o Correio Braziliense e o Estadão.",
+     "fontes": [
+      {
+       "t": "Terra, com Estadão Conteúdo",
+       "u": "https://www.terra.com.br/economia/brb-promete-divulgacao-do-balanco-em-janeiro-governadora-do-df-diz-que-liquidacao-custaria-r-30-bi,d047860b54b9ee5ccf5626259ad10482q3la218j.html"
+      },
+      {
+       "t": "CNN Brasil",
+       "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/brb-balanco-previsto-nesta-semana-e-adiado-para-janeiro/"
+      },
+      {
+       "t": "Correio Braziliense",
+       "u": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7559380-governadora-fala-em-austeridade-e-apresenta-novo-rumo-para-o-brb.html"
+      }
+     ],
+     "completa": {
+      "fina": "\"Não é capital, é liquidez\", disse Nelson de Souza sobre a linha de R$ 3 bilhões da Caixa, segundo o Correio Braziliense.",
+      "atualizada": "26 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "A entrevista foi no Palácio do Buriti, um dia depois de a Câmara Legislativa aprovar a criação da estatal, segundo o Correio Braziliense e a CNN Brasil. Celina tinha dito na semana anterior que o balanço sairia naquela semana, segundo a CNN Brasil e o Diário do Poder.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "A estatal:",
+          "t": "vai absorver cerca de R$ 21,9 bilhões em carteiras do Banco Master e cerca de R$ 23 bilhões em depósitos judiciais, segundo o Correio Braziliense; o decreto de criação deve sair na próxima semana, segundo o Estadão e a CNN."
+         },
+         {
+          "b": "As perdas:",
+          "t": "R$ 2,5 bilhões em carteiras fraudulentas foram identificados até agora, segundo o Correio Braziliense; Nelson disse que os R$ 8,8 bilhões citados são provisões contábeis até 31 de dezembro de 2025."
+         },
+         {
+          "b": "Os empregos:",
+          "t": "\"Nenhum empregado do BRB será demitido, a não ser aqueles que voluntariamente entrarem no PDV\", disse Nelson, segundo o Correio Braziliense."
+         },
+         {
+          "b": "A privatização:",
+          "t": "foi descartada por Celina como inviável, segundo a CNN Brasil e o Diário do Poder."
+         },
+         {
+          "b": "As críticas:",
+          "t": "a consultoria legislativa da Câmara do DF diz que a estatal pode começar com patrimônio negativo e sem auditoria independente obrigatória, segundo o Estadão."
+         },
+         {
+          "b": "A PGR:",
+          "t": "é contra liberar de imediato R$ 12,2 bilhões ao BRB, segundo o Estadão; Celina disse compreender o parecer \"porque ela está ligada à legislação\" e pediu audiência de conciliação."
+         }
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Celina Leão:",
+          "t": "\"Sempre foi um calendário técnico, e quando tivermos condição de publicar, iremos fazê-lo\", segundo a CNN Brasil e o Diário do Poder; ela negou relação com o calendário eleitoral."
+         },
+         {
+          "b": "Celina Leão, sobre os valores:",
+          "t": "\"É uma leviandade se falar em 6, em 8, em 10 (bilhões) antes de se apurar tudo isso\", segundo o Correio Braziliense."
+         },
+         {
+          "b": "Nelson de Souza:",
+          "t": "\"Não tem como ser austero se você não tiver governança\", segundo o Correio Braziliense."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "O tamanho final do prejuízo com o Master.",
+         "Se o balanço vai sair mesmo em janeiro, depois de vários adiamentos.",
+         "Como será a audiência de conciliação com a PGR.",
+         "Quem vai dirigir a nova estatal."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "O governo do DF deve publicar o decreto da estatal e fechar o empréstimo da Caixa, segundo o Estadão. O balanço de 2025 deve sair até o fim de janeiro de 2027, segundo o Correio Braziliense."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "Terra, com Estadão Conteúdo",
+        "u": "https://www.terra.com.br/economia/brb-promete-divulgacao-do-balanco-em-janeiro-governadora-do-df-diz-que-liquidacao-custaria-r-30-bi,d047860b54b9ee5ccf5626259ad10482q3la218j.html"
+       },
+       {
+        "t": "CNN Brasil",
+        "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/brb-balanco-previsto-nesta-semana-e-adiado-para-janeiro/"
+       },
+       {
+        "t": "Correio Braziliense",
+        "u": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7559380-governadora-fala-em-austeridade-e-apresenta-novo-rumo-para-o-brb.html"
+       },
+       {
+        "t": "Diário do Poder",
+        "u": "https://diariodopoder.com.br/brasil-e-regioes/distrito-federal/e12-distrito-federal/brb-adia-balanco-para-janeiro-apos-aprovacao-de-socorro-financeiro"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "nome": "Mundo",
+   "categoria": "mundo",
+   "notas": [
+    {
+     "id": "m1",
+     "selo": "Checada",
+     "titulo": "Papa Leão XIV cita Ucrânia, Gaza e Sudão na mensagem de Natal",
+     "contexto": "papa-leao-xiv",
+     "texto": "Na bênção Urbi et Orbi desta sexta (25), o papa Leão XIV lembrou as crianças da Ucrânia, de Gaza e do Sudão e condenou \"graves violações do direito internacional humanitário\" em conflitos atuais, segundo a EWTN, o New York Times e o Daily Beast.",
+     "pq": "Foi o segundo Natal de Leão XIV como papa. Na missa, ele também alertou para os desafios da inteligência artificial, segundo o New York Times e o Daily Beast.",
+     "fontes": [
+      {
+       "t": "EWTN News",
+       "u": "https://www.ewtnnews.com/vatican/urbi-et-orbi-pope-leo-xiv-condemns-grave-violations-of-international-humanitarian-law"
+      },
+      {
+       "t": "Inquirer, com New York Times",
+       "u": "https://www.inquirer.com/news/nation-world/pope-leo-christmas-mass-religion-world-news-20261225.html"
+      },
+      {
+       "t": "The Daily Beast",
+       "u": "https://www.thedailybeast.com/pope-leo-delivers-ominous-christmas-day-warning"
+      }
+     ],
+     "completa": {
+      "fina": "\"Vamos despertar, levantar e recuperar a consciência do que significa ser humano e agir com humanidade!\", disse o papa, segundo o Daily Beast e o New York Times.",
+      "atualizada": "26 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "O papa falou da sacada central da Basílica de São Pedro, depois da missa de Natal, para cerca de 25 mil pessoas, pela estimativa do Daily Beast. Antes, percorreu a Praça de São Pedro no papamóvel, segundo a EWTN.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "Ucrânia:",
+          "t": "as crianças enfrentam escuridão e frio, e as vítimas civis são \"cada vez mais numerosas\", segundo a EWTN."
+         },
+         {
+          "b": "Gaza:",
+          "t": "a situação das crianças piorou com ajuda humanitária insuficiente e as chuvas recentes, segundo a EWTN e o Daily Beast."
+         },
+         {
+          "b": "Sudão:",
+          "t": "o papa falou numa guerra \"aparentemente sem fim\", com milhões sem comida nem remédios, segundo a EWTN."
+         },
+         {
+          "b": "Outros temas:",
+          "t": "crianças a quem é negado o direito de nascer, órfãos, pessoas sem casa e a violência entre jovens, segundo a EWTN e a Aleteia."
+         },
+         {
+          "b": "A economia:",
+          "t": "criticou sociedades movidas mais \"pela sede de lucro e sucesso\" do que pela construção de um futuro comum, segundo a EWTN."
+         },
+         {
+          "b": "As línguas:",
+          "t": "cumprimentou os fiéis em vários idiomas; a EWTN conta nove, e a Aleteia, dez, incluindo o latim."
+         }
+        ]
+       },
+       {
+        "h": "A inteligência artificial",
+        "p": [
+         "Na homilia da missa de Natal, o papa disse que os desafios da inteligência artificial e do progresso tecnológico são \"cada vez mais complexos e urgentes\", segundo o New York Times. Ele também alertou contra \"a tendência de submeter a vida humana a interesses econômicos e à busca de poder\". Em maio, sua primeira encíclica, Magnifica Humanitas, pediu \"as mais rigorosas restrições éticas\" ao uso de IA na guerra, segundo o Daily Beast."
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Leão XIV:",
+          "t": "\"Somos todos preciosos aos olhos de Deus\", segundo a EWTN e o New York Times."
+         },
+         {
+          "b": "Leão XIV, ao fim:",
+          "t": "pediu paz \"aos nossos corações, às nossas famílias, aos nossos países e ao mundo inteiro\", segundo a Aleteia."
+         },
+         {
+          "b": "Gratidão:",
+          "t": "agradeceu a quem cuida de doentes, pobres e migrantes e a \"quem acredita na força do direito e não no direito da força\", segundo a EWTN."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Se o apelo do papa terá efeito nas negociações sobre Ucrânia e Gaza.",
+         "Quando o Vaticano fará novas iniciativas diplomáticas sobre esses conflitos."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "O papa nasceu em Chicago, tem 71 anos e foi eleito no conclave de maio de 2025, segundo o Daily Beast, que diz que ele se opõe à guerra com o Irã e defende a paz na Ucrânia."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "EWTN News",
+        "u": "https://www.ewtnnews.com/vatican/urbi-et-orbi-pope-leo-xiv-condemns-grave-violations-of-international-humanitarian-law"
+       },
+       {
+        "t": "Inquirer, com New York Times",
+        "u": "https://www.inquirer.com/news/nation-world/pope-leo-christmas-mass-religion-world-news-20261225.html"
+       },
+       {
+        "t": "Aleteia",
+        "u": "https://aleteia.org/2026/12/25/pope-leos-christmas-greetings-and-urbi-et-orbi-blessing/"
+       },
+       {
+        "t": "The Daily Beast",
+        "u": "https://www.thedailybeast.com/pope-leo-delivers-ominous-christmas-day-warning"
+       }
+      ]
+     }
+    },
+    {
+     "id": "m2",
+     "selo": "Checada",
+     "titulo": "Finlândia diz que abateu provável míssil russo com explosivos",
+     "contexto": "negociacoes-ucrania-russia",
+     "texto": "O presidente da Finlândia, Alexander Stubb, disse na sexta (25) que o objeto abatido na quarta (23) no centro do país era \"muito provavelmente\" um míssil de cruzeiro russo Kh-101 com explosivos, segundo a Al Jazeera, o New York Times e a Reuters.",
+     "pq": "Seria a primeira interceptação de um míssil de cruzeiro russo na região nórdica e báltica desde a invasão da Ucrânia, em 2022, segundo a Al Jazeera. A Finlândia, da Otan, tem 1.340 km de fronteira com a Rússia.",
+     "fontes": [
+      {
+       "t": "Al Jazeera, com AFP, AP e Reuters",
+       "u": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile"
+      },
+      {
+       "t": "Inquirer, com New York Times",
+       "u": "https://www.inquirer.com/news/nation-world/russia-finland-cruise-missile-shot-down-stubb-natoeurope-ukraine-20261225.html"
+      },
+      {
+       "t": "Jerusalem Post, com Reuters",
+       "u": "https://www.jpost.com/international/article-919357"
+      }
+     ],
+     "completa": {
+      "fina": "\"O risco de uma escalada não intencional é real\", disse Stubb, segundo o New York Times e a Reuters.",
+      "atualizada": "26 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "O objeto ficou cerca de 35 minutos no espaço aéreo finlandês, entrou a partir da Rússia e foi derrubado por caças sobre uma floresta, sem feridos, segundo a guarda de fronteira, citada pela Al Jazeera. A força aérea tinha falado antes em provável drone, segundo o New York Times.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "O míssil:",
+          "t": "o Kh-101 é lançado de bombardeiros estratégicos, voa baixo e pode levar ogiva de 450 kg, segundo a Al Jazeera."
+         },
+         {
+          "b": "Onde caiu:",
+          "t": "perto de Pihtipudas, a cerca de 30 km do depósito de munição de Haapajärvi; Stubb disse que a proximidade do depósito pesou na decisão de abater, segundo a Reuters."
+         },
+         {
+          "b": "O aviso:",
+          "t": "o controle de tráfego aéreo de São Petersburgo avisou a Finlândia da aproximação de um objeto, segundo a Al Jazeera e a Reuters."
+         },
+         {
+          "b": "A diplomacia:",
+          "t": "a chanceler Elina Valtonen convocou o embaixador russo para \"exigir uma explicação\", segundo o New York Times."
+         },
+         {
+          "b": "Outro caso:",
+          "t": "o ministro da Defesa, Antti Häkkänen, disse que se investiga também uma suspeita de violação por avião militar russo na sexta, segundo a Reuters."
+         },
+         {
+          "b": "Precedente:",
+          "t": "o comandante da força aérea, Timo Herranen, disse que foi o primeiro combate com alvo hostil em território finlandês desde a Segunda Guerra, segundo a AP, citada pela Al Jazeera."
+         }
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Alexander Stubb:",
+          "t": "\"A Finlândia não enfrenta ameaça militar direta\", e não há motivo para crer em ato deliberado contra o país, segundo a Reuters e o New York Times."
+         },
+         {
+          "b": "Mark Rutte, secretário-geral da Otan:",
+          "t": "expressou \"total solidariedade\" diante de \"mais um incidente perigoso\" causado pela guerra da Rússia, segundo o New York Times."
+         },
+         {
+          "b": "Kaja Kallas, chefe da diplomacia da União Europeia:",
+          "t": "falou na \"mais recente de uma série crescente de provocações imprudentes de Moscou\", segundo o New York Times e a Reuters."
+         },
+         {
+          "b": "Dmitri Peskov, porta-voz do Kremlin:",
+          "t": "disse à AFP que vai esperar a investigação antes de comentar, segundo a Al Jazeera."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Se o míssil foi desviado ou mirava algum alvo.",
+         "O que a Rússia vai responder à convocação do embaixador.",
+         "O resultado da investigação sobre o avião russo."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "A investigação continua, disse Stubb, segundo o New York Times. A Polônia tem pedido que países da Otan considerem interceptar drones e mísseis, depois de mísseis russos caírem em seu território em novembro, segundo a Al Jazeera."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "Al Jazeera, com AFP, AP e Reuters",
+        "u": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile"
+       },
+       {
+        "t": "Inquirer, com New York Times",
+        "u": "https://www.inquirer.com/news/nation-world/russia-finland-cruise-missile-shot-down-stubb-natoeurope-ukraine-20261225.html"
+       },
+       {
+        "t": "Jerusalem Post, com Reuters",
+        "u": "https://www.jpost.com/international/article-919357"
+       }
+      ]
+     }
+    },
+    {
+     "id": "m3",
+     "selo": "Checada",
+     "titulo": "Navio de guerra dos EUA é visto perto de Cuba",
+     "contexto": "eua-e-cuba",
+     "texto": "Um navio da Marinha dos EUA foi filmado a 12 km da costa de Cuba por passageiros de um cruzeiro, segundo a Reuters, citada pela Al Jazeera. A China pediu que os EUA parem \"imediatamente\" com as ameaças militares, segundo a agência EFE.",
+     "pq": "Trump disse na quinta (24) que vai decidir \"nas próximas semanas\" se uma operação militar é necessária, segundo a Al Jazeera e a EFE.",
+     "fontes": [
+      {
+       "t": "Al Jazeera, com Reuters",
+       "u": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow"
+      },
+      {
+       "t": "Gazeta do Povo, com EFE",
+       "u": "https://www.gazetadopovo.com.br/mundo/china-pede-que-eua-cessem-ameacas-militares-contra-cuba-e-promete-apoio-a-ilha/"
+      }
+     ],
+     "completa": {
+      "fina": "\"Não sabemos se eles estão fabricando armas ou algo assim, mas vamos descobrir\", disse Trump, segundo a Al Jazeera.",
+      "atualizada": "26 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "O navio é o USS Hershel \"Woody\" Williams, uma base marítima usada para helicópteros, operações especiais e comando, e foi visto perto de Playa Covarrubias, segundo a Al Jazeera. A Reuters diz ter verificado o vídeo, feito do navio MS Volendam.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "A China:",
+          "t": "o porta-voz Guo Jiakun disse que o uso ou a ameaça de força viola a Carta da ONU e pediu o fim de bloqueios e sanções contra Cuba, segundo a EFE."
+         },
+         {
+          "b": "Trinidad e Tobago:",
+          "t": "anunciou na quinta que vai retirar seus diplomatas de Cuba, segundo a Al Jazeera."
+         },
+         {
+          "b": "O petróleo:",
+          "t": "Trump disse ao Wall Street Journal que os EUA têm menos interesse econômico em Cuba do que na Venezuela porque Cuba não tem petróleo, segundo a EFE."
+         },
+         {
+          "b": "O bloqueio:",
+          "t": "os EUA cortaram o fornecimento de combustível a Cuba em janeiro e depois impuseram sanções a empresas que negociam com a ilha, segundo a EFE; os cubanos enfrentam apagões, segundo a Al Jazeera."
+         },
+         {
+          "b": "Os exercícios:",
+          "t": "Cuba faz treinos de defesa semanais desde a operação americana de 3 de janeiro na Venezuela, que capturou Nicolás Maduro, e já contou mais de 1.760 exercícios, segundo a EFE."
+         }
+        ]
+       },
+       {
+        "h": "O pano de fundo",
+        "p": [
+         "A pressão sobre Cuba cresceu ao longo de 2026, depois da operação americana na Venezuela, segundo a EFE. Em 22 de dezembro, o New York Times relatou que militares americanos aceleravam planos de possíveis ataques à ilha, e Trump disse ao Politico que não havia uma \"situação imediata\" que exigisse ação, segundo o IBTimes e o NV. Agora, Trump fala em decidir em semanas, e um país vizinho tira seus diplomatas de Havana, segundo a Al Jazeera."
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Miguel Díaz-Canel, presidente de Cuba:",
+          "t": "pediu reforço na preparação para evitar \"qualquer tipo de surpresa\" e denunciou uma campanha de \"guerra psicológica\" da imprensa americana, segundo a EFE."
+         },
+         {
+          "b": "Governo cubano:",
+          "t": "diz que vai resistir a qualquer tentativa de derrubar o sistema socialista, segundo a Al Jazeera."
+         },
+         {
+          "b": "Governo dos EUA:",
+          "t": "não apresentou plano público para governar Cuba, segundo a Al Jazeera."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Qual é a missão do navio perto de Cuba.",
+         "Se Trump vai autorizar uma ação militar.",
+         "Se outros países vão retirar diplomatas da ilha.",
+         "Como a China, que promete apoio a Cuba, reagiria a uma ação militar."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "Trump disse que vai decidir em cerca de duas semanas, segundo a EFE. O governo cubano mantém os exercícios de defesa, e a crise de energia continua, segundo a Al Jazeera."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "Al Jazeera, com Reuters",
+        "u": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow"
+       },
+       {
+        "t": "Gazeta do Povo, com EFE",
+        "u": "https://www.gazetadopovo.com.br/mundo/china-pede-que-eua-cessem-ameacas-militares-contra-cuba-e-promete-apoio-a-ilha/"
+       },
+       {
+        "t": "IBTimes",
+        "u": "https://www.ibtimes.co.uk/trump-cuba-military-strike-planning-tensions-1840518"
+       },
+       {
+        "t": "NV",
+        "u": "https://english.nv.ua/nation/u-s-weighs-military-or-covert-strikes-in-cuba-nyt-reports-50670375.html"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "nome": "Inovação",
+   "categoria": "inovacao",
+   "notas": [
+    {
+     "id": "i1",
+     "selo": "Checada",
+     "titulo": "Ataque com IA expõe dados de 860 mil viajantes na Coreia",
+     "contexto": "ciberataques-com-ia",
+     "texto": "O Serviço de Alfândegas da Coreia do Sul disse na sexta (25) que um ataque possivelmente feito com IA invadiu seu sistema de declaração de viajantes e pode ter exposto dados de cerca de 860 mil pessoas, segundo a Reuters, o The Next Web e a Digital Trends.",
+     "pq": "É mais um de uma série de ataques no país: foram 68 contra grandes empresas sul-coreanas nos primeiros 15 dias de dezembro, contra sete um ano antes, segundo a agência de cibersegurança Kisa, citada pelo The Next Web.",
+     "fontes": [
+      {
+       "t": "Kathmandu Post, com Reuters",
+       "u": "https://kathmandupost.com/world/2026/12/25/south-korea-says-suspected-ai-hack-exposes-data-of-860-000-travellers"
+      },
+      {
+       "t": "The Next Web",
+       "u": "https://thenextweb.com/news/south-korea-customs-hack-ai-860000-travellers"
+      },
+      {
+       "t": "Digital Trends",
+       "u": "https://www.digitaltrends.com/computing/korea-customs-service-hacked-by-ai/"
+      }
+     ],
+     "completa": {
+      "fina": "\"Pedimos desculpas ao público pela preocupação que este incidente causou\", disse o serviço de alfândegas, segundo tradução do The Next Web.",
+      "atualizada": "26 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "O acesso anormal foi detectado na terça (22) e bloqueado, segundo a Reuters. A operadora do site notou acesso externo rápido e automatizado por volta das 17h, segundo o site Digital Daily, citado pelo The Next Web. O órgão não explicou por que acredita que houve uso de IA, segundo a Reuters e a Digital Trends.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "Os dados:",
+          "t": "nomes, datas de nascimento, os três primeiros caracteres do passaporte, detalhes da declaração alfandegária, número de familiares e se a pessoa era tripulante, segundo a Reuters e a Digital Trends."
+         },
+         {
+          "b": "O período:",
+          "t": "o site existe desde 2021, e os dados podem cobrir cerca de cinco anos de viagens, segundo o The Next Web."
+         },
+         {
+          "b": "A investigação:",
+          "t": "o órgão pediu inspeção conjunta ao serviço de inteligência e à agência de cibersegurança e avisará os afetados, segundo a Reuters."
+         },
+         {
+          "b": "Outros casos:",
+          "t": "o sistema de autorização de viagem K-ETA foi invadido em 13 de dezembro, com cerca de 12 mil estrangeiros possivelmente afetados, segundo o The Next Web; bancos, a estatal de energia e o Ministério da Justiça também foram alvos recentes, segundo a Reuters."
+         },
+         {
+          "b": "As ferramentas:",
+          "t": "a CrowdStrike ligou ferramentas de IA a ataques a bancos e disse em outubro que o invasor usou o Artex e o Claude Code, da Anthropic, segundo o The Next Web; o órgão alfandegário não disse que ferramenta suspeita."
+         }
+        ]
+       },
+       {
+        "h": "O pano de fundo",
+        "p": [
+         "A empresa NHN Cloud disse neste mês que invasores entraram no centro nacional de dados de IA do país, segundo o The Next Web. O órgão alfandegário só informou o público três dias depois de detectar a invasão, segundo o mesmo site. Os números são estimativas, e a escala e o método do ataque ainda estão sob investigação, segundo a Reuters."
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Especialistas:",
+          "t": "alertam que agentes de IA podem fazer ataques em várias etapas com pouca intervenção humana, segundo a Reuters."
+         },
+         {
+          "b": "Digital Daily:",
+          "t": "alertou que criminosos podem se passar por funcionários da alfândega para enganar os afetados, segundo o The Next Web."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Se os dados foram de fato roubados ou usados, segundo a Digital Trends.",
+         "Quem está por trás do ataque.",
+         "Se os ataques recentes no país estão ligados entre si."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "O serviço de alfândegas começou a notificar os possíveis afetados na sexta, e a operadora do site comunicou o caso ao órgão de proteção de dados, segundo o The Next Web."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "Kathmandu Post, com Reuters",
+        "u": "https://kathmandupost.com/world/2026/12/25/south-korea-says-suspected-ai-hack-exposes-data-of-860-000-travellers"
+       },
+       {
+        "t": "The Next Web",
+        "u": "https://thenextweb.com/news/south-korea-customs-hack-ai-860000-travellers"
+       },
+       {
+        "t": "Digital Trends",
+        "u": "https://www.digitaltrends.com/computing/korea-customs-service-hacked-by-ai/"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "numero": {
+  "valor": "4.033",
+  "texto": "drones russos foram usados em 24 horas na trégua de Natal, segundo a Ucrânia; a Rússia fala em 3.210 violações ucranianas, segundo a AP e a Reuters.",
+  "fontes": [
+   {
+    "t": "Al Jazeera, com AP e Reuters",
+    "u": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations"
+   }
+  ]
+ },
+ "fechar": {
+  "texto": "No discurso de Natal, o rei Charles disse que o desejo de ajudar os outros não pode ser escrito em código nem embutido num chip, segundo o The Next Web.",
+  "fontes": [
+   {
+    "t": "The Next Web",
+    "u": "https://thenextweb.com/news/king-charles-pope-leo-ai-christmas-messages"
+   }
+  ]
+ },
+ "corrigimos": [],
+ "transp": "O Contexto é escrito por inteligência artificial, com o Claude, da Anthropic. Nenhuma pessoa escreve as notas; toda edição passa por checagem, pela Ouvidoria e pela revisão final do editor-chefe, todos agentes de IA, antes de sair. Uma pessoa acompanha o Contexto como leitora e manda correções. A nota de Inovação cita o Claude Code, da Anthropic, empresa que faz o Claude, entre as ferramentas ligadas a ataques anteriores; a informação foi mantida e atribuída à fonte, pelas mesmas regras aplicadas a qualquer empresa.",
+ "parecer": {
+  "veredito": "Aprovada",
+  "detalhe": "com ressalvas",
+  "resumo": "Edição menor, com seis notas, todas com ao menos duas fontes independentes. Brasil e Inovação ficam abaixo da meta: no feriado de Natal houve pouco noticiário novo checável, e várias páginas, como Reuters, Guardian e Livemint, não abriram. Três contextos foram criados.",
+  "pontos": [
+   "Brasil 1: CNN Brasil, GPS Brasília, TV Brasil e Al Jazeera, com AFP; o site Cardinot foi descartado por usar ilustração gerada e autoria genérica. O número de estados diverge, 15 ou 16, e a nota registra.",
+   "Brasil 2: Estadão, pelo Terra, CNN Brasil, Correio Braziliense e Diário do Poder; o resumo automático do Terra não foi usado.",
+   "Mundo 1: EWTN, New York Times, Aleteia e Daily Beast; a EWTN é veículo católico e aparece identificada pelo nome.",
+   "Mundo 2: Al Jazeera, New York Times e Reuters, pelo Jerusalem Post; a suspeita de violação por avião russo na sexta vem só da Reuters e está atribuída.",
+   "Mundo 3: Al Jazeera, com Reuters, e EFE, pela Gazeta do Povo; as páginas da US News e do The Hill não abriram.",
+   "Inovação 1: Reuters, pelo Kathmandu Post, The Next Web e Digital Trends; o órgão sul-coreano não explicou por que suspeita de IA, e a nota diz isso. A menção ao Claude Code, da Anthropic, vem do The Next Web e está atribuída."
+  ],
+  "equilibrio": "Brasil 1: Inmet, prefeituras e especialistas. Brasil 2: governo do DF e BRB, com as críticas da consultoria legislativa e o parecer da PGR. Mundo 1: o papa. Mundo 2: Finlândia, Otan, União Europeia e Kremlin, que não comentou. Mundo 3: EUA, China e Cuba. Inovação 1: governo sul-coreano e especialistas; sem suspeitos identificados.",
+  "foraDaEdicao": [
+   "Discurso de Natal do rei Charles sobre tecnologia: só o The Next Web pôde ser aberto; vai no Fechar.",
+   "Trégua de Natal na Ucrânia: só a Al Jazeera, com AP e Reuters, trouxe números novos; vão no Número.",
+   "Deslizamento no Peru com 64 mortos: balanço de 24 de dezembro, sem atualização checada.",
+   "Cerimônia virtual de casamento de agentes de IA da OpenAI: tema leve, sem segunda fonte aberta.",
+   "Endividamento de oito em cada dez famílias, pela CNC: dado divulgado em 9 de dezembro.",
+   "Supermicro acusada de ajudar a contrabandear chips para a China: reportagem do New York Times, que não abriu.",
+   "Reportagens de capa de jornais brasileiros de 25 de dezembro, como a da Folha sobre renda e pobreza: as páginas não foram abertas."
+  ]
+ },
+ "editorChefe": {
+  "decisao": "aprovada",
+  "ajustes": [
+   "Manchete: Onda de calor põe 15 estados em alerta vermelho no Natal.",
+   "Brasil com duas notas e Inovação com uma, explicado no parecer pelo feriado."
+  ]
+ },
+ "geradaEm": "2026-12-26T07:41:30Z"
+}

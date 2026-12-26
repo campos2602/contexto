@@ -1,6 +1,6 @@
 {
  "titulo": "Ciberataques com inteligência artificial",
- "atualizado": "24 dez 2026",
+ "atualizado": "26 dez 2026",
  "selo": "Checado",
  "frase": "Criminosos começaram a usar inteligência artificial para atacar sistemas de empresas e governos. Em dezembro de 2026, sistemas de seguro-desemprego de vários estados americanos saíram do ar depois de ataques atribuídos à IA.",
  "historia": [
@@ -12,10 +12,6 @@
   "Em 11 de dezembro, o governador de Maryland, Wes Moore, decretou estado de emergência e disse que os incidentes cibernéticos no estado subiram 60% em poucos meses, segundo a Reuters. Ao mesmo tempo, a empresa canadense CGI tirou do ar sistemas financeiros de vários estados por um incidente próprio, que diz ser separado. O Washington Post e o eSecurity Planet ressalvam que não está claro se a IA foi de fato usada nos ataques."
  ],
  "linha": [
-  {
-   "d": "Início de dezembro de 2026",
-   "t": "O FBI alerta para campanhas de ataque feitas com ajuda de IA, segundo o Stateline."
-  },
   {
    "d": "2 de dezembro de 2026",
    "t": "Nova Jersey fecha sistemas de seguro-desemprego depois de atividade incomum, segundo o Stateline."
@@ -43,6 +39,10 @@
   {
    "d": "22 de dezembro de 2026",
    "t": "A Cloudflare diz que os pedidos à sua equipe de resposta a ataques subiram 3.000% desde 1º de dezembro, com ataques feitos por agentes de IA, segundo a empresa e o TechCrunch."
+  },
+  {
+   "d": "25 de dezembro de 2026",
+   "t": "A alfândega da Coreia do Sul diz que um ataque possivelmente feito com IA expôs dados de cerca de 860 mil viajantes, segundo a Reuters e o The Next Web."
   }
  ],
  "termos": [
@@ -148,6 +148,14 @@
   {
    "t": "TechCrunch",
    "u": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+  },
+  {
+   "t": "Kathmandu Post, com Reuters",
+   "u": "https://kathmandupost.com/world/2026/12/25/south-korea-says-suspected-ai-hack-exposes-data-of-860-000-travellers"
+  },
+  {
+   "t": "The Next Web",
+   "u": "https://thenextweb.com/news/south-korea-customs-hack-ai-860000-travellers"
   }
  ]
 }
