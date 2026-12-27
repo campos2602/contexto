@@ -1,0 +1,135 @@
+{
+ "titulo": "A guerra no Sudão",
+ "atualizado": "27 dez 2026",
+ "selo": "Checado",
+ "frase": "O Exército do Sudão e as Forças de Apoio Rápido, as RSF, estão em guerra desde abril de 2023. Em dezembro de 2026, o governo sudanês acusou a Etiópia de atacar o país por meio das RSF, o que a Etiópia nega.",
+ "historia": [
+  "O Sudão, no nordeste da África, vive uma guerra entre o Exército, comandado pelo general Abdel Fattah al-Burhan, e as Forças de Apoio Rápido, as RSF, um grupo paramilitar que já foi aliado dos militares. Os dois lados romperam em abril de 2023 e disputam o controle do país. As RSF formaram um governo paralelo, chamado Tasis, segundo a Al Jazeera.",
+  "A guerra matou dezenas de milhares de pessoas, segundo a Al Jazeera; estimativas de trabalhadores humanitários citadas pela mesma rede falam em mais de 200 mil mortos atribuídos às RSF. O número de deslocados também varia: quase 14 milhões, segundo a Al Jazeera, ou cerca de 11,4 milhões, segundo a ONU, citada pelo Türkiye Today. O Egito alertou em dezembro de 2026 que o conflito pode se espalhar pela região, segundo a Al Jazeera.",
+  "A fronteira com a Etiópia tem cerca de 750 km. Os dois países disputam a região agrícola de al-Fashaga, onde houve choques em 2020 e 2021, segundo a Al Jazeera. Em dezembro de 2026, o governo sudanês passou a dizer que combatentes das RSF se reuniam em território etíope, segundo o Türkiye Today. Em 24 de dezembro, o primeiro-ministro etíope, Abiy Ahmed, disse ter mandado as RSF se afastarem da fronteira.",
+  "No dia seguinte, o Exército sudanês disse que as RSF atacaram Gallabat a partir de Metemma, na Etiópia, e que drones atingiram cidades do leste, segundo o Sudan Tribune. O chanceler Mohieddin Salem chamou isso de \"declaração de guerra\"; a Etiópia rejeitou a responsabilidade e pediu cessar-fogo. A agência Anadolu, citada pela Al Jazeera, diz que os relatos não indicam choque direto entre os dois exércitos."
+ ],
+ "linha": [
+  {
+   "d": "2020 e 2021",
+   "t": "Sudão e Etiópia têm choques na fronteira pela região de al-Fashaga, segundo a Al Jazeera."
+  },
+  {
+   "d": "Abril de 2023",
+   "t": "Começa a guerra entre o Exército sudanês e as RSF."
+  },
+  {
+   "d": "Dezembro de 2026",
+   "t": "O Egito alerta que a guerra pode se espalhar pela região, segundo a Al Jazeera."
+  },
+  {
+   "d": "24 de dezembro de 2026",
+   "t": "Abiy Ahmed diz que mandou as RSF se afastarem da fronteira com o Sudão, segundo a Al Jazeera e o Sudan Tribune."
+  },
+  {
+   "d": "25 de dezembro de 2026",
+   "t": "O Exército sudanês diz que as RSF atacaram Gallabat a partir da Etiópia e que drones atingiram Gedaref, segundo o Sudan Tribune."
+  },
+  {
+   "d": "26 de dezembro de 2026",
+   "t": "O chanceler do Sudão chama os ataques de \"declaração de guerra\"; a Etiópia rejeita a acusação, segundo a Al Jazeera e o Sudan Tribune."
+  }
+ ],
+ "termos": [
+  {
+   "t": "RSF",
+   "d": "Forças de Apoio Rápido, grupo paramilitar sudanês em guerra com o Exército."
+  },
+  {
+   "t": "Tasis",
+   "d": "Governo paralelo formado pelas RSF."
+  },
+  {
+   "t": "al-Fashaga",
+   "d": "Região agrícola na fronteira disputada por Sudão e Etiópia."
+  },
+  {
+   "t": "al-Qallabat ou Gallabat",
+   "d": "Passagem de fronteira entre o Sudão e a cidade etíope de Metemma."
+  },
+  {
+   "t": "Deslocados",
+   "d": "Pessoas que deixaram suas casas por causa da guerra, dentro ou fora do país."
+  }
+ ],
+ "quem": [
+  {
+   "b": "Abdel Fattah al-Burhan",
+   "t": "Chefe do Exército sudanês."
+  },
+  {
+   "b": "Mohieddin Salem",
+   "t": "Ministro das Relações Exteriores do Sudão."
+  },
+  {
+   "b": "Abiy Ahmed",
+   "t": "Primeiro-ministro da Etiópia."
+  },
+  {
+   "b": "RSF",
+   "t": "Grupo paramilitar que disputa o controle do Sudão com o Exército."
+  },
+  {
+   "b": "Conselho de Segurança da ONU",
+   "t": "Faz reunião de emergência sobre o caso em 28 de dezembro, a pedido do Sudão."
+  },
+  {
+   "b": "Amgad Fareid Eltayeb",
+   "t": "Assessor do chefe do Exército sudanês; diz que Cartum espera que a Etiópia não transforme o caso numa \"guerra regional\"."
+  },
+  {
+   "b": "Nebiyu Tedla",
+   "t": "Embaixador da Etiópia; pediu que o Exército sudanês corte laços com grupos armados."
+  },
+  {
+   "b": "Emmanuel Macron",
+   "t": "Presidente da França; disse ter ouvido de Abiy que a Etiópia não está envolvida."
+  }
+ ],
+ "disputa": [
+  {
+   "b": "O papel da Etiópia",
+   "t": "O Sudão diz que a Etiópia ataca por meio das RSF; a Etiópia nega e acusa o Exército sudanês de apoiar grupos armados contra ela, segundo o Sudan Tribune."
+  },
+  {
+   "b": "Os drones",
+   "t": "Um assessor do Exército fala em 107 drones lançados da Etiópia; a Al Jazeera diz que a informação não foi verificada."
+  },
+  {
+   "b": "Quem controla a fronteira",
+   "t": "O Exército diz ter retomado al-Qallabat; o governo paralelo das RSF disse ter tomado o local, segundo a Al Jazeera."
+  },
+  {
+   "b": "Os números da guerra",
+   "t": "As estimativas de mortos e deslocados variam conforme a fonte."
+  }
+ ],
+ "observar": [
+  "A reunião de emergência do Conselho de Segurança da ONU, em 28 de dezembro.",
+  "Se há confronto direto entre os exércitos do Sudão e da Etiópia.",
+  "A situação dos refugiados na fronteira."
+ ],
+ "fontes": [
+  {
+   "t": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of"
+  },
+  {
+   "t": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border"
+  },
+  {
+   "t": "Sudan Tribune",
+   "u": "https://sudantribune.com/article/322751"
+  },
+  {
+   "t": "Türkiye Today",
+   "u": "https://www.turkiyetoday.com/world/sudan-accuses-ethiopia-of-declaration-of-war-as-border-tensions-escalate-3235273"
+  }
+ ]
+}

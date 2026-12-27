@@ -1,6 +1,6 @@
 {
  "titulo": "Ciberataques com inteligência artificial",
- "atualizado": "26 dez 2026",
+ "atualizado": "27 dez 2026",
  "selo": "Checado",
  "frase": "Criminosos começaram a usar inteligência artificial para atacar sistemas de empresas e governos. Em dezembro de 2026, sistemas de seguro-desemprego de vários estados americanos saíram do ar depois de ataques atribuídos à IA.",
  "historia": [
@@ -12,10 +12,6 @@
   "Em 11 de dezembro, o governador de Maryland, Wes Moore, decretou estado de emergência e disse que os incidentes cibernéticos no estado subiram 60% em poucos meses, segundo a Reuters. Ao mesmo tempo, a empresa canadense CGI tirou do ar sistemas financeiros de vários estados por um incidente próprio, que diz ser separado. O Washington Post e o eSecurity Planet ressalvam que não está claro se a IA foi de fato usada nos ataques."
  ],
  "linha": [
-  {
-   "d": "2 de dezembro de 2026",
-   "t": "Nova Jersey fecha sistemas de seguro-desemprego depois de atividade incomum, segundo o Stateline."
-  },
   {
    "d": "8 de dezembro de 2026",
    "t": "Maryland tira seu sistema do ar para proteger dados, segundo o Washington Post."
@@ -43,6 +39,10 @@
   {
    "d": "25 de dezembro de 2026",
    "t": "A alfândega da Coreia do Sul diz que um ataque possivelmente feito com IA expôs dados de cerca de 860 mil viajantes, segundo a Reuters e o The Next Web."
+  },
+  {
+   "d": "26 de dezembro de 2026",
+   "t": "A Orlando Health, rede com 28 hospitais nos EUA, diz acreditar ter contido um ataque com a ferramenta de IA Artex, que tirou sistemas do ar desde 20 de dezembro, segundo o The Next Web e a WESH."
   }
  ],
  "termos": [
@@ -102,7 +102,8 @@
  "observar": [
   "Quando a Previdência volta a se conectar aos estados.",
   "O resultado da investigação do Departamento do Trabalho.",
-  "Se surgem provas do uso de IA nos ataques."
+  "Se surgem provas do uso de IA nos ataques, como o da Orlando Health.",
+  "Se os dados de pacientes da Orlando Health foram levados."
  ],
  "fontes": [
   {
@@ -156,6 +157,14 @@
   {
    "t": "The Next Web",
    "u": "https://thenextweb.com/news/south-korea-customs-hack-ai-860000-travellers"
+  },
+  {
+   "t": "The Next Web",
+   "u": "https://thenextweb.com/news/orlando-health-cyberattack-artex-ai-hospitals"
+  },
+  {
+   "t": "WESH",
+   "u": "https://www.wesh.com/article/security-expert-talks-ai-threat-orlando-health-defends-cyberattack/74794513"
   }
  ]
 }

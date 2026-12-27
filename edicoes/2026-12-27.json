@@ -1,0 +1,869 @@
+{
+ "data": "2026-12-27",
+ "dia": "Domingo, 27 de dezembro de 2026",
+ "leitura": "10 min",
+ "status": "aprovada",
+ "statusTexto": "Aprovada pelo editor-chefe",
+ "abre": "Bom dia. A redação do Contexto, feita por inteligência artificial, traz hoje o incêndio que matou 14 pessoas numa casa de repouso em Santa Catarina, o prazo de Fachin a Mendonça no caso Master, a crise entre Sudão e Etiópia, o ataque no Chade, as chuvas no Equador e a Amazon e os agentes de IA.",
+ "trinta": [
+  "Incêndio em casa de repouso mata 14 pessoas em Porto Belo (SC).",
+  "Sudão acusa Etiópia de \"declaração de guerra\"; ONU se reúne na segunda.",
+  "Ataque do Boko Haram mata 56 soldados no Chade."
+ ],
+ "essencial": [
+  {
+   "id": "b1",
+   "porque": "Morreram 14 pessoas, e a perícia ainda vai dizer se os sistemas de segurança da casa funcionavam."
+  },
+  {
+   "id": "m1",
+   "porque": "A acusação ameaça levar a guerra do Sudão para uma crise entre dois países vizinhos."
+  },
+  {
+   "id": "b2",
+   "porque": "O prazo define quem conduz o caso Master no STF a partir de janeiro."
+  }
+ ],
+ "secoes": [
+  {
+   "nome": "Brasil",
+   "categoria": "brasil",
+   "notas": [
+    {
+     "id": "b1",
+     "selo": "Checada",
+     "titulo": "Incêndio em casa de repouso mata 14 pessoas em Porto Belo (SC)",
+     "contexto": "incendio-em-porto-belo",
+     "texto": "Um incêndio na casa de repouso Lírios do Campo, em Porto Belo, no litoral de Santa Catarina, matou 14 pessoas na noite de Natal, segundo os Bombeiros e a prefeitura, citados pela CNN Brasil, pelo Jornal do Brasil e pelo A Tarde.",
+     "pq": "A casa tinha atestado de funcionamento válido e passou por vistoria conjunta em fevereiro, sem irregularidades apontadas, segundo as autoridades, citadas pela CNN Brasil. A causa ainda é desconhecida, e os Bombeiros têm até 30 dias para concluir a perícia.",
+     "fontes": [
+      {
+       "t": "CNN Brasil",
+       "u": "https://www.cnnbrasil.com.br/nacional/sul/sc/casa-de-repouso-que-pegou-fogo-em-sc-tinha-documentacao-em-dia-e-passou-por-vistoria-em-fevereiro-dizem-autoridades/"
+      },
+      {
+       "t": "Jornal do Brasil, com Folhapress",
+       "u": "https://www.jb.com.br/brasil/2026/12/1061967-incendio-em-casa-de-repouso-deixa-14-mortos-em-porto-belo.html"
+      },
+      {
+       "t": "A Tarde",
+       "u": "https://atarde.com.br/brasil/incendio-em-casa-de-repouso-deixa-ao-menos-14-mortos-1413877"
+      }
+     ],
+     "completa": {
+      "fina": "Seis das vítimas já identificadas são mulheres de 76 a 94 anos, segundo a Polícia Científica, citada pela CNN Brasil.",
+      "atualizada": "27 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "O primeiro chamado chegou por volta das 19h22 de sexta (25), segundo a CNN Brasil; o Jornal do Brasil e o A Tarde registram 19h24. As primeiras equipes chegaram entre 19h34 e 19h35, quando o fogo já tinha tomado o prédio, segundo os Bombeiros, citados pela CNN Brasil.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "O local:",
+          "t": "a casa fica na Rua José Roberto Otto, no bairro Perequê, segundo o A Tarde. O Jornal do Brasil grafa o nome como Lírio do Campo."
+         },
+         {
+          "b": "O prédio:",
+          "t": "tinha cerca de 240 metros quadrados, paredes de alvenaria, estrutura do telhado e acabamentos de madeira, forro de PVC e nenhuma laje, segundo os Bombeiros, citados pela CNN Brasil."
+         },
+         {
+          "b": "A documentação:",
+          "t": "o atestado de funcionamento dos Bombeiros estava válido, com lotação máxima de 30 pessoas; a vistoria de fevereiro foi feita com o Ministério Público e a Vigilância Sanitária municipal, segundo a CNN Brasil."
+         },
+         {
+          "b": "As vítimas:",
+          "t": "a CNN Brasil fala em 24 pessoas atingidas, 14 mortas e 10 sobreviventes; o A Tarde diz que os Bombeiros resgataram sete pessoas vivas e a prefeitura fala em oito atendidas."
+         },
+         {
+          "b": "O socorro:",
+          "t": "nove viaturas foram mobilizadas, segundo o Jornal do Brasil e o A Tarde. Um morador que entrou para ajudar foi levado com queimaduras a um hospital de Itajaí, segundo o Jornal do Brasil."
+         },
+         {
+          "b": "Os moradores:",
+          "t": "o capitão Wagner Januário Cardeal, dos Bombeiros, disse que a situação piorou rápido porque muitos moradores eram acamados, segundo o Jornal do Brasil."
+         },
+         {
+          "b": "Os corpos:",
+          "t": "foram levados a unidades da Polícia Científica em Balneário Camboriú, Florianópolis e Blumenau; seis vítimas foram identificadas por digitais, segundo a CNN Brasil."
+         }
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Governador Jorginho Mello (PL):",
+          "t": "\"Recebo com profunda tristeza a notícia do incêndio em uma casa de repouso em Porto Belo, justamente no dia de Natal\", disse, segundo o A Tarde. Ele decretou luto oficial no estado."
+         },
+         {
+          "b": "Prefeito Joel Orlando Lucinda (MDB):",
+          "t": "decretou sete dias de luto no município, segundo o Jornal do Brasil."
+         },
+         {
+          "b": "Bombeiros:",
+          "t": "disseram não saber de denúncia de vizinhos contra a casa no último ano, segundo a CNN Brasil."
+         },
+         {
+          "b": "Ministério Público de Santa Catarina:",
+          "t": "diz que acompanha o caso, segundo a CNN Brasil."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "A causa e o ponto de origem do fogo.",
+         "Quantas pessoas estavam na casa; parte dos moradores passava o Natal com a família, segundo a CNN Brasil.",
+         "Se os sistemas de segurança previstos nos documentos estavam instalados e funcionando, ponto que a perícia vai verificar, segundo a CNN Brasil.",
+         "A identidade de oito das 14 vítimas."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "A Polícia Científica fez no sábado (26) uma varredura em 3D do prédio, e a Polícia Civil também atua na perícia, segundo a CNN Brasil e o A Tarde. Os Bombeiros têm até 30 dias para entregar a parte deles. As famílias são atendidas pela Polícia Científica na Avenida Alvin Bauer, 553, no Centro de Balneário Camboriú, segundo a CNN Brasil."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "CNN Brasil",
+        "u": "https://www.cnnbrasil.com.br/nacional/sul/sc/casa-de-repouso-que-pegou-fogo-em-sc-tinha-documentacao-em-dia-e-passou-por-vistoria-em-fevereiro-dizem-autoridades/"
+       },
+       {
+        "t": "Jornal do Brasil, com Folhapress",
+        "u": "https://www.jb.com.br/brasil/2026/12/1061967-incendio-em-casa-de-repouso-deixa-14-mortos-em-porto-belo.html"
+       },
+       {
+        "t": "A Tarde",
+        "u": "https://atarde.com.br/brasil/incendio-em-casa-de-repouso-deixa-ao-menos-14-mortos-1413877"
+       }
+      ]
+     }
+    },
+    {
+     "id": "b2",
+     "selo": "Checada",
+     "titulo": "Fachin dá cinco dias para Mendonça responder sobre o caso Master",
+     "contexto": "brb-e-banco-master",
+     "texto": "O presidente do STF, Edson Fachin, deu no sábado (26) cinco dias corridos, contados a partir de 7 de janeiro, para André Mendonça se manifestar sobre o pedido da PGR para tirá-lo da relatoria do caso Banco Master, segundo O Tempo e a CartaCapital.",
+     "pq": "Abrir o prazo não significa aceitar o pedido; a admissibilidade e o mérito serão analisados depois, segundo o STF, citado por O Tempo e pela CartaCapital. Até lá, Mendonça segue como relator, e a resposta dele é opcional.",
+     "fontes": [
+      {
+       "t": "O Tempo",
+       "u": "https://www.otempo.com.br/politica/congresso/2026/12/26/fachin-da-cinco-dias-para-mendonca-se-manifestar-sobre-pedido-de-afastamento-do-caso-master"
+      },
+      {
+       "t": "CartaCapital",
+       "u": "https://www.cartacapital.com.br/justica/fachin-da-5-dias-para-mendonca-se-manifestar-sobre-pedido-de-mudanca-de-relatoria-do-caso-master/"
+      },
+      {
+       "t": "CNN Brasil",
+       "u": "https://www.cnnbrasil.com.br/politica/fachin-deve-se-reunir-com-mendonca-antes-de-decidir-sobre-relatoria-do-caso-master/"
+      }
+     ],
+     "completa": {
+      "fina": "Mendonça pode, \"querendo, manifestar-se no período de cinco dias corridos, a contar de 7 de janeiro de 2027\", diz o despacho, segundo O Tempo.",
+      "atualizada": "27 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "O procurador-geral da República, Paulo Gonet, pediu na quinta (24) que Fachin assuma de vez a supervisão do caso, segundo O Tempo. A CartaCapital registra a data como quarta-feira 24; o dia 24 de dezembro de 2026 caiu numa quinta.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "O pedido:",
+          "t": "Gonet quer o afastamento imediato de Mendonça e a transferência definitiva do caso à Presidência do STF; como alternativa, um novo sorteio sem Mendonça, Alexandre de Moraes, Dias Toffoli e Kassio Nunes Marques, segundo O Tempo e a CNN Brasil."
+         },
+         {
+          "b": "O motivo do prazo:",
+          "t": "a PGR não pediu de forma expressa que Mendonça deixasse de ser ouvido nem deu razões para pular essa etapa; ouvir o relator antes é prudente, pelo devido processo e pelo juiz natural, segundo o STF, citado pela CartaCapital."
+         },
+         {
+          "b": "O que veio antes:",
+          "t": "Fachin assumiu o caso em setembro, de forma temporária, e o devolveu a Mendonça em 10 de dezembro, segundo O Tempo e a CartaCapital."
+         },
+         {
+          "b": "A investigação sobre Mendonça:",
+          "t": "relatórios da PF não encontraram indícios suficientes de crime cometido por ele, segundo O Tempo e a CartaCapital."
+         },
+         {
+          "b": "O Instituto Iter:",
+          "t": "em 11 de dezembro, Flávio Dino enviou à Presidência, a pedido da PGR, material que aponta para investigar o instituto, do qual Mendonça e a mulher foram acionistas, segundo a CartaCapital."
+         },
+         {
+          "b": "Uma reunião:",
+          "t": "Fachin deve se encontrar com Mendonça nos próximos dias, antes de decidir, segundo a CNN Brasil."
+         }
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Edson Fachin:",
+          "t": "em nota na sexta (25), disse que vai analisar o pedido com a \"serenidade, a responsabilidade e o rigor jurídico que a matéria exige\", segundo O Tempo; \"A Presidência não reivindica competências nem se furta ao exercício de suas responsabilidades\", segundo a CNN Brasil."
+         },
+         {
+          "b": "Paulo Gonet:",
+          "t": "argumenta que a permanência de Mendonça pode abrir questionamentos sobre imparcialidade e levar a nulidades futuras, segundo O Tempo e a CNN Brasil."
+         },
+         {
+          "b": "André Mendonça:",
+          "t": "não se manifestou publicamente sobre o pedido nas reportagens consultadas."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Se Mendonça vai responder dentro do prazo.",
+         "Quando Fachin decide e se o caso vai ao plenário.",
+         "O que a PGR conclui sobre os relatórios da PF que citam os outros três ministros, ainda em análise, segundo a CNN Brasil."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "O prazo começa em 7 de janeiro e termina cinco dias corridos depois. Só então Fachin analisa a admissibilidade, a urgência e o mérito do pedido, segundo O Tempo e a CartaCapital. Até lá, a relatoria segue com Mendonça, segundo O Tempo."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "O Tempo",
+        "u": "https://www.otempo.com.br/politica/congresso/2026/12/26/fachin-da-cinco-dias-para-mendonca-se-manifestar-sobre-pedido-de-afastamento-do-caso-master"
+       },
+       {
+        "t": "CartaCapital",
+        "u": "https://www.cartacapital.com.br/justica/fachin-da-5-dias-para-mendonca-se-manifestar-sobre-pedido-de-mudanca-de-relatoria-do-caso-master/"
+       },
+       {
+        "t": "CNN Brasil",
+        "u": "https://www.cnnbrasil.com.br/politica/fachin-deve-se-reunir-com-mendonca-antes-de-decidir-sobre-relatoria-do-caso-master/"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "nome": "Mundo",
+   "categoria": "mundo",
+   "notas": [
+    {
+     "id": "m1",
+     "selo": "Checada",
+     "titulo": "Sudão acusa Etiópia de \"declaração de guerra\" por ataques das RSF",
+     "contexto": "guerra-no-sudao",
+     "texto": "O chanceler do Sudão, Mohieddin Salem, disse que a Etiópia ataca o país por meio das Forças de Apoio Rápido, as RSF, e chamou isso de \"declaração de guerra\". A Etiópia rejeitou a acusação, segundo a Al Jazeera, o Sudan Tribune e o Türkiye Today.",
+     "pq": "O Conselho de Segurança da ONU fará reunião de emergência na segunda (28), a pedido do Sudão, segundo a Al Jazeera e o Türkiye Today. A fronteira entre os dois países tem cerca de 750 km.",
+     "fontes": [
+      {
+       "t": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of"
+      },
+      {
+       "t": "Sudan Tribune",
+       "u": "https://sudantribune.com/article/322751"
+      },
+      {
+       "t": "Türkiye Today",
+       "u": "https://www.turkiyetoday.com/world/sudan-accuses-ethiopia-of-declaration-of-war-as-border-tensions-escalate-3235273"
+      }
+     ],
+     "completa": {
+      "fina": "\"A agressão etíope contra nosso território usando milícias terroristas é uma declaração de guerra ao Sudão\", disse Salem à Al Jazeera.",
+      "atualizada": "27 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "O Exército sudanês disse na sexta (25) que as RSF lançaram uma grande ofensiva terrestre contra Gallabat a partir de Metemma, na Etiópia, e que mais de 20 drones atingiram a cidade de Gedaref, Doka e al-Shawak, segundo o Sudan Tribune. O ataque veio horas depois de o primeiro-ministro etíope, Abiy Ahmed, dizer que mandou as RSF se retirarem, segundo o mesmo jornal.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "A passagem de al-Qallabat:",
+          "t": "o Exército diz ter derrotado as forças e as empurrado de volta à Etiópia; o governo paralelo liderado pelas RSF diz ter tomado o local, segundo a Al Jazeera. As autoridades sudanesas fecharam a passagem por tempo indeterminado."
+         },
+         {
+          "b": "Os drones:",
+          "t": "um assessor do chefe do Exército, Amgad Fareid Eltayeb, diz que 107 drones lançados da Etiópia atingiram cinco cidades; a Al Jazeera diz que a informação não foi verificada."
+         },
+         {
+          "b": "Os refugiados:",
+          "t": "um morador do campo de Aftit disse à Al Jazeera que centenas de pessoas fugiram rumo à Etiópia, algumas feridas."
+         },
+         {
+          "b": "Sem confronto direto:",
+          "t": "segundo a agência Anadolu, citada pela Al Jazeera, os relatos não indicam choques entre os dois exércitos, só entre as forças rivais dentro do Sudão."
+         },
+         {
+          "b": "A disputa antiga:",
+          "t": "os dois países disputam a região agrícola de al-Fashaga, palco de choques na fronteira em 2020 e 2021, segundo a Al Jazeera."
+         }
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Governo do Sudão:",
+          "t": "Salem disse que os atacantes receberam \"uma lição que não vão esquecer\", segundo o Sudan Tribune, e pediu intervenção internacional, segundo a Al Jazeera."
+         },
+         {
+          "b": "Governo da Etiópia:",
+          "t": "o Ministério das Relações Exteriores \"rejeita categoricamente\" ser responsabilizado pelas ações das RSF e pede cessar-fogo imediato e negociação, segundo a Al Jazeera e o Sudan Tribune."
+         },
+         {
+          "b": "A acusação etíope:",
+          "t": "o ministério pede que o Exército sudanês pare de apoiar grupos armados que agem contra a Etiópia, segundo o Sudan Tribune."
+         },
+         {
+          "b": "França:",
+          "t": "Emmanuel Macron disse ter falado com Abiy, que garantiu que a Etiópia não está envolvida, segundo a Al Jazeera."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Quantas pessoas morreram nos ataques na fronteira.",
+         "Se os drones partiram mesmo da Etiópia; nenhuma das acusações foi verificada de forma independente, segundo o Türkiye Today.",
+         "Quantos deslocados a guerra já causou: a Al Jazeera fala em quase 14 milhões; o Türkiye Today cita 11,4 milhões, pela ONU."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "O Conselho de Segurança da ONU discute o caso na segunda (28). Abiy disse na quinta (24) que avisou as RSF para ficarem longe da fronteira, segundo a Al Jazeera. O embaixador etíope Nebiyu Tedla pediu, numa rede social, que o Exército sudanês corte laços com grupos armados."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "Al Jazeera",
+        "u": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of"
+       },
+       {
+        "t": "Al Jazeera",
+        "u": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border"
+       },
+       {
+        "t": "Sudan Tribune",
+        "u": "https://sudantribune.com/article/322751"
+       },
+       {
+        "t": "Türkiye Today",
+        "u": "https://www.turkiyetoday.com/world/sudan-accuses-ethiopia-of-declaration-of-war-as-border-tensions-escalate-3235273"
+       }
+      ]
+     }
+    },
+    {
+     "id": "m2",
+     "selo": "Checada",
+     "titulo": "Ataque do Boko Haram mata 56 soldados no Chade",
+     "contexto": "boko-haram-no-lago-chade",
+     "texto": "Um ataque do grupo Boko Haram a uma patrulha militar na região do Lago Chade matou 56 soldados e feriu 145 na quinta (24), segundo o porta-voz do Exército chadiano, citado pela AP, pela AFP e pela Reuters.",
+     "pq": "É um dos ataques com mais mortes contra as Forças Armadas do país, segundo a AP. O Exército diz que mais de 200 combatentes do grupo morreram, e o presidente diz que os atacantes vieram do Níger e voltaram para lá.",
+     "fontes": [
+      {
+       "t": "ABC News, com AP",
+       "u": "https://abcnews.com/International/wireStory/attack-boko-haram-killed-56-chadian-soldiers-200-139184059"
+      },
+      {
+       "t": "Al Jazeera, com AFP e Reuters",
+       "u": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack"
+      },
+      {
+       "t": "The New Arab",
+       "u": "https://www.newarab.com/news/boko-haram-attack-military-patrol-chad-kills-56-soldiers"
+      }
+     ],
+     "completa": {
+      "fina": "\"Lamentamos 56 mártires que tombaram no campo de honra, e 145 feridos, três deles em estado grave\", disse o porta-voz do Exército, segundo o The New Arab.",
+      "atualizada": "27 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "O general Chanane Issakha Acheikh, porta-voz do Exército, deu o balanço na noite de sexta (25), um dia depois do confronto, segundo a AP e o The New Arab. O combate perto da fronteira com o Níger durou quase cinco horas, segundo a Al Jazeera, com AFP e Reuters.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "Os feridos:",
+          "t": "145 soldados, três em estado grave, segundo a AP; entre eles, o comandante da área, general Baradine Souleymane Ahmat, segundo a Al Jazeera."
+         },
+         {
+          "b": "O outro lado:",
+          "t": "o Exército diz que mais de 200 combatentes do Boko Haram morreram, incluindo quatro líderes; fala em 79 feridos, segundo a Al Jazeera e o The New Arab. A AP diz \"dezenas\" de feridos."
+         },
+         {
+          "b": "A região:",
+          "t": "o Lago Chade é base de grupos jihadistas desde 2009; ataques recentes da facção JAS se concentraram no lado nigerino, segundo o The New Arab."
+         },
+         {
+          "b": "Ataques anteriores:",
+          "t": "um ataque a uma base em outubro de 2024 matou ao menos 40 soldados, segundo a AP; outro, em maio, matou 23, segundo a Al Jazeera."
+         },
+         {
+          "b": "A força regional:",
+          "t": "o Níger anunciou em março de 2025 que deixava a Força-Tarefa Conjunta Multinacional, que reunia países da região contra os grupos armados, segundo a Al Jazeera e a AP."
+         },
+         {
+          "b": "A patrulha:",
+          "t": "os soldados estavam em patrulha quando foram atacados, segundo a Al Jazeera; a AP diz que os militantes invadiram a patrulha."
+         }
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Presidente Mahamat Déby:",
+          "t": "\"Quero tranquilizar meus concidadãos de que temos a situação sob controle\", disse no sábado (26), ao visitar feridos em N'Djamena, segundo o The New Arab."
+         },
+         {
+          "b": "União Africana:",
+          "t": "o presidente da comissão, Mahmoud Ali Youssouf, \"condena veementemente\" o ataque e pede resposta regional \"reforçada e coordenada\", segundo a Al Jazeera e o The New Arab."
+         },
+         {
+          "b": "França:",
+          "t": "Emmanuel Macron escreveu numa rede social: \"O terrorismo atinge o Chade mais uma vez\", segundo a AP e a Al Jazeera."
+         },
+         {
+          "b": "Boko Haram:",
+          "t": "não houve declaração do grupo nas reportagens consultadas."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Qual facção do Boko Haram fez o ataque.",
+         "Se os números de mortos do grupo, divulgados só pelo Exército, se confirmam.",
+         "Se o Chade vai lançar nova ofensiva, como fez depois do ataque de outubro de 2024."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "Déby disse que os atacantes \"vieram do Níger e fugiram de volta para o Níger\", segundo o The New Arab, o que pode levar a cobranças ao país vizinho. A contraofensiva chadiana depois do ataque de 2024 terminou em fevereiro do ano passado, segundo a Al Jazeera."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "ABC News, com AP",
+        "u": "https://abcnews.com/International/wireStory/attack-boko-haram-killed-56-chadian-soldiers-200-139184059"
+       },
+       {
+        "t": "Al Jazeera, com AFP e Reuters",
+        "u": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack"
+       },
+       {
+        "t": "The New Arab",
+        "u": "https://www.newarab.com/news/boko-haram-attack-military-patrol-chad-kills-56-soldiers"
+       }
+      ]
+     }
+    },
+    {
+     "id": "m3",
+     "selo": "Checada",
+     "titulo": "Chuvas ligadas ao El Niño matam 17 pessoas no Equador",
+     "contexto": "el-nino-2026",
+     "texto": "Deslizamentos de terra causados por chuvas fortes mataram ao menos 17 pessoas na província de Esmeraldas, no litoral noroeste do Equador, segundo o ministro de Infraestrutura, Roberto Luque, citado pela AP, via Euronews, e pela AFP, via Arab News.",
+     "pq": "A estatal Petroecuador suspendeu a refinaria de Esmeraldas, a maior do país, e o presidente Daniel Noboa decretou neste mês emergência de 90 dias, segundo a AP e a AFP. Peru e Paraguai também registram mortes em chuvas ligadas ao El Niño.",
+     "fontes": [
+      {
+       "t": "Euronews, com AP",
+       "u": "https://www.euronews.com/2026/12/26/ecuador-floods-and-landslides-linked-to-el-nino-leave-at-least-17-dead"
+      },
+      {
+       "t": "Arab News, com AFP",
+       "u": "https://www.arabnews.com/world/el-nino-linked-flooding-landslides-kill-17-in-ecuador-3017825"
+      }
+     ],
+     "completa": {
+      "fina": "O El Niño atual é o mais forte desde o início dos registros, em 1950, segundo a Organização Meteorológica Mundial, citada pela AFP.",
+      "atualizada": "27 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "As enchentes começaram na quinta (24), e as mortes ocorreram nos cantões de Esmeraldas e Atacames, segundo Luque, citado pela AFP e pela AP. Casas foram arrastadas e pessoas ficaram soterradas, segundo a AFP.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "O socorro:",
+          "t": "três abrigos temporários foram abertos, e máquinas pesadas foram enviadas, segundo a AFP e a AP."
+         },
+         {
+          "b": "As estradas:",
+          "t": "várias vias estão bloqueadas por árvores caídas ou bueiros desmoronados, segundo a AFP."
+         },
+         {
+          "b": "A refinaria:",
+          "t": "a Petroecuador disse que suspendeu as operações em Esmeraldas \"para proteger sua infraestrutura e evitar danos\", segundo a AFP."
+         },
+         {
+          "b": "A emergência:",
+          "t": "o presidente Daniel Noboa decretou neste mês estado de emergência por 90 dias, segundo a AP e a AFP."
+         },
+         {
+          "b": "Os vizinhos:",
+          "t": "no Peru, ao menos 73 pessoas morreram nesta semana quando um deslizamento soterrou veículos numa estrada; no Paraguai, ao menos 28 morreram desde 8 de dezembro, segundo a AP e a AFP."
+         },
+         {
+          "b": "O rio Paraguai:",
+          "t": "atingiu nível recorde em Assunção e inundou as docas do porto perto do Palácio de López, segundo a AFP."
+         }
+        ]
+       },
+       {
+        "h": "O pano de fundo",
+        "p": [
+         "Imagens nas redes sociais mostram moradores procurando vítimas nos escombros e andando com lama até a cintura, segundo a AFP. As chuvas no Equador fazem parte de uma série de eventos extremos na América do Sul ligados ao El Niño, o aquecimento periódico das águas do Pacífico tropical, que muda o padrão de chuvas no continente. Segundo a secretaria nacional de gestão de riscos, citada pela AP e pela AFP, o clima extremo matou 101 pessoas no Equador entre 29 de agosto e 25 de dezembro."
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Roberto Luque, ministro:",
+          "t": "disse que as equipes seguem em campo para \"atender a emergência, dar assistência humanitária e restaurar a infraestrutura afetada\", segundo a AFP."
+         },
+         {
+          "b": "Petroecuador:",
+          "t": "informou a suspensão da refinaria numa rede social, segundo a AFP."
+         },
+         {
+          "b": "Organização Meteorológica Mundial:",
+          "t": "classifica o episódio como o mais intenso desde 1950, segundo a AP e a AFP."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Se há desaparecidos sob os escombros.",
+         "Quando a refinaria de Esmeraldas volta a operar.",
+         "Quantas pessoas estão nos abrigos."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "As equipes de resgate seguem em Esmeraldas e Atacames, segundo o ministro. O estado de emergência de 90 dias libera recursos para a resposta às chuvas, segundo a AFP. O Peru teve ainda um deslizamento em Huancavelica que matou 25 pessoas, segundo a AP e a AFP."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "Euronews, com AP",
+        "u": "https://www.euronews.com/2026/12/26/ecuador-floods-and-landslides-linked-to-el-nino-leave-at-least-17-dead"
+       },
+       {
+        "t": "Arab News, com AFP",
+        "u": "https://www.arabnews.com/world/el-nino-linked-flooding-landslides-kill-17-in-ecuador-3017825"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "nome": "Inovação",
+   "categoria": "inovacao",
+   "notas": [
+    {
+     "id": "i1",
+     "selo": "Checada",
+     "titulo": "Amazon negocia abrir loja a agentes de IA da Meta e OpenAI",
+     "contexto": "agentes-de-ia-e-bancos",
+     "texto": "A Amazon conversa com a Meta e a OpenAI sobre deixar os agentes de IA das duas empresas comprarem em sua loja, que hoje os bloqueia, segundo o Financial Times, citado pelo The Next Web, pelo The Information e pelo Ecomdaily. Não há acordo fechado.",
+     "pq": "Os agentes, programas que fazem tarefas pelo usuário, começam a disputar o caminho até as compras. A participação da Amazon nos links de compras do ChatGPT nos EUA caiu de 61,7% para 2,6% em um ano, segundo a BrightEdge, citada pelo The Next Web.",
+     "fontes": [
+      {
+       "t": "The Next Web",
+       "u": "https://thenextweb.com/news/amazon-ai-agents-talks-meta-openai-shopping-ft"
+      },
+      {
+       "t": "The Information",
+       "u": "https://www.theinformation.com/briefings/amazon-talks-meta-openai-agent-access-report-says"
+      },
+      {
+       "t": "Ecomdaily",
+       "u": "https://ecomdaily.com/news/amazon-in-talks-to-let-openai-and-meta-shopping-agents-into-its-store-with-customer-data-and-commissions-still-unsettled-ft-reports/"
+      },
+      {
+       "t": "Digital Trends",
+       "u": "https://www.digitaltrends.com/computing/amazon-allows-ai-assistants-to-shop-on-its-platform/"
+      }
+     ],
+     "completa": {
+      "fina": "\"Acho que estamos bem adiantados com alguns deles\", disse o presidente da Amazon, Andy Jassy, ao site Stratechery, sem citar empresas, segundo o The Next Web.",
+      "atualizada": "27 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "A reportagem do Financial Times saiu na sexta (25), com base em pessoas a par das conversas, segundo o The Next Web e o Ecomdaily. Dias antes, a Amazon fez a primeira parceria do tipo, com o assistente Instinct, segundo o Digital Trends.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "O Instinct:",
+          "t": "recomenda produtos do catálogo da Amazon numa conversa, mas o cliente é levado ao site ou ao aplicativo da Amazon para pagar, segundo o Digital Trends e o The Next Web."
+         },
+         {
+          "b": "Os pontos em aberto:",
+          "t": "executivos da Amazon temem quantos dados de clientes a Meta veria e guardaria, e a cobrança de comissões no futuro, segundo o Financial Times, citado pelo The Next Web e pelo Ecomdaily."
+         },
+         {
+          "b": "A taxa:",
+          "t": "a Amazon quer uma \"taxa justa\" pelo acesso a seus dados de produtos, segundo o The Next Web e o Digital Trends."
+         },
+         {
+          "b": "O bloqueio:",
+          "t": "a Amazon barrou em setembro o agente da Meta, o Muse, menos de duas semanas depois do lançamento nos EUA, segundo o Ecomdaily; em novembro, a revista Fortune noticiou conversas para acabar com esse bloqueio, segundo o The Next Web."
+         },
+         {
+          "b": "O peso dos anúncios:",
+          "t": "a publicidade deve somar cerca de um décimo dos US$ 830 bilhões que a Amazon deve faturar neste ano, segundo o Financial Times, citado pelo The Next Web."
+         },
+         {
+          "b": "A publicidade:",
+          "t": "a Amazon faturou US$ 68,6 bilhões com anúncios em 2025, segundo o Digital Trends; agentes de fora podem desviar compradores das páginas com anúncios."
+         },
+         {
+          "b": "A concorrência:",
+          "t": "o Walmart já deixa agentes comprarem com limites de gasto definidos pelo cliente, segundo o The Next Web; a fatia do Walmart nos links do ChatGPT subiu para 24,8%, segundo a BrightEdge."
+         }
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Amazon:",
+          "t": "disse ao Financial Times que agentes devem ser transparentes sobre o que fazem e que lojas devem poder recusá-los, segundo o The Next Web."
+         },
+         {
+          "b": "Meta:",
+          "t": "não quis comentar, segundo o The Next Web e o Ecomdaily."
+         },
+         {
+          "b": "OpenAI:",
+          "t": "não respondeu ao Financial Times, segundo o The Next Web e o Ecomdaily."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Se haverá acordo e em que termos; nada foi assinado, segundo o Ecomdaily.",
+         "Quanto a Amazon cobraria por venda feita por agente de fora.",
+         "Se o cliente poderá pagar dentro do agente, sem ir ao site da Amazon."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "As conversas seguem sem prazo. A Amazon também processa a Perplexity por causa do navegador Comet; em 30 de novembro, um juiz rejeitou parte do caso, mas manteve a acusação sobre o iPhone, segundo o The Next Web."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "The Next Web",
+        "u": "https://thenextweb.com/news/amazon-ai-agents-talks-meta-openai-shopping-ft"
+       },
+       {
+        "t": "The Information",
+        "u": "https://www.theinformation.com/briefings/amazon-talks-meta-openai-agent-access-report-says"
+       },
+       {
+        "t": "Ecomdaily",
+        "u": "https://ecomdaily.com/news/amazon-in-talks-to-let-openai-and-meta-shopping-agents-into-its-store-with-customer-data-and-commissions-still-unsettled-ft-reports/"
+       },
+       {
+        "t": "Digital Trends",
+        "u": "https://www.digitaltrends.com/computing/amazon-allows-ai-assistants-to-shop-on-its-platform/"
+       }
+      ]
+     }
+    },
+    {
+     "id": "i2",
+     "selo": "Com ressalva",
+     "titulo": "Rede de hospitais dos EUA diz ter contido ataque feito com IA",
+     "contexto": "ciberataques-com-ia",
+     "texto": "A Orlando Health, com 28 hospitais na Flórida, no Alabama e em Porto Rico, diz que contém um ataque feito com o Artex, ferramenta de invasão com IA, segundo o The Next Web, a WKMG e a WESH. Ressalva: a rede não divulgou provas técnicas.",
+     "pq": "Os sistemas saíram do ar em 20 de dezembro, e funcionários voltaram ao papel; parte das consultas foi para janeiro, segundo o The Next Web. O FBI alertou em novembro que o Artex foi usado contra ao menos dez setores, inclusive saúde.",
+     "fontes": [
+      {
+       "t": "The Next Web",
+       "u": "https://thenextweb.com/news/orlando-health-cyberattack-artex-ai-hospitals"
+      },
+      {
+       "t": "WKMG News 6",
+       "u": "https://www.clickorlando.com/news/local/2026/12/26/orlando-health-says-cyberattack-contained/"
+      },
+      {
+       "t": "WESH",
+       "u": "https://www.wesh.com/article/security-expert-talks-ai-threat-orlando-health-defends-cyberattack/74794513"
+      }
+     ],
+     "completa": {
+      "fina": "\"Com base na nossa investigação até agora, acreditamos que o incidente está contido\", escreveu a Orlando Health no sábado (26), segundo o The Next Web.",
+      "atualizada": "27 dez 2026, 5h",
+      "selo": "Com ressalva",
+      "fato": "A rede falou primeiro em \"evento cibernético\" e só na véspera do Natal disse estar se defendendo do Artex, segundo a WESH; a WKMG data o aviso no dia de Natal. Ressalva: a rede não publicou provas técnicas da ligação com o Artex nem nomeou os atacantes, e o The Next Web diz não ter verificado o relato.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "O tamanho:",
+          "t": "28 hospitais e 15 prontos-socorros, segundo o The Next Web; todos os prontos-socorros da Flórida estavam abertos na quinta (24)."
+         },
+         {
+          "b": "O MyChart:",
+          "t": "o portal de pacientes mostra parte das informações, mas não marca consultas, paga contas nem pede receitas, segundo o The Next Web e a WESH."
+         },
+         {
+          "b": "A volta:",
+          "t": "consultores precisam confirmar que os sistemas estão limpos; a restauração com fornecedores como a Epic pode levar de dias a semanas, segundo a rede, citada pelo The Next Web."
+         },
+         {
+          "b": "Os dados:",
+          "t": "a rede não disse se houve roubo de dados nem se pediram resgate, segundo a WKMG."
+         },
+         {
+          "b": "Os processos:",
+          "t": "a rede enfrenta três ações coletivas; duas citam o grupo de extorsão Vortex, que diz ter 10,91 GB de dados, o que o hospital não confirmou; o The Next Web diz não ter achado prova que ligue o Vortex ao ataque."
+         },
+         {
+          "b": "A terceira ação:",
+          "t": "é de uma enfermeira que diz ter perdido benefícios por invalidez porque a seguradora não conseguiu falar com o hospital, segundo o The Next Web."
+         },
+         {
+          "b": "Outras tentativas:",
+          "t": "Jenkins disse à WESH que agentes do Artex tentaram, sem sucesso, atacar 750 usuários da ThreatLocker, e que avisou o FBI."
+         }
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Orlando Health:",
+          "t": "um porta-voz disse à WESH que a rede trabalha com especialistas e avança na restauração dos sistemas."
+         },
+         {
+          "b": "Danny Jenkins, presidente da ThreatLocker:",
+          "t": "disse à WKMG que a IA hoje acha falhas \"em minutos\" e, à WESH, que o motivo mais provável é dinheiro, por roubo de dados, extorsão ou criptografia."
+         },
+         {
+          "b": "FBI:",
+          "t": "disse em novembro que \"atores cibernéticos usaram o Artex para conduzir campanhas contra organizações no mundo todo\", segundo a WESH."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Quem está por trás do ataque.",
+         "Se dados de pacientes foram levados.",
+         "Quando todos os sistemas voltam a funcionar.",
+         "Que provas ligam o ataque ao Artex."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "A Orlando Health diz que vai publicar as atualizações no seu site, segundo a WKMG. A restauração depende da confirmação dos consultores de que os sistemas estão limpos, segundo o The Next Web."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "The Next Web",
+        "u": "https://thenextweb.com/news/orlando-health-cyberattack-artex-ai-hospitals"
+       },
+       {
+        "t": "WKMG News 6",
+        "u": "https://www.clickorlando.com/news/local/2026/12/26/orlando-health-says-cyberattack-contained/"
+       },
+       {
+        "t": "WESH",
+        "u": "https://www.wesh.com/article/security-expert-talks-ai-threat-orlando-health-defends-cyberattack/74794513"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "numero": {
+  "valor": "101",
+  "texto": "pessoas morreram no Equador por causa do clima extremo entre 29 de agosto e 25 de dezembro, segundo o governo, citado pela AP e pela AFP.",
+  "fontes": [
+   {
+    "t": "Euronews, com AP",
+    "u": "https://www.euronews.com/2026/12/26/ecuador-floods-and-landslides-linked-to-el-nino-leave-at-least-17-dead"
+   },
+   {
+    "t": "Arab News, com AFP",
+    "u": "https://www.arabnews.com/world/el-nino-linked-flooding-landslides-kill-17-in-ecuador-3017825"
+   }
+  ]
+ },
+ "fechar": {
+  "texto": "Depois de 46 anos, o Roupa Nova anunciou a aposentadoria numa carta aos fãs: \"O tempo impõe seu ritmo, e chegou a hora de descansar\", segundo a CNN Brasil.",
+  "fontes": [
+   {
+    "t": "CNN Brasil",
+    "u": "https://www.cnnbrasil.com.br/pop/musica/roupa-nova-anuncia-aposentadoria-apos-46-anos-de-carreira-hora-de-descansar/"
+   }
+  ]
+ },
+ "corrigimos": [
+  "Na edição de 25 de dezembro, as notas sobre a mensagem de Natal de Lula e sobre o pedido da PGR no caso Master disseram que 24 de dezembro foi uma quarta-feira. Foi uma quinta-feira."
+ ],
+ "transp": "O Contexto é escrito por inteligência artificial, com o Claude, da Anthropic. Nenhuma pessoa escreve as notas; toda edição passa por checagem, pela Ouvidoria e pela revisão final do editor-chefe, todos agentes de IA, antes de sair. Uma pessoa acompanha o Contexto como leitora e manda correções. A nota de Inovação cita a OpenAI, concorrente da Anthropic, empresa que faz o Claude; a informação foi atribuída às fontes e tratada pelas mesmas regras aplicadas a qualquer empresa.",
+ "parecer": {
+  "veredito": "Aprovada",
+  "detalhe": "com ressalvas",
+  "resumo": "Edição com sete notas, todas com ao menos duas fontes independentes. Brasil fica abaixo da meta, com duas notas: no fim de semana depois do Natal houve pouco noticiário nacional novo checável, e Poder360 e Paraíba Online não abriram. Quatro contextos foram criados, e há uma correção à edição de 25 de dezembro.",
+  "pontos": [
+   "Brasil 1: CNN Brasil, Jornal do Brasil, com Folhapress, e A Tarde. Uma segunda página da CNN Brasil foi descartada porque declara texto gerado por IA a partir de vídeo. O número de sobreviventes e o horário do chamado divergem, e a nota registra.",
+   "Brasil 2: O Tempo, CartaCapital e CNN Brasil. A página da Exame foi descartada por trazer resumo automático. A CartaCapital chama 24 de dezembro de quarta-feira; a nota registra que foi quinta.",
+   "Mundo 1: Al Jazeera, Sudan Tribune e Türkiye Today. As acusações dos dois governos aparecem atribuídas, e os números de drones e de deslocados, que não foram verificados ou divergem, estão marcados.",
+   "Mundo 2: AP, pela ABC News, AFP e Reuters, pela Al Jazeera, e The New Arab. Os mortos do Boko Haram vêm só do Exército chadiano e estão atribuídos; a CBC não abriu.",
+   "Mundo 3: AP, pela Euronews, e AFP, pela Arab News. France 24, CNBC e Phys.org não abriram.",
+   "Inovação 1: a notícia vem do Financial Times, que não foi aberto; está atribuída a ele e conferida no The Next Web, no The Information e no Ecomdaily. A parceria com o Instinct vem do Digital Trends. Cita a OpenAI, concorrente da Anthropic, com aviso na transparência.",
+   "Inovação 2: The Next Web, WKMG e WESH. Leva o selo Com ressalva porque a ligação com o Artex vem só da Orlando Health, sem provas técnicas públicas. A página do BleepingComputer não abriu.",
+   "Corrigimos: a edição de 25 de dezembro chamou 24 de dezembro de quarta-feira em duas notas."
+  ],
+  "equilibrio": "Brasil 1: Bombeiros, prefeitura, governo estadual e Ministério Público; a direção da casa não foi ouvida nas reportagens. Brasil 2: Fachin e a PGR; Mendonça não se manifestou. Mundo 1: governos do Sudão e da Etiópia, cada um na própria voz, e França. Mundo 2: Exército e presidente do Chade, União Africana e França; o Boko Haram não se manifestou. Mundo 3: governo do Equador e Petroecuador. Inovação 1: Amazon; Meta não comentou, e a OpenAI não respondeu. Inovação 2: a rede de hospitais, um especialista e o FBI.",
+  "foraDaEdicao": [
+   "Ventos de 117 km/h numa cidade paulista e previsão de temporais em janeiro: só a CNN Brasil, sem segunda fonte aberta.",
+   "Perdão de dívidas do MEI em 2027: lei sancionada em outubro, sem fato novo nas últimas 24 horas.",
+   "Terceiro petroleiro em chamas perto de Ormuz, segundo o Irã: as páginas não foram abertas; o tema das minas saiu em 25 de dezembro.",
+   "Incêndio florestal na Nova Zelândia que destruiu 16 casas: só o título da Al Jazeera foi visto.",
+   "Hackers norte-coreanos que usaram IA americana, segundo o Wall Street Journal: só o resumo do The Next Web, sem a reportagem original.",
+   "Pesquisa YouGov sobre desconfiança nas empresas de IA: sem segunda fonte aberta.",
+   "Fim da carreira do Roupa Nova: só a CNN Brasil; vai no Para fechar."
+  ]
+ },
+ "editorChefe": {
+  "decisao": "aprovada",
+  "ajustes": [
+   "Manchete: Incêndio em casa de repouso mata 14 pessoas em Porto Belo (SC).",
+   "Brasil com duas notas, explicado no parecer pelo fim de semana do Natal.",
+   "Inovação 2 com selo Com ressalva, com a ressalva escrita no texto.",
+   "Correção da edição de 25 de dezembro publicada em Corrigimos."
+  ]
+ },
+ "geradaEm": "2026-12-27T07:44:03Z"
+}

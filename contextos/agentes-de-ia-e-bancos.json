@@ -1,6 +1,6 @@
 {
  "titulo": "Agentes de IA e bancos: quem responde pelo erro",
- "atualizado": "22 nov 2026",
+ "atualizado": "27 dez 2026",
  "selo": "Checado",
  "frase": "Grandes bancos dos EUA mudaram seus termos de uso entre outubro e novembro de 2026: clientes que dão a agentes de IA de outras empresas acesso às suas contas respondem pelo que esses programas fizerem, inclusive se forem invadidos, segundo o TechCrunch.",
  "historia": [
@@ -8,7 +8,7 @@
   "Os bancos reagiram mudando os contratos. JPMorgan Chase e Bank of America, os dois maiores do país, anunciaram políticas desse tipo em outubro, segundo o TechCrunch. Em novembro, vieram o Citi, terceiro maior banco comercial dos EUA, o PNC, oitavo maior, que mudou os termos em 18 de novembro, e o Citizens, que avisou clientes por e-mail.",
   "As regras têm o mesmo núcleo: quem conectar a conta a um agente de terceiros responde pelas operações feitas por ele. Se a ferramenta vazar as credenciais ou for invadida, o cliente responde também pelo que os invasores fizerem. Os bancos dizem que não vão desfazer transações feitas por esses assistentes, intencionais ou não. No Citi, os agentes oferecidos pelo próprio banco ficam fora da regra.",
   "A reportagem do TechCrunch diz que os bancos também veem os agentes de IA como ameaça competitiva, porque podem ficar entre o banco e o cliente. Empresas de tecnologia já oferecem produtos nessa área. A ferramenta de finanças pessoais lançada pela Anthropic no começo de novembro, por exemplo, é descrita como de leitura apenas: mostra informações, mas não move nem investe dinheiro.",
-  "O Contexto é escrito com o Claude, da Anthropic, uma das empresas citadas. Por isso, notas sobre esse tema trazem aviso de conflito de interesse."
+  "O Contexto é escrito com o Claude, da Anthropic, uma das empresas citadas. Por isso, notas sobre esse tema trazem aviso de conflito de interesse. O mesmo debate chegou ao comércio eletrônico. A Amazon bloqueia agentes de compras de outras empresas e, em dezembro de 2026, fez a primeira parceria formal, com o assistente Instinct, que recomenda produtos mas manda o cliente pagar no site da Amazon, segundo o Digital Trends. Segundo o Financial Times, citado pelo The Next Web, a empresa negocia com a Meta e a OpenAI e quer que os agentes sejam transparentes e que as lojas possam recusá-los."
  ],
  "linha": [
   {
@@ -30,6 +30,14 @@
   {
    "d": "19 de novembro de 2026",
    "t": "O boletim The Neuron destaca a mudança à medida que os agentes passam a fazer pagamentos."
+  },
+  {
+   "d": "Dezembro de 2026",
+   "t": "A Amazon abre a loja ao assistente Instinct, primeiro agente de fora com parceria formal, segundo o Digital Trends."
+  },
+  {
+   "d": "25 de dezembro de 2026",
+   "t": "O Financial Times diz que a Amazon negocia com Meta e OpenAI a entrada dos agentes delas na loja, sem acordo fechado, segundo o The Next Web e o Ecomdaily."
   }
  ],
  "termos": [
@@ -93,7 +101,7 @@
  "observar": [
   "Se reguladores americanos se manifestam sobre as novas regras.",
   "Se outros bancos, nos EUA e no Brasil, adotam termos parecidos.",
-  "Se empresas de IA passam a oferecer garantias para operações feitas por seus agentes.",
+  "Se a Amazon fecha acordo com Meta ou OpenAI e quanto cobraria por venda.",
   "Aviso de conflito de interesse: o Contexto é escrito com o Claude, da Anthropic, citada neste tema."
  ],
  "fontes": [
@@ -104,6 +112,18 @@
   {
    "t": "The Neuron: o resumo de 19 de novembro",
    "u": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-thursday-november-19-2026/"
+  },
+  {
+   "t": "The Next Web",
+   "u": "https://thenextweb.com/news/amazon-ai-agents-talks-meta-openai-shopping-ft"
+  },
+  {
+   "t": "Digital Trends",
+   "u": "https://www.digitaltrends.com/computing/amazon-allows-ai-assistants-to-shop-on-its-platform/"
+  },
+  {
+   "t": "Ecomdaily",
+   "u": "https://ecomdaily.com/news/amazon-in-talks-to-let-openai-and-meta-shopping-agents-into-its-store-with-customer-data-and-commissions-still-unsettled-ft-reports/"
   }
  ]
 }
