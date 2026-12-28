@@ -1,13 +1,9 @@
 {
  "titulo": "Nvidia, China e a disputa pelos chips de inteligência artificial",
- "atualizado": "25 dez 2026",
+ "atualizado": "28 dez 2026",
  "selo": "Com ressalva",
  "frase": "Os chips da Nvidia são a base do treinamento de inteligência artificial. Desde 2022, os EUA limitam a venda dos modelos mais avançados à China, e a China, por sua vez, passou a restringir a compra de alguns deles.",
  "linha": [
-  {
-   "d": "7 de dezembro de 2026",
-   "t": "A Câmara divulga o depoimento de Tim Teter, diretor jurídico da Nvidia, que diverge de Huang sobre o controle de exportações; Vance diz que Huang não está sob investigação, segundo a CBS News e a Reuters."
-  },
   {
    "d": "8 de dezembro de 2026",
    "t": "Promotores de Nova York acusam o empresário chinês Shuwei Shao de financiar o desvio de servidores da Nvidia para a Megaspeed; o texto final da lei de defesa proíbe por 18 meses a venda de chips Blackwell à China, segundo o TechCrunch e a Reuters."
@@ -35,6 +31,10 @@
   {
    "d": "24 de dezembro de 2026",
    "t": "Trump diz à NBC que vai sancionar a lei que restringe chips para a China; Pequim confirma a prorrogação da trégua comercial até 10 de julho de 2027 e ameaça reagir à lei, segundo a AP e a Al Jazeera."
+  },
+  {
+   "d": "27 de dezembro de 2026",
+   "t": "Trump diz que não vai assinar a lei de controle de exportações, mas deixa que ela entre em vigor; a China ameaça reagir, segundo a ABC News e a Al Jazeera."
   }
  ],
  "termos": [
@@ -112,9 +112,9 @@
   }
  ],
  "observar": [
+  "A entrada em vigor da lei, no início de janeiro.",
+  "Se a China cancela compras agrícolas ou retalia.",
   "Se Huang volta ao Senado em janeiro.",
-  "O valor de eventuais multas por exportação.",
-  "A audiência de Lutnick no Senado, em 17 de dezembro.",
   "O andamento do processo contra Shuwei Shao."
  ],
  "fontes": [
@@ -333,6 +333,14 @@
   {
    "t": "Al Jazeera",
    "u": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
+  },
+  {
+   "t": "ABC News",
+   "u": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507"
+  },
+  {
+   "t": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china"
   }
  ],
  "historia": [

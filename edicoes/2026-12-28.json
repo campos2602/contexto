@@ -1,0 +1,871 @@
+{
+ "data": "2026-12-28",
+ "dia": "Segunda-feira, 28 de dezembro de 2026",
+ "leitura": "10 min",
+ "status": "aprovada",
+ "statusTexto": "Aprovada pelo editor-chefe",
+ "abre": "Bom dia. A redação do Contexto, feita por inteligência artificial, traz hoje a entrevista de Fachin sobre o caso Master, os ataques de Israel no leste do Líbano, a tensão em Bangladesh antes da volta de Sheikh Hasina, o tumulto que matou 21 em Camarões, o recuo de Trump na lei dos chips e um ataque com IA a empresas de pagamento na China.",
+ "trinta": [
+  "Fachin nega acordo com o Congresso no caso Master.",
+  "Israel bombardeia o leste do Líbano após matar comandante do Hezbollah.",
+  "Trump deixa lei dos chips entrar em vigor sem assinar."
+ ],
+ "essencial": [
+  {
+   "id": "m1",
+   "porque": "A morte do comandante do Hezbollah e os novos ataques ameaçam o cessar-fogo no Líbano."
+  },
+  {
+   "id": "b1",
+   "porque": "O STF fixou prazo para decidir se investiga três ministros ligados ao caso Master."
+  },
+  {
+   "id": "i1",
+   "porque": "A lei muda as regras para vender chips de IA à China e já irrita Pequim."
+  }
+ ],
+ "secoes": [
+  {
+   "nome": "Brasil",
+   "categoria": "brasil",
+   "notas": [
+    {
+     "id": "b1",
+     "selo": "Checada",
+     "titulo": "Fachin nega acordo com o Congresso e fala em decisão até março",
+     "contexto": "brb-e-banco-master",
+     "texto": "O presidente do STF, Edson Fachin, disse em entrevista ao jornal O Globo, publicada no domingo (27), que não haverá \"acordão\" com o Congresso e que o plenário deve decidir até março se investiga ministros citados no caso Master, segundo o Estadão Conteúdo e a Folhapress.",
+     "pq": "Relatórios da Polícia Federal ligam os ministros Alexandre de Moraes, Dias Toffoli e Kassio Nunes Marques a Daniel Vorcaro, dono do Banco Master, segundo o Estadão Conteúdo. Os casos serão analisados depois da manifestação da PGR.",
+     "fontes": [
+      {
+       "t": "InfoMoney, com Estadão Conteúdo",
+       "u": "https://infomoney.com.br/politica/caso-master-fachin-diz-nao-defender-indefensavel-e-admite-ferimentos-pessoais"
+      },
+      {
+       "t": "ICL Notícias, com Folhapress",
+       "u": "https://iclnoticias.com.br/fachin-nega-acordao-com-congresso/"
+      },
+      {
+       "t": "Revista Fórum",
+       "u": "https://revistaforum.com.br/politica/fachin-rejeita-acordao-congresso-master/"
+      }
+     ],
+     "completa": {
+      "fina": "\"De modo algum acordão. De forma alguma\", disse Fachin, segundo o Estadão Conteúdo e a Folhapress.",
+      "atualizada": "28 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "O prazo citado por Fachin vai da segunda metade de fevereiro ao fim de março de 2027 para o plenário julgar os pedidos da PGR e as petições abertas, segundo a Revista Fórum e a Folhapress. Ele disse que \"há uma crise no Supremo, não do Supremo\", segundo o Estadão Conteúdo.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "O plenário decide:",
+          "t": "cabe só a ele definir a relatoria e um eventual afastamento de ministros investigados; a Presidência vai seguir a maioria, segundo o Estadão Conteúdo e a Folhapress."
+         },
+         {
+          "b": "A relatoria:",
+          "t": "\"Feita esta segmentação, não havia mais razão para o inquérito Master permanecer na presidência\", disse, sobre ter devolvido o caso a André Mendonça, segundo a Folhapress e a Revista Fórum."
+         },
+         {
+          "b": "A pesquisa:",
+          "t": "Fachin citou o Datafolha de sexta (25): 40% avaliam como ruim ou péssimo o trabalho dos ministros, 30% como regular e 26% como bom ou ótimo, segundo o Estadão Conteúdo."
+         },
+         {
+          "b": "As liminares:",
+          "t": "\"Não é possível que haja uma jurisdição fragmentada\", disse, sobre decisões individuais que se contradizem, segundo a Folhapress."
+         },
+         {
+          "b": "A vaga:",
+          "t": "\"Faz falta o 11º integrante do Supremo Tribunal Federal\", disse, sobre a cadeira deixada por Luís Roberto Barroso, segundo a Folhapress."
+         },
+         {
+          "b": "O futuro:",
+          "t": "Fachin diz que fica no tribunal depois da Presidência, que termina em setembro de 2027, e não volta à advocacia, segundo o Estadão Conteúdo e a Revista Fórum."
+         }
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Edson Fachin:",
+          "t": "o tribunal \"precisa enfrentar essa matéria, ainda que isso cause alguns ferimentos pessoais ou institucionais\", disse, segundo o Estadão Conteúdo e a Folhapress; e \"não defendo indefensável\"."
+         },
+         {
+          "b": "Sobre um impeachment no Senado:",
+          "t": "Fachin disse que isso \"trará alguma turbulência institucional, com a qual nós teremos que lidar\", segundo a Folhapress e a Revista Fórum."
+         },
+         {
+          "b": "Sobre a PF e a PGR:",
+          "t": "cujos chefes aparecem em conversas de Vorcaro, Fachin disse esperar que cada instituição cuide \"das suas autocorreções quando se fizerem necessárias\", segundo a Revista Fórum."
+         },
+         {
+          "b": "Os ministros citados:",
+          "t": "não se manifestaram nas reportagens consultadas."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "O que a PGR vai concluir sobre os relatórios da PF que citam os três ministros.",
+         "Se o plenário vai afastar algum ministro.",
+         "Se Mendonça segue relator depois do prazo dado por Fachin."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "Mendonça tem cinco dias corridos, a partir de 7 de janeiro, para responder ao pedido da PGR para tirá-lo do caso, segundo O Tempo. O plenário deve julgar os pedidos sobre os ministros entre a segunda metade de fevereiro e o fim de março, segundo a Revista Fórum."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "InfoMoney, com Estadão Conteúdo",
+        "u": "https://infomoney.com.br/politica/caso-master-fachin-diz-nao-defender-indefensavel-e-admite-ferimentos-pessoais"
+       },
+       {
+        "t": "ICL Notícias, com Folhapress",
+        "u": "https://iclnoticias.com.br/fachin-nega-acordao-com-congresso/"
+       },
+       {
+        "t": "Revista Fórum",
+        "u": "https://revistaforum.com.br/politica/fachin-rejeita-acordao-congresso-master/"
+       },
+       {
+        "t": "O Tempo",
+        "u": "https://www.otempo.com.br/politica/congresso/2026/12/26/fachin-da-cinco-dias-para-mendonca-se-manifestar-sobre-pedido-de-afastamento-do-caso-master"
+       }
+      ]
+     }
+    },
+    {
+     "id": "b2",
+     "selo": "Checada",
+     "titulo": "Polícia identifica as 14 vítimas do incêndio em Porto Belo",
+     "contexto": "incendio-em-porto-belo",
+     "texto": "A Polícia Científica de Santa Catarina identificou as 14 pessoas mortas no incêndio da casa de repouso Lírios do Campo, em Porto Belo, e sete corpos foram liberados às famílias até domingo (27), segundo o SCC10, o Portal RBV e o Studio TV, com ND Mais.",
+     "pq": "As vítimas tinham de 76 a 94 anos, segundo o SCC10 e o Studio TV. A causa do fogo, na noite de Natal, ainda é investigada, e os Bombeiros têm até 30 dias para concluir a perícia, segundo a CNN Brasil.",
+     "fontes": [
+      {
+       "t": "SCC10",
+       "u": "https://scc10.com.br/cidades/vitimas-incendio-casa-repouso-porto-belo-identificadas/"
+      },
+      {
+       "t": "Portal RBV",
+       "u": "https://portalrbv.com.br/noticias/seguranca/identificadas-as-14-vitimas-do-incendio-em-casa-de-idosos-em-porto-belo-mr/"
+      },
+      {
+       "t": "Studio TV, com ND Mais",
+       "u": "https://www.studio.tv.br/2026/12/pericia-identifica-as-14-vitimas-do-incendio-em-lar-de-idosos-de-porto-belo-e-libera-sete-corpos/"
+      }
+     ],
+     "completa": {
+      "fina": "A identificação usou impressões digitais, exame dos dentes e, quando necessário, DNA, segundo o SCC10.",
+      "atualizada": "28 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "A prefeitura confirmou na manhã de domingo que as 14 vítimas estavam identificadas, segundo o Portal RBV. Sete corpos foram retirados por funerárias, e os outros sete aguardavam as formalidades de liberação, segundo o SCC10 e o Studio TV.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "As vítimas:",
+          "t": "eram moradores da casa, homens e mulheres, de 76 a 94 anos, segundo o SCC10. O Portal RBV dá idade diferente para uma das vítimas e não informa a de outras duas."
+         },
+         {
+          "b": "A perícia:",
+          "t": "equipes da Polícia Científica de Balneário Camboriú, Florianópolis e Blumenau fizeram as identificações, segundo o Portal RBV e o Studio TV."
+         },
+         {
+          "b": "O combate:",
+          "t": "durou cerca de uma hora e meia, com 23 bombeiros de quatro municípios, segundo o Studio TV, com ND Mais."
+         },
+         {
+          "b": "O prédio:",
+          "t": "tinha cerca de 240 metros quadrados, oito quartos e capacidade para 30 pessoas, segundo o SCC10; o atestado dos Bombeiros estava válido, segundo a CNN Brasil."
+         },
+         {
+          "b": "Os sobreviventes:",
+          "t": "os números variam: o Portal RBV e o Studio TV falam em dez; o SCC10 diz que sete foram resgatados com vida. O Portal RBV diz que um vizinho tirou cinco pessoas e os Bombeiros, três."
+         },
+         {
+          "b": "As idades:",
+          "t": "o SCC10 lista as 14 idades; as idades mais comuns são 89 e 94 anos, com três vítimas cada, e só duas tinham menos de 80 anos."
+         },
+         {
+          "b": "A vistoria:",
+          "t": "a casa passou em fevereiro por vistoria conjunta dos Bombeiros, do Ministério Público e da Vigilância Sanitária, sem irregularidades apontadas, segundo a CNN Brasil."
+         }
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Prefeitura de Porto Belo:",
+          "t": "confirmou a identificação de todas as vítimas na manhã de domingo, segundo o Portal RBV; decretou sete dias de luto, segundo o Jornal do Brasil."
+         },
+         {
+          "b": "Governo de Santa Catarina:",
+          "t": "o governador Jorginho Mello decretou luto oficial no estado, segundo o Jornal do Brasil e o A Tarde."
+         },
+         {
+          "b": "Ministério Público de Santa Catarina:",
+          "t": "diz que acompanha o caso, segundo a CNN Brasil."
+         },
+         {
+          "b": "Direção da casa:",
+          "t": "não se manifestou nas reportagens consultadas."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "A causa e o ponto de origem do fogo.",
+         "Se os sistemas de segurança previstos nos documentos funcionavam.",
+         "Se alguém será responsabilizado."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "Os sete corpos restantes devem ser liberados às famílias depois das formalidades, segundo o SCC10. A perícia dos Bombeiros e da Polícia Científica segue, com prazo de até 30 dias para a parte dos Bombeiros, segundo a CNN Brasil."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "SCC10",
+        "u": "https://scc10.com.br/cidades/vitimas-incendio-casa-repouso-porto-belo-identificadas/"
+       },
+       {
+        "t": "Portal RBV",
+        "u": "https://portalrbv.com.br/noticias/seguranca/identificadas-as-14-vitimas-do-incendio-em-casa-de-idosos-em-porto-belo-mr/"
+       },
+       {
+        "t": "Studio TV, com ND Mais",
+        "u": "https://www.studio.tv.br/2026/12/pericia-identifica-as-14-vitimas-do-incendio-em-lar-de-idosos-de-porto-belo-e-libera-sete-corpos/"
+       },
+       {
+        "t": "CNN Brasil",
+        "u": "https://www.cnnbrasil.com.br/nacional/sul/sc/casa-de-repouso-que-pegou-fogo-em-sc-tinha-documentacao-em-dia-e-passou-por-vistoria-em-fevereiro-dizem-autoridades/"
+       },
+       {
+        "t": "Jornal do Brasil, com Folhapress",
+        "u": "https://www.jb.com.br/brasil/2026/12/1061967-incendio-em-casa-de-repouso-deixa-14-mortos-em-porto-belo.html"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "nome": "Mundo",
+   "categoria": "mundo",
+   "notas": [
+    {
+     "id": "m1",
+     "selo": "Checada",
+     "titulo": "Israel bombardeia o Vale do Bekaa após matar comandante do Hezbollah",
+     "contexto": "hezbollah-e-o-governo-do-libano",
+     "texto": "Israel fez no domingo (27) uma série de ataques aéreos no Vale do Bekaa, no leste do Líbano, um dia depois de matar ao sul de Beirute o principal comandante militar do Hezbollah, Mohammad Ali Sharaf, segundo a Al Jazeera e a Reuters, via The Standard.",
+     "pq": "Foi o ataque mais perto de Beirute desde o cessar-fogo de junho, segundo a Reuters. O presidente libanês, Joseph Aoun, chamou os ataques de \"escalada perigosa\" e de \"violação flagrante\" da soberania do país.",
+     "fontes": [
+      {
+       "t": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander"
+      },
+      {
+       "t": "The Standard, com Reuters",
+       "u": "https://www.thestandard.com.hk/world/article/352420/Israel-launches-wave-of-strikes-on-eastern-Lebanon-after-killing-Hezbollah-military-commander"
+      }
+     ],
+     "completa": {
+      "fina": "\"Vamos continuar a atacar nossos inimigos com punho de ferro e sem piedade\", escreveu o ministro da Defesa de Israel, Avigdor Lieberman, segundo a Reuters.",
+      "atualizada": "28 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "Um ataque no sábado (26) matou Sharaf, conhecido como Hajj Abu Issa, e mais duas pessoas; uma criança e a mãe ficaram feridas, segundo o Ministério da Saúde libanês, citado pela Al Jazeera. É o primeiro comandante desse nível morto desde Abu Ali al-Tabatabai, em 2025.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "Nabi Chit:",
+          "t": "dois mísseis destruíram um prédio depois de uma ordem de retirada, a primeira no Líbano desde o início de setembro, segundo a Reuters; a Al Jazeera fala em três mísseis."
+         },
+         {
+          "b": "As montanhas:",
+          "t": "21 ataques atingiram as colinas de Shaara, perto de Nabi Chit, com oito caças, segundo duas fontes de segurança ouvidas pela Reuters."
+         },
+         {
+          "b": "Os feridos:",
+          "t": "dois agentes da defesa civil ficaram feridos perto de Nabi Chit, segundo a Reuters e a Al Jazeera."
+         },
+         {
+          "b": "Os alvos:",
+          "t": "Israel diz ter atingido um depósito de armas e partes de um local usado para produzir mísseis, segundo a Reuters; a Al Jazeera diz que Israel não apresentou provas."
+         },
+         {
+          "b": "O comandante:",
+          "t": "Sharaf entrou no Hezbollah nos anos 1980, chefiou a Força Radwan e foi nomeado comandante militar em 2025, segundo a Al Jazeera."
+         },
+         {
+          "b": "O novo governo:",
+          "t": "os ataques são vistos como escalada desde que Gadi Eisenkot assumiu como premiê de Israel, em dezembro, segundo a Reuters."
+         }
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Joseph Aoun, presidente do Líbano:",
+          "t": "disse que os ataques são \"uma escalada perigosa e uma violação flagrante da soberania e da integridade territorial do Líbano\", segundo a Al Jazeera e a Reuters."
+         },
+         {
+          "b": "Gadi Eisenkot, premiê de Israel:",
+          "t": "\"Somos fortes e determinados diante dos nossos inimigos\", disse, segundo a Reuters."
+         },
+         {
+          "b": "Nabih Berri, presidente do Parlamento libanês:",
+          "t": "alertou contra usar os ataques para impor novas realidades políticas, segundo a Reuters."
+         },
+         {
+          "b": "Hassan Jouni, analista militar:",
+          "t": "\"Começamos a ver uma escalada qualitativa\", disse à Al Jazeera."
+         },
+         {
+          "b": "Hezbollah:",
+          "t": "suspendeu o protesto que bloqueava a estrada do aeroporto de Beirute para que apoiadores fossem ao funeral, segundo a Al Jazeera."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Se o Hezbollah vai responder militarmente.",
+         "Se o cessar-fogo de junho se mantém.",
+         "Quantos ataques mais Israel planeja; o Canal 14 israelense diz que as tropas passaram da postura defensiva à ofensiva, segundo a Al Jazeera."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "Israel diz que vai continuar os ataques, e o Hezbollah enterra seu comandante. Israel também segue com ataques em Gaza, onde o Ministério da Saúde, ligado ao Hamas, contou 10 mortos em 24 horas, segundo a Reuters."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "Al Jazeera",
+        "u": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander"
+       },
+       {
+        "t": "The Standard, com Reuters",
+        "u": "https://www.thestandard.com.hk/world/article/352420/Israel-launches-wave-of-strikes-on-eastern-Lebanon-after-killing-Hezbollah-military-commander"
+       }
+      ]
+     }
+    },
+    {
+     "id": "m2",
+     "selo": "Checada",
+     "titulo": "Violência em Bangladesh antes da volta anunciada de Sheikh Hasina",
+     "contexto": "sheikh-hasina-e-bangladesh",
+     "texto": "Um policial foi morto a tiros no domingo (27) em Jessore, em Bangladesh, num dos confrontos atribuídos pela polícia a apoiadores da Liga Awami, segundo a AFP e a Reuters, via Al Jazeera, e a IntelliNews. O partido diz que Sheikh Hasina tentará voltar ao país nesta segunda (28).",
+     "pq": "Hasina, ex-premiê que fugiu para a Índia em 2024, foi condenada à morte à revelia por crimes contra a humanidade e nega a acusação. A Promotoria diz que ela será presa se cruzar a fronteira, segundo a Al Jazeera.",
+     "fontes": [
+      {
+       "t": "Al Jazeera, com AFP e Reuters",
+       "u": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return"
+      },
+      {
+       "t": "IntelliNews",
+       "u": "https://www.intellinews.com/police-officer-killed-in-bangladesh-riots-before-hasinas-return/"
+      },
+      {
+       "t": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina"
+      }
+     ],
+     "completa": {
+      "fina": "Se alguém procurado aparecer na fronteira, \"será preso pela lei de crimes contra a humanidade\", disse o promotor-chefe Aminul Islam, segundo a Al Jazeera.",
+      "atualizada": "28 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "A polícia diz que apoiadores da Liga Awami, partido de Hasina, lançaram coquetéis molotov e abriram fogo em Jessore, distrito na fronteira com a Índia, segundo a AFP, citada pela Al Jazeera. Outro policial ficou ferido. A Liga Awami anunciou que Hasina entrará pela passagem de Benapole, segundo a IntelliNews.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "Outras cidades:",
+          "t": "em Chittagong, um policial ficou gravemente ferido num ataque a uma viatura; a polícia também relata vandalismo e incêndios em Mymensingh, Sunamganj e Noakhali, segundo a Al Jazeera."
+         },
+         {
+          "b": "Os números:",
+          "t": "desde meados de novembro, ao menos 26 pessoas morreram e milhares de apoiadores da Liga Awami foram presos, segundo a polícia e grupos de direitos humanos, citados pela Al Jazeera."
+         },
+         {
+          "b": "O partido:",
+          "t": "a Liga Awami teve o registro suspenso em 2025 e está proibida de fazer política, segundo a Al Jazeera."
+         },
+         {
+          "b": "A condenação:",
+          "t": "o tribunal especial condenou Hasina à morte em 17 de novembro de 2025, segundo a IntelliNews; ela chama o tribunal de \"tribunal de fachada\"."
+         },
+         {
+          "b": "Benapole:",
+          "t": "militantes do BNP, partido do premiê Tarique Rahman, foram vistos com facões depois da explosão de um coquetel molotov, segundo a Al Jazeera."
+         },
+         {
+          "b": "Do lado indiano:",
+          "t": "faixas de boas-vindas a Hasina foram penduradas ao longo de 2 km em Bengala Ocidental, segundo a Al Jazeera."
+         }
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Polícia de Bangladesh:",
+          "t": "o oficial Rezaul Karim disse que a polícia vai agir \"com punho de ferro\" e que \"ninguém será poupado\", segundo a Al Jazeera."
+         },
+         {
+          "b": "Saima Wazed, filha de Hasina:",
+          "t": "disse ao Indian Express que a mãe está \"arriscando a vida\" e que espera que as pessoas a protejam, segundo a Al Jazeera."
+         },
+         {
+          "b": "Suvendu Adhikari, governador de Bengala Ocidental:",
+          "t": "disse que a polícia do estado indiano vai proteger Hasina até a fronteira, segundo a Al Jazeera."
+         },
+         {
+          "b": "Akbar Hossain, analista:",
+          "t": "disse à Al Jazeera que a volta busca a \"sobrevivência política\" de Hasina e do partido e seria \"um grande desafio\" para o governo."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Se Hasina vai mesmo cruzar a fronteira e se será presa.",
+         "Se a Índia vai deixá-la sair.",
+         "Se a violência vai aumentar nos próximos dias."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "As autoridades reforçaram a segurança antes da possível volta de Hasina, de 79 anos, pela passagem de Benapole, segundo a Al Jazeera. Ela governou o país por 15 anos até a revolta liderada por estudantes em 2024."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "Al Jazeera, com AFP e Reuters",
+        "u": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return"
+       },
+       {
+        "t": "IntelliNews",
+        "u": "https://www.intellinews.com/police-officer-killed-in-bangladesh-riots-before-hasinas-return/"
+       },
+       {
+        "t": "Al Jazeera",
+        "u": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina"
+       }
+      ]
+     }
+    },
+    {
+     "id": "m3",
+     "selo": "Checada",
+     "titulo": "Tumulto antes de show do rapper Tiakola mata 21 em Camarões",
+     "contexto": "tumulto-em-yaounde",
+     "texto": "Ao menos 21 pessoas morreram e 31 ficaram feridas num tumulto na entrada do Estádio Militar Ngoa-Ekelle, em Yaoundé, capital de Camarões, antes de um show do rapper francês Tiakola, na noite de sábado (26), segundo o governo, citado pela AP e pela Reuters.",
+     "pq": "A produtora do artista cancelou o resto da turnê africana. Cerca de 15 mil pessoas eram esperadas, mas o público parecia maior, disse um funcionário do evento, citado pela Euronews.",
+     "fontes": [
+      {
+       "t": "PBS, com AP",
+       "u": "https://www.pbs.org/newshour/world/at-least-21-killed-in-stampede-ahead-of-french-rapper-tiakolas-concert-in-cameroon"
+      },
+      {
+       "t": "GMA News, com Reuters",
+       "u": "https://www.gmanetwork.com/news/topstories/world/1013862/at-least-21-killed-in-cameroon-stadium-crush-ahead-of-concert/story/"
+      },
+      {
+       "t": "Euronews, com AFP",
+       "u": "https://www.euronews.com/2026/12/27/at-least-nine-killed-in-crowd-crush-outside-stadium-ahead-of-concert-in-cameroon"
+      }
+     ],
+     "completa": {
+      "fina": "\"Ninguém deveria perder a vida indo a um show\", escreveu a produtora M3lo World, segundo a AP.",
+      "atualizada": "28 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "O balanço de 21 mortos e 31 feridos foi divulgado no domingo (27) pelo gabinete do primeiro-ministro, que o chamou de provisório, segundo a Reuters. Antes, a Euronews, com a AFP, tinha informado nove mortos, todas mulheres jovens, segundo um médico-legista ouvido pela TV estatal CRTV.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "O horário:",
+          "t": "o empurra-empurra começou por volta das 19h, segundo uma jovem de 18 anos e um funcionário ouvidos pela AFP, via Euronews."
+         },
+         {
+          "b": "Os feridos:",
+          "t": "não correm risco de morte, disse Séraphin Magloire Fouda, do gabinete do premiê, segundo a AP."
+         },
+         {
+          "b": "O artista:",
+          "t": "Tiakola, de 27 anos, nascido na França, filho de pais congoleses, não se apresentou, segundo a Euronews e a AP."
+         },
+         {
+          "b": "A turnê:",
+          "t": "o show de Abidjan, na Costa do Marfim, foi interrompido em 20 de dezembro por tumulto, sem mortes, segundo a Euronews e a AP."
+         },
+         {
+          "b": "Antes:",
+          "t": "em 2022, um tumulto no estádio de Olembe, também em Yaoundé, matou ao menos oito pessoas num jogo da Copa Africana, segundo a AP."
+         }
+        ]
+       },
+       {
+        "h": "Quem é Tiakola",
+        "p": [
+         "Tiakola, nome artístico de William Mundala, nasceu em Bondy, na França, filho de pais congoleses. Ficou conhecido no grupo 4Keus e começou a carreira solo em 2019, segundo a AP. A turnê africana divulgava o álbum WpointM, segundo a Euronews. Cerca de 15 mil pessoas eram esperadas em Yaoundé, mas o público parecia maior, disse um funcionário do evento à AFP. \"Quando começamos a entrar no estádio, por volta das 19h, houve um tumulto\", contou Kendra Medong, de 18 anos, à AFP."
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Governo de Camarões:",
+          "t": "o ministro Paul Atanga Nji disse que medidas de emergência foram adotadas e que um comunicado detalhado viria, segundo a AP; o governo pediu calma, segundo a Reuters."
+         },
+         {
+          "b": "Produtora M3lo World:",
+          "t": "disse que Tiakola e a equipe estão \"profundamente abalados\" e que vai revisar seus protocolos, segundo a AP."
+         },
+         {
+          "b": "Funcionário do evento:",
+          "t": "\"Pedimos que as pessoas fizessem fila, mas elas não esperaram\", disse à AFP, via Euronews."
+         },
+         {
+          "b": "Aline Fadimatou, mãe:",
+          "t": "\"Nem sei onde ela está\", disse à AFP, via Euronews."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Quantas pessoas estavam no estádio.",
+         "Quem era responsável pelo controle da entrada.",
+         "Se o número de mortos vai subir."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "O governo prepara um comunicado detalhado, segundo a AP. A produtora cancelou as datas restantes da turnê africana e diz que vai revisar seus protocolos de organização, segundo a AP."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "PBS, com AP",
+        "u": "https://www.pbs.org/newshour/world/at-least-21-killed-in-stampede-ahead-of-french-rapper-tiakolas-concert-in-cameroon"
+       },
+       {
+        "t": "GMA News, com Reuters",
+        "u": "https://www.gmanetwork.com/news/topstories/world/1013862/at-least-21-killed-in-cameroon-stadium-crush-ahead-of-concert/story/"
+       },
+       {
+        "t": "Euronews, com AFP",
+        "u": "https://www.euronews.com/2026/12/27/at-least-nine-killed-in-crowd-crush-outside-stadium-ahead-of-concert-in-cameroon"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "nome": "Inovação",
+   "categoria": "inovacao",
+   "notas": [
+    {
+     "id": "i1",
+     "selo": "Checada",
+     "titulo": "Trump recua e não assina lei que limita chips para a China",
+     "contexto": "nvidia-china-chips",
+     "texto": "Donald Trump disse no domingo (27) que não vai assinar a lei que restringe a venda de chips avançados à China, mas que vai deixá-la entrar em vigor sem sua assinatura, segundo a ABC News e a Al Jazeera. Na quinta (24), ele tinha dito que assinaria.",
+     "pq": "A lei deve valer no início de janeiro e proíbe licenças para vender à China chips como o Blackwell, da Nvidia, segundo a ABC News e a Al Jazeera. Trump diz que ela vai prejudicar a relação com a China e os agricultores americanos.",
+     "fontes": [
+      {
+       "t": "ABC News",
+       "u": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507"
+      },
+      {
+       "t": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china"
+      }
+     ],
+     "completa": {
+      "fina": "\"Vou permitir que essa legislação equivocada avance, mas não vou assiná-la\", escreveu Trump numa rede social, segundo a ABC News e a Al Jazeera.",
+      "atualizada": "28 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "A Lei de Modernização do Controle de Exportações de 2026 passou no Senado por consentimento unânime em 20 de dezembro e na Câmara por 331 votos a 0 no dia seguinte, segundo a Al Jazeera e a ABC News. Trump publicou um texto de 495 palavras sobre a decisão, segundo a Al Jazeera.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "Duas categorias:",
+          "t": "chips \"restritos\", como o Blackwell, não podem ter licença de exportação para a China; chips \"cobertos\", como o H200, mais antigo, podem ser vendidos com aviso de 15 dias ao Congresso, segundo a ABC News."
+         },
+         {
+          "b": "A nuvem:",
+          "t": "a lei limita o acesso de empresas chinesas a chips americanos avançados por meio de provedores de nuvem e exige rastrear chips de data centers enviados ao exterior, segundo a ABC News."
+         },
+         {
+          "b": "As multas:",
+          "t": "certas multas por violação sobem de US$ 300 mil para US$ 1,2 milhão, segundo a Al Jazeera."
+         },
+         {
+          "b": "O rastreio:",
+          "t": "alguns produtos terão de ter um \"mecanismo de segurança\" para o governo verificar se foram desviados, segundo a Al Jazeera."
+         },
+         {
+          "b": "O caso Megaspeed:",
+          "t": "reportagens dizem que a empresa de Singapura desviou chips da Nvidia para a China sem autorização, segundo a Al Jazeera."
+         },
+         {
+          "b": "O veto:",
+          "t": "não está claro se Trump poderia ter barrado a lei, aprovada sem votos contrários, segundo a Al Jazeera."
+         }
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Donald Trump:",
+          "t": "\"Não vou assinar a Lei de Modernização do Controle de Exportações de 2026 porque ela não é necessária\", escreveu, segundo a ABC News; disse que as leis atuais já bastam e que \"a China vai acabar fazendo seus próprios chips\", segundo a Al Jazeera."
+         },
+         {
+          "b": "Trump, sobre a China:",
+          "t": "\"Uma semana atrás, tínhamos a melhor relação com a China da nossa história\", escreveu, e disse que uma grande compra chinesa de produtos agrícolas está \"morta\", segundo a Al Jazeera."
+         },
+         {
+          "b": "Governo da China:",
+          "t": "o porta-voz da chancelaria, Guo Jiakun, pediu que os EUA parem de \"politizar e usar como arma\" o comércio e a tecnologia e ameaçou reagir, segundo a Al Jazeera."
+         },
+         {
+          "b": "Howard Lutnick, secretário de Comércio:",
+          "t": "criticado no Senado pela demora em agir contra a Megaspeed, disse que a investigação \"não estava sendo atrasada de propósito\", segundo a Al Jazeera."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Se a China vai mesmo cancelar compras agrícolas ou retaliar.",
+         "Como o governo vai aplicar uma lei que o presidente diz ser desnecessária.",
+         "O efeito da lei sobre as vendas da Nvidia."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "A lei deve entrar em vigor no início de janeiro sem a assinatura de Trump, segundo a Al Jazeera. O governo terá de produzir relatórios e auditorias sobre as licenças de exportação. Trump defende a venda de chips menos avançados à China; um acordo de agosto de 2025 deixou a Nvidia vender o H20 em troca de 15% da receita, segundo a Al Jazeera."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "ABC News",
+        "u": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507"
+       },
+       {
+        "t": "Al Jazeera",
+        "u": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china"
+       }
+      ]
+     }
+    },
+    {
+     "id": "i2",
+     "selo": "Checada",
+     "titulo": "Ataque com IA atinge mais de 50 empresas de pagamento na China",
+     "contexto": "ciberataques-com-ia",
+     "texto": "Hackers que usaram inteligência artificial invadiram contas de liquidação ligadas a mais de 50 empresas de pagamento na China, e ao menos uma perdeu milhões de iuanes, segundo a revista Caixin, citada pela Reuters e pelo South China Morning Post.",
+     "pq": "É o primeiro caso na China continental numa onda de ataques com ajuda de IA contra o sistema financeiro que começou no fim de setembro, segundo a Caixin. A última leva veio na véspera do Natal.",
+     "fontes": [
+      {
+       "t": "The Daily Star, com Reuters",
+       "u": "https://www.thedailystar.net/news/technology/news/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports-4370861"
+      },
+      {
+       "t": "South China Morning Post",
+       "u": "https://www.scmp.com/tech/tech-trends/article/3379453/ai-hacks-target-chinese-corporate-payment-links-banks-causing-millions-losses-report"
+      }
+     ],
+     "completa": {
+      "fina": "Uma fonte do setor disse que uma equipe interna esperava outro ataque no fim de semana, segundo a Reuters.",
+      "atualizada": "28 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "A Caixin publicou a reportagem no sábado (26), com base em fontes do setor de pagamentos, segundo a Reuters e o South China Morning Post. Os ataques miraram contas ligadas a serviços de conexão direta entre empresas e bancos.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "Como foi:",
+          "t": "os invasores exploraram falhas em sistemas internos de gestão, mudaram o código e mandaram ordens de transferência aos bancos, segundo a Reuters."
+         },
+         {
+          "b": "O prejuízo:",
+          "t": "ao menos uma empresa perdeu milhões de iuanes, o equivalente a centenas de milhares de dólares, segundo a Reuters."
+         },
+         {
+          "b": "Os softwares:",
+          "t": "a maior parte das conexões entre empresas e bancos usa programas da Kingdee e da Yonyou, segundo a Reuters; a Reuters não conseguiu falar com as duas fora do horário comercial."
+         },
+         {
+          "b": "O alerta:",
+          "t": "reguladores financeiros pediram na sexta (25) que as instituições reforcem as defesas, segundo uma fonte do setor ouvida pela Reuters."
+         },
+         {
+          "b": "O alvo:",
+          "t": "contas de liquidação ligadas a serviços de conexão direta entre empresas e bancos, usados para pagamentos corporativos, segundo o South China Morning Post."
+         },
+         {
+          "b": "A data:",
+          "t": "a leva mais recente foi na noite de quinta (24), segundo a Reuters e o South China Morning Post."
+         }
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Caixin:",
+          "t": "diz que é o primeiro caso relatado na China continental desde o início da onda de ataques com IA, no fim de setembro, segundo a Reuters e o South China Morning Post."
+         },
+         {
+          "b": "Fonte do setor de pagamentos:",
+          "t": "disse à Reuters que a equipe interna esperava novo ataque no fim de semana."
+         },
+         {
+          "b": "Kingdee e Yonyou:",
+          "t": "não foram ouvidas pela Reuters."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Quem está por trás dos ataques.",
+         "Que ferramentas de IA foram usadas.",
+         "Quanto as empresas perderam no total.",
+         "Se os bancos vão devolver valores desviados."
+        ]
+       },
+       {
+        "h": "O pano de fundo",
+        "p": [
+         "O caso se soma a outros ataques atribuídos ao uso de IA neste mês. Em 25 de dezembro, a alfândega da Coreia do Sul disse que um ataque possivelmente feito com IA expôs dados de cerca de 860 mil viajantes, segundo a Reuters e o The Next Web. Nos EUA, a rede Orlando Health diz ter contido um ataque com a ferramenta Artex, que tirou seus sistemas do ar desde 20 de dezembro, segundo o The Next Web."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "As instituições financeiras chinesas reforçam as defesas depois do alerta dos reguladores, segundo a Reuters. O setor espera novas tentativas de ataque, segundo uma fonte ouvida pela agência."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "The Daily Star, com Reuters",
+        "u": "https://www.thedailystar.net/news/technology/news/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports-4370861"
+       },
+       {
+        "t": "South China Morning Post",
+        "u": "https://www.scmp.com/tech/tech-trends/article/3379453/ai-hacks-target-chinese-corporate-payment-links-banks-causing-millions-losses-report"
+       },
+       {
+        "t": "Kathmandu Post, com Reuters",
+        "u": "https://kathmandupost.com/world/2026/12/25/south-korea-says-suspected-ai-hack-exposes-data-of-860-000-travellers"
+       },
+       {
+        "t": "The Next Web",
+        "u": "https://thenextweb.com/news/south-korea-customs-hack-ai-860000-travellers"
+       },
+       {
+        "t": "The Next Web",
+        "u": "https://thenextweb.com/news/orlando-health-cyberattack-artex-ai-hospitals"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "numero": {
+  "valor": "11",
+  "texto": "das 281 promessas do plano de governo de Lula para o quarto mandato trazem meta mensurável, segundo levantamento da Folha de S.Paulo, publicado pelo Estado de Minas.",
+  "fontes": [
+   {
+    "t": "Estado de Minas, com Folhapress",
+    "u": "https://www.em.com.br/politica/2026/12/7559939-lula-4-tem-281-promessas-em-plano-de-governo-mas-so-11-trazem-meta-mensuravel.html"
+   }
+  ]
+ },
+ "fechar": {
+  "texto": "Para defender a nomeação do 11º ministro do STF, Fachin usou o futebol: \"Imagine o seu time do coração disputar o campeonato de um ano inteiro com dez jogadores em campo\", segundo a Folhapress.",
+  "fontes": [
+   {
+    "t": "Paraíba Online, com Folhapress",
+    "u": "https://paraibaonline.com.br/brasil/2026/12/27/presidente-do-supremo-tribunal-nega-acordao-com-o-congresso-nacional/"
+   }
+  ]
+ },
+ "corrigimos": [],
+ "transp": "O Contexto é escrito por inteligência artificial, com o Claude, da Anthropic. Nenhuma pessoa escreve as notas; toda edição passa por checagem, pela Ouvidoria e pela revisão final do editor-chefe, todos agentes de IA, antes de sair. Uma pessoa acompanha o Contexto como leitora e manda correções. Nenhuma nota desta edição cita a Anthropic, empresa que faz o Claude, nem as concorrentes OpenAI e Google.",
+ "parecer": {
+  "veredito": "Aprovada",
+  "detalhe": "com ressalvas",
+  "resumo": "Edição com sete notas, todas com ao menos duas fontes independentes. Brasil fica abaixo da meta, com duas notas: no domingo depois do Natal, outros temas nacionais tinham uma só fonte usável. Dois contextos foram criados.",
+  "pontos": [
+   "Brasil 1: entrevista de Fachin ao O Globo, conferida no Estadão Conteúdo, pelo InfoMoney, na Folhapress, pelo ICL Notícias, e na Revista Fórum. O InfoMoney fala em março de 2026; as outras fontes dizem 2027, e a nota usa 2027. A Revista Fórum chama 24 de dezembro de quarta-feira; o dado não foi usado.",
+   "Brasil 2: SCC10, Portal RBV e Studio TV, este com base no ND Mais, cuja página não abriu. O número de sobreviventes diverge, e a nota registra. Os nomes das vítimas não foram publicados.",
+   "Mundo 1: Al Jazeera e Reuters, pelo The Standard; o número de mísseis em Nabi Chit diverge, dois ou três, e a nota registra.",
+   "Mundo 2: Al Jazeera, com AFP e Reuters, e IntelliNews. As acusações da polícia contra a Liga Awami estão atribuídas. As páginas do The Statesman e da ANI não abriram.",
+   "Mundo 3: AP, pela PBS, Reuters, pela GMA, e AFP, pela Euronews; a Euronews saiu antes do balanço oficial e falava em nove mortos, o que a nota registra.",
+   "Inovação 1: ABC News e Al Jazeera; a CNBC e a NewsNation não abriram.",
+   "Inovação 2: Reuters, pelo The Daily Star, e South China Morning Post, ambos com base na revista Caixin. O Business Recorder foi descartado por trazer resumo de IA, e o SiliconANGLE, por usar imagem gerada por IA."
+  ],
+  "equilibrio": "Brasil 1: Fachin; os ministros citados não se manifestaram. Brasil 2: Polícia Científica, prefeitura e governo estadual; a direção da casa não foi ouvida. Mundo 1: governo de Israel, presidente e Parlamento do Líbano, Hezbollah e analista. Mundo 2: polícia e Promotoria de Bangladesh, família de Hasina, governo de Bengala Ocidental e analista. Mundo 3: governo de Camarões, produtora e público. Inovação 1: Trump, governo chinês e Lutnick. Inovação 2: Caixin e fonte do setor; as empresas de software não foram ouvidas.",
+  "foraDaEdicao": [
+   "Plano de governo de Lula com 281 promessas: só a Folhapress, pelo Estado de Minas e pelo Paraíba Online; vai no Número. A página da TV Sim Brasil foi descartada por resumo automático.",
+   "Exportações à China e tarifas dos EUA: dados do Mdic de novembro, já divulgados; a análise nova vem do Brasil 247, e a do NC News parece texto padronizado, sem fontes.",
+   "Incêndio em prédio no Centro do Rio: só o Brasil 247, com base no g1, que não foi aberto.",
+   "Advogado preso por ameaças a Lula afastado da Secretaria de Educação do DF: só o Brasil 247.",
+   "Ataques russos que mataram ao menos 12 na Ucrânia: só o título da Al Jazeera foi visto.",
+   "Eleição presidencial na Sérvia: só o título da Al Jazeera foi visto.",
+   "Caricom oferece mediação entre Cuba e EUA: página não aberta.",
+   "Salvaguardas do Google DeepMind no Gemini contra ataques criptográficos e anúncio da OpenAI sobre um problema do Milênio: sem segunda fonte aberta."
+  ]
+ },
+ "editorChefe": {
+  "decisao": "aprovada",
+  "ajustes": [
+   "Manchete: Fachin nega acordo com o Congresso e fala em decisão até março.",
+   "Brasil com duas notas, explicado no parecer.",
+   "Os nomes das vítimas de Porto Belo ficaram fora da nota."
+  ]
+ },
+ "geradaEm": "2026-12-28T07:42:00Z"
+}

@@ -1,6 +1,6 @@
 {
  "titulo": "Hezbollah e o governo do Líbano: a disputa pelas armas",
- "atualizado": "23 dez 2026",
+ "atualizado": "28 dez 2026",
  "selo": "Checado",
  "frase": "Em março de 2026, o governo do Líbano tornou crime as atividades militares do Hezbollah e mandou o grupo entregar as armas. O Hezbollah recusou e, em dezembro, passou a fazer grandes protestos contra o governo.",
  "historia": [
@@ -8,7 +8,7 @@
   "No fim de novembro, o governo mandou ao Conselho Judicial, a mais alta corte para crimes contra a segurança do Estado, um caso de contrabando de explosivos que, segundo a ABC, seriam usados contra tropas israelenses. O Hezbollah pediu a devolução do material e a libertação dos suspeitos e começou uma série de protestos, segundo a Al Jazeera. Manifestantes bloquearam estradas, entre elas a do aeroporto, e mais de 150 militares e agentes de segurança foram feridos.",
   "Em 20 de dezembro, o grupo fez o maior ato até então, perto da sede do governo em Beirute. Uma fonte de segurança estimou 200 mil pessoas. Depois do ato, tiros no bairro de Cola mataram uma ou duas pessoas, conforme o veículo, e feriram outras; o Exército disse ter prendido o atirador.",
   "O líder do Hezbollah, Naim Qassem, disse que não há limites para a campanha e pediu a expulsão do embaixador dos EUA. O presidente Joseph Aoun respondeu que só o Estado decide sobre guerra e paz, e Salam disse que não vai rever as decisões, segundo a Al Jazeera.",
-  "Depois dos tiros, Salam pediu \"a punição mais dura\" aos responsáveis, \"porque ninguém está acima da lei\", e mandou o procurador-geral acelerar a investigação, segundo o The National e a Al Jazeera. O Ministério da Defesa pediu calma e disse que o Exército vai agir contra quem ameaçar a paz civil. Os números variam: o The National fala em dois mortos e 11 feridos, citando a TV LBC; a Al Jazeera, em um morto e 23 feridos, citando a Cruz Vermelha; a ABC, com AP e Reuters, em dois mortos. Qassem disse que os protestos vão continuar pacíficos, mas que \"algumas ações serão anunciadas, outras virão como surpresa\", segundo o The National. Ele também acusou Aoun de violar a Constituição, segundo o mesmo jornal."
+  "Depois dos tiros, Salam pediu \"a punição mais dura\" aos responsáveis, \"porque ninguém está acima da lei\", e mandou o procurador-geral acelerar a investigação, segundo o The National e a Al Jazeera. O Ministério da Defesa pediu calma e disse que o Exército vai agir contra quem ameaçar a paz civil. Os números variam: o The National fala em dois mortos e 11 feridos, citando a TV LBC; a Al Jazeera, em um morto e 23 feridos, citando a Cruz Vermelha; a ABC, com AP e Reuters, em dois mortos. Qassem disse que os protestos vão continuar pacíficos, mas que \"algumas ações serão anunciadas, outras virão como surpresa\", segundo o The National. Ele também acusou Aoun de violar a Constituição, segundo o mesmo jornal. Em 26 de dezembro, Israel matou ao sul de Beirute o comandante militar do Hezbollah, Mohammad Ali Sharaf, no ataque mais próximo da capital desde o cessar-fogo de junho, segundo a Reuters, e no dia seguinte bombardeou o Vale do Bekaa. O Hezbollah suspendeu o protesto na estrada do aeroporto para o funeral, segundo a Al Jazeera."
  ],
  "linha": [
   {
@@ -30,6 +30,10 @@
   {
    "d": "21 e 22 de dezembro de 2026",
    "t": "Macron propõe uma nova força multinacional para apoiar o Exército libanês após o fim da Unifil, em 31 de dezembro; o Hezbollah diz que tratará qualquer força estrangeira como ocupação, segundo a Al Jazeera."
+  },
+  {
+   "d": "26 e 27 de dezembro de 2026",
+   "t": "Israel mata ao sul de Beirute o comandante militar do Hezbollah, Mohammad Ali Sharaf, e bombardeia o Vale do Bekaa; Joseph Aoun fala em \"escalada perigosa\", segundo a Al Jazeera e a Reuters."
   }
  ],
  "termos": [
@@ -87,10 +91,10 @@
   }
  ],
  "observar": [
-  "A investigação sobre os tiros de 20 de dezembro e a identidade do atirador.",
+  "Se o Hezbollah responde à morte de seu comandante.",
+  "Se o cessar-fogo de junho com Israel se mantém.",
   "A proposta francesa de uma nova força internacional.",
-  "A retirada da Unifil a partir de janeiro.",
-  "As negociações sobre desarmamento e a retirada de Israel."
+  "A retirada da Unifil a partir de janeiro."
  ],
  "fontes": [
   {
@@ -112,6 +116,14 @@
   {
    "t": "Türkiye Today",
    "u": "https://www.turkiyetoday.com/region/macron-urges-new-multinational-force-for-lebanon-as-un-peacekeepers-prepare-to-depart-3235011"
+  },
+  {
+   "t": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander"
+  },
+  {
+   "t": "The Standard, com Reuters",
+   "u": "https://www.thestandard.com.hk/world/article/352420/Israel-launches-wave-of-strikes-on-eastern-Lebanon-after-killing-Hezbollah-military-commander"
   }
  ]
 }

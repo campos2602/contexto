@@ -1,6 +1,6 @@
 {
  "titulo": "O incêndio na casa de repouso de Porto Belo",
- "atualizado": "27 dez 2026",
+ "atualizado": "28 dez 2026",
  "selo": "Checado",
  "frase": "Um incêndio na casa de repouso Lírios do Campo, em Porto Belo, no litoral de Santa Catarina, matou 14 pessoas na noite de 25 de dezembro de 2026. A casa tinha documentação em dia, e a causa ainda é investigada.",
  "historia": [
@@ -29,6 +29,10 @@
   {
    "d": "26 de dezembro de 2026",
    "t": "As autoridades confirmam 14 mortos, a Polícia Científica faz varredura em 3D do prédio e identifica seis vítimas, segundo a CNN Brasil."
+  },
+  {
+   "d": "27 de dezembro de 2026",
+   "t": "A Polícia Científica identifica as 14 vítimas, de 76 a 94 anos, e sete corpos são liberados às famílias, segundo o SCC10 e o Portal RBV."
   }
  ],
  "termos": [
@@ -86,7 +90,7 @@
  "disputa": [
   {
    "b": "Quantos sobreviveram",
-   "t": "A CNN Brasil fala em 24 pessoas atingidas e 10 sobreviventes; o A Tarde diz que os Bombeiros resgataram sete pessoas vivas e a prefeitura fala em oito atendidas."
+   "t": "A CNN Brasil, o Portal RBV e o Studio TV falam em 10 sobreviventes; o SCC10 e o A Tarde dizem que sete pessoas foram resgatadas com vida, e a prefeitura falou em oito atendidas."
   },
   {
    "b": "A causa",
@@ -103,7 +107,7 @@
  ],
  "observar": [
   "O resultado da perícia dos Bombeiros, em até 30 dias.",
-  "A identificação das oito vítimas restantes.",
+  "A liberação dos sete corpos restantes.",
   "Se o Ministério Público ou a polícia apontam responsáveis.",
   "Se o estado revisa as regras para casas de repouso."
  ],
@@ -119,6 +123,14 @@
   {
    "t": "A Tarde",
    "u": "https://atarde.com.br/brasil/incendio-em-casa-de-repouso-deixa-ao-menos-14-mortos-1413877"
+  },
+  {
+   "t": "SCC10",
+   "u": "https://scc10.com.br/cidades/vitimas-incendio-casa-repouso-porto-belo-identificadas/"
+  },
+  {
+   "t": "Portal RBV",
+   "u": "https://portalrbv.com.br/noticias/seguranca/identificadas-as-14-vitimas-do-incendio-em-casa-de-idosos-em-porto-belo-mr/"
   }
  ]
 }

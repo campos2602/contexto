@@ -1,6 +1,6 @@
 {
  "titulo": "Ciberataques com inteligência artificial",
- "atualizado": "27 dez 2026",
+ "atualizado": "28 dez 2026",
  "selo": "Checado",
  "frase": "Criminosos começaram a usar inteligência artificial para atacar sistemas de empresas e governos. Em dezembro de 2026, sistemas de seguro-desemprego de vários estados americanos saíram do ar depois de ataques atribuídos à IA.",
  "historia": [
@@ -12,10 +12,6 @@
   "Em 11 de dezembro, o governador de Maryland, Wes Moore, decretou estado de emergência e disse que os incidentes cibernéticos no estado subiram 60% em poucos meses, segundo a Reuters. Ao mesmo tempo, a empresa canadense CGI tirou do ar sistemas financeiros de vários estados por um incidente próprio, que diz ser separado. O Washington Post e o eSecurity Planet ressalvam que não está claro se a IA foi de fato usada nos ataques."
  ],
  "linha": [
-  {
-   "d": "8 de dezembro de 2026",
-   "t": "Maryland tira seu sistema do ar para proteger dados, segundo o Washington Post."
-  },
   {
    "d": "10 de dezembro de 2026",
    "t": "Reportagens apontam ao menos 17 estados atacados e sete sistemas fora do ar, segundo o Stateline e o GovTech."
@@ -35,6 +31,10 @@
   {
    "d": "22 de dezembro de 2026",
    "t": "A Cloudflare diz que os pedidos à sua equipe de resposta a ataques subiram 3.000% desde 1º de dezembro, com ataques feitos por agentes de IA, segundo a empresa e o TechCrunch."
+  },
+  {
+   "d": "24 de dezembro de 2026",
+   "t": "Hackers que usaram IA invadem contas de mais de 50 empresas de pagamento na China, e uma perde milhões de iuanes, segundo a Caixin, citada pela Reuters e pelo South China Morning Post."
   },
   {
    "d": "25 de dezembro de 2026",
@@ -165,6 +165,14 @@
   {
    "t": "WESH",
    "u": "https://www.wesh.com/article/security-expert-talks-ai-threat-orlando-health-defends-cyberattack/74794513"
+  },
+  {
+   "t": "The Daily Star, com Reuters",
+   "u": "https://www.thedailystar.net/news/technology/news/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports-4370861"
+  },
+  {
+   "t": "South China Morning Post",
+   "u": "https://www.scmp.com/tech/tech-trends/article/3379453/ai-hacks-target-chinese-corporate-payment-links-banks-causing-millions-losses-report"
   }
  ]
 }
