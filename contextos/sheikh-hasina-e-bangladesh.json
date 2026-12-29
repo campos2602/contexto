@@ -1,13 +1,14 @@
 {
  "titulo": "Sheikh Hasina e a crise em Bangladesh",
- "atualizado": "28 dez 2026",
+ "atualizado": "29 dez 2026",
  "selo": "Checado",
  "frase": "Sheikh Hasina governou Bangladesh por 15 anos, até ser derrubada por uma revolta liderada por estudantes em 2024 e fugir para a Índia. Condenada à morte à revelia, ela anunciou que tentaria voltar ao país em 28 de dezembro de 2026.",
  "historia": [
   "Bangladesh, país do sul da Ásia vizinho da Índia, foi governado por Sheikh Hasina, da Liga Awami, por 15 anos seguidos. Em 2024, uma revolta liderada por estudantes derrubou o governo, e ela fugiu para a Índia, segundo a Al Jazeera. Cerca de 1.400 pessoas morreram na repressão aos protestos, segundo estimativas da ONU citadas pela IntelliNews.",
   "Em 2025, a Liga Awami teve o registro suspenso e foi proibida de fazer política, segundo a Al Jazeera. Em 17 de novembro de 2025, o Tribunal Internacional de Crimes, criado pela própria Hasina em 2010, condenou-a à morte à revelia por crimes contra a humanidade na repressão de 2024, segundo a IntelliNews. Ela nega a acusação e chama o tribunal de \"tribunal de fachada\".",
   "O país hoje é governado pelo premiê Tarique Rahman, do BNP, o Partido Nacionalista de Bangladesh, adversário da Liga Awami. Desde meados de novembro de 2026, ao menos 26 pessoas morreram em violência política, e milhares de apoiadores da Liga Awami foram presos, segundo a polícia e grupos de direitos humanos, citados pela Al Jazeera.",
-  "Em 25 de dezembro, a Liga Awami anunciou que Hasina, de 79 anos, voltaria pela passagem de fronteira de Benapole em 28 de dezembro, segundo a IntelliNews. Em 27 de dezembro, um policial foi morto a tiros em Jessore, num confronto que a polícia atribui a apoiadores do partido. A Promotoria diz que ela será presa se cruzar a fronteira. Do lado indiano, faixas de boas-vindas foram penduradas ao longo de 2 km em Bengala Ocidental, cujo governador prometeu proteger Hasina até a divisa, segundo a Al Jazeera."
+  "Em 25 de dezembro, a Liga Awami anunciou que Hasina, de 79 anos, voltaria pela passagem de fronteira de Benapole em 28 de dezembro, segundo a IntelliNews. Em 27 de dezembro, um policial foi morto a tiros em Jessore, num confronto que a polícia atribui a apoiadores do partido. A Promotoria diz que ela será presa se cruzar a fronteira. Do lado indiano, faixas de boas-vindas foram penduradas ao longo de 2 km em Bengala Ocidental, cujo governador prometeu proteger Hasina até a divisa, segundo a Al Jazeera.",
+  "Em 28 de dezembro, Hasina chegou de helicóptero da força de fronteira indiana ao posto de Petrapole e esperou cerca de 90 minutos, mas não foi recebida pela imigração de Bangladesh. Ela disse que o portão foi trancado e bloqueado com caminhões e contêineres e que vai tentar de novo no mês que vem, segundo a Al Jazeera. O governo de Bangladesh diz que só a aceita pelo tratado de extradição com a Índia, segundo o The Daily Star. Ao menos nove pessoas morreram em confrontos naquele dia, segundo a mídia local citada pela Al Jazeera."
  ],
  "linha": [
   {
@@ -33,6 +34,10 @@
   {
    "d": "27 de dezembro de 2026",
    "t": "Um policial é morto em Jessore, e a polícia relata ataques em outras cidades; a Promotoria diz que Hasina será presa se voltar, segundo a Al Jazeera."
+  },
+  {
+   "d": "28 de dezembro de 2026",
+   "t": "Hasina chega ao posto de Petrapole, do lado indiano, espera cerca de 90 minutos e não consegue entrar em Bangladesh; ao menos nove pessoas morrem em confrontos no país, segundo a Al Jazeera e o The Daily Star."
   }
  ],
  "termos": [
@@ -93,6 +98,10 @@
   {
    "b": "Akbar Hossain",
    "t": "Analista que diz que a volta de Hasina seria um grande desafio para o governo."
+  },
+  {
+   "b": "Sajeeb Wazed",
+   "t": "Filho de Hasina, diz que o governo \"fez de tudo para impedi-la\" de voltar."
   }
  ],
  "disputa": [
@@ -110,8 +119,8 @@
   }
  ],
  "observar": [
-  "Se Hasina cruza a fronteira em Benapole e se é presa.",
-  "A reação da Índia, onde ela vive desde 2024.",
+  "Quando Hasina tenta voltar de novo; ela fala no mês que vem.",
+  "Se a Índia responde ao pedido de extradição.",
   "Novos episódios de violência entre apoiadores dos partidos."
  ],
  "fontes": [
@@ -126,6 +135,14 @@
   {
    "t": "Al Jazeera",
    "u": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina"
+  },
+  {
+   "t": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/28/sheikh-hasina-denied-entry-into-bangladesh-in-first-attempt-since-2024-exile"
+  },
+  {
+   "t": "The Daily Star",
+   "u": "https://www.thedailystar.net/news/news/bangladeshs-ousted-pm-hasina-arrives-border-reuters-4371681"
   }
  ]
 }

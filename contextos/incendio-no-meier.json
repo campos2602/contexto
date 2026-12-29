@@ -1,0 +1,137 @@
+{
+ "titulo": "O incêndio na loja do Méier",
+ "atualizado": "29 dez 2026",
+ "selo": "Checado",
+ "frase": "Em 27 de dezembro de 2026, dois bombeiros morreram no combate a um incêndio na loja Casa & Lazer, no Méier, zona norte do Rio. A polícia diz que o fogo foi criminoso e prendeu um suspeito.",
+ "historia": [
+  "O Méier é um bairro da zona norte do Rio de Janeiro. A loja Casa & Lazer, de utilidades domésticas, fica na esquina das ruas Dias da Cruz e Ana Barbosa e tem mais de 1.000 metros quadrados, com um subsolo usado como depósito, segundo a Folhapress.",
+  "Na madrugada de domingo, 27 de dezembro de 2026, câmeras de segurança registraram um homem com um papel em chamas perto dos caixas às 5h16 e saindo por uma janela às 5h26, segundo a Folhapress. Os investigadores dizem que ele usava o fogo para iluminar a loja e furtar, segundo a CNN Brasil. O fogo se espalhou pelo prédio.",
+  "Os bombeiros entraram no subsolo, que não tinha ventilação natural e tinha várias divisões internas. Prateleiras caíram em chamas, e parte do teto desabou, segundo a corporação, citada pela CNN Brasil e pela Folhapress. O aspirante a oficial Renato Rodrigues de Carvalho Junior, de 23 anos, e o soldado Guilherme Alexander de Castro Souza, de 25, foram achados desacordados, ainda com os equipamentos de proteção, e morreram. Outros bombeiros ficaram feridos; o número varia entre as reportagens.",
+  "O combate mobilizou 150 bombeiros e 40 viaturas e usou cerca de 200 mil litros de água até a manhã de segunda (28), quando a Defesa Civil interditou o imóvel, segundo a CNN Brasil. A polícia prendeu no Complexo do Sampaio um suspeito, Darlan Rodrigues, conhecido como \"Homem-Aranha\", que tem 43 processos, segundo a polícia, citada pela emissora. O caso está com a 26ª DP, em Todos os Santos. \"Não se via a 1 cm da gente, a visibilidade realmente era nula\", disse o tenente-coronel Fábio Contreiras, dos Bombeiros, à CNN Brasil.",
+  "Depois do incêndio, Bombeiros e prefeitura deram versões diferentes sobre a documentação da loja: os Bombeiros dizem que ela não tinha Certificado de Aprovação, e a prefeitura diz que os alvarás estavam em ordem, segundo a CNN Brasil e a Folhapress."
+ ],
+ "linha": [
+  {
+   "d": "27 de dezembro de 2026, 5h16",
+   "t": "Câmeras registram um homem com papel em chamas perto dos caixas da loja, segundo a Folhapress."
+  },
+  {
+   "d": "27 de dezembro de 2026, 5h26",
+   "t": "O mesmo homem aparece saindo por uma janela, segundo a Folhapress."
+  },
+  {
+   "d": "27 de dezembro de 2026",
+   "t": "Dois bombeiros morrem no subsolo da loja durante o combate ao fogo, segundo a CNN Brasil e a Folhapress."
+  },
+  {
+   "d": "28 de dezembro de 2026",
+   "t": "O combate chega a 200 mil litros de água, e a Defesa Civil interdita o imóvel, segundo a CNN Brasil."
+  },
+  {
+   "d": "28 de dezembro de 2026",
+   "t": "A CNN Brasil informa que o suspeito foi preso no Complexo do Sampaio e indiciado por homicídio."
+  },
+  {
+   "d": "28 de dezembro de 2026",
+   "t": "Os Bombeiros atendem incêndios num apartamento na Tijuca e numa loja no Rocha, sem mortes, segundo a CNN Brasil."
+  }
+ ],
+ "termos": [
+  {
+   "t": "Certificado de Aprovação",
+   "d": "Documento dos Bombeiros que atesta que o imóvel cumpre as regras contra incêndio."
+  },
+  {
+   "t": "Alvará",
+   "d": "Licença da prefeitura para o funcionamento de um estabelecimento."
+  },
+  {
+   "t": "Técnicas de progressão",
+   "d": "Formas de avançar dentro de um ambiente com fumaça e sem visibilidade."
+  },
+  {
+   "t": "Indiciamento",
+   "d": "Quando a polícia aponta formalmente alguém como suspeito de um crime no inquérito."
+  },
+  {
+   "t": "Interdição",
+   "d": "Proibição de uso de um imóvel por risco à segurança."
+  },
+  {
+   "t": "Aspirante a oficial",
+   "d": "Militar em formação para virar oficial da corporação."
+  },
+  {
+   "t": "Viatura",
+   "d": "Veículo de serviço dos Bombeiros ou da polícia."
+  },
+  {
+   "t": "Defesa Civil",
+   "d": "Órgão que avalia riscos em imóveis e áreas e pode interditá-los."
+  },
+  {
+   "t": "Subsolo",
+   "d": "Andar abaixo do nível da rua; na loja, era usado como depósito."
+  }
+ ],
+ "quem": [
+  {
+   "b": "Renato Rodrigues de Carvalho Junior",
+   "t": "Aspirante a oficial dos Bombeiros, de 23 anos, morto no incêndio."
+  },
+  {
+   "b": "Guilherme Alexander de Castro Souza",
+   "t": "Soldado dos Bombeiros, de 25 anos, morto no incêndio."
+  },
+  {
+   "b": "Fábio Contreiras",
+   "t": "Tenente-coronel dos Bombeiros que descreveu a visibilidade nula no subsolo."
+  },
+  {
+   "b": "Eduardo Cavaliere",
+   "t": "Prefeito do Rio, que disse que os dados preliminares apontavam incêndio criminoso."
+  },
+  {
+   "b": "Darlan Rodrigues",
+   "t": "Suspeito preso pela polícia, conhecido como \"Homem-Aranha\"."
+  },
+  {
+   "b": "Corpo de Bombeiros do Rio",
+   "t": "Corporação que mandou 150 homens e diz que a loja não tinha Certificado de Aprovação."
+  },
+  {
+   "b": "26ª DP",
+   "t": "Delegacia de Todos os Santos, que investiga o caso."
+  }
+ ],
+ "disputa": [
+  {
+   "b": "A documentação da loja",
+   "t": "Os Bombeiros dizem que a loja não tinha Certificado de Aprovação; a prefeitura diz que os alvarás estavam em ordem, segundo a CNN Brasil e a Folhapress."
+  },
+  {
+   "b": "Os feridos",
+   "t": "A CNN Brasil fala em três bombeiros internados sem risco de morte; a Folhapress cita dois feridos, um em observação e outro liberado."
+  }
+ ],
+ "observar": [
+  "O andamento do inquérito na 26ª DP.",
+  "Se a polícia aponta outros envolvidos.",
+  "A explicação sobre a documentação da loja.",
+  "A recuperação dos bombeiros feridos."
+ ],
+ "fontes": [
+  {
+   "t": "CNN Brasil",
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/incendio-que-matou-dois-bombeiros-mobilizou-200-mil-litros-de-agua-no-rio-imovel-foi-interditado/"
+  },
+  {
+   "t": "BRA1, com Folhapress",
+   "u": "https://www.bra1.com.br/policia/id-760871/video_mostra_homem_com_papel_em_chamas_em_loja_no_meier_incendio_criminoso_matou_dois_bombeiros"
+  },
+  {
+   "t": "CNN Brasil",
+   "u": "https://cnnbrasil.com.br/nacional/sudeste/rj/apos-incendio-que-matou-dois-bombeiros-outros-focos-sao-registrados-no-rio-de-janeiro"
+  }
+ ]
+}
