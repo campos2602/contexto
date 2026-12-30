@@ -1,13 +1,9 @@
 {
  "titulo": "Eleições de 2026 no Brasil: quem foi eleito e o que vem agora",
- "atualizado": "25 dez 2026",
+ "atualizado": "30 dez 2026",
  "selo": "Checado",
  "frase": "Em 2026, os brasileiros escolheram presidente, governadores, senadores e deputados em dois turnos, em 4 e 25 de outubro. Os eleitos tomam posse em datas novas em 2027, por causa de uma emenda constitucional de 2021.",
  "linha": [
-  {
-   "d": "7 de dezembro de 2026",
-   "t": "Lula volta ao trabalho e negocia ministérios com União Brasil e MDB; a TV Sim Brasil diz que ele escolheu dois nomes do União Brasil, sem anúncio oficial."
-  },
   {
    "d": "10 de dezembro de 2026",
    "t": "O TSE diploma Lula e Alckmin para o novo mandato, em cerimônia presidida por Kassio Nunes Marques, segundo a Agência Brasil e a CNN Brasil."
@@ -27,6 +23,10 @@
   {
    "d": "24 de dezembro de 2026",
    "t": "Em mensagem de Natal, Lula celebra o fim da escala 6x1 e das bets e promete tarifa zero nos fins de semana em 2027; o governo deve chegar a 41 ministérios, segundo a Jovem Pan e a Rádio Nacional."
+  },
+  {
+   "d": "29 de dezembro de 2026",
+   "t": "Lula recebe ministros que deixam o governo e prepara o anúncio dos que faltam; órgãos de segurança assinam o plano para a posse, com três linhas de revista e cerca de 16 mil câmeras, segundo O Globo, o Bahia.ba e o Correio Braziliense."
   },
   {
    "d": "5 e 6 de janeiro de 2027",
@@ -128,9 +128,9 @@
   }
  ],
  "observar": [
-  "Os ministros que faltam ser anunciados antes da posse.",
-  "Como será financiada a tarifa zero nos fins de semana.",
-  "A investigação sobre os suspeitos de planejar ataques em Brasília.",
+  "O anúncio dos ministros que faltam, previsto para 30 de dezembro.",
+  "Quem fica com o Ministério do Empreendedorismo.",
+  "A investigação sobre o advogado preso por incitar ataque à posse.",
   "A segurança da posse, em 5 de janeiro."
  ],
  "fontes": [
@@ -349,12 +349,44 @@
   {
    "t": "Rádio Nacional",
    "u": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/politica/audio/2026-12/lula-4-pode-chegar-41-ministerios-e-tem-18-nomes-confirmados"
+  },
+  {
+   "t": "Regional Notícia, com O Globo",
+   "u": "https://www.regionalnoticia.com/noticia/8654/campo-grande/politica/lula-recebe-ministros-que-saem-e-anuncia-nova-leva-na-quarta-30-so-falta-o-empreendedorismo"
+  },
+  {
+   "t": "Bahia.ba",
+   "u": "https://bahia.ba/politica/lula-define-novos-ministros-da-gsi-e-empreendedorismo/"
+  },
+  {
+   "t": "Porto Alegre 24 Horas",
+   "u": "https://poa24horas.com.br/politica/2026/12/lula-chega-a-20-ministros-anunciados-para-o-proximo-governo-veja-os-nomes-e-as-pastas-ainda-indefinidas/"
+  },
+  {
+   "t": "O Tempo",
+   "u": "https://www.otempo.com.br/politica/governo/2026/12/29/com-ataque-dos-eua-a-cuba-e-ameacas-a-posse-lula-se-reune-com-comando-do-exercito-e-do-gsi"
+  },
+  {
+   "t": "Diário Carioca",
+   "u": "https://www.diariocarioca.com/2026/12/29/politica/lula-convoca-ministros-prepara-mudancas/"
+  },
+  {
+   "t": "Correio Braziliense",
+   "u": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7561108-protocolo-de-seguranca-para-a-posse-de-lula.html"
+  },
+  {
+   "t": "RIC",
+   "u": "https://ric.com.br/politica/posse-de-lula-tera-esquema-especial-de-seguranca-veja-detalhes/"
+  },
+  {
+   "t": "Correio da Manhã",
+   "u": "https://www.correiodamanha.com.br/nacional/2026/12/346724-justica-ve-risco-concreto-a-seguranca-de-lula-e-indicios-de-tentativa-de-golpe.html"
   }
  ],
  "historia": [
   "Em 2026, o Brasil elegeu presidente, governadores, senadores e deputados. O presidente Luiz Inácio Lula da Silva (PT) foi reeleito no segundo turno, em 25 de outubro, para o quarto mandato. O senador Flávio Bolsonaro (PL), adversário no segundo turno, não reconheceu o resultado de início e disse que tentaria anular a eleição; no dia seguinte, desistiu da anulação e anunciou um pedido de cassação da chapa por abuso de poder, e o PL reconheceu o resultado.",
   "A disputa seguiu na Justiça Eleitoral. Em 5 de novembro, o corregedor-geral, Ricardo Villas Bôas Cueva, aceitou uma ação do partido Novo que acusa Lula e o vice, Geraldo Alckmin, de abuso de poder político; ele disse que aceitar a ação não significa reconhecer irregularidade.",
   "Ao mesmo tempo, começou a montagem do novo governo. O presidente do PT, Edinho Silva, pediu a MDB, PSD, PSB e União Brasil propostas para os ministérios e uma estimativa de votos no Congresso. Em 15 de novembro, Alckmin disse que Lula discute a formação dos ministérios ao voltar de viagem, começando pelas áreas econômica e social.",
-  "Por causa de uma emenda constitucional de 2021, as posses mudaram de data: o presidente toma posse em 5 de janeiro de 2027, os governadores no dia 6 e os parlamentares em 1º de fevereiro. Em 19 de novembro, Lula anunciou que vai criar um ministério para pessoas idosas. Com a divisão prevista da Justiça, a Esplanada pode passar de 38 para 40 pastas, recorde, segundo a Gazeta do Povo. Lula disse que não tem pressa para escolher a equipe. Em 21 de novembro, o chanceler argentino, Pablo Quirno, disse que \"houve situações\" que \"colocaram em dúvida todo o cenário\" eleitoral, sem dizer quais, ao explicar por que Milei não cumprimentou Lula, segundo O Antagonista. Em 25 de novembro, Lula recebeu Flávio Dino e Tarso Genro para discutir a formação do governo e a criação do Ministério da Segurança Pública, que deve ser anunciado até 5 de dezembro, segundo o Metrópoles. Em 24 de novembro, Fernando Haddad disse a Lula que não pretende integrar o novo governo, segundo a Exame. Dois dias depois, o presidente do conselho do Bradesco, Luiz Carlos Trabuco, aceitou o convite para a Fazenda, segundo a CNN Brasil e a Gazeta do Povo, o primeiro nome do novo ministério."
+  "Por causa de uma emenda constitucional de 2021, as posses mudaram de data: o presidente toma posse em 5 de janeiro de 2027, os governadores no dia 6 e os parlamentares em 1º de fevereiro. Em 19 de novembro, Lula anunciou que vai criar um ministério para pessoas idosas. Com a divisão prevista da Justiça, a Esplanada pode passar de 38 para 40 pastas, recorde, segundo a Gazeta do Povo. Lula disse que não tem pressa para escolher a equipe. Em 21 de novembro, o chanceler argentino, Pablo Quirno, disse que \"houve situações\" que \"colocaram em dúvida todo o cenário\" eleitoral, sem dizer quais, ao explicar por que Milei não cumprimentou Lula, segundo O Antagonista. Em 25 de novembro, Lula recebeu Flávio Dino e Tarso Genro para discutir a formação do governo e a criação do Ministério da Segurança Pública, que deve ser anunciado até 5 de dezembro, segundo o Metrópoles. Em 24 de novembro, Fernando Haddad disse a Lula que não pretende integrar o novo governo, segundo a Exame. Dois dias depois, o presidente do conselho do Bradesco, Luiz Carlos Trabuco, aceitou o convite para a Fazenda, segundo a CNN Brasil e a Gazeta do Povo, o primeiro nome do novo ministério. Em 29 de dezembro, Lula começou a receber os ministros que deixam o governo, segundo o Diário Carioca. No mesmo dia, 22 órgãos do DF e do governo federal assinaram o plano de segurança da posse, segundo o Correio Braziliense, e a Justiça Federal viu \"risco concreto\" à segurança de Lula ao manter preso um advogado acusado de incitar um ataque, segundo o Correio da Manhã."
  ]
 }

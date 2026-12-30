@@ -1,6 +1,6 @@
 {
  "titulo": "Big techs e privacidade: as multas na Europa",
- "atualizado": "29 dez 2026",
+ "atualizado": "30 dez 2026",
  "selo": "Checado",
  "frase": "Na União Europeia, reguladores nacionais podem multar empresas que usam dados pessoais sem consentimento. Em novembro de 2026, a Itália multou a Meta em 805 milhões de euros por acesso a fotos do celular.",
  "historia": [
@@ -9,13 +9,9 @@
   "Em 14 de novembro de 2026, o Garante concluiu que o aplicativo acessou fotos, vídeos e metadados de usuários italianos sem consentimento específico e sem informação adequada. Multou a Meta em 805 milhões de euros, cerca de 0,47% da receita global da empresa, e deu 60 dias para desligar o recurso por padrão, segundo a Agência Brasil.",
   "A decisão foi anunciada pelo próprio Garante e noticiada pela Reuters, de Milão, e pela Ansa. Em dólares, a multa equivale a cerca de US$ 887 milhões. A Meta não comentou de imediato quando procurada pela Reuters. O caso chama atenção porque não trata do que o usuário publica na rede social, mas de arquivos guardados no próprio celular, que o aplicativo lia para sugerir publicações. Em 20 de novembro, o Signal anunciou que vai bloquear capturas de tela no Android e no iOS para impedir que assistentes como a Siri e o Gemini leiam as conversas, segundo o TechCrunch e o BleepingComputer.",
   "A investigação não tratou do uso das imagens para treinar inteligência artificial, o que a Meta nega fazer. O Garante pode analisar à parte um recurso de 2026 que processa a galeria na nuvem. Segundo a Ansa, a empresa prepara recurso.",
-  "Em dezembro de 2026, desenvolvedores do projeto LiteLoaderCC revelaram que o aplicativo Claude Desktop, da Anthropic, levava escondido um componente criptografado, chamado Umber Finch, que fazia 153 consultas ao computador e montava um relatório com 136 campos, como antivírus e portas de rede abertas, segundo o The Next Web. Um funcionário da Anthropic disse que era um teste para pegar revenda de contas e que ele foi desligado; críticos chamaram a ferramenta de malware e spyware, segundo o The Next Web e o Android Authority."
+  "Em dezembro de 2026, desenvolvedores do projeto LiteLoaderCC revelaram que o aplicativo Claude Desktop, da Anthropic, levava escondido um componente criptografado, chamado Umber Finch, que fazia 153 consultas ao computador e montava um relatório com 136 campos, como antivírus e portas de rede abertas, segundo o The Next Web. Um funcionário da Anthropic disse que era um teste para pegar revenda de contas e que ele foi desligado; críticos chamaram a ferramenta de malware e spyware, segundo o The Next Web e o Android Authority. Em 29 de dezembro, a Anthropic publicou na central de ajuda do Claude que o teste rodou de 15 a 27 de dezembro em menos de 10% das contas Free, Pro, Max e Ultra do aplicativo, que o código era mais amplo do que o teste exigia e que os dados seriam apagados."
  ],
  "linha": [
-  {
-   "d": "2025",
-   "t": "O Garante italiano abre investigação sobre o recurso."
-  },
   {
    "d": "2026",
    "t": "A Meta lança um recurso que processa conteúdo da galeria na nuvem, que o Garante pode avaliar à parte."
@@ -39,6 +35,10 @@
   {
    "d": "28 de dezembro de 2026",
    "t": "A Anthropic desliga uma verificação oculta no Claude Desktop que colhia dados do computador de parte dos usuários, depois que desenvolvedores revelaram o código, segundo o The Next Web e o Android Authority."
+  },
+  {
+   "d": "29 de dezembro de 2026",
+   "t": "A Anthropic diz que o teste no Claude Desktop rodou de 15 a 27 de dezembro em menos de 10% das contas Free, Pro, Max e Ultra e que vai apagar os dados, segundo a central de ajuda do Claude e a ANI."
   },
   {
    "d": "Janeiro de 2027",
@@ -104,7 +104,7 @@
   },
   {
    "b": "A verificação no Claude Desktop",
-   "t": "A Anthropic, por meio de Addy Osmani, diz que era um teste contra fazendas de contas e que não lia conversas; críticos dizem que coletar dados sem aviso é spyware, segundo o The Next Web e o Android Authority."
+   "t": "A Anthropic diz que era um teste antifraude, que não leu conversas e que vai apagar os dados; críticos dizem que coletar dados sem aviso é spyware, segundo o The Next Web e o Android Authority."
   }
  ],
  "observar": [
@@ -153,6 +153,18 @@
   {
    "t": "Android Authority",
    "u": "https://www.androidauthority.com/claude-desktop-hidden-device-scanner-removed-3750308/"
+  },
+  {
+   "t": "Central de ajuda do Claude",
+   "u": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+  },
+  {
+   "t": "The Tribune, com ANI",
+   "u": "https://www.tribuneindia.com/news/business/anthropic-withdraws-claude-fraud-prevention-test-amid-privacy-concerns-says-data-will-be-deleted"
+  },
+  {
+   "t": "Quartz",
+   "u": "https://qz.com/anthropic-claude-device-tracking-test-removed-122926"
   }
  ]
 }

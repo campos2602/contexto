@@ -1,13 +1,9 @@
 {
  "titulo": "Guerra na Ucrânia: onde estão as negociações",
- "atualizado": "29 dez 2026",
+ "atualizado": "30 dez 2026",
  "selo": "Checado",
  "frase": "A Rússia invadiu a Ucrânia em fevereiro de 2022. Desde então, houve rodadas de conversa sem acordo de paz; uma nova rodada, com os EUA, está prevista para novembro de 2026.",
  "linha": [
-  {
-   "d": "2 de dezembro de 2026",
-   "t": "Ataque de drones russos danifica a Ópera Nacional em Kiev e mata um músico; 60 interceptadores Patriot para a Ucrânia esperam aprovação dos EUA, segundo a Reuters e a AFP."
-  },
   {
    "d": "3 de dezembro de 2026",
    "t": "Rubio diz a aliados da Otan que a Rússia não leva a sério um acordo de paz, segundo fontes ouvidas pela Reuters e pelo Wall Street Journal."
@@ -35,6 +31,10 @@
   {
    "d": "28 de dezembro de 2026",
    "t": "Putin diz a Stubb que o míssil russo abatido na Finlândia entrou no país por \"falha técnica\" e de forma não intencional; ataques russos matam oito na Ucrânia, segundo a AP e a Al Jazeera."
+  },
+  {
+   "d": "30 de dezembro de 2026",
+   "t": "Ataques russos à rede elétrica deixam 223 mineiros presos em Kryvyi Rih horas antes da trégua de Ano-Novo e da troca dos últimos 1.400 prisioneiros, segundo a AFP e a ABC News."
   }
  ],
  "termos": [
@@ -108,9 +108,9 @@
   }
  ],
  "observar": [
-  "As pausas de Ano-Novo, de 31 de dezembro a 2 de janeiro, e do Natal ortodoxo, de 6 a 8 de janeiro.",
-  "As medidas que a Finlândia diz que vai tomar após o caso do míssil.",
-  "O novo ataque maciço que Zelenski diz que a Rússia prepara.",
+  "A trégua de Ano-Novo, a partir das 21h01 GMT de 30 de dezembro, e a do Natal ortodoxo, de 5 a 7 de janeiro.",
+  "O resgate dos mineiros de Kryvyi Rih.",
+  "A troca dos 1.400 prisioneiros em Belarus, em 30 e 31 de dezembro.",
   "A data da próxima rodada entre EUA, Ucrânia e Rússia."
  ],
  "fontes": [
@@ -309,6 +309,18 @@
   {
    "t": "Spectrum News, com AP",
    "u": "https://spectrumlocalnews.com/us/snplus/international/2026/12/28/putin-says-russian-missile-entered-finland-by-accident"
+  },
+  {
+   "t": "Free Malaysia Today, com AFP",
+   "u": "https://www.freemalaysiatoday.com/category/world/2026/12/30/ukrainian-miners-trapped-by-blackout-after-russian-strike"
+  },
+  {
+   "t": "UA.News",
+   "u": "https://ua.news/en/war-vs-rf/cherez-blekaut-u-krivomu-rozi-pid-zemleiu-zastriagli-223-girniki"
+  },
+  {
+   "t": "ABC News",
+   "u": "https://abcnews.com/Politics/trump-touts-us-brokered-russia-ukraine-prisoner-swap/story?id=139236391"
   }
  ],
  "historia": [

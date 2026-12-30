@@ -1,6 +1,6 @@
 {
  "titulo": "A tensão entre EUA e Cuba em 2026",
- "atualizado": "29 dez 2026",
+ "atualizado": "30 dez 2026",
  "selo": "Checado",
  "frase": "Desde a operação americana que capturou Nicolás Maduro na Venezuela, em janeiro de 2026, os EUA aumentaram a pressão sobre Cuba, com bloqueio de combustível, sanções e, em dezembro, sinais de preparação militar.",
  "historia": [
@@ -34,6 +34,10 @@
   {
    "d": "28 de dezembro de 2026",
    "t": "Caças F-35 dos EUA atacam uma instalação militar e um estaleiro naval no porto de Havana; Cuba rompe relações diplomáticas, e o governo Lula condena o ataque, segundo a Al Jazeera, a NBC News e a Gazeta do Povo."
+  },
+  {
+   "d": "29 de dezembro de 2026",
+   "t": "O Conselho de Segurança da ONU se reúne em emergência sobre o ataque a Havana e termina sem decisão; o Brasil chama a explicação americana de \"ficção\", segundo a AP e a Al Jazeera."
   }
  ],
  "termos": [
@@ -82,6 +86,10 @@
   {
    "b": "Nicolás Maduro",
    "t": "Ex-presidente da Venezuela, aliado de Cuba, capturado em operação americana em janeiro de 2026."
+  },
+  {
+   "b": "Mike Waltz",
+   "t": "Embaixador dos EUA na ONU, defendeu o ataque no Conselho de Segurança."
   }
  ],
  "disputa": [
@@ -108,10 +116,9 @@
  ],
  "observar": [
   "Se Cuba responde militarmente ao ataque.",
-  "Se os EUA fazem novos ataques, como Trump ameaçou.",
-  "As sessões de emergência pedidas por Cuba na ONU.",
-  "A votação no Congresso americano sobre os poderes de guerra de Trump.",
-  "Se o Brasil pede reunião do Conselho de Segurança."
+  "Se os EUA fazem novos ataques ou apresentam provas do programa de drones.",
+  "O prazo para a saída dos diplomatas americanos de Cuba.",
+  "A resolução sobre poderes de guerra no Congresso americano, que muda de comando em 3 de janeiro."
  ],
  "fontes": [
   {
@@ -157,6 +164,18 @@
   {
    "t": "CNN Brasil",
    "u": "https://www.cnnbrasil.com.br/politica/brasil-avalia-pedir-reuniao-de-emergencia-do-conselho-de-seguranca-da-onu-sobre-ataques-a-cuba/"
+  },
+  {
+   "t": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law"
+  },
+  {
+   "t": "PBS, com AP",
+   "u": "https://www.pbs.org/newshour/world/the-latest-on-u-s-strikes-on-cuba"
+  },
+  {
+   "t": "Times of Israel, com AFP",
+   "u": "https://www.timesofisrael.com/liveblog-december-29-2026/"
   }
  ]
 }

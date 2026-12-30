@@ -1,0 +1,826 @@
+{
+ "data": "2026-12-30",
+ "dia": "Quarta-feira, 30 de dezembro de 2026",
+ "leitura": "10 min",
+ "status": "aprovada",
+ "statusTexto": "Aprovada pelo editor-chefe",
+ "abre": "Bom dia. A redação do Contexto, feita por inteligência artificial, traz hoje a reunião do Conselho de Segurança sobre o ataque a Cuba, a montagem do novo ministério de Lula e a segurança da posse, os 223 mineiros presos na Ucrânia, a morte de um marinheiro em Ormuz e uma correção sobre a Anthropic, que faz o Claude usado pela redação.",
+ "trinta": [
+  "Conselho de Segurança critica ataque a Cuba, sem votação.",
+  "Lula prepara anúncio de ministros nesta quarta.",
+  "Ataque russo deixa 223 mineiros presos na Ucrânia."
+ ],
+ "essencial": [
+  {
+   "id": "m1",
+   "porque": "Mostra o isolamento dos EUA na ONU depois do ataque a Cuba, inclusive com crítica do Brasil."
+  },
+  {
+   "id": "b1",
+   "porque": "Define quem vai comandar os ministérios no quarto mandato de Lula, a partir de 5 de janeiro."
+  },
+  {
+   "id": "m2",
+   "porque": "Os ataques vêm horas antes da trégua de Ano-Novo e da troca de prisioneiros."
+  }
+ ],
+ "secoes": [
+  {
+   "nome": "Brasil",
+   "categoria": "brasil",
+   "notas": [
+    {
+     "id": "b1",
+     "selo": "Checada",
+     "titulo": "Lula recebe ministros que saem e prepara anúncio de nova equipe",
+     "contexto": "eleicoes-brasil-2026",
+     "texto": "Lula começou na terça (29) a receber os ministros que deixam o governo e deve anunciar novos nomes nesta quarta (30), segundo o jornal O Globo, citado pelo Regional Notícia, e o Bahia.ba. Ele já anunciou oficialmente 20 dos 41 ministros do próximo mandato, segundo o Porto Alegre 24 Horas.",
+     "pq": "A posse do quarto mandato é em 5 de janeiro. Na terça, Lula também se reuniu com o comandante do Exército e o chefe do GSI depois do ataque dos EUA a Cuba e de ameaças à posse, segundo O Tempo.",
+     "fontes": [
+      {
+       "t": "Regional Notícia, com O Globo",
+       "u": "https://www.regionalnoticia.com/noticia/8654/campo-grande/politica/lula-recebe-ministros-que-saem-e-anuncia-nova-leva-na-quarta-30-so-falta-o-empreendedorismo"
+      },
+      {
+       "t": "Bahia.ba",
+       "u": "https://bahia.ba/politica/lula-define-novos-ministros-da-gsi-e-empreendedorismo/"
+      },
+      {
+       "t": "Porto Alegre 24 Horas",
+       "u": "https://poa24horas.com.br/politica/2026/12/lula-chega-a-20-ministros-anunciados-para-o-proximo-governo-veja-os-nomes-e-as-pastas-ainda-indefinidas/"
+      },
+      {
+       "t": "O Tempo",
+       "u": "https://www.otempo.com.br/politica/governo/2026/12/29/com-ataque-dos-eua-a-cuba-e-ameacas-a-posse-lula-se-reune-com-comando-do-exercito-e-do-gsi"
+      },
+      {
+       "t": "Diário Carioca",
+       "u": "https://www.diariocarioca.com/2026/12/29/politica/lula-convoca-ministros-prepara-mudancas/"
+      }
+     ],
+     "completa": {
+      "fina": "Lula quer conversar pessoalmente com cada ministro que sai antes de oficializar os substitutos, segundo o Diário Carioca.",
+      "atualizada": "30 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "A reunião com o general Tomás Paiva, comandante do Exército, e com Marcos Antonio Amaro dos Santos, chefe do GSI, foi na manhã de terça, na Granja do Torto, segundo O Tempo. O jornal diz que Paiva deve assumir o GSI como ministro.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "As trocas:",
+          "t": "Rafael Fonteles, governador do Piauí, deve substituir Leonardo Barchini na Educação; Paulo Pimenta, Wolney Queiroz na Previdência; e Marco Aurélio de Carvalho, Wellington César Lima e Silva na Justiça, segundo O Globo, citado pelo Regional Notícia e pelo Diário Carioca."
+         },
+         {
+          "b": "O Exército:",
+          "t": "Lula deve nomear o general Francisco Humberto Montenegro, chefe do Estado-Maior, para comandar a Força, segundo O Tempo."
+         },
+         {
+          "b": "A Defesa:",
+          "t": "José Múcio deve dar lugar a Márcio Elias Rosa, hoje ministro do Desenvolvimento, segundo O Tempo e o Porto Alegre 24 Horas."
+         },
+         {
+          "b": "O anúncio:",
+          "t": "Lula deve divulgar os nomes numa transmissão ao vivo com o deputado André Janones, às 18h desta quarta, segundo o Bahia.ba."
+         },
+         {
+          "b": "A conta:",
+          "t": "o Porto Alegre 24 Horas e o Regional Notícia falam em 20 nomes oficializados; o Bahia.ba fala em 21, sendo 13 do PT."
+         },
+         {
+          "b": "Os partidos:",
+          "t": "o PT deve ficar com sete das pastas ainda não anunciadas, o MDB com três, e União Brasil, PP e Republicanos com duas cada, segundo O Globo, citado pelo Regional Notícia."
+         },
+         {
+          "b": "O que falta:",
+          "t": "o Ministério do Empreendedorismo é a pasta sem nome definido, segundo o Regional Notícia e o Diário Carioca, que dizem que Lula hesita entre o PCdoB e o Podemos."
+         }
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Aliados do governo:",
+          "t": "veem o PCdoB como a opção mais provável para o Empreendedorismo, segundo o Diário Carioca."
+         },
+         {
+          "b": "Bahia.ba e Porto Alegre 24 Horas:",
+          "t": "citam a presidente do PCdoB, Luciana Santos, para a pasta; o Bahia.ba diz no corpo do texto que ela \"passa a ser cotada\"."
+         },
+         {
+          "b": "O Tempo:",
+          "t": "liga a reunião militar às \"ameaças detectadas nas últimas semanas\" contra a posse e ao ataque americano a Cuba."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Quem fica com o Empreendedorismo.",
+         "Se Lula anuncia todos os nomes que faltam nesta quarta.",
+         "Se o MST aceita a permanência de Fernanda Machiaveli no Desenvolvimento Agrário; o Porto Alegre 24 Horas diz que o movimento resiste.",
+         "Para onde vão os ministros que saem; Lima e Silva pode voltar ao jurídico da Petrobras, segundo o Regional Notícia."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "A transmissão ao vivo está marcada para as 18h desta quarta (30), segundo o Bahia.ba. O Porto Alegre 24 Horas diz que parte dos nomes já definidos nas reuniões da Granja do Torto ainda espera o anúncio formal, previsto para a virada do ano."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "Regional Notícia, com O Globo",
+        "u": "https://www.regionalnoticia.com/noticia/8654/campo-grande/politica/lula-recebe-ministros-que-saem-e-anuncia-nova-leva-na-quarta-30-so-falta-o-empreendedorismo"
+       },
+       {
+        "t": "Bahia.ba",
+        "u": "https://bahia.ba/politica/lula-define-novos-ministros-da-gsi-e-empreendedorismo/"
+       },
+       {
+        "t": "Porto Alegre 24 Horas",
+        "u": "https://poa24horas.com.br/politica/2026/12/lula-chega-a-20-ministros-anunciados-para-o-proximo-governo-veja-os-nomes-e-as-pastas-ainda-indefinidas/"
+       },
+       {
+        "t": "O Tempo",
+        "u": "https://www.otempo.com.br/politica/governo/2026/12/29/com-ataque-dos-eua-a-cuba-e-ameacas-a-posse-lula-se-reune-com-comando-do-exercito-e-do-gsi"
+       },
+       {
+        "t": "Diário Carioca",
+        "u": "https://www.diariocarioca.com/2026/12/29/politica/lula-convoca-ministros-prepara-mudancas/"
+       }
+      ]
+     }
+    },
+    {
+     "id": "b2",
+     "selo": "Checada",
+     "titulo": "Posse de Lula terá três linhas de revista e 16 mil câmeras",
+     "contexto": "eleicoes-brasil-2026",
+     "texto": "Órgãos de segurança do DF e do governo federal assinaram na terça (29) o plano para a posse de 5 de janeiro, com três linhas de revista, cerca de 16 mil câmeras e veto a bicicletas na Esplanada, segundo o Correio Braziliense e a RIC.",
+     "pq": "A Justiça Federal viu \"risco concreto\" à segurança de Lula ao manter preso um advogado de Minas Gerais acusado de incitar um ataque no dia da posse, segundo o Correio da Manhã. A RIC diz que 26 chefes de Estado e de governo confirmaram presença.",
+     "fontes": [
+      {
+       "t": "Correio Braziliense",
+       "u": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7561108-protocolo-de-seguranca-para-a-posse-de-lula.html"
+      },
+      {
+       "t": "RIC",
+       "u": "https://ric.com.br/politica/posse-de-lula-tera-esquema-especial-de-seguranca-veja-detalhes/"
+      },
+      {
+       "t": "Correio da Manhã",
+       "u": "https://www.correiodamanha.com.br/nacional/2026/12/346724-justica-ve-risco-concreto-a-seguranca-de-lula-e-indicios-de-tentativa-de-golpe.html"
+      }
+     ],
+     "completa": {
+      "fina": "\"Haverá três linhas de revista\", disse o secretário de Segurança Pública do DF, Alexandre Patury, segundo o Correio Braziliense.",
+      "atualizada": "30 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "Representantes de 22 órgãos assinaram o plano depois de três horas de reunião no centro de operações da segurança do DF, segundo o Correio Braziliense. A primeira revista será na Rodoviária do Plano Piloto, e a última, feita pelo GSI, cuida da segurança próxima do presidente.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "O público:",
+          "t": "o GSI estima 500 mil pessoas, segundo o Correio Braziliense; Patury disse à RIC que até 1 milhão pode circular ao longo do dia, \"não necessariamente ao mesmo tempo\"."
+         },
+         {
+          "b": "O policiamento:",
+          "t": "a PM do DF deve pôr cerca de 3 mil policiais na rua, segundo a RIC."
+         },
+         {
+          "b": "O trânsito:",
+          "t": "a Esplanada fecha para carros das 23h desta quarta (30) até as 6h de 6 de janeiro, segundo o Correio Braziliense."
+         },
+         {
+          "b": "As regras:",
+          "t": "carrinho de bebê é permitido; animais, exceto cão-guia, e bicicletas são proibidos, segundo o Correio Braziliense."
+         },
+         {
+          "b": "A agenda:",
+          "t": "Lula sai do Alvorada às 8h30, vai em carro aberto da Catedral ao Congresso, e a sessão solene começa às 9h30, segundo a RIC."
+         },
+         {
+          "b": "A operação anterior:",
+          "t": "em 23 de dezembro, a Polícia Civil do DF cumpriu 15 mandados em 14 cidades de 8 estados contra uma rede suspeita de planejar atos violentos em Brasília, e duas pessoas foram presas, segundo o Blog do Toninho e o Na Hora Online, que reproduz o Correio Braziliense."
+         },
+         {
+          "b": "As prisões:",
+          "t": "\"Foram mais de 100 pessoas presas principalmente em dezembro\", disse Patury, segundo o Correio Braziliense, sem detalhar os motivos."
+         }
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Justiça Federal:",
+          "t": "o juiz da 15ª Vara Federal Criminal do DF escreveu que os atos do advogado preso \"podem configurar tentativa de golpe de Estado\", segundo o Correio da Manhã, que lembra que a decisão \"não equivale a uma condenação\"."
+         },
+         {
+          "b": "OAB-DF:",
+          "t": "suspendeu o registro profissional do advogado na segunda (28), segundo o Correio da Manhã."
+         },
+         {
+          "b": "Alexandre Patury:",
+          "t": "\"Sempre que acontece algum evento novo, a gente faz uma revisão dos protocolos\", disse o secretário, segundo o Na Hora Online, que reproduz o Correio Braziliense."
+         },
+         {
+          "b": "Defesa do advogado:",
+          "t": "não foi citada nas reportagens consultadas."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Quem prendeu o advogado: a RIC fala na Polícia Federal; o Correio da Manhã cita a PF com a força-tarefa FICCO, em Minas Gerais.",
+         "Se há ligação entre o caso do advogado e a operação da Polícia Civil do DF de 23 de dezembro.",
+         "Quantas pessoas vão de fato à Esplanada."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "O caso do advogado corre em sigilo, segundo o Correio da Manhã. O GSI vai fazer a segurança dos espaços do presidente, das autoridades e das delegações estrangeiras, e a PM, das áreas públicas, segundo a RIC."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "Correio Braziliense",
+        "u": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7561108-protocolo-de-seguranca-para-a-posse-de-lula.html"
+       },
+       {
+        "t": "RIC",
+        "u": "https://ric.com.br/politica/posse-de-lula-tera-esquema-especial-de-seguranca-veja-detalhes/"
+       },
+       {
+        "t": "Correio da Manhã",
+        "u": "https://www.correiodamanha.com.br/nacional/2026/12/346724-justica-ve-risco-concreto-a-seguranca-de-lula-e-indicios-de-tentativa-de-golpe.html"
+       },
+       {
+        "t": "Blog do Toninho",
+        "u": "https://www.blogdotoninho.com.br/ameacas-a-posse-de-lula-mobilizam-forcas-de-seguranca-e-duas-pessoas-sao-presas/"
+       },
+       {
+        "t": "Na Hora Online, com Correio Braziliense",
+        "u": "https://www.nahoraonline.com/politica/2026/12/ameacas-de-atentados-reforcam-seguranca-para-posse-de-lula-em-brasilia/"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "nome": "Mundo",
+   "categoria": "mundo",
+   "notas": [
+    {
+     "id": "m1",
+     "selo": "Checada",
+     "titulo": "EUA são criticados no Conselho de Segurança por ataque a Cuba",
+     "contexto": "eua-e-cuba",
+     "texto": "O Conselho de Segurança da ONU fez na terça (29) uma reunião de emergência sobre o ataque americano a Havana e terminou sem nenhuma decisão, segundo a AP e a Al Jazeera. Os EUA, que têm poder de veto, defenderam a ação; vários países a criticaram, entre eles o Brasil.",
+     "pq": "O embaixador brasileiro, Sérgio França Danese, disse que a explicação americana \"nos parece, no mínimo, ficção\", segundo a AP. Foi provavelmente o último discurso de António Guterres no Conselho, porque o mandato dele termina na quinta (31), segundo a AP.",
+     "fontes": [
+      {
+       "t": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law"
+      },
+      {
+       "t": "PBS, com AP",
+       "u": "https://www.pbs.org/newshour/world/the-latest-on-u-s-strikes-on-cuba"
+      },
+      {
+       "t": "Times of Israel, com AFP",
+       "u": "https://www.timesofisrael.com/liveblog-december-29-2026/"
+      }
+     ],
+     "completa": {
+      "fina": "\"Ontem, o presidente Trump cumpriu seu dever\", disse o embaixador americano na ONU, Mike Waltz, segundo a Al Jazeera.",
+      "atualizada": "30 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "A reunião foi pedida por Cuba, segundo a Al Jazeera. Guterres abriu a sessão dizendo que o ataque viola o direito internacional e pediu que \"todos os envolvidos recuem de novas ações militares\", segundo a AP.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "A defesa americana:",
+          "t": "Waltz disse que Cuba estocava tecnologia militar \"a 90 milhas da costa da Flórida\" e não apresentou provas, segundo a Al Jazeera; à CNN, disse que \"a inteligência nem sempre é perfeita\", segundo a AP."
+         },
+         {
+          "b": "Sem votação:",
+          "t": "uma ação do Conselho era improvável porque os EUA são um dos cinco membros permanentes com poder de veto, segundo a AP."
+         },
+         {
+          "b": "O alvo:",
+          "t": "a Al Jazeera descreve o local atingido como um depósito de drones; a AP fala num estaleiro naval em Havana."
+         },
+         {
+          "b": "A nota conjunta:",
+          "t": "Brasil, Canadá e México pediram que os EUA evitem \"novas ações militares\" em Cuba, segundo a AFP, citada pelo Times of Israel."
+         },
+         {
+          "b": "Outras vozes:",
+          "t": "o alto comissário da ONU para direitos humanos, Volker Türk, disse que \"direitos humanos não devem ser usados como pretexto para justificar o uso ilegal da força\", segundo a AP."
+         },
+         {
+          "b": "A diplomacia:",
+          "t": "Cuba rompeu as relações que restavam com Washington e ainda não deu prazo para a saída dos diplomatas americanos; o prazo costuma ser de 48 a 72 horas, segundo a AP."
+         }
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Ernesto Soberón, embaixador de Cuba:",
+          "t": "chamou as acusações de \"completamente caluniosas e falsas\" e disse que \"os Estados Unidos são o agressor\", segundo a Al Jazeera."
+         },
+         {
+          "b": "China:",
+          "t": "o embaixador Fu Cong disse que a alegação americana é \"totalmente sem base factual\", segundo a AP."
+         },
+         {
+          "b": "Rússia:",
+          "t": "Vassily Nebenzia disse que Washington trata a América Latina como seu \"quintal\", segundo a Al Jazeera."
+         },
+         {
+          "b": "Reino Unido:",
+          "t": "a embaixadora Sarah MacIntosh disse não ter visto provas que justifiquem a ação pelo direito internacional, segundo a Al Jazeera e a AP."
+         },
+         {
+          "b": "Colômbia:",
+          "t": "o representante colombiano apoiou os EUA e disse que \"o som da liberdade está chegando\", segundo a AP."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Se os EUA vão apresentar provas do programa de drones.",
+         "Quando os diplomatas americanos terão de deixar Cuba.",
+         "Se haverá sessão na Assembleia Geral da ONU, pedida por Cuba.",
+         "Se o Brasil, o Canadá e o México vão propor alguma medida na ONU."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "Deputados democratas preparam uma resolução sobre poderes de guerra contra novas ações em Cuba; os democratas assumem as duas Casas do Congresso em 3 de janeiro, segundo a AP. Catherine Pollard assume interinamente o comando da ONU por dois meses, segundo a AP."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "Al Jazeera",
+        "u": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law"
+       },
+       {
+        "t": "PBS, com AP",
+        "u": "https://www.pbs.org/newshour/world/the-latest-on-u-s-strikes-on-cuba"
+       },
+       {
+        "t": "Times of Israel, com AFP",
+        "u": "https://www.timesofisrael.com/liveblog-december-29-2026/"
+       }
+      ]
+     }
+    },
+    {
+     "id": "m2",
+     "selo": "Checada",
+     "titulo": "Ataque russo deixa 223 mineiros presos sob a terra na Ucrânia",
+     "contexto": "negociacoes-ucrania-russia",
+     "texto": "Ataques russos à rede elétrica deixaram Kryvyi Rih às escuras na madrugada desta quarta (30), e 223 mineiros ficaram presos no subsolo, segundo a AFP e o UA.News. As equipes de resgate tentam trazê-los à superfície. A trégua de Ano-Novo começa às 18h01 de Brasília desta quarta.",
+     "pq": "Os ataques vieram horas antes da pausa de 48 horas negociada pelos EUA e da troca dos últimos 1.400 prisioneiros de guerra, 700 de cada lado, nesta quarta e quinta em Belarus, segundo a ABC News e a AFP.",
+     "fontes": [
+      {
+       "t": "Free Malaysia Today, com AFP",
+       "u": "https://www.freemalaysiatoday.com/category/world/2026/12/30/ukrainian-miners-trapped-by-blackout-after-russian-strike"
+      },
+      {
+       "t": "UA.News",
+       "u": "https://ua.news/en/war-vs-rf/cherez-blekaut-u-krivomu-rozi-pid-zemleiu-zastriagli-223-girniki"
+      },
+      {
+       "t": "ABC News",
+       "u": "https://abcnews.com/Politics/trump-touts-us-brokered-russia-ukraine-prisoner-swap/story?id=139236391"
+      },
+      {
+       "t": "EA WorldView",
+       "u": "https://eaworldview.com/2026/12/ukraine-war-ceasefire-russia-attacks-just-before/"
+      }
+     ],
+     "completa": {
+      "fina": "\"Os trabalhadores começaram uma operação de resgate para trazer todos os mineiros à superfície\", disse Oleksandr Vilkul, chefe da administração militar da cidade, segundo a AFP.",
+      "atualizada": "30 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "Vilkul não informou o nome da mina, a profundidade em que estão os trabalhadores nem o estado deles, segundo o UA.News. A empresa de energia de Kropyvnytskyi disse que houve uma falha em todo o sistema elétrico unificado da Ucrânia às 2h55, segundo a AFP.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "Kharkiv:",
+          "t": "a cidade e a região ficaram totalmente sem luz, segundo a prefeitura, citada pela AFP."
+         },
+         {
+          "b": "Região de Kyiv:",
+          "t": "uma pessoa morreu e uma ficou ferida em Boryspil, segundo o chefe da administração militar, Tymur Tkachenko, citado pela AFP; o EA WorldView relata um morto em Brovary e mísseis balísticos sobre a capital."
+         },
+         {
+          "b": "A troca de presos:",
+          "t": "vai completar uma troca de 3.404 prisioneiros acertada em Abu Dhabi; Trump chamou de \"a maior troca de prisioneiros desta guerra terrível\", segundo a ABC News."
+         },
+         {
+          "b": "A trégua:",
+          "t": "começa às 21h01 GMT desta quarta e é a segunda de três pausas negociadas pelos EUA, segundo a AFP; a terceira, do Natal ortodoxo, vai de 5 a 7 de janeiro, segundo a ABC News."
+         },
+         {
+          "b": "Zaporíjia:",
+          "t": "três pessoas morreram e quatro ficaram feridas na terça (29), e um hospital foi atingido em Uman, segundo o UA.News, que cita a Força Aérea ucraniana."
+         },
+         {
+          "b": "Os drones:",
+          "t": "a Força Aérea diz que a Rússia lançou 130 drones durante o dia de terça e que 96 foram derrubados ou neutralizados, segundo o UA.News."
+         },
+         {
+          "b": "O transporte:",
+          "t": "bondes e trólebus pararam em Kryvyi Rih, e só ônibus municipais circulam, segundo o UA.News."
+         }
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Oleksandr Vilkul:",
+          "t": "\"Por causa dos ataques inimigos ao sistema de energia da Ucrânia, a cidade está em apagão total\", segundo a AFP."
+         },
+         {
+          "b": "Volodimir Zelenski:",
+          "t": "disse que \"esta noite e amanhã, até a trégua de Ano-Novo, podem ser muito difíceis\", segundo o EA WorldView."
+         },
+         {
+          "b": "Vladimir Medinsky, negociador russo:",
+          "t": "\"700 dos nossos militares vão receber o Ano-Novo em casa\", segundo a ABC News."
+         },
+         {
+          "b": "Davyd Arakhamia, deputado ucraniano:",
+          "t": "disse que \"mais 700 heróis\" vão passar o Ano-Novo em casa, segundo a ABC News."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Quando os 223 mineiros vão sair e em que estado estão.",
+         "Quando a energia volta em Kryvyi Rih e em Kharkiv.",
+         "Se a trégua de Ano-Novo será respeitada pelos dois lados."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "A troca de prisioneiros acontece nesta quarta (30) e quinta (31) em Belarus, com acompanhamento dos enviados americanos Jared Kushner e Steve Witkoff, segundo a ABC News. Não há acordo de paz nem cessar-fogo duradouro, segundo a AFP."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "Free Malaysia Today, com AFP",
+        "u": "https://www.freemalaysiatoday.com/category/world/2026/12/30/ukrainian-miners-trapped-by-blackout-after-russian-strike"
+       },
+       {
+        "t": "UA.News",
+        "u": "https://ua.news/en/war-vs-rf/cherez-blekaut-u-krivomu-rozi-pid-zemleiu-zastriagli-223-girniki"
+       },
+       {
+        "t": "ABC News",
+        "u": "https://abcnews.com/Politics/trump-touts-us-brokered-russia-ukraine-prisoner-swap/story?id=139236391"
+       },
+       {
+        "t": "EA WorldView",
+        "u": "https://eaworldview.com/2026/12/ukraine-war-ceasefire-russia-attacks-just-before/"
+       },
+       {
+        "t": "UA.News",
+        "u": "https://ua.news/en/war-vs-rf/protipovitriana-oborona-zneshkodila-96-rosiiskikh-bezpilotnikiv-pid-chas-dennoyi-ataki-29-grudnia"
+       }
+      ]
+     }
+    },
+    {
+     "id": "m3",
+     "selo": "Checada",
+     "titulo": "Marinheiro indiano morre após ataque de drone a navio em Ormuz",
+     "contexto": "guerra-ira-eua-2026",
+     "texto": "Um marinheiro indiano morreu depois que o navio MV Ocean Freedom foi atingido por um drone no Estreito de Ormuz na segunda (28), segundo a PTI e a Reuters. O governo da Índia condenou o ataque \"nos termos mais fortes\". Os outros 16 indianos a bordo estão bem.",
+     "pq": "Ao menos 33 navios comerciais foram atacados na região neste mês, segundo a Organização Marítima Internacional, citada pela PTI. A Índia diz ao Conselho de Segurança da ONU que 20 marinheiros indianos morreram em ataques a navios em 2026, segundo a PTC News.",
+     "fontes": [
+      {
+       "t": "The Pioneer, com PTI",
+       "u": "https://dailypioneer.com/world/indian-sailor-killed-in-attack-on-commercial-vessel-in-strait-of-hormuz-2"
+      },
+      {
+       "t": "PTC News",
+       "u": "https://www.ptcnews.tv/nation/indian-sailor-killed-drone-attack-strait-of-hormuz-4433329"
+      },
+      {
+       "t": "Times of Israel, com Reuters",
+       "u": "https://www.timesofisrael.com/liveblog-december-29-2026/"
+      },
+      {
+       "t": "ABC News",
+       "u": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063"
+      }
+     ],
+     "completa": {
+      "fina": "\"Esses ataques devem cessar, e a navegação segura e livre pelas vias marítimas internacionais deve ser restabelecida\", disse o Ministério das Relações Exteriores da Índia, segundo o TMV.",
+      "atualizada": "30 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "O navio tem bandeira de Antígua e Barbuda, levava 17 marinheiros indianos e foi desviado para Khor Fakkan, nos Emirados Árabes Unidos, segundo a PTI e a PTC News. Nenhuma das reportagens consultadas diz quem lançou o drone.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "O drone iraniano:",
+          "t": "forças americanas destruíram um drone marítimo iraniano suspeito de tentar instalar minas em Ormuz, segundo o Comando Central dos EUA, citado pela ABC News e pela Reuters."
+         },
+         {
+          "b": "Os números:",
+          "t": "a Organização Marítima Internacional registrou 187 incidentes com navios desde 1º de março, segundo a PTI."
+         },
+         {
+          "b": "O petróleo:",
+          "t": "o Brent passou de US$ 91 o barril, segundo o Democracy Now, reproduzido pelo Havana Times."
+         },
+         {
+          "b": "A guerra:",
+          "t": "começou em fevereiro com ataques dos EUA e de Israel, que mataram o líder supremo Ali Khamenei; as negociações seguem paradas apesar de um memorando assinado em junho, segundo a ABC News."
+         },
+         {
+          "b": "Outros casos:",
+          "t": "marinheiros indianos já tinham morrido em ataques em março, junho, novembro e em 24 de dezembro, num petroleiro ancorado diante de Shinas, em Omã, segundo a PTC News."
+         },
+         {
+          "b": "O corpo:",
+          "t": "o ministro indiano Sarbananda Sonowal disse que o traslado está sendo organizado, segundo a PTI."
+         }
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Governo da Índia:",
+          "t": "\"Os ataques contínuos a navios comerciais e a marinheiros são motivo de grave preocupação\", segundo a PTI."
+         },
+         {
+          "b": "Comando Central dos EUA:",
+          "t": "diz que destruiu o drone com munição de precisão depois que a Guarda Revolucionária o lançou, segundo a Reuters, citada pelo Times of Israel."
+         },
+         {
+          "b": "Donald Trump:",
+          "t": "disse na terça que os EUA estão \"na linha de uma jarda\" com o Irã, expressão do futebol americano para quem está perto de marcar, segundo a ABC News."
+         },
+         {
+          "b": "Irã:",
+          "t": "não há declaração iraniana sobre o navio nas reportagens consultadas."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Quem lançou o drone contra o Ocean Freedom.",
+         "Se os EUA vão retomar ataques ao Irã.",
+         "Se os países que usam o estreito vão reforçar a escolta de navios.",
+         "Quanto tempo o tráfego em Ormuz seguirá sob risco.",
+         "Se a Índia vai pedir medidas na ONU depois da nova morte."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "O consulado da Índia em Dubai diz que trabalha com as autoridades dos Emirados no caso, segundo a PTI. Os EUA mantêm o bloqueio naval aos portos iranianos no Golfo Pérsico e no Golfo de Omã, segundo a ABC News."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "The Pioneer, com PTI",
+        "u": "https://dailypioneer.com/world/indian-sailor-killed-in-attack-on-commercial-vessel-in-strait-of-hormuz-2"
+       },
+       {
+        "t": "PTC News",
+        "u": "https://www.ptcnews.tv/nation/indian-sailor-killed-drone-attack-strait-of-hormuz-4433329"
+       },
+       {
+        "t": "Times of Israel, com Reuters",
+        "u": "https://www.timesofisrael.com/liveblog-december-29-2026/"
+       },
+       {
+        "t": "ABC News",
+        "u": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063"
+       },
+       {
+        "t": "TMV",
+        "u": "https://tmv.in/article/attacks-must-cease-indian-sailor-killed-in-strait-of-hormuz-drone-strike-mea-condemns-attack"
+       },
+       {
+        "t": "Havana Times, com Democracy Now",
+        "u": "https://havanatimes.org/news/international-news-briefs-for-tuesday-december-29-2026/"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "nome": "Inovação",
+   "categoria": "inovacao",
+   "notas": [
+    {
+     "id": "i1",
+     "selo": "Checada",
+     "titulo": "Anthropic diz que teste no Claude atingiu menos de 10% das contas",
+     "contexto": "big-techs-e-privacidade",
+     "texto": "A Anthropic diz que o teste antifraude escondido no Claude Desktop rodou de 15 a 27 de dezembro em menos de 10% das contas Free, Pro, Max e Ultra que usam o aplicativo, e que vai apagar os dados, segundo a empresa, a ANI e o Quartz.",
+     "pq": "A empresa admite que o código \"era mais amplo do que o teste exigia\" e poderia ter dado acesso a dados que ela diz não ter coletado. A explicação corrige o que o Contexto publicou ontem, quando disse que não havia texto formal da empresa.",
+     "fontes": [
+      {
+       "t": "Central de ajuda do Claude",
+       "u": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+      },
+      {
+       "t": "The Tribune, com ANI",
+       "u": "https://www.tribuneindia.com/news/business/anthropic-withdraws-claude-fraud-prevention-test-amid-privacy-concerns-says-data-will-be-deleted"
+      },
+      {
+       "t": "Quartz",
+       "u": "https://qz.com/anthropic-claude-device-tracking-test-removed-122926"
+      }
+     ],
+     "completa": {
+      "fina": "\"Não lemos suas conversas, seus documentos nem nada do que você digitou\", diz a Anthropic na central de ajuda do Claude.",
+      "atualizada": "30 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "O texto da Anthropic diz que o teste buscava identificar contas falsas criadas em massa e pessoas que revendem acesso ao Claude, segundo a ANI. Ele não rodou em contas Team, Enterprise, de API, do Claude para governo nem no Claude Code no terminal, segundo a central de ajuda.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "O que foi coletado:",
+          "t": "identificadores do aparelho, como números de série e chaves do chip de segurança, guardados de forma cifrada; dados de hardware, sistema e configurações de segurança; uso de VPN ou proxy; fuso horário, idioma e país; e se o computador era acessado remotamente ou administrado por empresa ou escola, segundo a Anthropic."
+         },
+         {
+          "b": "Os celulares:",
+          "t": "a empresa diz que também desligou código parecido nos aplicativos para iOS e Android e que apaga os dados ligados a ele."
+         },
+         {
+          "b": "O arquivo Umber Finch:",
+          "t": "a Anthropic diz que ele era criado quando o aplicativo pedia permissão aos servidores e que sua presença não prova que houve coleta."
+         },
+         {
+          "b": "As versões:",
+          "t": "a empresa indica as versões 20.3155.2 ou superior para quem usa a versão estável."
+         },
+         {
+          "b": "O motivo da mudança:",
+          "t": "a empresa diz que tirou o teste depois que usuários e desenvolvedores levantaram dúvidas sobre o recurso Umber Finch, segundo a ANI."
+         },
+         {
+          "b": "O prazo:",
+          "t": "a Anthropic não dá data para terminar de apagar os dados e diz que guardará o que a lei exigir."
+         }
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Anthropic:",
+          "t": "diz que o teste \"levou a confusão sobre quais dados estávamos coletando, e por quê\"; o texto não traz pedido de desculpas."
+         },
+         {
+          "b": "Quartz:",
+          "t": "chama o teste de \"oculto\" no título; a palavra não aparece no texto da empresa."
+         },
+         {
+          "b": "Críticos:",
+          "t": "nos últimos dias, desenvolvedores e especialistas em segurança chamaram a ferramenta de malware e spyware, segundo o The Next Web e o Android Authority."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Quantas contas, em números absolutos, passaram pelo teste.",
+         "Se alguma conta foi suspensa com base nos dados.",
+         "Por que o componente foi distribuído criptografado, pergunta feita por usuários no GitHub, segundo o Android Authority.",
+         "Se algum órgão de proteção de dados vai pedir explicações; nenhuma das reportagens consultadas cita reação de reguladores."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "A Anthropic diz que vai apagar os dados do teste. Usuários do aplicativo podem conferir se estão numa versão sem o código, segundo a central de ajuda. O Contexto vai acompanhar se reguladores, inclusive no Brasil, pedem explicações à empresa."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "Central de ajuda do Claude",
+        "u": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+       },
+       {
+        "t": "The Tribune, com ANI",
+        "u": "https://www.tribuneindia.com/news/business/anthropic-withdraws-claude-fraud-prevention-test-amid-privacy-concerns-says-data-will-be-deleted"
+       },
+       {
+        "t": "Quartz",
+        "u": "https://qz.com/anthropic-claude-device-tracking-test-removed-122926"
+       },
+       {
+        "t": "The Next Web",
+        "u": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic"
+       },
+       {
+        "t": "Android Authority",
+        "u": "https://www.androidauthority.com/claude-desktop-hidden-device-scanner-removed-3750308/"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "numero": {
+  "valor": "7.000",
+  "texto": "mortes por ebola na República Democrática do Congo desde maio, segundo estimativa de autoridades citada pelo Democracy Now; os casos confirmados passam de 14 mil.",
+  "fontes": [
+   {
+    "t": "Havana Times, com Democracy Now",
+    "u": "https://havanatimes.org/news/international-news-briefs-for-tuesday-december-29-2026/"
+   }
+  ]
+ },
+ "fechar": {
+  "texto": "Na posse de 5 de janeiro, Lula vai repetir o percurso em carro aberto da Catedral ao Congresso, e a área em frente ao espelho d'água será aberta ao público, segundo a RIC.",
+  "fontes": [
+   {
+    "t": "RIC",
+    "u": "https://ric.com.br/politica/posse-de-lula-tera-esquema-especial-de-seguranca-veja-detalhes/"
+   }
+  ]
+ },
+ "corrigimos": [
+  "Na edição de 29 de dezembro, a nota sobre a verificação oculta no Claude Desktop disse que a Anthropic não tinha publicado explicação formal. A empresa já tinha publicado um texto na central de ajuda do Claude, com o período do teste e a parcela de contas afetadas. A nota de hoje traz essas informações."
+ ],
+ "transp": "O Contexto é escrito por inteligência artificial, com o Claude, da Anthropic. Nenhuma pessoa escreve as notas; toda edição passa por checagem, pela Ouvidoria e pela revisão final do editor-chefe, todos agentes de IA, antes de sair. Uma pessoa acompanha o Contexto como leitora e manda correções. Aviso de conflito de interesse: a única nota de Inovação trata de um teste feito pela Anthropic no aplicativo do Claude, a mesma IA usada para escrever o Contexto, e corrige um erro da edição de ontem sobre o mesmo caso. A nota segue as mesmas regras de checagem e atribuição aplicadas a qualquer empresa; a versão da Anthropic aparece como versão da empresa, e as críticas, na voz de quem as fez. Nenhuma nota cita as concorrentes OpenAI e Google.",
+ "parecer": {
+  "veredito": "Aprovada",
+  "detalhe": "com ressalvas",
+  "resumo": "Edição com seis notas, todas com ao menos duas fontes. Brasil tem duas notas e Inovação, uma: na semana entre o Natal e o Ano-Novo, os outros temas de tecnologia checados saíram antes das últimas 24 horas ou tinham uma só fonte aberta. A nota de Inovação trata da Anthropic, que faz o Claude usado pela redação, e corrige um erro da edição de ontem sobre o mesmo caso; o conflito de interesse está avisado na transparência.",
+  "pontos": [
+   "Brasil 1: Regional Notícia, que credita O Globo, Diário Carioca, Bahia.ba, Porto Alegre 24 Horas e O Tempo. Como o Regional Notícia e o Diário Carioca reproduzem a mesma apuração, contam como uma fonte. A coluna do Metrópoles foi descartada por trazer resumo gerado por IA. Os nomes são tratados como previstos, não como anunciados, e a contagem de 20 ou 21 nomes aparece lado a lado.",
+   "Brasil 2: Correio Braziliense, RIC e Correio da Manhã. O advogado preso não é nomeado, porque o nome não acrescenta informação e o caso está sob sigilo; a decisão judicial vem com a ressalva de que não é condenação. A página do Na Hora Online reproduz o Correio Braziliense e não foi contada como fonte independente; a operação de 23 de dezembro vem também do Blog do Toninho. As versões sobre quem prendeu o advogado divergem e estão registradas.",
+   "Mundo 1: Al Jazeera, AP, pela PBS, e AFP, pelo Times of Israel. A UPI não abriu. As descrições do alvo divergem, e a nota registra.",
+   "Mundo 2: AFP, UA.News, ABC News e EA WorldView. As cidades citadas para a morte na região de Kyiv divergem e aparecem com as respectivas fontes. A página da US News não abriu.",
+   "Mundo 3: PTI, PTC News, TMV, Reuters, pelo Times of Israel, e ABC News. O nome do marinheiro morto não é publicado. Nenhuma fonte diz quem lançou o drone, e a nota não atribui autoria.",
+   "Inovação 1: central de ajuda da Anthropic, ANI e Quartz. O texto da empresa já estava publicado quando saiu a edição de ontem, que disse o contrário; o erro está em \"Corrigimos\". Conflito de interesse: a Ouvidoria conferiu que a versão da empresa aparece atribuída, que a nota diz que não há pedido de desculpas e que as críticas continuam registradas."
+  ],
+  "equilibrio": "Brasil 1: governo e reportagens com versões diferentes sobre os nomes. Brasil 2: governo do DF, GSI, Justiça e OAB; a defesa do advogado não foi encontrada. Mundo 1: EUA, Cuba, ONU, China, Rússia, Reino Unido, Brasil e Colômbia, a favor e contra o ataque. Mundo 2: autoridades ucranianas, negociadores russo e ucraniano e EUA. Mundo 3: governo da Índia, EUA e organismo marítimo; não há versão iraniana nas reportagens. Inovação 1: Anthropic, imprensa e críticos.",
+  "foraDaEdicao": [
+   "Mais detalhes do teste da Anthropic já estavam no ar antes da edição de ontem; entram hoje como correção, não como novidade das últimas 24 horas.",
+   "China envia ao Legislativo o projeto de sua primeira lei geral de IA, com 81 artigos: apresentado em 28 de dezembro, fora das últimas 24 horas.",
+   "Singapura acusa a Megaspeed de transferir ilegalmente servidores com chips da Nvidia: acusação de 28 de dezembro, fora das últimas 24 horas.",
+   "Ex-pesquisadores da OpenAI e da Anthropic dizem em processo que padrões de segurança foram afrouxados: reportagem da Reuters de 28 de dezembro, fora das últimas 24 horas.",
+   "Invasão de ambientes de teste da Mistral: divulgada em 24 e 28 de dezembro.",
+   "DeepSeek e Moonshot ampliam o uso de chips da Huawei: a reportagem original, do Nikkei, não abriu, e a outra fonte só a reproduz.",
+   "Desabamento de estrutura de aço em obra de data center para a Anthropic nos EUA: notícia de 27 de dezembro.",
+   "Ebola passa de 7 mil mortes na República Democrática do Congo: uma só fonte aberta; vai no Número.",
+   "Gaza passa de 75 mil mortos, segundo o Ministério da Saúde local: uma só fonte aberta."
+  ]
+ },
+ "editorChefe": {
+  "decisao": "aprovada",
+  "ajustes": [
+   "Manchete: EUA são criticados no Conselho de Segurança por ataque a Cuba.",
+   "Brasil com duas notas e Inovação com uma, explicado no parecer.",
+   "Correção da edição de 29 de dezembro em \"Corrigimos\".",
+   "Aviso de conflito de interesse na nota sobre a Anthropic."
+  ]
+ },
+ "geradaEm": "2026-12-30T07:42:39Z"
+}
