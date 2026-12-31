@@ -1,6 +1,6 @@
 {
  "titulo": "A tensão entre EUA e Cuba em 2026",
- "atualizado": "30 dez 2026",
+ "atualizado": "31 dez 2026",
  "selo": "Checado",
  "frase": "Desde a operação americana que capturou Nicolás Maduro na Venezuela, em janeiro de 2026, os EUA aumentaram a pressão sobre Cuba, com bloqueio de combustível, sanções e, em dezembro, sinais de preparação militar.",
  "historia": [
@@ -38,6 +38,10 @@
   {
    "d": "29 de dezembro de 2026",
    "t": "O Conselho de Segurança da ONU se reúne em emergência sobre o ataque a Havana e termina sem decisão; o Brasil chama a explicação americana de \"ficção\", segundo a AP e a Al Jazeera."
+  },
+  {
+   "d": "29 e 30 de dezembro de 2026",
+   "t": "Trump avisa o Congresso que o ataque a Havana foi \"limitado\" e diz que Rubio levou \"termos\" a Cuba, segundo a AP e a ABC News."
   }
  ],
  "termos": [
@@ -115,9 +119,8 @@
   }
  ],
  "observar": [
-  "Se Cuba responde militarmente ao ataque.",
-  "Se os EUA fazem novos ataques ou apresentam provas do programa de drones.",
-  "O prazo para a saída dos diplomatas americanos de Cuba.",
+  "Os termos que os EUA levaram a Cuba.",
+  "Se os EUA fazem novos ataques.",
   "A resolução sobre poderes de guerra no Congresso americano, que muda de comando em 3 de janeiro."
  ],
  "fontes": [
@@ -176,6 +179,18 @@
   {
    "t": "Times of Israel, com AFP",
    "u": "https://www.timesofisrael.com/liveblog-december-29-2026/"
+  },
+  {
+   "t": "Business Standard, com AP",
+   "u": "https://business-standard.com/amp/world-news/cuba-strikes-were-limited-measured-says-trump-in-letter-to-congress-126123100051_1.html"
+  },
+  {
+   "t": "ABC News",
+   "u": "https://abcnews.com/Politics/white-house-sends-war-powers-notification-cuba-congress/story?id=139264663"
+  },
+  {
+   "t": "Washington Examiner",
+   "u": "https://www.washingtonexaminer.com/news/white-house/4848234/trump-informs-congress-cuba-strikes/"
   }
  ]
 }

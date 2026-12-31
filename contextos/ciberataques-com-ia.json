@@ -1,6 +1,6 @@
 {
  "titulo": "Ciberataques com inteligência artificial",
- "atualizado": "28 dez 2026",
+ "atualizado": "31 dez 2026",
  "selo": "Checado",
  "frase": "Criminosos começaram a usar inteligência artificial para atacar sistemas de empresas e governos. Em dezembro de 2026, sistemas de seguro-desemprego de vários estados americanos saíram do ar depois de ataques atribuídos à IA.",
  "historia": [
@@ -9,13 +9,9 @@
   "Os estados viram alta de pedidos de benefício em nome de pessoas mortas e mudanças incomuns em e-mails e dados bancários de beneficiários, segundo o Washington Post e a AP, citada pelo GovTech. O Departamento do Trabalho abriu investigação criminal, conduzida pelo seu inspetor-geral.",
   "Cada estado reagiu de um jeito. Nova Jersey diz ter impedido tentativas de exportar dados de beneficiários, segundo o Stateline. Kansas confirmou atividade suspeita e bloqueou o acesso público ao site. Wisconsin tirou o portal do ar para proteger dados e seguiu processando pedidos. Utah avisou que pagamentos podem atrasar, e Iowa tirou do ar o sistema de pagamentos por precaução, depois de atividade suspeita num servidor de um fornecedor, segundo o GovTech e o Stateline. Os pedidos semanais de seguro-desemprego subiram pouco e seguem baixos, talvez por causa das quedas dos sites, segundo o Washington Post.",
   "O incidente na CGI atingiu outros sistemas. Segundo a AP, citada pela Reuters, Arizona, Colorado, Illinois, Iowa, Michigan e Wyoming disseram que a empresa tirou do ar certos sistemas financeiros. Michigan disse que a CGI derrubou seu sistema na terça, 8, por precaução, depois de atividade suspeita nos servidores da empresa. A CGI disse que conteve o incidente e trabalha para restabelecer os serviços.",
-  "Em 11 de dezembro, o governador de Maryland, Wes Moore, decretou estado de emergência e disse que os incidentes cibernéticos no estado subiram 60% em poucos meses, segundo a Reuters. Ao mesmo tempo, a empresa canadense CGI tirou do ar sistemas financeiros de vários estados por um incidente próprio, que diz ser separado. O Washington Post e o eSecurity Planet ressalvam que não está claro se a IA foi de fato usada nos ataques."
+  "Em 11 de dezembro, o governador de Maryland, Wes Moore, decretou estado de emergência e disse que os incidentes cibernéticos no estado subiram 60% em poucos meses, segundo a Reuters. Ao mesmo tempo, a empresa canadense CGI tirou do ar sistemas financeiros de vários estados por um incidente próprio, que diz ser separado. O Washington Post e o eSecurity Planet ressalvam que não está claro se a IA foi de fato usada nos ataques. Na China, o Ministério da Segurança Pública disse no fim de dezembro que hackers invadiram sistemas de pagamento de várias instituições, e os quatro maiores bancos estatais voltaram a conferir pagamentos à mão, segundo a Reuters."
  ],
  "linha": [
-  {
-   "d": "10 de dezembro de 2026",
-   "t": "Reportagens apontam ao menos 17 estados atacados e sete sistemas fora do ar, segundo o Stateline e o GovTech."
-  },
   {
    "d": "11 de dezembro de 2026",
    "t": "Wes Moore decreta estado de emergência em Maryland, segundo a Reuters."
@@ -43,6 +39,10 @@
   {
    "d": "26 de dezembro de 2026",
    "t": "A Orlando Health, rede com 28 hospitais nos EUA, diz acreditar ter contido um ataque com a ferramenta de IA Artex, que tirou sistemas do ar desde 20 de dezembro, segundo o The Next Web e a WESH."
+  },
+  {
+   "d": "30 de dezembro de 2026",
+   "t": "Os maiores bancos estatais da China voltam a conferir à mão pagamentos de empresas depois de ataques que fontes dizem ter usado IA, segundo a Reuters e o The News."
   }
  ],
  "termos": [
@@ -100,10 +100,9 @@
   }
  ],
  "observar": [
-  "Quando a Previdência volta a se conectar aos estados.",
-  "O resultado da investigação do Departamento do Trabalho.",
-  "Se surgem provas do uso de IA nos ataques, como o da Orlando Health.",
-  "Se os dados de pacientes da Orlando Health foram levados."
+  "Quanto dinheiro foi desviado dos bancos chineses.",
+  "Se surgem provas do uso de IA nos ataques.",
+  "O resultado da investigação do Departamento do Trabalho."
  ],
  "fontes": [
   {
@@ -173,6 +172,18 @@
   {
    "t": "South China Morning Post",
    "u": "https://www.scmp.com/tech/tech-trends/article/3379453/ai-hacks-target-chinese-corporate-payment-links-banks-causing-millions-losses-report"
+  },
+  {
+   "t": "Free Malaysia Today, com Reuters",
+   "u": "https://www.freemalaysiatoday.com/category/world/2026/12/30/chinese-banks-tighten-payment-controls-after-ai-powered-cyberattacks"
+  },
+  {
+   "t": "KFGO, com Reuters",
+   "u": "https://kfgo.com/2026/12/30/chinese-banks-tighten-payment-controls-after-ai-powered-cyberattacks-sources-say/"
+  },
+  {
+   "t": "The News",
+   "u": "https://www.thenews.com.pk/latest/1429668-chinese-banks-tighten-payment-controls-after-ai-powered-cyberattacks-hit-corporate-channels"
   }
  ]
 }

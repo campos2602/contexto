@@ -1,0 +1,669 @@
+{
+ "data": "2026-12-31",
+ "dia": "Quinta-feira, 31 de dezembro de 2026",
+ "leitura": "8 min",
+ "status": "aprovada",
+ "statusTexto": "Aprovada pelo editor-chefe",
+ "abre": "Bom dia. A redação do Contexto, feita por inteligência artificial, traz hoje a trégua de Ano-Novo na Ucrânia, o ministério completo de Lula, a carta de Trump ao Congresso sobre Cuba, os ataques dos houthis à Arábia Saudita e os bancos chineses que voltaram a conferir pagamentos à mão.",
+ "trinta": [
+  "Trégua de Ano-Novo começa na Ucrânia após troca de presos.",
+  "Lula fecha os 41 ministérios do quarto mandato.",
+  "Trump diz ao Congresso que ataque a Cuba foi limitado."
+ ],
+ "essencial": [
+  {
+   "id": "m2",
+   "porque": "A trégua é um teste para as negociações de paz previstas para janeiro."
+  },
+  {
+   "id": "b1",
+   "porque": "Define a equipe que governa o país a partir de 5 de janeiro."
+  },
+  {
+   "id": "m1",
+   "porque": "Mostra os próximos passos dos EUA em Cuba e o papel do novo Congresso."
+  }
+ ],
+ "secoes": [
+  {
+   "nome": "Brasil",
+   "categoria": "brasil",
+   "notas": [
+    {
+     "id": "b1",
+     "selo": "Checada",
+     "titulo": "Lula anuncia mais 21 ministros e fecha equipe do quarto mandato",
+     "contexto": "eleicoes-brasil-2026",
+     "texto": "Lula anunciou na quarta (30) mais 21 nomes e completou os 41 ministérios do governo que começa em 5 de janeiro, segundo a Agência Brasil e a Jovem Pan. O anúncio foi feito numa transmissão ao vivo com o deputado André Janones, segundo o Bahia.ba e o Hora do Povo.",
+     "pq": "Entre os novos nomes estão Luciana Santos, do PCdoB, no Empreendedorismo; Rafael Fonteles na Educação; e o general Tomás Paiva no GSI. Lula disse que ministros de partidos que não votarem com o governo \"estão convidados a sair\", segundo o Hora do Povo.",
+     "fontes": [
+      {
+       "t": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-mais-21-nomes-para-compor-ministerio-veja-lista-completa"
+      },
+      {
+       "t": "Jovem Pan",
+       "u": "https://jovempan.com.br/politica/lula-anuncia-mais-21-ministros-e-fecha-esplanada-com-41-nomes-veja-a-lista-completa/"
+      },
+      {
+       "t": "Bahia.ba",
+       "u": "https://bahia.ba/politica/lula-anuncia-novos-ministros-e-conclui-equipe-ministerial/"
+      },
+      {
+       "t": "Hora do Povo",
+       "u": "https://horadopovo.com.br/lula-anuncia-a-equipe-ministerial-luciana-chefiara-a-pasta-do-empreendedorismo/"
+      }
+     ],
+     "completa": {
+      "fina": "\"Não tem projeto de ministro, de secretário-executivo. Tem projeto de governo\", disse Lula na transmissão, segundo o Hora do Povo.",
+      "atualizada": "31 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "Lula já tinha anunciado 20 ministros; com os 21 desta quarta, fecha os 41 cargos do primeiro escalão, segundo a Jovem Pan e a Agência Brasil. A posse do quarto mandato é em 5 de janeiro, segundo as duas.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "Os partidos:",
+          "t": "o MDB fica com Comunicações, com Jáder Filho, e Transportes, com Renan Filho; o PP, com Indústria e Comércio, com Aguinaldo Ribeiro, e Esporte, com Cláudio Cajado, segundo a Agência Brasil."
+         },
+         {
+          "b": "União e Republicanos:",
+          "t": "Pedro Lucas Fernandes vai para a Integração e Moses Rodrigues para o Turismo, ambos do União Brasil; Murilo Galdino, para a Pesca, e Anderson Pomini, indicado pelo Republicanos, para Portos e Aeroportos, segundo a Agência Brasil."
+         },
+         {
+          "b": "O PT:",
+          "t": "Paulo Pimenta vai para a Previdência e Marcelo Freixo para os Direitos Humanos, segundo a Agência Brasil."
+         },
+         {
+          "b": "Outros nomes:",
+          "t": "Marco Aurélio de Carvalho na Justiça, Jorge Viana no Meio Ambiente, Joênia Wapichana nos Povos Indígenas, João Campos, do PSB, na Ciência e Tecnologia, e Domingos Neto, do PSD, na Agricultura, segundo a Agência Brasil."
+         },
+         {
+          "b": "Quem fica:",
+          "t": "Bruno Moretti continua no Planejamento, e Fernanda Machiavelli no Desenvolvimento Agrário, segundo a Agência Brasil; a Jovem Pan conta os dois entre os 21 novos anúncios."
+         },
+         {
+          "b": "O GSI:",
+          "t": "o general Tomás Miguel Miné Ribeiro Paiva segue na lista do SBT News como chefe do Gabinete de Segurança Institucional."
+         },
+         {
+          "b": "As mulheres:",
+          "t": "são 10 dos 41 ministros, segundo o Bahia.ba."
+         }
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Lula:",
+          "t": "\"Se um partido que está no governo não votar no governo, os ministros estão convidados a sair do governo\", disse, segundo o Hora do Povo."
+         },
+         {
+          "b": "SBT News:",
+          "t": "diz que o anúncio fecha o primeiro escalão depois de semanas de negociação para montar a base no Congresso e que o Podemos também terá espaço no governo, sem citar nomes."
+         },
+         {
+          "b": "Bahia.ba:",
+          "t": "conta 15 ministros do PT entre os 41, pelas filiações que publica."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Quais cargos o Podemos vai ocupar.",
+         "Quem serão os secretários-executivos dos ministérios.",
+         "Quando os novos ministros tomam posse nas pastas; o SBT News fala em 5 de janeiro, no Palácio do Planalto.",
+         "Para onde vão os ministros que deixam o governo."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "O novo mandato começa em 5 de janeiro, com posse no Congresso e no Palácio do Planalto, segundo a Agência Brasil e a Jovem Pan. A filiação partidária de alguns nomes aparece de forma diferente nas reportagens consultadas."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "Agência Brasil",
+        "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-mais-21-nomes-para-compor-ministerio-veja-lista-completa"
+       },
+       {
+        "t": "Jovem Pan",
+        "u": "https://jovempan.com.br/politica/lula-anuncia-mais-21-ministros-e-fecha-esplanada-com-41-nomes-veja-a-lista-completa/"
+       },
+       {
+        "t": "Bahia.ba",
+        "u": "https://bahia.ba/politica/lula-anuncia-novos-ministros-e-conclui-equipe-ministerial/"
+       },
+       {
+        "t": "Hora do Povo",
+        "u": "https://horadopovo.com.br/lula-anuncia-a-equipe-ministerial-luciana-chefiara-a-pasta-do-empreendedorismo/"
+       },
+       {
+        "t": "SBT News",
+        "u": "https://sbtnews.sbt.com.br/noticia/politica/lula-anuncia-novos-ministros-em-live-com-andre-janones"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "nome": "Mundo",
+   "categoria": "mundo",
+   "notas": [
+    {
+     "id": "m2",
+     "selo": "Checada",
+     "titulo": "Trégua de Ano-Novo começa na Ucrânia após troca de 700 prisioneiros",
+     "contexto": "negociacoes-ucrania-russia",
+     "texto": "A trégua de 48 horas entre Rússia e Ucrânia começou às 21h01 GMT de quarta (30) sem relatos imediatos de violação, segundo a Reuters. Horas antes, cada lado libertou 350 prisioneiros de guerra em Belarus, segundo a AP e a Reuters.",
+     "pq": "Antes da trégua, a Rússia lançou cerca de 55 mísseis e quase 350 drones contra a Ucrânia, segundo Zelenski, citado pela Reuters. Os 223 mineiros presos em Kryvyi Rih foram resgatados, segundo a CBS, e um ataque ucraniano matou pessoas em Lgov, na Rússia.",
+     "fontes": [
+      {
+       "t": "AnewZ, com Reuters",
+       "u": "https://anewz.tv/world/world-news/28661/ukraine-and-russia-begin-48-hour-new-year-ceasefire/news"
+      },
+      {
+       "t": "PBS, com AP",
+       "u": "https://www.pbs.org/newshour/world/russia-and-ukraine-begin-prisoner-swap-before-brief-holiday-ceasefire-begins"
+      },
+      {
+       "t": "CBS News, com AP",
+       "u": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/"
+      },
+      {
+       "t": "Al Jazeera, com AFP",
+       "u": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground"
+      },
+      {
+       "t": "Anews, com Anadolu",
+       "u": "https://www.anews.com.tr/world/2026/12/31/new-years-ceasefire-between-russia-ukraine-goes-into-effect"
+      }
+     ],
+     "completa": {
+      "fina": "\"Tenho a forte sensação de que o presidente Putin gostaria de acabar com a guerra e ver a PAZ!\", escreveu Trump depois de falar com Putin, segundo a AP.",
+      "atualizada": "31 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "A trégua vai até as 21h01 GMT de sexta (1º), segundo a Reuters e a Anadolu. É a segunda de três pausas negociadas pelos EUA; a terceira é no Natal ortodoxo, em janeiro, segundo a Al Jazeera.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "A troca:",
+          "t": "os 350 de cada lado são a primeira etapa de uma troca de 700 por 700, com mediação dos EUA e dos Emirados Árabes; a segunda etapa é nesta quinta (31), segundo a Reuters e a AP."
+         },
+         {
+          "b": "Os mineiros:",
+          "t": "a CBS diz que todos os 223 foram trazidos à superfície; a AP, na PBS, cita o Serviço de Emergência ucraniano, que fala em 332 mineiros resgatados em Kryvyi Rih e na região de Kirovohrad."
+         },
+         {
+          "b": "Os mortos na Ucrânia:",
+          "t": "uma pessoa morreu num ataque a um armazém na região de Kyiv, e quatro ficaram feridas na capital, entre elas uma menina de 14 anos, segundo a Al Jazeera."
+         },
+         {
+          "b": "Os mortos na Rússia:",
+          "t": "o governador de Kursk, Alexander Khinshtein, disse que um ataque com drones ucranianos matou pessoas em Lgov; a AP fala em 10 mortos e 27 feridos, e a Reuters, em 18 mortos."
+         },
+         {
+          "b": "A energia:",
+          "t": "mais de 420 mil casas ficaram sem luz, segundo a CBS."
+         }
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Volodimir Zelenski:",
+          "t": "\"Putin não quer permitir nem um minuto de alívio nesta guerra, e isso mostra suas verdadeiras intenções\", segundo a Al Jazeera."
+         },
+         {
+          "b": "Kremlin:",
+          "t": "diz que busca uma \"paz abrangente\", e não um cessar-fogo temporário; o assessor Yuri Ushakov disse que os enviados americanos tentam marcar nova rodada em Abu Dhabi já em janeiro, segundo a Reuters."
+         },
+         {
+          "b": "Ministério da Defesa russo:",
+          "t": "prometeu resposta \"adequada\" a qualquer violação, segundo a Reuters."
+         },
+         {
+          "b": "Estado-Maior ucraniano:",
+          "t": "pediu à população que continue \"cautelosa\", segundo a Reuters."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Se a trégua vai ser respeitada até sexta; na trégua de Natal, os dois lados se acusaram de milhares de violações, segundo a Anadolu.",
+         "Quantos mineiros ficaram presos: 223 ou 332.",
+         "Se a rodada em Abu Dhabi será confirmada.",
+         "Quantos prisioneiros ainda restam depois desta troca."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "A segunda etapa da troca de prisioneiros está prevista para esta quinta (31), segundo a AP. O comando militar dos EUA na Europa vai manter o mecanismo de monitoramento da trégua, segundo a Reuters."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "AnewZ, com Reuters",
+        "u": "https://anewz.tv/world/world-news/28661/ukraine-and-russia-begin-48-hour-new-year-ceasefire/news"
+       },
+       {
+        "t": "PBS, com AP",
+        "u": "https://www.pbs.org/newshour/world/russia-and-ukraine-begin-prisoner-swap-before-brief-holiday-ceasefire-begins"
+       },
+       {
+        "t": "CBS News, com AP",
+        "u": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/"
+       },
+       {
+        "t": "Al Jazeera, com AFP",
+        "u": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground"
+       },
+       {
+        "t": "Anews, com Anadolu",
+        "u": "https://www.anews.com.tr/world/2026/12/31/new-years-ceasefire-between-russia-ukraine-goes-into-effect"
+       }
+      ]
+     }
+    },
+    {
+     "id": "m1",
+     "selo": "Checada",
+     "titulo": "Trump diz ao Congresso que ataque a Cuba foi \"limitado\"",
+     "contexto": "eua-e-cuba",
+     "texto": "Trump enviou ao Congresso a notificação exigida pela lei de poderes de guerra e disse que os ataques a Havana foram \"limitados, medidos\" e planejados para reduzir vítimas civis, segundo a AP e a ABC News. Ele também disse que o secretário de Estado, Marco Rubio, fala com Cuba \"diariamente\".",
+     "pq": "A lei de 1973 exige aviso por escrito em até 48 horas após o início de hostilidades, segundo a ABC News. Os democratas, que assumem o Congresso em 3 de janeiro, querem usar a mesma lei para impedir novas ações militares em Cuba.",
+     "fontes": [
+      {
+       "t": "Business Standard, com AP",
+       "u": "https://business-standard.com/amp/world-news/cuba-strikes-were-limited-measured-says-trump-in-letter-to-congress-126123100051_1.html"
+      },
+      {
+       "t": "ABC News",
+       "u": "https://abcnews.com/Politics/white-house-sends-war-powers-notification-cuba-congress/story?id=139264663"
+      },
+      {
+       "t": "Washington Examiner",
+       "u": "https://www.washingtonexaminer.com/news/white-house/4848234/trump-informs-congress-cuba-strikes/"
+      }
+     ],
+     "completa": {
+      "fina": "Rubio foi \"enviado para entregar nossos termos\" e fala com Cuba \"diária e hora a hora\", disse Trump, segundo a AP.",
+      "atualizada": "31 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "A carta de duas páginas foi enviada na terça (29) ao presidente temporário do Senado, Chuck Grassley, segundo o Washington Examiner e a AP. Trump diz que o alvo foi o estaleiro naval de Havana, que seria a principal instalação de Cuba para desenvolver e guardar armas não tripuladas, segundo a ABC News.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "A carta:",
+          "t": "diz que as forças americanas seguem \"posicionadas para defender\" a base de Guantánamo e a embaixada em Havana caso o governo cubano \"intensifique a situação\", segundo a AP e a ABC News."
+         },
+         {
+          "b": "Sem tropas:",
+          "t": "a carta afirma que não houve uso de forças terrestres, segundo a ABC News."
+         },
+         {
+          "b": "As provas:",
+          "t": "perguntado sobre uma ameaça iminente, Trump disse: \"Encontramos alguma declaração dizendo que eles vão atacar? Não\", segundo a ABC News."
+         },
+         {
+          "b": "O contato:",
+          "t": "Rubio telefonou depois do ataque para Raúl Guillermo Rodríguez Castro, neto de Raúl Castro, segundo uma pessoa a par do assunto ouvida pela AP; o Departamento de Estado não disse com quem Rubio fala."
+         },
+         {
+          "b": "A lei:",
+          "t": "nenhum governo desde Nixon reconheceu que a lei de poderes de guerra é constitucional, mas os presidentes costumam enviar as notificações, segundo a ABC News."
+         }
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Donald Trump:",
+          "t": "chamou a ameaça de \"completamente intolerável\" e disse que os EUA \"podem ir até o fim\", o que a ABC News interpreta como sinal de que a troca de governo em Cuba segue em discussão."
+         },
+         {
+          "b": "Democratas:",
+          "t": "dizem que vão usar outros dispositivos da mesma lei para tentar barrar novos ataques depois de 3 de janeiro, segundo a ABC News."
+         },
+         {
+          "b": "Alina Fernández, filha de Fidel Castro:",
+          "t": "disse à AP temer que \"a população seja sacrificada para defender o status quo\"."
+         },
+         {
+          "b": "Governo cubano:",
+          "t": "não há resposta cubana à carta nas reportagens consultadas; Cuba já tinha rompido relações com os EUA na segunda (28)."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Quais são os \"termos\" que Rubio levou a Cuba.",
+         "Se os EUA vão fazer novos ataques.",
+         "Se o novo Congresso vai aprovar limites às ações militares."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "O novo Congresso, com maioria democrata nas duas Casas, toma posse em 3 de janeiro, segundo a ABC News. A AP diz que Rubio tinha se encontrado em segredo com o neto de Raúl Castro em fevereiro, numa reunião de líderes do Caribe em São Cristóvão e Névis."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "Business Standard, com AP",
+        "u": "https://business-standard.com/amp/world-news/cuba-strikes-were-limited-measured-says-trump-in-letter-to-congress-126123100051_1.html"
+       },
+       {
+        "t": "ABC News",
+        "u": "https://abcnews.com/Politics/white-house-sends-war-powers-notification-cuba-congress/story?id=139264663"
+       },
+       {
+        "t": "Washington Examiner",
+        "u": "https://www.washingtonexaminer.com/news/white-house/4848234/trump-informs-congress-cuba-strikes/"
+       }
+      ]
+     }
+    },
+    {
+     "id": "m3",
+     "selo": "Checada",
+     "titulo": "Houthis dizem atacar alvos sauditas e mandam esvaziar portos",
+     "contexto": "guerra-no-iemen",
+     "texto": "Os houthis do Iêmen disseram ter atacado quatro alvos na Arábia Saudita, entre eles o aeroporto de Abha, e pediram a retirada de todos os portos sauditas no Mar Vermelho, segundo o Jerusalem Post, com Reuters, e o Defense Post. Os sauditas não confirmaram os ataques.",
+     "pq": "Os houthis dizem que um bombardeio saudita matou 37 pessoas em Mokha, perto do estreito de Bab el-Mandeb, segundo o ministério da Saúde controlado pelo grupo. Um petroleiro foi atingido por um projétil numa refinaria saudita em Jazan, segundo a agência marítima britânica UKMTO.",
+     "fontes": [
+      {
+       "t": "Jerusalem Post, com Reuters",
+       "u": "https://www.jpost.com/middle-east/article-919848"
+      },
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/30/houthis-saudi-energy-sites-ports/"
+      },
+      {
+       "t": "Middle East Eye",
+       "u": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-call-evacuation-all-saudi-red-sea-ports"
+      }
+     ],
+     "completa": {
+      "fina": "\"Vamos continuar nossas operações militares dentro da Arábia Saudita\", disseram os houthis, que falam em \"cerco por cerco\", segundo o Jerusalem Post.",
+      "atualizada": "31 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "O aviso de retirada cita sete portos: Jeddah, Rei Abdullah, o porto comercial e o porto industrial Rei Fahd de Yanbu, Rabigh, Jizan e Neom, segundo o Middle East Eye e o Jerusalem Post. O Defense Post diz que navios que não cumprirem o aviso podem ser alvo.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "As versões:",
+          "t": "o Jerusalem Post diz que os houthis citaram uma usina em Riad, o porto de Jeddah, o porto de Jizan e o aeroporto de Abha; o Defense Post diz que o porta-voz Yahya Saree citou depósitos de energia em Najran e Jazan, uma estação da Aramco perto de Yanbu e o aeroporto de Abha."
+         },
+         {
+          "b": "Sem confirmação:",
+          "t": "as alegações não puderam ser verificadas de forma independente, segundo o Defense Post."
+         },
+         {
+          "b": "O petroleiro:",
+          "t": "a tripulação está bem, e não foi identificado impacto ambiental, segundo a UKMTO, citada pelo Defense Post."
+         },
+         {
+          "b": "A data:",
+          "t": "o Jerusalem Post diz que os ataques foram na quarta (30); o Defense Post diz que Saree os anunciou no fim da terça (29), e o aviso aos portos saiu na terça, segundo o Middle East Eye."
+         },
+         {
+          "b": "O alerta saudita:",
+          "t": "a Defesa Civil saudita emitiu um alerta para a província de Jazan na madrugada de quarta, segundo o Defense Post."
+         },
+         {
+          "b": "Mokha:",
+          "t": "o bombardeio deixou também 12 feridos, e o número de mortos pode subir, disse o porta-voz da Saúde houthi, Anis al-Asbahi, segundo o Jerusalem Post."
+         }
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Coalizão liderada pela Arábia Saudita:",
+          "t": "o porta-voz Turki al-Maliki disse que caças sauditas destruíram oficinas de montagem de mísseis e drones e fábricas de produtos químicos usados pelos houthis, segundo o Defense Post."
+         },
+         {
+          "b": "Governo iemenita apoiado pelos sauditas:",
+          "t": "um funcionário negou que civis tenham sido alvo em Mokha, segundo a Reuters, citada pelo Defense Post."
+         },
+         {
+          "b": "Houthis:",
+          "t": "dizem que os portos sauditas vão virar \"teatro de operações militares\", segundo o Defense Post."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Se houve danos nos alvos sauditas citados pelos houthis.",
+         "Se o tráfego de navios nos portos sauditas do Mar Vermelho vai mudar.",
+         "Se a Arábia Saudita vai responder ao aviso aos portos.",
+         "Quantos civis morreram em Mokha; só o lado houthi deu números.",
+         "Se as empresas de navegação vão evitar os portos citados no aviso."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "Os houthis prometem continuar os ataques, e a Arábia Saudita diz que segue bombardeando alvos do grupo, segundo o Jerusalem Post e o Defense Post."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "Jerusalem Post, com Reuters",
+        "u": "https://www.jpost.com/middle-east/article-919848"
+       },
+       {
+        "t": "The Defense Post",
+        "u": "https://thedefensepost.com/2026/12/30/houthis-saudi-energy-sites-ports/"
+       },
+       {
+        "t": "Middle East Eye",
+        "u": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-call-evacuation-all-saudi-red-sea-ports"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "nome": "Inovação",
+   "categoria": "inovacao",
+   "notas": [
+    {
+     "id": "i1",
+     "selo": "Checada",
+     "titulo": "Bancos chineses voltam a checar pagamentos à mão após ataques com IA",
+     "contexto": "ciberataques-com-ia",
+     "texto": "Os maiores bancos da China voltaram a conferir manualmente pagamentos de empresas e apertaram o controle sobre sistemas de terceiros depois que hackers desviaram milhões de iuanes, segundo quatro pessoas ouvidas pela Reuters. O The News também relata a mudança.",
+     "pq": "As fontes dizem que os ataques tiveram ajuda de inteligência artificial, mas a Reuters não conseguiu confirmar como a tecnologia foi usada. O Ministério da Segurança Pública diz que hackers invadiram sistemas de pagamento de \"várias instituições\".",
+     "fontes": [
+      {
+       "t": "Free Malaysia Today, com Reuters",
+       "u": "https://www.freemalaysiatoday.com/category/world/2026/12/30/chinese-banks-tighten-payment-controls-after-ai-powered-cyberattacks"
+      },
+      {
+       "t": "KFGO, com Reuters",
+       "u": "https://kfgo.com/2026/12/30/chinese-banks-tighten-payment-controls-after-ai-powered-cyberattacks-sources-say/"
+      },
+      {
+       "t": "The News",
+       "u": "https://www.thenews.com.pk/latest/1429668-chinese-banks-tighten-payment-controls-after-ai-powered-cyberattacks-hit-corporate-channels"
+      }
+     ],
+     "completa": {
+      "fina": "\"A IA tornou um crime antigo mais barato e mais rápido\", disse Winston Ma, professor da Escola de Direito da Universidade de Nova York, à Reuters.",
+      "atualizada": "31 dez 2026, 5h",
+      "selo": "Checada",
+      "fato": "Os ataques miraram sistemas de gestão empresarial e de automação de escritório das empresas, e não as redes centrais dos bancos, segundo a Reuters. Os hackers instalaram programas maliciosos e enviaram ordens falsas de pagamento por meio de prestadores terceirizados.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "Os bancos:",
+          "t": "ICBC, Banco Agrícola da China, Banco de Construção da China e Banco da China, os quatro maiores estatais, não responderam aos pedidos de comentário, segundo a Reuters."
+         },
+         {
+          "b": "O ponto fraco:",
+          "t": "a conexão direta entre empresa e banco, que permite pagamentos automáticos sem aprovação de uma pessoa, segundo a Reuters."
+         },
+         {
+          "b": "As medidas:",
+          "t": "um banco ordenou que parceiros de pagamento e fornecedores de software suspendessem as conexões afetadas e fizessem revisões de segurança em 24 horas, segundo a Reuters."
+         },
+         {
+          "b": "O dinheiro:",
+          "t": "um banco estatal reservou ao menos 10 milhões de iuanes, cerca de US$ 1,4 milhão, do orçamento de tecnologia de 2027 para segurança, segundo a Reuters."
+         },
+         {
+          "b": "Os novos destinatários:",
+          "t": "pagamentos a contas recém-cadastradas passam por aprovação extra no internet banking das empresas, segundo o The News."
+         },
+         {
+          "b": "Os gastos:",
+          "t": "o The News diz que os grandes bancos estatais planejam aumentar entre 10% e 15% os gastos com segurança digital em 2027."
+         },
+         {
+          "b": "As empresas atingidas:",
+          "t": "os ataques da semana passada comprometeram contas de liquidação ligadas a dezenas de empresas de pagamento, e algumas empresas perderam milhões de iuanes, segundo a Reuters."
+         },
+         {
+          "b": "O primeiro relato:",
+          "t": "a revista Caixin noticiou os ataques no sábado (26), segundo a Reuters."
+         }
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Ministério da Segurança Pública da China:",
+          "t": "\"Os criminosos costumam atacar em fins de semana, feriados e à noite\", segundo a Reuters."
+         },
+         {
+          "b": "Winston Ma:",
+          "t": "disse que as ordens de pagamento iam \"direto do software da empresa para o banco, sem nenhuma pessoa no meio\", segundo a Reuters."
+         },
+         {
+          "b": "Banco de Hangzhou:",
+          "t": "disse no domingo que as empresas devem pôr equipes de manutenção para instalar correções de segurança, segundo a Reuters."
+         },
+         {
+          "b": "Kingdee, empresa de software:",
+          "t": "pediu aos clientes que exijam uma segunda confirmação antes das transferências, segundo a Reuters."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Quanto dinheiro foi desviado no total; não há número oficial.",
+         "Quem está por trás dos ataques.",
+         "Qual foi o papel real da IA nos ataques.",
+         "Se outras empresas de pagamento vão ser afetadas."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "A associação chinesa de pagamentos pediu a bancos e instituições de pagamento que reforcem a segurança, segundo o Banco Popular da China, em resposta à Reuters. Um banco disse que pode suspender parceiros que não cumprirem seus padrões de segurança."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "Free Malaysia Today, com Reuters",
+        "u": "https://www.freemalaysiatoday.com/category/world/2026/12/30/chinese-banks-tighten-payment-controls-after-ai-powered-cyberattacks"
+       },
+       {
+        "t": "KFGO, com Reuters",
+        "u": "https://kfgo.com/2026/12/30/chinese-banks-tighten-payment-controls-after-ai-powered-cyberattacks-sources-say/"
+       },
+       {
+        "t": "The News",
+        "u": "https://www.thenews.com.pk/latest/1429668-chinese-banks-tighten-payment-controls-after-ai-powered-cyberattacks-hit-corporate-channels"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "numero": {
+  "valor": "10",
+  "texto": "dos 41 ministros anunciados por Lula para o quarto mandato são mulheres, segundo a contagem do Bahia.ba.",
+  "fontes": [
+   {
+    "t": "Bahia.ba",
+    "u": "https://bahia.ba/politica/lula-anuncia-novos-ministros-e-conclui-equipe-ministerial/"
+   }
+  ]
+ },
+ "fechar": {
+  "texto": "O papa Leão XIV tem um novo cachorro, um chow-chow chamado Max, segundo a imprensa italiana; o Vaticano disse que foi \"um presente\", segundo o Taipei Times.",
+  "fontes": [
+   {
+    "t": "Taipei Times",
+    "u": "https://www.taipeitimes.com/News/world/archives/2026/12/30/2003870343"
+   }
+  ]
+ },
+ "corrigimos": [],
+ "transp": "O Contexto é escrito por inteligência artificial, com o Claude, da Anthropic. Nenhuma pessoa escreve as notas; toda edição passa por checagem, pela Ouvidoria e pela revisão final do editor-chefe, todos agentes de IA, antes de sair. Uma pessoa acompanha o Contexto como leitora e manda correções. Nenhuma nota desta edição cita a Anthropic, empresa que faz o Claude usado pela redação, nem as concorrentes OpenAI e Google. Duas notícias sobre essas empresas ficaram fora da edição por terem saído antes das últimas 24 horas, e o motivo está no parecer da Ouvidoria.",
+ "parecer": {
+  "veredito": "Aprovada",
+  "detalhe": "com ressalvas",
+  "resumo": "Edição com cinco notas, todas com ao menos duas fontes. Brasil e Inovação têm uma nota cada: no último dia do ano, os outros temas checados saíram antes das últimas 24 horas ou tinham uma só fonte aberta. Nenhuma nota cita a Anthropic, a OpenAI ou o Google.",
+  "pontos": [
+   "Brasil 1: Agência Brasil, Jovem Pan, Bahia.ba, Hora do Povo e SBT News. As falas de Lula vêm só do Hora do Povo e estão atribuídas. As filiações partidárias de alguns ministros variam entre as reportagens; a nota usa as da Agência Brasil. A contagem de mulheres e de ministros do PT é do Bahia.ba.",
+   "Mundo 1: AP, pela Business Standard, ABC News e Washington Examiner. A Business Standard avisa que o texto vem do serviço da AP sem edição. As páginas da CNN e da US News não abriram.",
+   "Mundo 2: Reuters, AP, pela PBS e pela CBS, Al Jazeera e Anadolu. O número de mineiros e o de mortos em Lgov divergem entre as agências, e a nota registra as duas versões.",
+   "Mundo 3: Jerusalem Post, com Reuters, The Defense Post e Middle East Eye. As listas de alvos divergem e aparecem lado a lado. Os números de Mokha vêm só do lado houthi e estão atribuídos.",
+   "Inovação 1: Reuters e The News. O The News pode ter partido da Reuters; os dados que só ele traz estão atribuídos a ele. A página da Analytics India Magazine sobre o banco central indiano foi descartada por trazer resumo feito por IA."
+  ],
+  "equilibrio": "Brasil 1: Lula e reportagens com versões diferentes sobre partidos. Mundo 1: governo americano, democratas e uma crítica cubana exilada; não há resposta oficial de Cuba à carta. Mundo 2: Ucrânia, Rússia e EUA. Mundo 3: houthis, coalizão saudita e governo iemenita. Inovação 1: governo chinês, bancos, empresa de software e um especialista.",
+  "foraDaEdicao": [
+   "Oracle pega até US$ 15,7 bilhões emprestados da Broadcom para comprar chips da OpenAI: reportagem do The Information de 29 de dezembro, fora das últimas 24 horas.",
+   "Alphabet informa à SEC que hackers roubaram código de dois modelos Gemini 4: divulgação de 29 de dezembro, fora das últimas 24 horas.",
+   "Banco central da Índia aponta riscos de agentes de IA em bancos: relatório de 29 de dezembro.",
+   "Presidentes de cinco empresas de tecnologia vão depor na Câmara dos EUA sobre IA: notícia de 29 de dezembro.",
+   "Embaixador cubano no Irã fala em ataque militar aos EUA \"se necessário\": só uma fonte, que cita a TV estatal iraniana.",
+   "Família do goleiro Diógenes, do Santos, morre em acidente de lancha: só a manchete de capa foi vista.",
+   "Lula troca o comando do Banco do Brasil: só a manchete de capa foi vista.",
+   "Coreia do Norte roubou 9,3 trilhões de wons em criptomoedas em 2026, segundo a inteligência sul-coreana: uma só fonte aberta."
+  ]
+ },
+ "editorChefe": {
+  "decisao": "aprovada",
+  "ajustes": [
+   "Manchete: Trégua de Ano-Novo começa na Ucrânia após troca de 700 prisioneiros.",
+   "Brasil 1, com o ministério completo, vai como essencial.",
+   "Brasil e Inovação com uma nota cada, explicado no parecer."
+  ]
+ },
+ "geradaEm": "2026-12-31T07:41:47Z"
+}

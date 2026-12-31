@@ -1,13 +1,9 @@
 {
  "titulo": "Eleições de 2026 no Brasil: quem foi eleito e o que vem agora",
- "atualizado": "30 dez 2026",
+ "atualizado": "31 dez 2026",
  "selo": "Checado",
  "frase": "Em 2026, os brasileiros escolheram presidente, governadores, senadores e deputados em dois turnos, em 4 e 25 de outubro. Os eleitos tomam posse em datas novas em 2027, por causa de uma emenda constitucional de 2021.",
  "linha": [
-  {
-   "d": "10 de dezembro de 2026",
-   "t": "O TSE diploma Lula e Alckmin para o novo mandato, em cerimônia presidida por Kassio Nunes Marques, segundo a Agência Brasil e a CNN Brasil."
-  },
   {
    "d": "12 de dezembro de 2026",
    "t": "O governo anuncia mais 31 atrações para o \"Festival do Brasil\" na posse, entre elas Zeca Pagodinho e Tom Morello, segundo a Agência Brasil e a Reuters."
@@ -27,6 +23,10 @@
   {
    "d": "29 de dezembro de 2026",
    "t": "Lula recebe ministros que deixam o governo e prepara o anúncio dos que faltam; órgãos de segurança assinam o plano para a posse, com três linhas de revista e cerca de 16 mil câmeras, segundo O Globo, o Bahia.ba e o Correio Braziliense."
+  },
+  {
+   "d": "30 de dezembro de 2026",
+   "t": "Lula anuncia mais 21 ministros e completa as 41 pastas do quarto mandato, com 10 mulheres, segundo a Agência Brasil e o Bahia.ba."
   },
   {
    "d": "5 e 6 de janeiro de 2027",
@@ -128,10 +128,9 @@
   }
  ],
  "observar": [
-  "O anúncio dos ministros que faltam, previsto para 30 de dezembro.",
-  "Quem fica com o Ministério do Empreendedorismo.",
+  "A posse de Lula e dos ministros, em 5 de janeiro.",
   "A investigação sobre o advogado preso por incitar ataque à posse.",
-  "A segurança da posse, em 5 de janeiro."
+  "Quem assume os cargos de segundo escalão nos ministérios."
  ],
  "fontes": [
   {
@@ -381,6 +380,22 @@
   {
    "t": "Correio da Manhã",
    "u": "https://www.correiodamanha.com.br/nacional/2026/12/346724-justica-ve-risco-concreto-a-seguranca-de-lula-e-indicios-de-tentativa-de-golpe.html"
+  },
+  {
+   "t": "Agência Brasil",
+   "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-mais-21-nomes-para-compor-ministerio-veja-lista-completa"
+  },
+  {
+   "t": "Jovem Pan",
+   "u": "https://jovempan.com.br/politica/lula-anuncia-mais-21-ministros-e-fecha-esplanada-com-41-nomes-veja-a-lista-completa/"
+  },
+  {
+   "t": "Bahia.ba",
+   "u": "https://bahia.ba/politica/lula-anuncia-novos-ministros-e-conclui-equipe-ministerial/"
+  },
+  {
+   "t": "SBT News",
+   "u": "https://sbtnews.sbt.com.br/noticia/politica/lula-anuncia-novos-ministros-em-live-com-andre-janones"
   }
  ],
  "historia": [

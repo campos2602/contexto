@@ -1,13 +1,9 @@
 {
  "titulo": "Guerra na Ucrânia: onde estão as negociações",
- "atualizado": "30 dez 2026",
+ "atualizado": "31 dez 2026",
  "selo": "Checado",
  "frase": "A Rússia invadiu a Ucrânia em fevereiro de 2022. Desde então, houve rodadas de conversa sem acordo de paz; uma nova rodada, com os EUA, está prevista para novembro de 2026.",
  "linha": [
-  {
-   "d": "3 de dezembro de 2026",
-   "t": "Rubio diz a aliados da Otan que a Rússia não leva a sério um acordo de paz, segundo fontes ouvidas pela Reuters e pelo Wall Street Journal."
-  },
   {
    "d": "11 de dezembro de 2026",
    "t": "Ataques russos a dois ônibus em Zaporíjia matam 27 pessoas; Trump pede a Zelenski um acordo com Putin até o início de janeiro, segundo a Reuters e a ČTK."
@@ -35,6 +31,10 @@
   {
    "d": "30 de dezembro de 2026",
    "t": "Ataques russos à rede elétrica deixam 223 mineiros presos em Kryvyi Rih horas antes da trégua de Ano-Novo e da troca dos últimos 1.400 prisioneiros, segundo a AFP e a ABC News."
+  },
+  {
+   "d": "30 de dezembro de 2026",
+   "t": "Rússia e Ucrânia trocam 350 prisioneiros cada e começam a trégua de Ano-Novo às 21h01 GMT, sem relatos imediatos de violação, segundo a AP e a Reuters."
   }
  ],
  "termos": [
@@ -108,10 +108,10 @@
   }
  ],
  "observar": [
-  "A trégua de Ano-Novo, a partir das 21h01 GMT de 30 de dezembro, e a do Natal ortodoxo, de 5 a 7 de janeiro.",
-  "O resgate dos mineiros de Kryvyi Rih.",
-  "A troca dos 1.400 prisioneiros em Belarus, em 30 e 31 de dezembro.",
-  "A data da próxima rodada entre EUA, Ucrânia e Rússia."
+  "Se a trégua de Ano-Novo é respeitada até 1º de janeiro.",
+  "A segunda etapa da troca de prisioneiros, em 31 de dezembro.",
+  "A trégua do Natal ortodoxo, em janeiro.",
+  "Uma nova rodada de conversas em Abu Dhabi."
  ],
  "fontes": [
   {
@@ -321,6 +321,22 @@
   {
    "t": "ABC News",
    "u": "https://abcnews.com/Politics/trump-touts-us-brokered-russia-ukraine-prisoner-swap/story?id=139236391"
+  },
+  {
+   "t": "AnewZ, com Reuters",
+   "u": "https://anewz.tv/world/world-news/28661/ukraine-and-russia-begin-48-hour-new-year-ceasefire/news"
+  },
+  {
+   "t": "PBS, com AP",
+   "u": "https://www.pbs.org/newshour/world/russia-and-ukraine-begin-prisoner-swap-before-brief-holiday-ceasefire-begins"
+  },
+  {
+   "t": "CBS News, com AP",
+   "u": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/"
+  },
+  {
+   "t": "Al Jazeera, com AFP",
+   "u": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground"
   }
  ],
  "historia": [
