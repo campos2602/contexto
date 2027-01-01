@@ -1,13 +1,9 @@
 {
  "titulo": "Ajuste fiscal de 2027: o pacote para equilibrar as contas",
- "atualizado": "25 dez 2026",
+ "atualizado": "1º jan 2027",
  "selo": "Checado",
  "frase": "Depois da reeleição, com o dólar em alta e a dívida pública em crescimento, o governo Lula enviou ao Congresso em 11 de novembro de 2026 um projeto com cortes de gastos e de benefícios fiscais de R$ 50 bilhões a R$ 60 bilhões para cumprir a meta de 2027.",
  "linha": [
-  {
-   "d": "7 de dezembro de 2026",
-   "t": "O governo apresenta a segunda etapa do ajuste: limite de 1,8% para o aumento real dos gastos quando a dívida subir, corte de 30% nas emendas e novos impostos, com efeito de R$ 100,4 bilhões em 2027, segundo o Estado de Minas e a Agência Brasil."
-  },
   {
    "d": "8 de dezembro de 2026",
    "t": "Hugo Motta escolhe Cláudio Cajado para relatar o projeto de impostos e diz que o Congresso pode ampliar o pacote; governo e Congresso discutem cortar 20% das emendas, em vez de 30%, segundo O Tempo e O Globo."
@@ -35,6 +31,10 @@
   {
    "d": "23 e 24 de dezembro de 2026",
    "t": "Decreto fixa o salário mínimo de 2027 em R$ 1.743, alta de 7,53%, com ganho real limitado pelo arcabouço fiscal, segundo o Congresso em Foco e o BPMoney."
+  },
+  {
+   "d": "1º de janeiro de 2027",
+   "t": "O salário mínimo de R$ 1.743 passa a valer, com valor diário de R$ 58,10 e de R$ 8,30 por hora, segundo o decreto e O Tempo."
   }
  ],
  "termos": [
@@ -98,7 +98,7 @@
  "observar": [
   "A votação do projeto de impostos sobre bancos e big techs no Senado.",
   "A lei que vai regular doações de empresas a campanhas.",
-  "O recesso do Congresso, em 21 de dezembro."
+  "O fim do recesso do Congresso."
  ],
  "fontes": [
   {
@@ -300,6 +300,14 @@
   {
    "t": "BPMoney",
    "u": "https://bpmoney.com.br/economia/salario-minimo-2027-r-1743-decreto-lula/"
+  },
+  {
+   "t": "Planalto, Decreto nº 13.219",
+   "u": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13219.htm"
+  },
+  {
+   "t": "O Tempo",
+   "u": "https://www.otempo.com.br/economia/2026/12/23/novo-salario-minimo-2027-saiba-valor-e-a-partir-de-quando-sera-aplicado"
   }
  ],
  "historia": [

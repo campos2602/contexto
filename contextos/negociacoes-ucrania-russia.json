@@ -1,13 +1,9 @@
 {
  "titulo": "Guerra na Ucrânia: onde estão as negociações",
- "atualizado": "31 dez 2026",
+ "atualizado": "1º jan 2027",
  "selo": "Checado",
  "frase": "A Rússia invadiu a Ucrânia em fevereiro de 2022. Desde então, houve rodadas de conversa sem acordo de paz; uma nova rodada, com os EUA, está prevista para novembro de 2026.",
  "linha": [
-  {
-   "d": "11 de dezembro de 2026",
-   "t": "Ataques russos a dois ônibus em Zaporíjia matam 27 pessoas; Trump pede a Zelenski um acordo com Putin até o início de janeiro, segundo a Reuters e a ČTK."
-  },
   {
    "d": "22 de dezembro de 2026",
    "t": "O Kremlin confirma as três pausas de fim de ano, a primeira de 24 a 26 de dezembro, e diz esperar nova rodada de negociação depois do Ano-Novo, segundo a Reuters e a Sputnik."
@@ -35,6 +31,10 @@
   {
    "d": "30 de dezembro de 2026",
    "t": "Rússia e Ucrânia trocam 350 prisioneiros cada e começam a trégua de Ano-Novo às 21h01 GMT, sem relatos imediatos de violação, segundo a AP e a Reuters."
+  },
+  {
+   "d": "31 de dezembro de 2026",
+   "t": "Rússia e Ucrânia trocam mais 350 prisioneiros cada na segunda etapa da troca, com relatos isolados de violação da trégua; Putin e Zelenski fazem mensagens de Ano-Novo, segundo a AP e o Kyiv Independent."
   }
  ],
  "termos": [
@@ -108,9 +108,9 @@
   }
  ],
  "observar": [
-  "Se a trégua de Ano-Novo é respeitada até 1º de janeiro.",
-  "A segunda etapa da troca de prisioneiros, em 31 de dezembro.",
-  "A trégua do Natal ortodoxo, em janeiro.",
+  "O fim da trégua de Ano-Novo, entre 1º e 2 de janeiro.",
+  "A troca de 500 prisioneiros de cada lado, prevista para por volta de 7 de janeiro.",
+  "A trégua do Natal ortodoxo, em 7 de janeiro.",
   "Uma nova rodada de conversas em Abu Dhabi."
  ],
  "fontes": [
@@ -337,12 +337,28 @@
   {
    "t": "Al Jazeera, com AFP",
    "u": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground"
+  },
+  {
+   "t": "PBS, com AP",
+   "u": "https://www.pbs.org/newshour/world/russia-and-ukraine-enter-48-hour-new-years-ceasefire-swap-hundreds-more-prisoners"
+  },
+  {
+   "t": "Kyiv Independent",
+   "u": "https://kyivindependent.com/ukraine-returns-350-pows-from-russian-captivity-in-2nd-stage-of-new-years-exchange/"
+  },
+  {
+   "t": "CBS News",
+   "u": "https://www.cbsnews.com/news/ukraine-russia-war-ceasefire-new-year-prisoner-exchange/"
+  },
+  {
+   "t": "UATV",
+   "u": "https://uatv.ua/en/ukraine-returned-3-738-people-from-russian-captivity-in-2026-zelenskyy-in-new-year-s-address/"
   }
  ],
  "historia": [
   "A Rússia invadiu a Ucrânia em grande escala em 24 de fevereiro de 2022, oito anos depois de anexar a Crimeia, em 2014. A anexação não é reconhecida pela maioria dos países. Desde a invasão, houve rodadas de conversa, trocas de prisioneiros e tréguas locais, mas nenhum acordo de paz.",
   "Em 2026, os EUA passaram a mediar conversas diretas. Em 10 e 11 de novembro, Rússia, Ucrânia e EUA se reuniram em Abu Dhabi, nas primeiras conversas a três desde fevereiro. Vladimir Medinsky chefiou a delegação russa, Rustem Umerov a ucraniana, e Steve Witkoff e Jared Kushner mediaram. Saiu um acordo de troca de prisioneiros em grande escala, sem número nem data, e nenhum avanço sobre território.",
   "Em 12 de novembro, Witkoff e Kushner passaram cerca de duas horas com Vladimir Putin no Kremlin e depois encontraram Volodymyr Zelensky em Dublin. Witkoff disse que os europeus estariam na próxima rodada; o Kremlin não confirmou, e o assessor Yuri Ushakov disse depois que a participação europeia depende de um \"sinal claro\" da Europa.",
-  "Os combates continuaram durante as conversas. Na madrugada de 17 de novembro, um ataque ucraniano com drones e mísseis derrubou um arco e um vão da parte rodoviária da ponte de Kerch, que liga a Rússia à Crimeia e simboliza a anexação. Na mesma noite, mísseis russos fecharam as duas principais pontes de Kiev. Trump diz que vai tratar da guerra com Putin e Xi Jinping em 19 de novembro. Em Berlim, em 19 de novembro, Kushner e Witkoff se reuniram com Zelensky e líderes europeus, e Kushner disse que Rússia e EUA aceitaram incluir a Europa na rodada seguinte, segundo a Fox News e a UNN. Não há data. Em 21 de novembro, drones atingiram o cargueiro russo Sparta II no Golfo da Finlândia; militares finlandeses apontaram a Ucrânia como provável responsável, segundo o Kyiv Independent. Em 22 de novembro, a corveta russa Merkury foi atingida no porto de Benghazi, na Líbia; Zelensky disse que um drone marítimo ucraniano afundou o navio, segundo o Democracy Now e o Il Sole 24 Ore. Em 25 de novembro, Trump e o secretário-geral da Otan, Mark Rutte, pediram que a Rússia evite ampliar a guerra; na mesma noite, mísseis balísticos russos atingiram um shopping em Kiev, segundo a Reuters e a Ukrinform. Em 30 de novembro, a Rosatom propôs um cessar-fogo local a partir de 5 de dezembro para reparar a energia da usina de Zaporíjia, segundo a Reuters."
+  "Os combates continuaram durante as conversas. Na madrugada de 17 de novembro, um ataque ucraniano com drones e mísseis derrubou um arco e um vão da parte rodoviária da ponte de Kerch, que liga a Rússia à Crimeia e simboliza a anexação. Na mesma noite, mísseis russos fecharam as duas principais pontes de Kiev. Trump diz que vai tratar da guerra com Putin e Xi Jinping em 19 de novembro. Em Berlim, em 19 de novembro, Kushner e Witkoff se reuniram com Zelensky e líderes europeus, e Kushner disse que Rússia e EUA aceitaram incluir a Europa na rodada seguinte, segundo a Fox News e a UNN. Não há data. Em 21 de novembro, drones atingiram o cargueiro russo Sparta II no Golfo da Finlândia; militares finlandeses apontaram a Ucrânia como provável responsável, segundo o Kyiv Independent. Em 22 de novembro, a corveta russa Merkury foi atingida no porto de Benghazi, na Líbia; Zelensky disse que um drone marítimo ucraniano afundou o navio, segundo o Democracy Now e o Il Sole 24 Ore. Em 25 de novembro, Trump e o secretário-geral da Otan, Mark Rutte, pediram que a Rússia evite ampliar a guerra; na mesma noite, mísseis balísticos russos atingiram um shopping em Kiev, segundo a Reuters e a Ukrinform. Em 30 de novembro, a Rosatom propôs um cessar-fogo local a partir de 5 de dezembro para reparar a energia da usina de Zaporíjia, segundo a Reuters. Em 31 de dezembro, cada lado libertou mais 350 prisioneiros, e o total de ucranianos recuperados desde 2022 chegou a 11.698, segundo o ombudsman Dmytro Lubinets, citado pelo Kyiv Independent."
  ]
 }

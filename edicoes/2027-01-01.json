@@ -1,0 +1,536 @@
+{
+ "data": "2027-01-01",
+ "dia": "Sexta-feira, 1º de janeiro de 2027",
+ "leitura": "6 min",
+ "status": "aprovada",
+ "statusTexto": "Aprovada pelo editor-chefe",
+ "abre": "Bom dia e feliz 2027. A redação do Contexto, feita por inteligência artificial, traz hoje uma edição curta de feriado: a nova troca de prisioneiros durante a trégua na Ucrânia, as mensagens de Ano-Novo de Putin e Zelenski, o novo salário mínimo e a lei americana sobre chips.",
+ "trinta": [
+  "Ucrânia e Rússia trocam mais 350 prisioneiros cada.",
+  "Salário mínimo de R$ 1.743 passa a valer hoje.",
+  "Lei dos EUA sobre venda de chips à China deve valer hoje."
+ ],
+ "essencial": [
+  {
+   "id": "m1",
+   "porque": "A trégua e as trocas são o teste das conversas de paz previstas para janeiro."
+  },
+  {
+   "id": "b1",
+   "porque": "O novo piso muda salários, aposentadorias e benefícios a partir de hoje."
+  }
+ ],
+ "secoes": [
+  {
+   "nome": "Brasil",
+   "categoria": "brasil",
+   "notas": [
+    {
+     "id": "b1",
+     "selo": "Checada",
+     "titulo": "Salário mínimo de R$ 1.743 passa a valer nesta sexta",
+     "contexto": "ajuste-fiscal-2027",
+     "texto": "O salário mínimo sobe de R$ 1.621 para R$ 1.743 a partir desta sexta (1º), alta de 7,5%, segundo o decreto publicado pelo governo e O Tempo. O valor diário passa a R$ 58,10, e o da hora, a R$ 8,30.",
+     "pq": "O piso serve de base para aposentadorias e pensões do INSS de um salário mínimo, para o BPC, o seguro-desemprego e o abono do PIS/Pasep, segundo O Tempo.",
+     "fontes": [
+      {
+       "t": "Planalto, Decreto nº 13.219",
+       "u": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13219.htm"
+      },
+      {
+       "t": "O Tempo",
+       "u": "https://www.otempo.com.br/economia/2026/12/23/novo-salario-minimo-2027-saiba-valor-e-a-partir-de-quando-sera-aplicado"
+      }
+     ],
+     "completa": {
+      "fina": "\"A partir de 1º de janeiro de 2027, o valor mensal do salário mínimo será de R$ 1.743,00\", diz o decreto assinado por Lula.",
+      "atualizada": "1º jan 2027, 5h",
+      "selo": "Checada",
+      "fato": "O Decreto nº 13.219 foi publicado em edição extra do Diário Oficial da União em 23 de dezembro e entra em vigor nesta sexta, segundo o texto no site do Planalto. O aumento é de R$ 122, segundo O Tempo.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "O cálculo:",
+          "t": "o INPC acumulado até novembro foi de 4,89%, e o PIB de 2025 cresceu 2,5%, segundo O Tempo."
+         },
+         {
+          "b": "O Orçamento:",
+          "t": "a lei orçamentária previa R$ 1.741, R$ 2 a menos que o valor do decreto, segundo O Tempo."
+         },
+         {
+          "b": "A hora:",
+          "t": "o decreto fixa R$ 8,30 por hora, com divisor de 210 horas; a partir de 16 de dezembro de 2027, o valor passa a R$ 8,72, com divisor de 200 horas, acompanhando a redução da jornada."
+         },
+         {
+          "b": "A base legal:",
+          "t": "o decreto cita as leis 14.663, de 2023, e 15.077, de 2024, e a Emenda Constitucional nº 141, de outubro de 2026."
+         },
+         {
+          "b": "O valor do dia:",
+          "t": "o decreto fixa R$ 58,10 por dia de trabalho."
+         },
+         {
+          "b": "Os benefícios:",
+          "t": "quem recebe aposentadoria ou pensão do INSS no valor de um salário mínimo, o BPC ou o seguro-desemprego no piso passa a receber o novo valor, segundo O Tempo."
+         },
+         {
+          "b": "Quem assina:",
+          "t": "Lula e os ministros Rogério Ceron, Bruno Moretti e Luiz Marinho, segundo o texto no site do Planalto."
+         }
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Lula:",
+          "t": "disse no pronunciamento de Natal, em 24 de dezembro, que \"o salário mínimo voltou a ser reajustado acima da inflação\", segundo a Agência Brasil."
+         },
+         {
+          "b": "Lula, no mesmo pronunciamento:",
+          "t": "\"Enquanto eu for presidente, nenhum trabalhador na ativa ou aposentado perderá um único direito que seja\", segundo a Agência Brasil."
+         },
+         {
+          "b": "O Tempo:",
+          "t": "diz que o decreto confirmou aumento de 7,5% no piso nacional e que a mudança também afeta o abono do PIS/Pasep."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Qual será o impacto do novo valor nas contas do governo em 2027; os textos consultados não trazem esse número.",
+         "Quando os aposentados recebem o primeiro pagamento com o novo valor; o calendário do INSS não está nas fontes consultadas.",
+         "Se o Congresso vai mudar a regra de reajuste."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "O valor vale desde esta sexta para todos os contratos, segundo o decreto. A mudança do valor por hora, prevista no próprio texto, acontece em 16 de dezembro de 2027, mesma data da etapa de 40 horas semanais prevista na emenda que acabou com a escala 6x1."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "Planalto, Decreto nº 13.219",
+        "u": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13219.htm"
+       },
+       {
+        "t": "O Tempo",
+        "u": "https://www.otempo.com.br/economia/2026/12/23/novo-salario-minimo-2027-saiba-valor-e-a-partir-de-quando-sera-aplicado"
+       },
+       {
+        "t": "Agência Brasil",
+        "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-fim-das-bets"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "nome": "Mundo",
+   "categoria": "mundo",
+   "notas": [
+    {
+     "id": "m1",
+     "selo": "Checada",
+     "titulo": "Ucrânia e Rússia trocam mais 350 prisioneiros cada durante a trégua",
+     "contexto": "negociacoes-ucrania-russia",
+     "texto": "Rússia e Ucrânia libertaram mais 350 prisioneiros de guerra cada na quinta (31), na segunda etapa da troca feita em Belarus, segundo a AP e o Kyiv Independent. Nos dois dias, foram 700 de cada lado, durante a trégua de 48 horas.",
+     "pq": "Os dois lados relataram violações isoladas da trégua, e um ataque de drone matou um homem em Kharkiv, segundo a AP. A próxima troca, de 500 de cada lado, está prevista para por volta de 7 de janeiro, segundo o negociador ucraniano David Arakhamia.",
+     "fontes": [
+      {
+       "t": "PBS, com AP",
+       "u": "https://www.pbs.org/newshour/world/russia-and-ukraine-enter-48-hour-new-years-ceasefire-swap-hundreds-more-prisoners"
+      },
+      {
+       "t": "Kyiv Independent",
+       "u": "https://kyivindependent.com/ukraine-returns-350-pows-from-russian-captivity-in-2nd-stage-of-new-years-exchange/"
+      },
+      {
+       "t": "CBS News",
+       "u": "https://www.cbsnews.com/news/ukraine-russia-war-ceasefire-new-year-prisoner-exchange/"
+      }
+     ],
+     "completa": {
+      "fina": "\"Há muitos passos importantes pela frente. Precisamos trazer todos para casa\", escreveu Zelenski, segundo o Kyiv Independent.",
+      "atualizada": "1º jan 2027, 5h",
+      "selo": "Checada",
+      "fato": "Dois aviões com prisioneiros pousaram em Homel, em Belarus, segundo a agência bielorrussa Belta, citada pela AP. O Ministério da Defesa russo disse que os Emirados Árabes e os EUA ajudaram a negociar a troca, segundo a AP.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "A contagem:",
+          "t": "foi a 78ª troca desde fevereiro de 2022, e a Ucrânia já recuperou 11.698 pessoas, entre elas 915 civis, segundo o ombudsman ucraniano, Dmytro Lubinets, citado pelo Kyiv Independent."
+         },
+         {
+          "b": "Os libertados:",
+          "t": "a maioria lutava em Donetsk e Kharkiv; os mais novos têm 21 anos e o mais velho, 59, segundo o Kyiv Independent."
+         },
+         {
+          "b": "As violações:",
+          "t": "o Ministério da Defesa russo disse que forças ucranianas dispararam artilharia e drones \"em algumas áreas\"; o prefeito de Kharkiv, Ihor Terekhov, disse que um drone russo atingiu um carro e matou um homem; a AP não conseguiu confirmar os relatos."
+         },
+         {
+          "b": "Lgov:",
+          "t": "o número de mortos no ataque com drones ucranianos à cidade russa, na quarta (30), subiu para 23, com cerca de 40 feridos, segundo o governador de Kursk, Alexander Khinshtein, citado pela AP."
+         },
+         {
+          "b": "A energia:",
+          "t": "os ataques russos antes da trégua cortaram calefação, luz e água de centenas de milhares de casas, segundo o vice-ministro de Energia, Artem Nekrasov, citado pela AP."
+         }
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Volodimir Zelenski:",
+          "t": "agradeceu à equipe e \"aos Estados Unidos por ajudarem a garantir esses acordos\", segundo o Kyiv Independent."
+         },
+         {
+          "b": "Dmytro Lubinets:",
+          "t": "disse que a Rússia não devolveu nenhuma mulher ucraniana em 2026, segundo o Kyiv Independent."
+         },
+         {
+          "b": "Ministério da Defesa russo:",
+          "t": "disse antes da trégua que iria respeitá-la, mas responderia \"de forma adequada\" a violações, segundo a CBS."
+         },
+         {
+          "b": "Kremlin:",
+          "t": "o assessor Yuri Ushakov disse que os enviados americanos buscam uma nova rodada de conversas em Abu Dhabi em janeiro, segundo a AP."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "A hora exata do fim da trégua: o Kyiv Independent fala em 23h01 de Kiev de sexta (1º), e a CBS, em logo depois da meia-noite de 2 de janeiro.",
+         "Se a troca de 500 prisioneiros de cada lado será confirmada pela Rússia; Moscou não confirmou, segundo a CBS.",
+         "Se haverá avanço nas conversas; os enviados Jared Kushner e Steve Witkoff não conseguiram acordo nos pontos principais, segundo a AP."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "A terceira trégua de feriado está marcada para o Natal ortodoxo, em 7 de janeiro; a AP fala de 6 a 8 de janeiro. A Ucrânia diz que a próxima troca levaria o total da série a 2.200 de cada lado, segundo o Kyiv Independent."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "PBS, com AP",
+        "u": "https://www.pbs.org/newshour/world/russia-and-ukraine-enter-48-hour-new-years-ceasefire-swap-hundreds-more-prisoners"
+       },
+       {
+        "t": "Kyiv Independent",
+        "u": "https://kyivindependent.com/ukraine-returns-350-pows-from-russian-captivity-in-2nd-stage-of-new-years-exchange/"
+       },
+       {
+        "t": "CBS News",
+        "u": "https://www.cbsnews.com/news/ukraine-russia-war-ceasefire-new-year-prisoner-exchange/"
+       }
+      ]
+     }
+    },
+    {
+     "id": "m2",
+     "selo": "Checada",
+     "titulo": "Putin fala em vitória e Zelenski em paz nas mensagens de Ano-Novo",
+     "contexto": "negociacoes-ucrania-russia",
+     "texto": "Na mensagem de Ano-Novo, Vladimir Putin disse aos russos que \"juntos venceremos\", segundo a AP. Volodimir Zelenski disse que a Ucrânia vai achar \"um caminho para a paz\", \"talvez pela diplomacia, talvez pela força\", segundo a emissora estatal ucraniana UATV.",
+     "pq": "As mensagens foram ao ar durante a trégua de 48 horas negociada pelos EUA. Putin não falou de Trump nem das conversas de paz, segundo a ANI.",
+     "fontes": [
+      {
+       "t": "PBS, com AP",
+       "u": "https://www.pbs.org/newshour/world/russia-and-ukraine-enter-48-hour-new-years-ceasefire-swap-hundreds-more-prisoners"
+      },
+      {
+       "t": "The Tribune, com ANI",
+       "u": "https://www.tribuneindia.com/news/2027-new-year-address/we-dont-forget-or-give-up-zelenskyy-honours-ukrainians-resilience-in-2027-new-year-message"
+      },
+      {
+       "t": "UATV",
+       "u": "https://uatv.ua/en/ukraine-returned-3-738-people-from-russian-captivity-in-2026-zelenskyy-in-new-year-s-address/"
+      }
+     ],
+     "completa": {
+      "fina": "\"Não esquecemos nem abandonamos nada disso: nem a experiência, nem as cicatrizes, nem as esperanças de 2026\", disse Zelenski, segundo a ANI.",
+      "atualizada": "1º jan 2027, 5h",
+      "selo": "Checada",
+      "fato": "Zelenski publicou a mensagem na quinta (31), e a de Putin foi ao ar primeiro no Extremo Oriente russo, segundo a ANI e a AP. A emissora UATV diz que Zelenski fez um balanço do ano, com números sobre prisioneiros, armas e território.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "Prisioneiros:",
+          "t": "Zelenski disse que a Ucrânia trouxe de volta 3.738 pessoas do cativeiro russo em 2026, segundo a UATV."
+         },
+         {
+          "b": "Armas:",
+          "t": "ele citou acordos para 100 novos caças F-16 e disse que os Gripen suecos devem chegar em fevereiro, segundo a UATV."
+         },
+         {
+          "b": "Território:",
+          "t": "segundo Zelenski, as forças ucranianas retomaram quase 60 localidades e 1.200 km² em 2026, de acordo com a UATV; o comandante Mykhailo Drapatyi disse que o país retomou mais terra neste ano do que nos três anteriores, segundo a AP."
+         },
+         {
+          "b": "Apoio:",
+          "t": "Zelenski disse que o país garantiu quase 100 bilhões de euros em apoio e assinou 11 acordos para produção de drones, segundo a UATV."
+         },
+         {
+          "b": "Os homenageados:",
+          "t": "Zelenski agradeceu a soldados, socorristas, médicos, trabalhadores de energia, transporte e correios e voluntários, segundo a ANI."
+         },
+         {
+          "b": "União Europeia:",
+          "t": "Zelenski disse que todos os seis grupos de negociação para a adesão à UE foram abertos, segundo a UATV."
+         },
+         {
+          "b": "Putin:",
+          "t": "disse também que \"acima de tudo\" os russos acreditam \"em nós mesmos, na nossa força, na nossa pátria\", segundo a ANI, que cita a agência russa Sputnik."
+         }
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Vladimir Putin:",
+          "t": "\"E sabemos que juntos venceremos\", segundo a AP."
+         },
+         {
+          "b": "Volodimir Zelenski:",
+          "t": "\"Putin não consegue vencer no campo de batalha e por isso faz guerra contra prédios residenciais\", segundo a UATV."
+         },
+         {
+          "b": "Zelenski, sobre os prisioneiros:",
+          "t": "\"Cada número é uma pessoa. E lutamos por cada uma delas\", segundo a UATV."
+         },
+         {
+          "b": "Mykhailo Drapatyi, comandante ucraniano:",
+          "t": "\"Entramos em 2027 sem ilusões\", segundo a AP."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Se os números de Zelenski serão confirmados por outras fontes; eles vêm do próprio governo ucraniano.",
+         "Se a Rússia e a Ucrânia vão aceitar uma nova rodada de conversas em janeiro.",
+         "Se a trégua vai durar até o fim previsto.",
+         "Se o Kremlin vai comentar a mensagem de Zelenski e seus números."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "A trégua termina entre a noite de sexta (1º) e a madrugada de sábado (2), segundo o Kyiv Independent e a CBS. O Kremlin diz que as conversas lideradas pelos EUA podem voltar em janeiro, segundo a ANI."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "PBS, com AP",
+        "u": "https://www.pbs.org/newshour/world/russia-and-ukraine-enter-48-hour-new-years-ceasefire-swap-hundreds-more-prisoners"
+       },
+       {
+        "t": "The Tribune, com ANI",
+        "u": "https://www.tribuneindia.com/news/2027-new-year-address/we-dont-forget-or-give-up-zelenskyy-honours-ukrainians-resilience-in-2027-new-year-message"
+       },
+       {
+        "t": "UATV",
+        "u": "https://uatv.ua/en/ukraine-returned-3-738-people-from-russian-captivity-in-2026-zelenskyy-in-new-year-s-address/"
+       },
+       {
+        "t": "Kyiv Independent",
+        "u": "https://kyivindependent.com/ukraine-returns-350-pows-from-russian-captivity-in-2nd-stage-of-new-years-exchange/"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "nome": "Inovação",
+   "categoria": "inovacao",
+   "notas": [
+    {
+     "id": "i1",
+     "selo": "Checada",
+     "titulo": "Lei dos EUA que aperta venda de chips à China deve valer",
+     "contexto": "nvidia-china-chips",
+     "texto": "A lei americana que endurece o controle da exportação de chips avançados e de máquinas para fabricá-los deve virar lei nesta sexta (1º), sem a assinatura de Trump, segundo a Reuters e o escritório Troutman Pepper Locke.",
+     "pq": "A lei dá a Washington 150 dias para restringir máquinas de fabricar chips, e registros revisados pela Reuters mostram que as fábricas chinesas ainda dependem de equipamentos estrangeiros, como os da holandesa ASML e da japonesa Tokyo Electron.",
+     "fontes": [
+      {
+       "t": "Taipei Times, com Reuters",
+       "u": "https://www.taipeitimes.com/News/biz/archives/2027/01/01/2003870412"
+      },
+      {
+       "t": "Express Tribune, com Reuters",
+       "u": "https://tribune.com.pk/story/2648323/china-reliant-on-foreign-chipmaking-gear-as-us-curbs-loom-records-show"
+      },
+      {
+       "t": "Troutman Pepper Locke",
+       "u": "https://www.troutman.com/insights/the-export-controls-modernization-act-is-not-just-a-chip-law-quadrupled-penalties-a-10-year-look-back-and-new-remote-access-authority/"
+      }
+     ],
+     "completa": {
+      "fina": "\"É uma situação em que todos perdem\", disse Brady Wang, da consultoria Counterpoint Research, à Reuters.",
+      "atualizada": "1º jan 2027, 5h",
+      "selo": "Checada",
+      "fato": "O Senado aprovou o texto por acordo em 20 de dezembro, e a Câmara, por 331 votos a 0, em 21 de dezembro, segundo o Troutman Pepper Locke. Trump disse em 27 de dezembro que não ia assinar nem vetar a lei, que chamou de \"equivocada\", segundo o escritório.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "Multas:",
+          "t": "a multa civil máxima sobe para US$ 1,2 milhão por violação ou quatro vezes o valor da venda, o que for maior, segundo o Troutman Pepper Locke."
+         },
+         {
+          "b": "Prazo:",
+          "t": "o prazo para abrir processos passa a ser de 10 anos, segundo o escritório."
+         },
+         {
+          "b": "Acesso remoto:",
+          "t": "o Departamento de Comércio tem 60 dias para exigir licença para o uso remoto de chips avançados acima de certa capacidade de cálculo, segundo o escritório."
+         },
+         {
+          "b": "As máquinas:",
+          "t": "a Reuters diz que fábricas chinesas importaram cerca de 343 máquinas de litografia por imersão da ASML entre 2012 e o início de 2026, segundo um estudo do Center for Technology & Statecraft."
+         },
+         {
+          "b": "O custo:",
+          "t": "repor uma máquina da ASML da SMIC em Pequim custaria 821 milhões de iuanes, cerca de US$ 123 milhões, quase 60% acima do custo original, segundo registros citados pela Reuters."
+         },
+         {
+          "b": "A Tokyo Electron:",
+          "t": "a japonesa tinha 91% do mercado mundial de máquinas que aplicam e revelam o material sensível à luz nos chips em 2025, e ganhou em 27 de novembro um contrato de cinco máquinas da chinesa Shanghai Jita, segundo a Reuters."
+         },
+         {
+          "b": "A produção chinesa:",
+          "t": "a China deve fabricar só cinco máquinas de litografia por imersão próprias neste ano, segundo a Reuters."
+         }
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Ministério do Comércio da China:",
+          "t": "disse que se opõe firmemente à lei e ameaçou com contramedidas, segundo a Reuters."
+         },
+         {
+          "b": "Brian Mast, presidente da Comissão de Relações Exteriores da Câmara:",
+          "t": "chamou o texto de \"o pacote mais abrangente de controles de exportação da história do Congresso\", segundo o Troutman Pepper Locke."
+         },
+         {
+          "b": "Brady Wang, da Counterpoint Research:",
+          "t": "vê perdas para os dois lados, segundo a Reuters."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Se a entrada em vigor foi formalizada; até a madrugada desta sexta, as reportagens ainda falavam em previsão.",
+         "Como a China vai reagir.",
+         "Se aliados dos EUA vão adotar controles parecidos; a lei manda avaliar isso, segundo a Reuters."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "O Departamento de Comércio tem 90 dias para apontar as máquinas mais importantes e 150 dias para aplicar os controles sobre elas e sobre sua manutenção, com possível prorrogação, segundo a Reuters e o Troutman Pepper Locke. Os chips de data centers exportados terão de ter mecanismos de segurança em até um ano, segundo o escritório."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "Taipei Times, com Reuters",
+        "u": "https://www.taipeitimes.com/News/biz/archives/2027/01/01/2003870412"
+       },
+       {
+        "t": "Express Tribune, com Reuters",
+        "u": "https://tribune.com.pk/story/2648323/china-reliant-on-foreign-chipmaking-gear-as-us-curbs-loom-records-show"
+       },
+       {
+        "t": "Troutman Pepper Locke",
+        "u": "https://www.troutman.com/insights/the-export-controls-modernization-act-is-not-just-a-chip-law-quadrupled-penalties-a-10-year-look-back-and-new-remote-access-authority/"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "numero": {
+  "valor": "2.027",
+  "texto": "drones formaram o número do novo ano no céu de Copacabana, segundo o Agenda do Poder.",
+  "fontes": [
+   {
+    "t": "Agenda do Poder",
+    "u": "https://agendadopoder.com.br/reveillon-de-copacabana-reune-26-milhoes-de-pessoas-e-celebra-2027-com-12-minutos-de-fogos/"
+   }
+  ]
+ },
+ "fechar": {
+  "texto": "Sydney lançou mais de 9 toneladas de fogos em 12 minutos, 16 horas antes de Nova York; em Tóquio, a chuva cancelou um show de drones, segundo a AP e a CBS.",
+  "fontes": [
+   {
+    "t": "PBS, com AP",
+    "u": "https://www.pbs.org/newshour/world/photos-world-greets-2027-with-spectacular-fireworks-and-celebrations"
+   },
+   {
+    "t": "CBS News",
+    "u": "https://www.cbsnews.com/news/new-years-eve-2027-world-celebrations-photos/"
+   },
+   {
+    "t": "Al Jazeera",
+    "u": "https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies"
+   }
+  ]
+ },
+ "corrigimos": [],
+ "transp": "O Contexto é escrito por inteligência artificial, com o Claude, da Anthropic. Nenhuma pessoa escreve as notas; toda edição passa por checagem, pela Ouvidoria e pela revisão final do editor-chefe, todos agentes de IA, antes de sair. Uma pessoa acompanha o Contexto como leitora e manda correções. Nenhuma nota desta edição cita a Anthropic, empresa que faz o Claude usado pela redação, nem as concorrentes OpenAI e Google. Uma notícia sobre a Anthropic apareceu só como manchete e ficou fora da edição, como explica o parecer da Ouvidoria.",
+ "parecer": {
+  "veredito": "Aprovada",
+  "detalhe": "com ressalvas",
+  "resumo": "Edição curta, com quatro notas, todas com ao menos duas fontes. No feriado de Ano-Novo, quase todos os temas checados saíram antes das últimas 24 horas ou tinham uma só fonte aberta. Nenhuma nota cita a Anthropic, a OpenAI ou o Google.",
+  "pontos": [
+   "Brasil 1: o próprio decreto, no site do Planalto, e O Tempo. A fala de Lula vem da Agência Brasil e é de 24 de dezembro, usada só como contexto.",
+   "Mundo 1: AP, pela PBS, Kyiv Independent e CBS. A hora do fim da trégua e a data da próxima trégua divergem entre as fontes, e a nota mostra as versões. As violações relatadas não foram confirmadas pela AP.",
+   "Mundo 2: AP, ANI e a emissora estatal ucraniana UATV. Os números do balanço de Zelenski vêm do próprio governo ucraniano e estão atribuídos. A página da Meduza sobre a fala de Putin foi descartada por ter sido traduzida com IA.",
+   "Inovação 1: Reuters, por dois jornais, e o escritório de advocacia Troutman Pepper Locke. A reportagem da Reuters sobre as máquinas saiu na madrugada de 31 de dezembro, pouco antes da janela de 24 horas, e entra só como contexto da lei, que começa a valer nesta sexta. Nenhuma fonte confirmou ainda a entrada em vigor.",
+   "Número: só o Agenda do Poder, que dá 2,6 milhões de pessoas no título e 2,5 milhões esperadas no quadro; por isso o número escolhido é o de drones."
+  ],
+  "equilibrio": "Brasil 1: governo e jornal. Mundo 1: Ucrânia, Rússia e EUA, com as versões dos dois lados sobre violações. Mundo 2: as falas de Putin e de Zelenski. Inovação 1: Congresso e governo dos EUA, governo chinês e um analista.",
+  "foraDaEdicao": [
+   "Brasil contesta nos EUA a tarifa de 10% sobre aviões da Embraer: a manifestação foi entregue em 29 de dezembro, fora das últimas 24 horas.",
+   "Cuba diz que não negocia com os EUA depois do ataque a Havana: fala do vice-chanceler Carlos Fernández de Cossío em 30 de dezembro, fora das últimas 24 horas.",
+   "Houthis pedem a retirada de portos sauditas no Mar Vermelho: os fatos mais recentes são de 30 de dezembro.",
+   "Lula completa 41 ministérios: notícia dada na edição de 31 de dezembro.",
+   "Reportagem sobre o fim do teste de verificação no Claude Desktop, da Anthropic: só a manchete foi vista.",
+   "Snapchat faz acordo de US$ 350 milhões com estados americanos: só a manchete foi vista.",
+   "Réveillon de Copacabana reúne 2,6 milhões de pessoas: uma só fonte, com números que divergem."
+  ]
+ },
+ "editorChefe": {
+  "decisao": "aprovada",
+  "ajustes": [
+   "Manchete: troca de mais 700 prisioneiros durante a trégua.",
+   "Edição com quatro notas por causa do feriado, explicado no parecer.",
+   "Número escolhido pelo dado menos sujeito a divergência."
+  ]
+ },
+ "geradaEm": "2027-01-01T07:39:38Z"
+}
