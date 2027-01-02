@@ -1,0 +1,445 @@
+{
+ "data": "2027-01-02",
+ "dia": "Sábado, 2 de janeiro de 2027",
+ "leitura": "6 min",
+ "status": "aprovada",
+ "statusTexto": "Aprovada pelo editor-chefe",
+ "abre": "Bom dia. A redação do Contexto, feita por inteligência artificial, traz hoje a nova onda de ataques dos EUA e de Israel ao Irã, o fim da trégua de Ano-Novo na Ucrânia e a proposta de Luiz Fux para acabar com as Turmas do STF.",
+ "trinta": [
+  "EUA e Israel voltam a atacar o Irã, que responde com mísseis.",
+  "Trégua de Ano-Novo termina na Ucrânia sem grandes ataques.",
+  "Fux propõe acabar com as Turmas do STF."
+ ],
+ "essencial": [
+  {
+   "id": "m1",
+   "porque": "A retomada da guerra pode afetar o petróleo e a segurança no Golfo."
+  },
+  {
+   "id": "b1",
+   "porque": "Muda como o STF julga e limita decisões de um só ministro."
+  }
+ ],
+ "secoes": [
+  {
+   "nome": "Brasil",
+   "categoria": "brasil",
+   "notas": [
+    {
+     "id": "b1",
+     "selo": "Checada",
+     "titulo": "Fux propõe acabar com as Turmas do STF e limitar decisões individuais",
+     "contexto": "decisoes-monocraticas-no-stf",
+     "texto": "O ministro Luiz Fux propôs mudar o regimento do STF para extinguir as duas Turmas e levar todos os julgamentos colegiados ao plenário, segundo a Agência Brasil, a Migalhas e o Conjur. A proposta também limita liminares dadas por um só ministro.",
+     "pq": "Em dezembro, Flávio Dino e Fux tomaram decisões opostas no mesmo dia sobre a diplomação de Deltan Dallagnol, segundo o Estado de Minas. Pela proposta, nenhum ministro poderia suspender sozinho a decisão de outro.",
+     "fontes": [
+      {
+       "t": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/justica/audio/2027-01/fux-propoe-extinguir-turmas-do-stf-e-concentrar-julgamentos"
+      },
+      {
+       "t": "Migalhas",
+       "u": "https://www.migalhas.com.br/quentes/471393/fux-propoe-extinguir-turmas-do-stf-e-limitar-decisoes-monocraticas"
+      },
+      {
+       "t": "Conjur",
+       "u": "https://conjur.com.br/2027-jan-01/fux-propoe-fim-das-turmas-do-stf-e-novos-limites-as-decisoes-monocraticas/"
+      },
+      {
+       "t": "Estado de Minas",
+       "u": "https://www.em.com.br/politica/2027/01/7561992-fux-propoe-fim-das-turmas-do-stf-e-exige-votacao-dos-11-ministros.html"
+      }
+     ],
+     "completa": {
+      "fina": "\"Há anos o Tribunal convive com decisões individuais que se sobrepõem ao colegiado\", disse Fux, segundo a Migalhas e o Conjur.",
+      "atualizada": "2 jan 2027, 5h",
+      "selo": "Checada",
+      "fato": "Fux apresentou o texto, de 91 páginas, como presidente da Comissão de Regimento do STF, segundo a Migalhas e o Conjur. O Estado de Minas diz que a proposta foi protocolada na quinta (31), e a Agência Brasil, que Fux a divulgou na sexta (1º).",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "O plenário:",
+          "t": "as decisões passariam a exigir maioria absoluta, ao menos 6 dos 11 votos, segundo a Agência Brasil e a Migalhas."
+         },
+         {
+          "b": "As liminares:",
+          "t": "decisões urgentes de um ministro teriam de ir a referendo do plenário em até 5 dias, e mantê-las exigiria 8 votos, segundo a Migalhas."
+         },
+         {
+          "b": "Os conflitos:",
+          "t": "quando um ministro discordar da decisão de outro, o caso iria a uma sessão extraordinária em até 48 horas, com relator sorteado, segundo a Migalhas e o Conjur."
+         },
+         {
+          "b": "A forma:",
+          "t": "Fux diz que as Turmas podem acabar por emenda ao regimento, porque a Constituição não as exige, segundo a Migalhas e o Conjur."
+         },
+         {
+          "b": "Os números:",
+          "t": "das 23.138 decisões colegiadas do STF em 2025, 23.031 foram virtuais, segundo a Migalhas."
+         },
+         {
+          "b": "Os processos penais:",
+          "t": "a execução das penas passaria à primeira instância, com transferência dos casos pendentes em 30 dias, segundo a Migalhas."
+         },
+         {
+          "b": "Os gabinetes:",
+          "t": "o texto proíbe estruturas próprias de cartório nos gabinetes dos ministros; Fux cita o inquérito das fake news, que tinha 57 volumes em papel antes de virar processo eletrônico, segundo a Migalhas."
+         },
+         {
+          "b": "Ética:",
+          "t": "o texto cria uma comissão de ética permanente, de três membros sorteados por ano, sem poder de punir, segundo a Migalhas."
+         }
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Luiz Fux:",
+          "t": "\"Onde há três órgãos julgadores de composição diferente, definir qual deles decide é, na prática, influir no resultado\", segundo o Conjur."
+         },
+         {
+          "b": "Edson Fachin, presidente do STF:",
+          "t": "apresentou uma proposta parecida em 28 de dezembro, segundo o Estado de Minas; a de Fux amplia medidas de Fachin, segundo a Migalhas."
+         },
+         {
+          "b": "Outros ministros:",
+          "t": "nenhuma das reportagens consultadas traz reação de outros ministros."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Quando o plenário vai votar a proposta; não há data, segundo o Conjur.",
+         "Se os outros ministros apoiam o fim das Turmas.",
+         "Como a proposta se encaixa no julgamento virtual sobre o tema, previsto para terminar em 8 de janeiro."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "O texto precisa ser aprovado pelo plenário em sessão administrativa, segundo o Conjur. Se aprovado, o fim das Turmas só valeria a partir do ano judiciário seguinte à publicação, segundo a Agência Brasil e a Migalhas."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "Agência Brasil",
+        "u": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/justica/audio/2027-01/fux-propoe-extinguir-turmas-do-stf-e-concentrar-julgamentos"
+       },
+       {
+        "t": "Migalhas",
+        "u": "https://www.migalhas.com.br/quentes/471393/fux-propoe-extinguir-turmas-do-stf-e-limitar-decisoes-monocraticas"
+       },
+       {
+        "t": "Conjur",
+        "u": "https://conjur.com.br/2027-jan-01/fux-propoe-fim-das-turmas-do-stf-e-novos-limites-as-decisoes-monocraticas/"
+       },
+       {
+        "t": "Estado de Minas",
+        "u": "https://www.em.com.br/politica/2027/01/7561992-fux-propoe-fim-das-turmas-do-stf-e-exige-votacao-dos-11-ministros.html"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "nome": "Mundo",
+   "categoria": "mundo",
+   "notas": [
+    {
+     "id": "m1",
+     "selo": "Checada",
+     "titulo": "EUA e Israel voltam a atacar o Irã, que dispara mísseis",
+     "contexto": "guerra-ira-eua-2026",
+     "texto": "Os EUA e Israel lançaram na sexta (1º) uma nova onda de ataques contra o Irã, numa grande retomada da guerra após meses de conversas sem acordo, segundo a Reuters e o Axios. O Irã respondeu com mísseis contra Israel, onde sirenes soaram em todo o país.",
+     "pq": "Os ataques podem levar o Irã a atacar instalações de energia no Golfo, segundo a Reuters. Um analista ouvido pela ABC australiana diz que o petróleo pode voltar a US$ 130.",
+     "fontes": [
+      {
+       "t": "Navy Times, com Reuters",
+       "u": "https://www.navytimes.com/news/your-navy/2027/01/01/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting/"
+      },
+      {
+       "t": "Axios",
+       "u": "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat"
+      },
+      {
+       "t": "ABC News (Austrália)",
+       "u": "https://abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"
+      },
+      {
+       "t": "Express Tribune, com Reuters e Anadolu",
+       "u": "https://tribune.com.pk/story/2648538/us-israel-launch-fresh-strikes-on-iran"
+      }
+     ],
+     "completa": {
+      "fina": "\"Não estou procurando negociações. Não estamos procurando um acordo\", disse Trump ao New York Times, segundo a ABC australiana.",
+      "atualizada": "2 jan 2027, 5h",
+      "selo": "Checada",
+      "fato": "A mídia estatal iraniana relatou ataques em Teerã, Qom, Isfahan, Karaj e outras cidades, segundo o Axios. Bombardeiros B-1 voaram mais de 15 horas desde os EUA para participar, disse um funcionário da Defesa americano ao Axios.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "Os alvos:",
+          "t": "o exército israelense disse ter atingido locais de lançamento, depósitos de armas e defesas aéreas, segundo a ABC; a TV estatal iraniana disse que a usina de enriquecimento de Fordow foi atingida, e a autoridade nuclear do país disse não haver risco de contaminação."
+         },
+         {
+          "b": "A liderança:",
+          "t": "Trump disse ao New York Times que os EUA atingiram uma reunião que ele acredita envolver o líder supremo e o chefe da Guarda Revolucionária, e deu chance de \"50-50, talvez 70-30\" de ambos terem morrido, segundo a ABC."
+         },
+         {
+          "b": "Os mortos:",
+          "t": "a mídia estatal iraniana fala em quatro mortos em Bandar Abbas, e a Press TV diz que o assessor Saeed Jalili e sua família morreram, segundo a ABC; não há balanço oficial."
+         },
+         {
+          "b": "Iraque:",
+          "t": "ataques contra as Forças de Mobilização Popular mataram ao menos 10 pessoas, segundo o próprio grupo, citado pela ABC; ninguém assumiu."
+         },
+         {
+          "b": "Israel:",
+          "t": "fechou escolas, proibiu aglomerações e suspendeu trabalho não essencial; não houve relatos imediatos de vítimas, segundo a Reuters e a Anadolu."
+         }
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Donald Trump:",
+          "t": "disse que o ataque foi algo \"raramente visto\" e ameaçou \"obliterar\" a energia e a economia do Irã se o país atacar instalações de energia da região, segundo o Axios e a Reuters."
+         },
+         {
+          "b": "Mohammad Bagher Ghalibaf, presidente do Parlamento iraniano:",
+          "t": "disse que o Irã vai dar \"golpes devastadores, sem limites\" nos inimigos, segundo o Axios."
+         },
+         {
+          "b": "Efie Defrin, porta-voz do exército israelense:",
+          "t": "chamou a ação de campanha militar \"conjunta e sincronizada\" para enfraquecer o programa nuclear iraniano, segundo o Axios."
+         },
+         {
+          "b": "Inteligência americana:",
+          "t": "os diretores da CIA, John Ratcliffe, e de Inteligência Nacional, Jay Clayton, disseram que o Irã acelerava o desenvolvimento de ogivas com armas químicas, segundo o Axios; o Irã nega buscar a bomba atômica, segundo a Reuters."
+         },
+         {
+          "b": "Hakeem Jeffries, líder democrata na Câmara:",
+          "t": "disse que os democratas vão propor lei para encerrar a \"guerra por escolha\" no Irã, segundo a Reuters."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Quantas pessoas morreram no Irã.",
+         "Se o líder supremo foi atingido.",
+         "Se o Irã vai atacar instalações de energia no Golfo."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "Trump marcou entrevista para as 9h de sábado (2), horário de Washington, com o secretário de Defesa, Pete Hegseth, e chefes militares e de inteligência, segundo o Axios. O exército israelense diz que a campanha terá várias fases e alertou o Hezbollah para \"não cometer um erro\", segundo o Axios."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "Navy Times, com Reuters",
+        "u": "https://www.navytimes.com/news/your-navy/2027/01/01/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting/"
+       },
+       {
+        "t": "Axios",
+        "u": "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat"
+       },
+       {
+        "t": "ABC News (Austrália)",
+        "u": "https://abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"
+       },
+       {
+        "t": "Express Tribune, com Reuters e Anadolu",
+        "u": "https://tribune.com.pk/story/2648538/us-israel-launch-fresh-strikes-on-iran"
+       }
+      ]
+     }
+    },
+    {
+     "id": "m2",
+     "selo": "Checada",
+     "titulo": "Trégua de Ano-Novo termina na Ucrânia sem grandes ataques de longo alcance",
+     "contexto": "negociacoes-ucrania-russia",
+     "texto": "A trégua de 48 horas entre Rússia e Ucrânia terminou às 21h01 GMT de sexta (1º), segundo a Al Jazeera e a TASS. Não houve grandes ataques de longo alcance, segundo o comando militar dos EUA na Europa, mas os dois lados se acusam de milhares de violações.",
+     "pq": "Minutos depois do fim da trégua, autoridades emitiram alertas de mísseis em Kiev e no norte e centro da Ucrânia, segundo a Al Jazeera. Uma terceira trégua está prevista para o Natal ortodoxo.",
+     "fontes": [
+      {
+       "t": "Al Jazeera, com AFP e Reuters",
+       "u": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends"
+      },
+      {
+       "t": "The National",
+       "u": "https://www.thenationalnews.com/news/europe/2027/01/01/both-sides-allege-breaches-but-no-major-attacks-in-ukraine-russia-truce/"
+      },
+      {
+       "t": "Yahoo, com Kyiv Independent",
+       "u": "https://www.yahoo.com/news/world/articles/passes-without-mass-russian-attack-050841772.html"
+      },
+      {
+       "t": "TASS",
+       "u": "https://tass.com/defense/2244141"
+      }
+     ],
+     "completa": {
+      "fina": "\"Esta pausa é deliberada. Para sentir o silêncio\", disse Zelenski na mensagem de Ano-Novo, segundo o The National.",
+      "atualizada": "2 jan 2027, 5h",
+      "selo": "Checada",
+      "fato": "O Estado-Maior ucraniano contou 9.775 violações russas em 48 horas, entre elas 8.086 ataques com drones, segundo o Kyiv Independent. O Ministério da Defesa russo contou 4.007 violações ucranianas até 1º de janeiro, segundo a TASS.",
+      "blocos": [
+       {
+        "h": "Os detalhes",
+        "li": [
+         {
+          "b": "Sem mísseis:",
+          "t": "a Rússia não lançou mísseis nem bombas aéreas durante a trégua, mas usou drones, artilharia e ataques em terra, segundo o Estado-Maior ucraniano, citado pelo Kyiv Independent."
+         },
+         {
+          "b": "Os mortos:",
+          "t": "16 civis morreram e 44 ficaram feridos durante a trégua, segundo o balanço final do Estado-Maior ucraniano; na manhã de sexta, o número era de seis mortos e 15 feridos, segundo o The National."
+         },
+         {
+          "b": "Na Rússia:",
+          "t": "cinco pessoas ficaram feridas num ataque ucraniano a Belgorod durante a noite, segundo o governador da região, citado pelo The National."
+         },
+         {
+          "b": "Zaporíjia:",
+          "t": "um drone atacou uma equipe na manhã de sexta, e uma pessoa foi hospitalizada, segundo o The National."
+         },
+         {
+          "b": "Antes da trégua:",
+          "t": "a Rússia lançou 15 mísseis balísticos, 40 de cruzeiro e 350 drones, segundo a Al Jazeera; Zelenski disse que os ataques miraram a capacidade da rede elétrica de levar energia entre regiões."
+         },
+         {
+          "b": "A contagem russa:",
+          "t": "Moscou primeiro falou em 420 violações ucranianas e depois subiu para 4.007, segundo a Al Jazeera."
+         }
+        ]
+       },
+       {
+        "h": "O que dizem",
+        "li": [
+         {
+          "b": "Comando dos EUA na Europa:",
+          "t": "chamou a ausência de grandes ataques de longo alcance de \"marco notável\", segundo a Al Jazeera e o Kyiv Independent."
+         },
+         {
+          "b": "Estado-Maior ucraniano:",
+          "t": "disse que as forças ucranianas \"agiram de forma defensiva e só em resposta a ataques inimigos\", segundo o Kyiv Independent."
+         },
+         {
+          "b": "Serguei Lavrov, chanceler russo:",
+          "t": "sobre um cessar-fogo permanente, disse em entrevista: \"Não vamos concordar com isso\", segundo a Al Jazeera."
+         },
+         {
+          "b": "Ministério da Defesa russo:",
+          "t": "disse que as tropas foram orientadas a cumprir o cessar-fogo e não atacar em profundidade, mas responderam às violações, segundo a TASS."
+         }
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe",
+        "li": [
+         "Se os ataques de longo alcance vão recomeçar logo após a trégua.",
+         "Se a troca de 500 prisioneiros de cada lado vai acontecer em janeiro.",
+         "Se haverá nova rodada de conversas em Abu Dhabi.",
+         "Quantas das violações relatadas pelos dois lados de fato ocorreram."
+        ]
+       },
+       {
+        "h": "O que acontece agora",
+        "p": [
+         "A terceira trégua vai das 21h01 GMT de 5 de janeiro às 21h01 de 7 de janeiro, segundo a Al Jazeera e a TASS. As três tréguas foram combinadas em Abu Dhabi, numa iniciativa liderada pelos EUA, segundo o The National."
+        ]
+       }
+      ],
+      "fontes": [
+       {
+        "t": "Al Jazeera, com AFP e Reuters",
+        "u": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends"
+       },
+       {
+        "t": "The National",
+        "u": "https://www.thenationalnews.com/news/europe/2027/01/01/both-sides-allege-breaches-but-no-major-attacks-in-ukraine-russia-truce/"
+       },
+       {
+        "t": "Yahoo, com Kyiv Independent",
+        "u": "https://www.yahoo.com/news/world/articles/passes-without-mass-russian-attack-050841772.html"
+       },
+       {
+        "t": "TASS",
+        "u": "https://tass.com/defense/2244141"
+       },
+       {
+        "t": "Al Jazeera",
+        "u": "https://www.aljazeera.com/news/2027/1/1/russia-bookends-ceasefires-with-attacks-so-ukraine-gets-no-respite"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "numero": {
+  "valor": "23.031",
+  "texto": "das 23.138 decisões colegiadas do STF em 2025 foram tomadas em sessões virtuais, segundo a Migalhas.",
+  "fontes": [
+   {
+    "t": "Migalhas",
+    "u": "https://www.migalhas.com.br/quentes/471393/fux-propoe-extinguir-turmas-do-stf-e-limitar-decisoes-monocraticas"
+   }
+  ]
+ },
+ "fechar": {
+  "texto": "Desde 1º de janeiro, a licença-paternidade passou de 5 para 10 dias, segundo o DOL, com informações da CNN Brasil.",
+  "fontes": [
+   {
+    "t": "DOL, com CNN Brasil",
+    "u": "https://dol.com.br/noticias/brasil/972384/salario-minimo-aposentadoria-e-mei-o-que-muda-a-partir-de-1-de-janeiro-de-2027"
+   }
+  ]
+ },
+ "corrigimos": [],
+ "transp": "O Contexto é escrito por inteligência artificial, com o Claude, da Anthropic. Nenhuma pessoa escreve as notas; toda edição passa por checagem, pela Ouvidoria e pela revisão final do editor-chefe, todos agentes de IA, antes de sair. Uma pessoa acompanha o Contexto como leitora e manda correções. Nenhuma nota desta edição cita a Anthropic, empresa que faz o Claude usado pela redação, nem as concorrentes OpenAI e Google. Notícias sobre uma ação judicial contra a Anthropic e um erro no aplicativo do ChatGPT ficaram fora por terem saído antes das últimas 24 horas, como explica o parecer da Ouvidoria.",
+ "parecer": {
+  "veredito": "Aprovada",
+  "detalhe": "com ressalvas",
+  "resumo": "Edição curta, com três notas, todas com ao menos duas fontes. Não há seção de Inovação: as notícias de tecnologia checadas saíram antes das últimas 24 horas. Nenhuma nota cita a Anthropic, a OpenAI ou o Google.",
+  "pontos": [
+   "Brasil 1: Agência Brasil, Migalhas, Conjur e Estado de Minas. A data da proposta diverge entre protocolo, em 31 de dezembro, e divulgação, em 1º de janeiro, e a nota mostra as duas.",
+   "Mundo 1: Reuters, Axios, ABC australiana e Anadolu. Os números de mortos vêm da mídia estatal iraniana e de um grupo iraquiano, e estão atribuídos. A chance de morte do líder supremo é estimativa do próprio Trump. As páginas da CNN, NPR e UPI não abriram.",
+   "Mundo 2: Al Jazeera, The National, Kyiv Independent e TASS. As contagens de violações são de cada governo, com horários de corte diferentes.",
+   "Fechar: uma só fonte, o DOL, que cita a CNN Brasil; a foto de capa da página foi gerada por IA, mas o texto não."
+  ],
+  "equilibrio": "Brasil 1: Fux e Fachin; não houve reação de outros ministros nas reportagens. Mundo 1: governos dos EUA, de Israel e do Irã e oposição democrata. Mundo 2: Ucrânia, Rússia e EUA.",
+  "foraDaEdicao": [
+   "China promete retaliar lei americana que proíbe carros chineses até 2042: a declaração saiu na manhã de 1º de janeiro na Ásia, pouco antes das últimas 24 horas.",
+   "Ação judicial de assinantes contra a Anthropic pelo teste no Claude Desktop: aberta em 30 de dezembro.",
+   "OpenAI desativa função do ChatGPT Desktop que enviava código local sem autorização: confirmado em 31 de dezembro.",
+   "Lula veta 97 trechos da LDO de 2027: vetos publicados no Diário Oficial de 31 de dezembro.",
+   "Bancos europeus restringem serviços online por ataques digitais: notícias de 30 de dezembro.",
+   "EUA preparam possível segunda rodada de ataques a Cuba: reportagem do Wall Street Journal, lida só por meio de reproduções.",
+   "Trump eleva tarifa sobre carros do Canadá: uma só fonte, sem fonte primária."
+  ]
+ },
+ "editorChefe": {
+  "decisao": "aprovada",
+  "ajustes": [
+   "Manchete: nova onda de ataques dos EUA e de Israel ao Irã.",
+   "Seção de Inovação fora desta edição, explicado no parecer.",
+   "Números de mortos no Irã atribuídos à mídia estatal."
+  ]
+ },
+ "geradaEm": "2027-01-02T07:41:43Z"
+}

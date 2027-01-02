@@ -1,13 +1,9 @@
 {
  "titulo": "Guerra na Ucrânia: onde estão as negociações",
- "atualizado": "1º jan 2027",
+ "atualizado": "2 jan 2027",
  "selo": "Checado",
  "frase": "A Rússia invadiu a Ucrânia em fevereiro de 2022. Desde então, houve rodadas de conversa sem acordo de paz; uma nova rodada, com os EUA, está prevista para novembro de 2026.",
  "linha": [
-  {
-   "d": "22 de dezembro de 2026",
-   "t": "O Kremlin confirma as três pausas de fim de ano, a primeira de 24 a 26 de dezembro, e diz esperar nova rodada de negociação depois do Ano-Novo, segundo a Reuters e a Sputnik."
-  },
   {
    "d": "23 de dezembro de 2026",
    "t": "Ataques russos matam ao menos 20 pessoas na Ucrânia, e a trégua de Natal começa às 21h01 em Greenwich, segundo a Al Jazeera e o The Independent."
@@ -35,6 +31,10 @@
   {
    "d": "31 de dezembro de 2026",
    "t": "Rússia e Ucrânia trocam mais 350 prisioneiros cada na segunda etapa da troca, com relatos isolados de violação da trégua; Putin e Zelenski fazem mensagens de Ano-Novo, segundo a AP e o Kyiv Independent."
+  },
+  {
+   "d": "1º de janeiro de 2027",
+   "t": "A trégua de Ano-Novo termina às 21h01 GMT sem grandes ataques de longo alcance; a Ucrânia conta 9.775 violações russas, e a Rússia, 4.007 ucranianas, segundo o Kyiv Independent e a TASS."
   }
  ],
  "termos": [
@@ -108,9 +108,9 @@
   }
  ],
  "observar": [
-  "O fim da trégua de Ano-Novo, entre 1º e 2 de janeiro.",
+  "A terceira trégua, de 5 a 7 de janeiro.",
   "A troca de 500 prisioneiros de cada lado, prevista para por volta de 7 de janeiro.",
-  "A trégua do Natal ortodoxo, em 7 de janeiro.",
+  "Se os ataques de longo alcance recomeçam.",
   "Uma nova rodada de conversas em Abu Dhabi."
  ],
  "fontes": [
@@ -353,6 +353,18 @@
   {
    "t": "UATV",
    "u": "https://uatv.ua/en/ukraine-returned-3-738-people-from-russian-captivity-in-2026-zelenskyy-in-new-year-s-address/"
+  },
+  {
+   "t": "Al Jazeera, com AFP e Reuters",
+   "u": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends"
+  },
+  {
+   "t": "Yahoo, com Kyiv Independent",
+   "u": "https://www.yahoo.com/news/world/articles/passes-without-mass-russian-attack-050841772.html"
+  },
+  {
+   "t": "TASS",
+   "u": "https://tass.com/defense/2244141"
   }
  ],
  "historia": [

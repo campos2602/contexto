@@ -1,13 +1,9 @@
 {
  "titulo": "A guerra entre Estados Unidos e Irã em 2026",
- "atualizado": "30 dez 2026",
+ "atualizado": "2 jan 2027",
  "selo": "Checado",
  "frase": "Estados Unidos e Israel entraram em guerra com o Irã no fim de fevereiro de 2026. Desde então houve cessar-fogo, um acordo provisório que venceu sem renovação, bloqueio naval e ataques no Estreito de Ormuz, enquanto mediadores tentam um acordo.",
  "linha": [
-  {
-   "d": "17 e 18 de novembro de 2026",
-   "t": "Os EUA atacam um local de lançamento de mísseis da Guarda Revolucionária em Qeshm; o Irã lança drones contra a base de Ali Al-Salem, no Kuwait, e contra o Bahrein. Sem danos confirmados, segundo a The War Zone."
-  },
   {
    "d": "19 e 20 de novembro de 2026",
    "t": "Trump diz não ter pressa para decidir sobre o Irã, cita um boato de bomba suja sem provas e diz que faria a guerra de novo, segundo a Axios e a CBS."
@@ -35,6 +31,10 @@
   {
    "d": "28 e 29 de dezembro de 2026",
    "t": "Os EUA dizem ter destruído um drone iraniano que tentava instalar minas em Ormuz; um marinheiro indiano morre após ataque de drone ao navio Ocean Freedom, segundo a ABC News, a Reuters e a PTI."
+  },
+  {
+   "d": "1º de janeiro de 2027",
+   "t": "EUA e Israel lançam nova onda de ataques contra o Irã, que responde com mísseis contra Israel; Trump diz não buscar acordo, segundo a Reuters, o Axios e a ABC australiana."
   }
  ],
  "termos": [
@@ -100,9 +100,10 @@
   }
  ],
  "observar": [
-  "A situação no Estreito de Ormuz e o bloqueio naval ao Irã.",
-  "Se Trump decide retomar os ataques ao Irã.",
-  "Novos ataques a navios comerciais na região."
+  "Se o Irã ataca instalações de energia no Golfo.",
+  "O destino do líder supremo iraniano.",
+  "A reação do novo Congresso americano, de maioria democrata.",
+  "O preço do petróleo na reabertura dos mercados."
  ],
  "fontes": [
   {
@@ -268,6 +269,18 @@
   {
    "t": "Times of Israel, com Reuters",
    "u": "https://www.timesofisrael.com/liveblog-december-29-2026/"
+  },
+  {
+   "t": "Navy Times, com Reuters",
+   "u": "https://www.navytimes.com/news/your-navy/2027/01/01/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting/"
+  },
+  {
+   "t": "Axios",
+   "u": "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat"
+  },
+  {
+   "t": "ABC News (Austrália)",
+   "u": "https://abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"
   }
  ],
  "historia": [

@@ -1,13 +1,13 @@
 {
  "titulo": "As decisões individuais de ministros do STF",
- "atualizado": "23 dez 2026",
+ "atualizado": "2 jan 2027",
  "selo": "Checado",
  "frase": "Ministros do STF podem tomar decisões sozinhos, as chamadas decisões monocráticas. Em dezembro de 2026, um ministro derrubou a ordem de outro, e o tribunal passou a julgar regras para impedir esse tipo de conflito.",
  "historia": [
   "O Supremo Tribunal Federal tem 11 ministros. Muitas decisões, sobretudo liminares, são tomadas por um ministro sozinho, o relator do processo, e depois podem ser levadas à turma ou ao plenário. Esse tipo de decisão é chamado de monocrática. Uma regra do tribunal já prevê que liminares individuais sejam submetidas aos colegas, mas a revisão nem sempre é imediata.",
   "Em 16 de dezembro de 2026, o ministro Flávio Dino suspendeu a diplomação de Deltan Dallagnol como senador pelo Paraná até o TSE decidir sobre a elegibilidade dele, segundo a Migalhas. Em seguida, o ministro Luiz Fux, num recurso sobre a responsabilidade civil das plataformas digitais, suspendeu os efeitos da ordem de Dino, e a diplomação aconteceu, segundo a Migalhas e O Tempo. Na prática, um ministro neutralizou sozinho a decisão de outro.",
   "Gilmar Mendes reagiu com uma questão de ordem para proibir que um ministro suspenda ou anule, por decisão individual, determinações de colegas em outros processos, segundo a Migalhas. A proposta também manda que liminares individuais sigam logo para o colegiado e que o plenário analise de imediato liminares que suspendam atos do presidente da República, das Mesas da Câmara e do Senado ou de ministros do STF, segundo a Migalhas e o Correio Braziliense.",
-  "O presidente do STF, Edson Fachin, convocou uma sessão virtual extraordinária, aberta em 21 de dezembro e prevista até 8 de janeiro de 2027, segundo a Migalhas. Fux votou contra o procedimento, André Mendonça pediu vista, e Cristiano Zanin antecipou o voto a favor de Gilmar, deixando o placar em 2 a 1, segundo a Agência Brasil. Fachin disse em nota que o pedido de vista tem base no regimento e não impede que os demais ministros votem até o fim da sessão, e que vai buscar consenso, segundo a Migalhas. Para Fux, o tema deveria ser tratado como mudança no regimento interno, passando pela comissão que ele preside e por debate presencial, com regras válidas só para casos futuros, segundo a Migalhas e O Tempo."
+  "O presidente do STF, Edson Fachin, convocou uma sessão virtual extraordinária, aberta em 21 de dezembro e prevista até 8 de janeiro de 2027, segundo a Migalhas. Fux votou contra o procedimento, André Mendonça pediu vista, e Cristiano Zanin antecipou o voto a favor de Gilmar, deixando o placar em 2 a 1, segundo a Agência Brasil. Fachin disse em nota que o pedido de vista tem base no regimento e não impede que os demais ministros votem até o fim da sessão, e que vai buscar consenso, segundo a Migalhas. Para Fux, o tema deveria ser tratado como mudança no regimento interno, passando pela comissão que ele preside e por debate presencial, com regras válidas só para casos futuros, segundo a Migalhas e O Tempo. No fim de dezembro, Fux apresentou uma proposta de emenda ao regimento que extingue as duas Turmas, leva os julgamentos ao plenário e exige referendo em até cinco dias para liminares individuais, segundo a Migalhas e o Conjur."
  ],
  "linha": [
   {
@@ -21,6 +21,10 @@
   {
    "d": "22 de dezembro de 2026",
    "t": "Zanin antecipa o voto e acompanha Gilmar; o placar fica em 2 a 1, segundo a Agência Brasil."
+  },
+  {
+   "d": "31 de dezembro de 2026 e 1º de janeiro de 2027",
+   "t": "Fux propõe emenda ao regimento para extinguir as Turmas do STF, levar tudo ao plenário e limitar liminares individuais, segundo a Agência Brasil, a Migalhas e o Conjur."
   },
   {
    "d": "8 de janeiro de 2027",
@@ -94,9 +98,9 @@
   }
  ],
  "observar": [
+  "A sessão virtual que termina em 8 de janeiro.",
+  "Quando o plenário vota a proposta de Fux.",
   "Quando Mendonça devolve o processo.",
-  "Os votos dos outros seis ministros até 8 de janeiro.",
-  "Se o tema vai a uma sessão presencial, como pede Fux.",
   "A decisão do TSE sobre a elegibilidade de Dallagnol."
  ],
  "fontes": [
@@ -115,6 +119,22 @@
   {
    "t": "Correio Braziliense",
    "u": "https://correiobraziliense.com.br/politica/2026/12/7558618-zanin-vota-para-limitar-decisoes-individuais-de-ministros-do-stf.html"
+  },
+  {
+   "t": "Agência Brasil",
+   "u": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/justica/audio/2027-01/fux-propoe-extinguir-turmas-do-stf-e-concentrar-julgamentos"
+  },
+  {
+   "t": "Migalhas",
+   "u": "https://www.migalhas.com.br/quentes/471393/fux-propoe-extinguir-turmas-do-stf-e-limitar-decisoes-monocraticas"
+  },
+  {
+   "t": "Conjur",
+   "u": "https://conjur.com.br/2027-jan-01/fux-propoe-fim-das-turmas-do-stf-e-novos-limites-as-decisoes-monocraticas/"
+  },
+  {
+   "t": "Estado de Minas",
+   "u": "https://www.em.com.br/politica/2027/01/7561992-fux-propoe-fim-das-turmas-do-stf-e-exige-votacao-dos-11-ministros.html"
   }
  ]
 }
